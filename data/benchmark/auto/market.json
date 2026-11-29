@@ -867,12 +867,12 @@
   "canarahsbc": {
    "symbol": "CANHLIFE.NS",
    "currency": "INR",
-   "close": 133.1,
-   "as_of": "2026-11-26",
-   "chg_1d_pct": 0.11,
-   "ret_1m_pct": 9.26,
-   "ret_1y_pct": 6.48,
-   "ret_ytd_pct": -9.13,
+   "close": 128.39,
+   "as_of": "2026-11-27",
+   "chg_1d_pct": -3.54,
+   "ret_1m_pct": 3.83,
+   "ret_1y_pct": 2.9,
+   "ret_ytd_pct": -12.35,
    "high_52w": 157.23,
    "low_52w": 118.84,
    "weekly": [
@@ -1109,8 +1109,8 @@
      127.32
     ],
     [
-     "2026-11-26",
-     133.1
+     "2026-11-27",
+     128.39
     ]
    ],
    "entity": "Canara HSBC Life Insurance Company Ltd",
@@ -1119,12 +1119,12 @@
   "axismax": {
    "symbol": "MFSL.NS",
    "currency": "INR",
-   "close": 1453.7,
-   "as_of": "2026-11-26",
-   "chg_1d_pct": 0.67,
-   "ret_1m_pct": 18.06,
-   "ret_1y_pct": -16.3,
-   "ret_ytd_pct": -13.16,
+   "close": 1425.0,
+   "as_of": "2026-11-27",
+   "chg_1d_pct": -1.97,
+   "ret_1m_pct": 16.36,
+   "ret_1y_pct": -17.55,
+   "ret_ytd_pct": -14.87,
    "high_52w": 1870.0,
    "low_52w": 1176.7,
    "weekly": [
@@ -1365,14 +1365,14 @@
      1435.1
     ],
     [
-     "2026-11-26",
-     1453.7
+     "2026-11-27",
+     1425.0
     ]
    ],
    "entity": "Max Financial Services Ltd (holding company of Axis Max Life)",
    "pure_play": false
   }
  },
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
