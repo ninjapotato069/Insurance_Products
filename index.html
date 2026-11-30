@@ -6,7 +6,7 @@
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
 <title>Life Insurance Benchmark</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Every Indian life insurer in one league table: department grades, missions, head-to-head duels and badges, plus products, claims, ownership, strategy and news, refreshed daily.">
+<meta name="description" content="Benchmark every Indian life insurer on any metric: pick insurers and KPIs side by side, with peer medians and quartiles, plus rankings, products, claims, ownership, strategy and news, refreshed daily.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -804,6 +804,60 @@ label.mine select{background-color:transparent;background-image:linear-gradient(
 /* section tabs fade at the edge while more tabs are hidden */
 .tabs.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
 
+
+/* ---------- benchmark grid & profile ---------- */
+.btn.sm{min-height:30px;padding:4px 10px;font-size:.8rem}
+.gpick .panel-head{flex-wrap:wrap}
+.cochips{display:flex;flex-wrap:wrap;gap:6px}
+.cochip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:3px 10px 3px 4px;font-size:.8rem;font-weight:600;min-height:32px}
+.cochip .crest{--cs:22px}
+.cochip[aria-pressed="true"]{background:var(--accent-wash);border-color:var(--accent);color:var(--ink)}
+.cochip.me{border-color:var(--me)}
+.cochip.me[aria-pressed="true"]{background:var(--me-wash);color:var(--ink)}
+.gfil{margin-top:16px}
+details.copick > summary{list-style:none;cursor:pointer;margin-bottom:10px}
+details.copick > summary::-webkit-details-marker{display:none}
+@media (min-width:761px){details.copick > summary{display:none}}
+label.tog{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;color:var(--ink-2);min-height:36px}
+.bgrid{font-size:.82rem}
+.bgrid th.kname{position:sticky;left:0;z-index:1;background:var(--surface);min-width:220px;max-width:280px;white-space:normal;text-transform:none;letter-spacing:0;font-size:.84rem;font-weight:600;color:var(--ink);box-shadow:1px 0 0 var(--line)}
+.bgrid th.kname a{color:var(--ink);text-decoration:none}
+.bgrid th.kname a:hover{color:var(--accent);text-decoration:underline}
+.bgrid .kmeta{display:block;font-weight:400;font-size:.7rem;color:var(--muted);margin-top:2px}
+.bgrid thead th.c{text-align:right;min-width:96px;white-space:normal;vertical-align:bottom}
+.bgrid thead th.c a{color:inherit;text-decoration:none}
+.bgrid thead th.mecol{color:var(--me-text);box-shadow:inset 0 -3px 0 var(--me)}
+.bgrid tr.grp th{position:sticky;left:0;background:var(--surface-2);text-transform:none;letter-spacing:0;font-size:.82rem;color:var(--ink);top:auto;z-index:1}
+.bgrid tr.grp th a{color:var(--ink);font-weight:700}
+.bgrid td.gc{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;border-left:1px solid var(--line)}
+.bgrid td.gc .gv{display:block}
+.bgrid td.gc .gr{display:block;font-size:.68rem;color:var(--muted)}
+.bgrid td.na{color:var(--muted)}
+.bgrid td.mid{background:var(--surface-2);color:var(--ink-2)}
+.bgrid td.best .gv{font-weight:800}
+.bgrid td.mecol{box-shadow:inset 2px 0 0 var(--me),inset -2px 0 0 var(--me)}
+.bgrid td.q4,.legend i.q4b{background:color-mix(in srgb,var(--good) 26%,var(--surface))}
+.bgrid td.q3,.legend i.q3b{background:color-mix(in srgb,var(--good) 10%,var(--surface))}
+.bgrid td.q2,.legend i.q2b{background:color-mix(in srgb,var(--crit) 9%,var(--surface))}
+.bgrid td.q1,.legend i.q1b{background:color-mix(in srgb,var(--crit) 22%,var(--surface))}
+.gridwrap{max-height:min(80vh,980px)}
+.profile{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.pf-main{display:flex;gap:14px;align-items:center;flex:1 1 280px;min-width:0}
+.pf-n{font-size:2rem}
+.pf-facts{display:flex;gap:28px;flex-wrap:wrap}
+.pf-facts > div{display:flex;flex-direction:column;min-width:0}
+.pf-facts .l{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pf-facts b{font:800 1.9rem/1.1 var(--font-display);font-variant-numeric:tabular-nums}
+.pf-facts .s{font-size:.76rem;color:var(--ink-2)}
+ul.gaps{list-style:none;margin:0;padding:0}
+ul.gaps li{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:.86rem}
+ul.gaps li:first-child{border-top:0}
+ul.gaps .gv{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ul.gaps .gv small{color:var(--muted)}
+ul.gaps .gp{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+i.rn{font-style:normal;font-weight:700;color:var(--muted);margin-right:4px}
+@media (max-width:560px){.bgrid th.kname{min-width:150px}.pf-facts b{font-size:1.5rem}ul.gaps li{grid-template-columns:minmax(0,1fr) auto}ul.gaps .gp{grid-column:2}}
+
 /* ---------- sources ---------- */
 .srcfeed .logitem .what .top{gap:6px}
 a.srcchip,span.srcchip{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:.74rem;font-weight:600;color:var(--accent);background:var(--accent-wash);border-radius:999px;padding:3px 9px 3px 8px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -932,8 +986,8 @@ a.pal-it[aria-selected="true"],a.pal-it:hover{background:var(--accent-wash)}
     </div>
     <nav class="tabs" aria-label="Sections">
       <a href="#home" data-v="home">Home</a>
-      <a href="#benchmark" data-v="benchmark">League</a>
-      <a href="#duel" data-v="duel">Duel</a>
+      <a href="#grid" data-v="grid">Benchmark grid</a>
+      <a href="#benchmark" data-v="benchmark">Rankings</a>
       <a href="#departments" data-v="dept">Departments</a>
       <a href="#overview" data-v="overview">Market</a>
       <a href="#network" data-v="network">Network</a>
@@ -1649,14 +1703,14 @@ function viewInsurer(id){
   const benchB = h("button", {class:"btn", type:"button", "aria-pressed":String(S.bench === id)}, S.bench === id ? "✓ My company" : "Set as my company");
   benchB.addEventListener("click", () => { setBench(S.bench === id ? "" : id); render(); });
   const vsMe = S.b && S.bench && S.bench !== id && bcomp(S.bench) && bcomp(id);
-  const duelB = S.b && bcomp(id) ? h("a", {class:"btn me", href:"#duel-" + (vsMe ? `${S.bench}-${id}` : id)}, icon("swords"), vsMe ? `Duel vs ${cname(S.bench)}` : "Duel") : null;
+  const duelB = S.b && bcomp(id) ? h("a", {class:"btn", href:"#grid", onclick:() => { gridAdd(id); }}, icon("chart"), "Benchmark this insurer") : null;
   const lix = S.b && bcomp(id) ? scoresFor(peerIds("all")).idx[id] : null;
   view.append(h("div", {class:"dhead"},
     h("div", {class:"main"},
       h("div", {class:"dh-title"}, crestOf(id, "lg"), h("div", null,
         h("div", {class:"ins"}, [c.sector, c.irdai_reg_no ? "IRDAI reg. " + c.irdai_reg_no : null, c.established_year ? "since " + c.established_year : null, c.hq_city].filter(Boolean).join(" · ")),
         h("h1", null, c.legal_name || c.name || cname(id)))),
-      lix ? h("div", {class:"chips", style:"margin-top:10px;align-items:center"}, h("span", {class:"chip"}, `${rk(lix.rank)} in the league · index ${nf1.format(lix.score)}`), lvlChip(lix.score)) : null,
+      lix ? h("div", {class:"chips", style:"margin-top:10px;align-items:center"}, h("span", {class:"chip"}, `Index ${nf1.format(lix.score)} · ${rk(lix.rank)} of ${scoresFor(peerIds("all")).n} insurers`), lvlChip(lix.score)) : null,
       c.former_names && c.former_names.length ? h("div", {class:"small muted", style:"margin-top:4px"}, "Formerly " + c.former_names.join("; ")) : null,
       c.status_note ? h("div", {style:"margin-top:8px"}, h("span", {class:"stamp solid"}, c.status_note)) : null,
       h("div", {class:"desc"}, [ownText(c), c.listed, c.md_ceo ? "MD & CEO: " + c.md_ceo : null].filter(Boolean).join(" · ")),
@@ -2526,6 +2580,108 @@ function viewChanges(){
 }
 
 
+
+/* ---------- benchmark grid: any insurers, any KPIs ---------- */
+function gridCos(){
+  if (!S.gc){
+    const saved = arr(ls.get("ip.gc", [])).filter(c => bcomp(c));
+    if (saved.length) S.gc = saved;
+    else {
+      const byNbp = Object.entries(S.b.values.nbp_ytd_cr || {}).sort((a, b) => b[1].v - a[1].v).map(x => x[0]).filter(c => bcomp(c));
+      S.gc = [...new Set([S.bench, ...byNbp].filter(c => c && bcomp(c)))].slice(0, 10);
+    }
+  }
+  return S.gc;
+}
+function gridSet(ids){ S.gc = [...new Set(ids)].filter(c => bcomp(c)); ls.set("ip.gc", S.gc); }
+function gridAdd(id){ const g = gridCos(); if (!g.includes(id)) gridSet([...g, id]); }
+function gridQuart(vals, v, better){
+  if (vals.length < 4 || (better !== "high" && better !== "low")) return null;
+  const below = vals.filter(x => x < v).length, eq = vals.filter(x => x === v).length;
+  let p = (below + (eq - 1) / 2) / (vals.length - 1);
+  if (better === "low") p = 1 - p;
+  return p >= .75 ? "q4" : p >= .5 ? "q3" : p >= .25 ? "q2" : "q1";
+}
+function viewGrid(){
+  if (!S.b) return benchMissing();
+  const G = S.gf || (S.gf = {area:"", q:"", core:true, gaps:false});
+  const cos = gridCos(), all = [...S.b.companies].sort((a, b) => cname(a.id).localeCompare(cname(b.id)));
+  const view = h("div");
+  view.append(h("div", {class:"view-head"}, h("div", null, h("h2", null, "Benchmark grid"),
+    h("p", null, "Pick any insurers and any KPIs and read the published numbers side by side. Shading shows each insurer's quartile within the insurers you picked (darker green is better, red is weaker, taking into account whether higher or lower is better). Medians are for your selection and for all insurers."))));
+  // insurer picker
+  const presets = [["Top 10 by new business", () => Object.entries(S.b.values.nbp_ytd_cr || {}).sort((a, b) => b[1].v - a[1].v).slice(0, 10).map(x => x[0])],
+    ["All insurers", () => all.map(c => c.id)], ["Private", () => all.filter(c => c.sector === "Private").map(c => c.id)],
+    ["Public sector", () => all.filter(c => c.sector && c.sector !== "Private").map(c => c.id)]];
+  const b = S.bench && bcomp(S.bench);
+  if (b && b.tier) presets.push([`${b.tier} tier`, () => all.filter(c => c.tier === b.tier).map(c => c.id)]);
+  if (b && b.model) presets.push([b.model, () => all.filter(c => c.model === b.model).map(c => c.id)]);
+  const pick = h("section", {class:"panel gpick"},
+    h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, `Insurers · ${cos.length} selected`), h("div", {class:"s"}, "Tap to add or remove. Your company is highlighted.")),
+      h("div", {class:"chips"}, presets.map(([l, f]) => h("button", {class:"btn ghost sm", type:"button", onclick:() => { gridSet(f()); render(); }}, l)), h("button", {class:"btn ghost sm", type:"button", onclick:() => { gridSet(S.bench ? [S.bench] : []); render(); }}, "Clear"))),
+    h("details", {class:"copick", open:window.innerWidth > 760 ? true : null}, h("summary", {class:"btn sm"}, `Choose insurers (${cos.length} selected)`), h("div", {class:"cochips"}, all.map(c => h("button", {type:"button", class:"cochip" + (c.id === S.bench ? " me" : ""), "aria-pressed":String(cos.includes(c.id)),
+      onclick:() => { gridSet(cos.includes(c.id) ? cos.filter(x => x !== c.id) : [...cos, c.id]); render(); }}, crestOf(c.id, "sm"), cname(c.id))))));
+  view.append(pick);
+  // KPI filters
+  const area = h("select", {"aria-label":"Area"}, h("option", {value:""}, "Every area"), families().map(g => h("optgroup", {label:g.f}, h("option", {value:"f:" + g.f}, `All ${g.f}`), g.ps.filter(p => p.kpis.length).map(p => h("option", {value:"p:" + p.id}, p.name)))));
+  area.value = G.area; area.addEventListener("change", () => { G.area = area.value; render(); });
+  const q = h("input", {type:"search", placeholder:"Find a KPI, e.g. persistency, solvency, claims", value:G.q, "aria-label":"Find a KPI"});
+  let t; q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { G.q = q.value; drawTable(); }, 200); });
+  const tog = (key, label) => { const cb = h("input", {type:"checkbox"}); cb.checked = G[key]; cb.addEventListener("change", () => { G[key] = cb.checked; drawTable(); }); return h("label", {class:"tog"}, cb, label); };
+  view.append(h("div", {class:"filters gfil"}, q, area, tog("core", "Core KPIs only"), tog("gaps", "Show KPIs with no data")));
+  const host_ = h("div");
+  view.append(host_);
+  function kpiRows(){
+    const qq = G.q.trim().toLowerCase();
+    return families().flatMap(g => g.ps.filter(p => !G.area || G.area === "f:" + g.f || G.area === "p:" + p.id).map(p => ({p, ks:p.kpis.filter(k => (!G.core || k.core || qq) &&
+      (!qq || (k.name + " " + (k.def || "") + " " + p.name).toLowerCase().includes(qq)) && (G.gaps || cos.some(c => bval(k.id, c)))) }))).filter(x => x.ks.length);
+  }
+  function drawTable(){
+    const groups = kpiRows(), nK = sum(groups.map(g => g.ks.length));
+    if (!cos.length){ host_.replaceChildren(h("div", {class:"empty"}, h("h3", null, "Pick some insurers"), h("p", null, "Use a preset above or tap insurers to add them."))); return; }
+    if (!nK){ host_.replaceChildren(h("div", {class:"empty"}, h("h3", null, "No KPIs match"), h("p", null, "Clear the search, pick every area or include non-core KPIs."))); return; }
+    let filled = 0;
+    const body = groups.flatMap(({p, ks}) => [h("tr", {class:"grp"}, h("th", {colspan:String(cos.length + 4), scope:"colgroup"}, h("a", {href:"#dept-" + p.id}, p.name), h("span", {class:"small muted"}, " · " + (p.family || "")))),
+      ...ks.map(k => {
+        const vals = cos.map(c => { const x = bval(k.id, c); return x && typeof x.v === "number" ? x : null; });
+        const nums = vals.filter(Boolean).map(x => x.v).sort((a, b) => a - b); filled += nums.length;
+        const med = nums.length ? (nums.length % 2 ? nums[(nums.length - 1) / 2] : (nums[nums.length / 2 - 1] + nums[nums.length / 2]) / 2) : null;
+        const best = nums.length > 1 && (k.better === "high" || k.better === "low") ? (k.better === "high" ? nums[nums.length - 1] : nums[0]) : null;
+        const st = S.b.stats[k.id] || {}, nMkt = Object.keys(S.b.values[k.id] || {}).length;
+        const periods = [...new Set(vals.filter(Boolean).map(x => x.p).filter(Boolean))];
+        return h("tr", null,
+          h("th", {scope:"row", class:"kname"}, h("a", {href:"#kpi-" + k.id}, k.name), h("span", {class:"kmeta"}, [k.better === "high" ? "↑ higher is better" : k.better === "low" ? "↓ lower is better" : "context", periods.length === 1 ? periods[0] : periods.length ? "mixed periods" : null].filter(Boolean).join(" · "))),
+          ...vals.map((x, i) => {
+            if (!x) return h("td", {class:"gc na"}, "—");
+            const qn = gridQuart(nums, x.v, k.better), rank = (k.better === "low" ? nums.filter(v => v < x.v).length : nums.filter(v => v > x.v).length) + 1;
+            return h("td", {class:"gc " + (qn || "") + (cos[i] === S.bench ? " mecol" : "") + (best != null && x.v === best ? " best" : ""), title:`${cname(cos[i])} · ${k.name}: ${fmtK(k.id, x.v)}${x.p ? " · " + x.p : ""}${x.src ? " · " + srcName(x.src) : ""}`},
+              h("span", {class:"gv"}, fmtK(k.id, x.v)), (k.better === "high" || k.better === "low") && nums.length > 1 ? h("span", {class:"gr"}, `#${rank} of ${nums.length}`) : null);
+          }),
+          h("td", {class:"gc mid"}, med != null ? fmtK(k.id, med) : "—"),
+          h("td", {class:"gc mid"}, st.median != null ? fmtK(k.id, st.median) : "—", st.p25 != null && st.p75 != null ? h("span", {class:"gr"}, `${fmtK(k.id, st.p25)} – ${fmtK(k.id, st.p75)}`) : null),
+          h("td", {class:"gc mid"}, `${nMkt} of ${S.b.companies.length}`));
+      })]);
+    const pct = Math.round(filled / (nK * cos.length) * 100);
+    const csvBtn = h("button", {class:"btn", type:"button", onclick:() => gridCsv(groups)}, "Download CSV");
+    host_.replaceChildren(
+      h("div", {class:"resultbar"}, h("span", null, h("b", null, nK), ` KPIs × `, h("b", null, cos.length), ` insurers · ${pct}% of cells have published data`), csvBtn),
+      h("div", {class:"tablewrap tall gridwrap"}, h("table", {class:"bgrid sticky1"},
+        h("thead", null, h("tr", null, h("th", null, "KPI"), cos.map(c => h("th", {class:"c" + (c === S.bench ? " mecol" : "")}, h("a", {href:"#insurer-" + c}, cname(c)))), h("th", {class:"c"}, "Median, selected"), h("th", {class:"c"}, "Median, all", h("span", {class:"dir"}, "and middle half")), h("th", {class:"c"}, "Insurers with data"))),
+        h("tbody", null, body))),
+      h("div", {class:"legend", style:"margin-top:10px"}, h("span", null, h("i", {class:"q4b"}), "Top quartile of selection"), h("span", null, h("i", {class:"q3b"}), "Above median"), h("span", null, h("i", {class:"q2b"}), "Below median"), h("span", null, h("i", {class:"q1b"}), "Bottom quartile"), h("span", null, "Bold = best in selection · hover a value for its period and source")));
+  }
+  drawTable();
+  return view;
+}
+function gridCsv(groups){
+  const cos = gridCos(), esc = v => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+  const lines = [["Area", "Department", "KPI", "Better", ...cos.map(cname), "Median (all insurers)", "Period"].map(esc).join(",")];
+  groups.forEach(({p, ks}) => ks.forEach(k => { const vals = cos.map(c => bval(k.id, c)), per = [...new Set(vals.filter(Boolean).map(x => x.p).filter(Boolean))].join(" / ");
+    lines.push([p.family, p.name, k.name, k.better, ...vals.map(x => x && typeof x.v === "number" ? x.v : ""), (S.b.stats[k.id] || {}).median, per].map(esc).join(",")); }));
+  const a = h("a", {href:URL.createObjectURL(new Blob([lines.join("\n")], {type:"text/csv"})), download:"benchmark-grid.csv"});
+  document.body.append(a); a.click(); a.remove();
+}
+
 /* ---------- sources: where the data comes from, newest first ---------- */
 const SRC_KIND = {launch:"Launch", new_version:"New version", withdrawal:"Withdrawal", rating_change:"Rating change", metric_update:"Metric update", spec_update:"Spec update", rename:"Rename"};
 const AGG = /(^|\.)(policybazaar|insurancedekho|joinditto|policyx|coverfox|bankbazaar|beshak|turtlemint|acko|ditto)\./i;
@@ -2805,10 +2961,9 @@ function viewBenchmark(){
   const mode = peerMode(), ids = peerIds(mode), sc = scoresFor(ids), P = scoredPillars(), per = S.b.periods || {};
   const nCore = sum(P.map(p => p.kpis.filter(k => k.core).length));
   const view = h("div");
-  view.append(h("div", {class:"view-head"}, h("div", null, h("h2", null, "League table"),
+  view.append(h("div", {class:"view-head"}, h("div", null, h("h2", null, "Rankings"),
     h("p", null, `Each insurer is scored against its peers on ${nCore} core KPIs in ${P.length} departments: 100 is best in the group, 50 the middle, 0 the weakest. Monthly sales run to ${fmtMonth(per.monthly)}, IRDAI annual statistics to FY${per.handbook}; apps, websites and news refresh daily.`)),
     peerPicker()));
-  const ss = seasonStrip(); if (ss) view.append(ss);
   view.append(leagueBlock(ids, sc, mode));
   view.append(h("div", {class:"section"}, pillarNav(null)));
   // scorecard
@@ -2833,13 +2988,13 @@ function viewBenchmark(){
   view.append(h("section", {class:"panel section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Department scorecard"), h("div", {class:"s"}, `${peerText(mode)} · sorted by overall index · tap a cell to open that department`))), scoreLegend(), table,
     h("p", {class:"fn"}, "A dot means fewer than two of that department's core KPIs have data for the insurer. Sahara India Life (no new business) and India Post (outside IRDAI) are not scored.")));
   // leaders by department
-  view.append(h("div", {class:"section"}, h("h2", {style:"margin-bottom:12px"}, "Department champions"),
+  view.append(h("div", {class:"section"}, h("h2", {style:"margin-bottom:12px"}, "Department leaders"),
     h("div", {class:"tiles leaders"}, P.map(p => {
       const m = sc.ps[p.id] || {}, top3 = Object.entries(m).sort((x, y) => x[1].rank - y[1].rank).slice(0, 3);
       const mine = S.bench && m[S.bench];
       return h("a", {class:"tile lead", href:"#dept-" + p.id},
         h("div", {class:"l"}, p.dept), h("div", {class:"lt"}, p.name),
-        h("ol", {class:"top3"}, top3.map(([c, x], i) => h("li", {class:c === S.bench ? "b" : null}, medal(i + 1), h("span", null, cname(c)), h("b", null, String(Math.round(x.score)))))),
+        h("ol", {class:"top3"}, top3.map(([c, x], i) => h("li", {class:c === S.bench ? "b" : null}, h("i", {class:"rn"}, String(i + 1) + "."), h("span", null, cname(c)), h("b", null, String(Math.round(x.score)))))),
         mine && mine.rank > 3 ? h("div", {class:"p"}, `${cname(S.bench)}: ${rk(mine.rank)}, score ${Math.round(mine.score)}`) : null);
     }))));
   view.append(h("div", {class:"section"}, methodPanel()));
@@ -3180,7 +3335,7 @@ function benchOverviewCard(){
   const sc = scoresFor(peerIds("all"));
   const rows = Object.entries(sc.idx).map(([c, x]) => ({id:c, l:cname(c), v:x.score, x})).sort((a, b) => b.v - a.v).slice(0, 12);
   if (!rows.length) return null;
-  return card("Competitive index", `Average department score across ${scoredPillars().length} departments · top ${rows.length} of ${sc.n} · open the League tab for the full standings`,
+  return card("Competitive index", `Average department score across ${scoredPillars().length} departments · top ${rows.length} of ${sc.n} · open Rankings for the full standings`,
     () => h("div", null, barList(rows, {fmt:v => nf1.format(v), onClick:r => go("insurer-" + r.id), tipLabel:r => `${rk(r.x.rank)} · ${r.x.n} departments scored`}), h("p", {style:"margin-top:10px"}, linkTo("benchmark", "Open the scorecard →"))),
     () => simpleTable([{l:"Insurer", v:r => r.l}, {l:"Index", n:1, v:r => nf1.format(r.v)}, {l:"Rank", n:1, v:r => String(r.x.rank)}], rows));
 }
@@ -3373,10 +3528,10 @@ function levelOf(score){
   const cur = LEVELS[i], nx = LEVELS[i + 1];
   return {i, name:cur[1], color:cur[2], nextName:nx ? nx[1] : null, xp:Math.round(score * 10), toNext:nx ? Math.max(1, Math.ceil(nx[0] * 10 - score * 10)) : 0, pct:nx ? clamp((score - cur[0]) / (nx[0] - cur[0]) * 100, 0, 100) : 100};
 }
-function lvlChip(score, cls){ const L = levelOf(score); return h("span", {class:"lvl" + (cls ? " " + cls : ""), style:`--lc:${L.color}`, title:`${L.name} level · index ${nf1.format(score)}`}, h("i"), L.name); }
+function lvlChip(){ return null; }
 function gradeOf(s){ return s >= 80 ? "S" : s >= 60 ? "A" : s > 40 ? "B" : s > 20 ? "C" : "D"; }
 function gradeChip(s){ return h("span", {class:"grade", style:scoreStyle(s), title:`Grade ${gradeOf(s)}: score ${Math.round(s)} of 100`}, gradeOf(s)); }
-function medal(rank, n){ return rank >= 1 && rank <= 3 ? h("span", {class:"medal " + "gsb"[rank - 1], title:`${["Gold", "Silver", "Bronze"][rank - 1]}: ${rk(rank)}${n ? " of " + n : ""}`}, String(rank)) : null; }
+function medal(rank, n){ return null; }
 function medalsOf(cid, sc){ const m = [0, 0, 0]; Object.values(sc.ps).forEach(x => { const r = x[cid] && x[cid].rank; if (r >= 1 && r <= 3) m[r - 1]++; }); return m; }
 function medalRow(m){ return m.some(Boolean) ? h("span", {class:"medals", title:`${m[0]} gold, ${m[1]} silver, ${m[2]} bronze department finishes`}, m.map((n, i) => n ? h("span", {class:"mc"}, h("span", {class:"medal sm " + "gsb"[i]}), String(n)) : null)) : h("span", {class:"muted small"}, "—"); }
 function rankedIds(sc){ return Object.entries(sc.idx).sort((a, b) => a[1].rank - b[1].rank).map(x => x[0]); }
@@ -3585,49 +3740,41 @@ function viewHome(){
   if (!S.b) return viewOverview();
   const me = S.bench && bcomp(S.bench) && bcomp(S.bench).scored ? S.bench : null;
   if (!me) return pickTeam();
-  const mode = peerMode(), sc = scoresFor(peerIds(mode)), scA = scoresFor(peerIds("all"));
-  const view = h("div", {class:"home"});
-  view.append(heroCard(me, sc, mode, scA));
-  const ss = seasonStrip(); if (ss) view.append(h("div", {style:"margin-top:16px"}, ss));
+  const mode = peerMode(), sc = scoresFor(peerIds(mode));
+  const view = h("div", {class:"home"}), bc = bcomp(me) || {}, ix = sc.idx[me];
+  view.append(h("section", {class:"panel profile"},
+    h("div", {class:"pf-main"}, crestOf(me, "lg"), h("div", null, h("div", {class:"eyebrow"}, "My company"), h("h2", {class:"pf-n"}, cname(me)),
+      h("div", {class:"small ink2"}, [bc.sector, bc.tier, bc.model].filter(Boolean).join(" · ")))),
+    h("div", {class:"pf-facts"},
+      h("div", null, h("span", {class:"l"}, "Index"), h("b", null, ix ? f1(ix.score) : "—"), h("span", {class:"s"}, ix ? `${rk(ix.rank)} of ${sc.n} · ${peerText(mode).toLowerCase()}` : "too few departments scored")),
+      h("div", null, h("span", {class:"l"}, "KPIs with data"), h("b", null, nfIN.format(Object.values(S.b.values).filter(v => v[me]).length)), h("span", {class:"s"}, `of ${Object.keys(S.kmeta).length} in the framework`))),
+    h("div", {class:"actions"}, h("a", {class:"btn primary", href:"#grid"}, icon("chart"), "Benchmark grid"), h("a", {class:"btn", href:"#insurer-" + me}, "Company page"))));
   // scoreboard
-  view.append(secHead("Scoreboard", `Where ${cname(me)} ranks on the numbers boards ask about first. Rank among ${peerText(mode).toLowerCase()} with data; tap a card for the full ranking.`, peerPicker()));
+  view.append(secHead("Headline numbers", `Where ${cname(me)} stands on the numbers asked about first. Rank among ${peerText(mode).toLowerCase()} with data; tap a card for the full ranking.`, peerPicker()));
   view.append(h("div", {class:"statgrid"}, STAT_KPIS.filter(([k]) => kmeta(k)).map(([k, l]) => {
-    const r = valRank(k, me, sc.ids), p = sc.ks[k] && sc.ks[k][me];
+    const r = valRank(k, me, sc.ids), p = sc.ks[k] && sc.ks[k][me], st = S.b.stats[k];
     return h("a", {class:"stat", href:"#kpi-" + k}, h("div", {class:"l"}, l), h("div", {class:"v"}, r ? fmtK(k, r.v) : "—"),
-      h("div", {class:"d"}, r ? `${rk(r.rank)} of ${r.n}` + (p != null ? ` · percentile ${Math.round(p)}` : "") : "no data yet"),
-      r ? h("span", {class:"rkp" + (r.rank <= 3 ? " top" : "")}, "#" + r.rank) : null,
+      h("div", {class:"d"}, r ? `${rk(r.rank)} of ${r.n}` + (st && st.median != null ? ` · median ${fmtK(k, st.median)}` : "") : "no data yet"),
+      r ? h("span", {class:"rkp"}, "#" + r.rank) : null,
       h("div", {class:"pbar"}, h("i", {style:`width:${p != null ? Math.max(2, p) : 0}%;--c:${p == null ? "var(--line-strong)" : p >= 60 ? "var(--div-pos)" : p <= 40 ? "var(--div-neg)" : "var(--muted)"}`})));
   })));
-  view.append(homeSources(me));
-  // department grades
-  view.append(secHead("Department grades", "Grade per department from its score against peers: S 80+, A 60-80, B 40-60, C 20-40, D under 20. Medals mark a top-three finish.", h("a", {class:"btn", href:"#departments"}, icon("grid"), "All departments")));
+  // strengths and gaps
+  const rows = Object.entries(sc.ks).map(([k, m]) => ({k, p:m[me], km:kmeta(k)})).filter(x => x.p != null && x.km);
+  const lead = [...rows].sort((a, b) => b.p - a.p).slice(0, 6), trail = [...rows].sort((a, b) => a.p - b.p).slice(0, 6);
+  const gapList = list => h("ul", {class:"gaps"}, list.map(x => { const v = bval(x.k, me), st = S.b.stats[x.k] || {};
+    return h("li", null, h("a", {href:"#kpi-" + x.k}, x.km.name), h("span", {class:"gv"}, v ? fmtK(x.k, v.v) : "—", h("small", null, st.median != null ? " vs median " + fmtK(x.k, st.median) : "")),
+      h("span", {class:"gp " + (x.p >= 60 ? "better" : x.p <= 40 ? "worse" : "")}, "P" + Math.round(x.p))); }));
+  view.append(secHead("Strengths and gaps", `KPIs where ${cname(me)} sits highest and lowest against ${peerText(mode).toLowerCase()} (P = percentile, 100 best). Values are the latest published figures.`));
+  view.append(h("div", {class:"grid g2"},
+    h("section", {class:"panel"}, h("h3", {style:"margin-bottom:8px"}, "Ahead of peers"), gapList(lead)),
+    h("section", {class:"panel"}, h("h3", {style:"margin-bottom:8px"}, "Behind peers"), gapList(trail))));
+  // departments
+  view.append(secHead("Department scores", "Score per department from its KPIs against peers: S 80+, A 60-80, B 40-60, C 20-40, D under 20. The number is the rank in the peer group.", h("a", {class:"btn", href:"#departments"}, icon("grid"), "All departments")));
   view.append(powerGrid(me, sc));
-  // missions
-  const ms = missionsFor(me, sc);
-  view.append(secHead("Missions", `Reach the top-quartile mark on one KPI and see what it does to the index. Estimates hold every other insurer where it is.`));
-  view.append(ms.length ? h("div", {class:"missions"}, ms.map(missionCard)) : h("div", {class:"empty"}, h("h3", null, "No open missions"),
-    h("p", null, sc.idx[me] ? "Every scored ratio KPI is already at or near the top quartile." : `${cname(me)} has too few departments with data to hold a league position in this peer group.`)));
-  // rivals
-  const rv = rivalsOf(me, sc);
-  view.append(secHead("Rivals", "The insurers just above and below you in the league, plus your watchlist. Star an insurer to keep it here.", h("a", {class:"btn", href:"#duel"}, icon("swords"), "Duel anyone")));
-  view.append(h("div", {class:"rivals"}, rv.map(r => rivalCard(me, r, sc))));
-  // badges
-  const bs = badgesFor(me, scA), holders = badgeHolders(scA), got = bs.filter(b => b.got);
-  view.append(secHead("Trophy cabinet", `${got.length} of ${bs.length} badges unlocked. Badges are judged against all insurers.`));
-  view.append(h("div", {class:"badges"}, [...got, ...bs.filter(b => !b.got)].map(b => badgeCard(b, holders, me))));
-  // intel feed
-  const F = S.feedF || "all", ids = F === "rivals" ? rv : F === "watch" ? S.watch : null;
-  const chips = h("div", {class:"chips"}, [["all", "Everyone"], ["rivals", "Rivals"], ["watch", "Watchlist"]].map(([k, l]) => {
-    const b = h("button", {class:"chip btnchip" + (F === k ? " on" : ""), type:"button", "aria-pressed":String(F === k)}, l);
-    b.addEventListener("click", () => { S.feedF = k; render(); });
-    return b;
-  }));
-  const feed = movesFeed(ids ? ids.filter(c => c !== me) : companies().map(c => c.id).filter(c => c !== me), 14);
-  view.append(secHead("Competitor moves", "Launches, revisions, withdrawals, rating changes and headlines, newest first.", chips));
-  view.append(h("section", {class:"panel"}, feed.length ? h("div", {class:"feed"}, feed.map(feedItem)) : h("p", {class:"muted"}, F === "watch" && !S.watch.length ? "Your watchlist is empty: star an insurer to follow it." : "Nothing new in this feed yet."),
-    h("p", {class:"fn"}, linkTo("changes", "All product changes"), " · ", linkTo("news", "All headlines"))));
+  view.append(homeSources(me));
   return view;
 }
+
 function hs(l, v, d){ return h("div", null, h("div", {class:"l"}, l), h("div", {class:"v"}, v), d ? h("div", {class:"d"}, d) : null); }
 function heroCard(me, sc, mode, scA){
   const ix = sc.idx[me], bc = bcomp(me) || {}, L = ix ? levelOf(ix.score) : null, med = medalsOf(me, sc), ranked = rankedIds(sc);
@@ -3669,7 +3816,7 @@ function powerGrid(me, sc){
 }
 function pickTeam(){
   const view = h("div", {class:"home"}), s = seasonInfo();
-  view.append(h("section", {class:"hero"}, h("div", {class:"whot"}, h("div", {class:"eyebrow-b"}, s ? "Season " + s.label : "Benchmark"), h("div", {class:"nm"}, "Pick your company"),
+  view.append(h("section", {class:"hero"}, h("div", {class:"whot"}, h("div", {class:"eyebrow-b"}, "Benchmark"), h("div", {class:"nm"}, "Pick your company"),
     h("p", {class:"meta", style:"max-width:62ch;margin-top:6px"}, "Choose the insurer you work for. Home then tracks its league position, department grades, the missions that would lift its index, its closest rivals and the badges it holds. Change it any time from the header."))));
   const ranked = scoresFor(peerIds("all")).idx;
   const list = S.b.companies.filter(c => c.scored && ranked[c.id]).sort((a, b) => cname(a.id).localeCompare(cname(b.id)));
@@ -3679,29 +3826,22 @@ function pickTeam(){
 
 /* ---------- league: podium and standings ---------- */
 function leagueBlock(ids, sc, mode){
-  const prev = snapMoves(mode, sc), ranked = rankedIds(sc), wrap = h("div");
-  if (ranked.length >= 3) wrap.append(h("div", {class:"podium", role:"list", "aria-label":"Top three"}, [1, 0, 2].map(i => {
-    const c = ranked[i], x = sc.idx[c];
-    return h("a", {class:"pod p" + (i + 1), href:"#insurer-" + c, role:"listitem"}, crestOf(c, "lg"), h("div", {class:"pn"}, cname(c)), h("div", {class:"ps"}, "index " + f1(x.score)),
-      h("div", {class:"plinth"}, h("span", null, String(i + 1)), h("small", null, ["Gold", "Silver", "Bronze"][i])));
-  })));
-  const top = ranked.length ? sc.idx[ranked[0]].score : 0, unranked = ids.filter(c => !sc.idx[c]);
-  const tbl = h("div", {class:"tablewrap"}, h("table", {class:"league sticky1"},
-    h("thead", null, h("tr", null, h("th", null, "Insurer"), h("th", null, "Move"), h("th", null, "Level"), h("th", null, "Index"), h("th", null, "Medals"), h("th", {title:"Month-on-month change in year-to-date share of new business"}, "Form"), h("th", {class:"n"}, "Behind leader"))),
+  const ranked = rankedIds(sc), top = ranked.length ? sc.idx[ranked[0]].score : 0, unranked = ids.filter(c => !sc.idx[c]);
+  const nP = scoredPillars().length;
+  const tbl = h("div", {class:"tablewrap"}, h("table", {class:"sticky1"},
+    h("thead", null, h("tr", null, h("th", {class:"n"}, "Rank"), h("th", null, "Insurer"), h("th", null, "Size · model"), h("th", {class:"n"}, "Index"), h("th", {class:"n"}, "Departments scored"), h("th", {class:"n"}, "Behind leader"))),
     h("tbody", null, ranked.map((c, i) => { const x = sc.idx[c], bc = bcomp(c) || {};
       return h("tr", {class:c === S.bench ? "bench" : null},
-        h("td", null, h("div", {class:"lteam"}, h("span", {class:"lrank"}, String(x.rank)), crestOf(c, "sm"), h("div", null, linkTo("insurer-" + c, cname(c)), S.watch.includes(c) ? h("span", {class:"wstar", title:"On your watchlist"}, " ", icon("star")) : null, h("span", {class:"pnote"}, [bc.tier, bc.model].filter(Boolean).join(" · "))))),
-        h("td", null, moveChip(prev, c, x.rank)),
-        h("td", null, lvlChip(x.score)),
-        h("td", null, h("div", {class:"ibar"}, h("span", null, h("i", {style:`width:${clamp(x.score, 0, 100)}%`})), h("b", null, f1(x.score)))),
-        h("td", null, medalRow(medalsOf(c, sc))),
-        h("td", null, formChips(c)),
-        h("td", {class:"n small"}, i === 0 ? "Leader" : f1(top - x.score) + " pts"));
+        h("td", {class:"n"}, String(x.rank)),
+        h("td", null, linkTo("insurer-" + c, cname(c))),
+        h("td", {class:"small ink2"}, [bc.tier, bc.model].filter(Boolean).join(" · ") || "—"),
+        h("td", {class:"n"}, h("div", {class:"ibar"}, h("span", null, h("i", {style:`width:${clamp(x.score, 0, 100)}%`})), h("b", null, f1(x.score)))),
+        h("td", {class:"n"}, `${x.n || "—"} of ${nP}`),
+        h("td", {class:"n small"}, i === 0 ? "—" : f1(top - x.score) + " pts"));
     }))));
-  wrap.append(h("section", {class:"panel section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Standings"),
-    h("div", {class:"s"}, `${peerText(mode)} · index = average department score · medals = top-three department finishes · form = monthly change in share of new business · ` + (prev ? `moves since your visit on ${fmtDate(prev.d)}` : "moves show from your next visit")))),
-    tbl, unranked.length ? h("p", {class:"fn"}, `Not ranked: ${unranked.map(cname).join(", ")} (too few departments with data).`) : null));
-  return wrap;
+  return h("section", {class:"panel section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Standings"),
+    h("div", {class:"s"}, `${peerText(mode)} · index = average of department scores (0-100 against this group) · use the Benchmark grid to compare the underlying numbers`)), h("a", {class:"btn", href:"#grid"}, icon("chart"), "Open grid")),
+    tbl, unranked.length ? h("p", {class:"fn"}, `Not ranked: ${unranked.map(cname).join(", ")} (too few departments with data).`) : null);
 }
 
 /* ---------- duel: two insurers head to head ---------- */
@@ -3755,7 +3895,7 @@ function viewDuel(arg){
 }
 
 /* ---------- search palette: one box for every insurer, department, KPI, product and view ---------- */
-const VIEWS = [["home", "Home", "home", "League position, grades, missions, rivals"], ["benchmark", "League table", "trophy", "Index, podium, department scorecard"], ["duel", "Duel", "swords", "Two insurers head to head"], ["departments", "Departments", "grid", "Every department and its KPIs"], ["overview", "Market", "chart", "Share, growth, claims, app ratings"], ["network", "Branch network", "map", "Offices and share by state"], ["global", "Global peers", "globe", "Asian and global life insurers"], ["strategy", "Strategy", "target", "Purpose, pillars, stated targets"], ["news", "News", "news", "Headlines and share prices"], ["insurers", "Insurers", "building", "All life insurers"], ["ownership", "Ownership", "users", "Promoters and foreign partners"], ["products", "Products", "doc", "The product catalogue"], ["compare", "Compare", "swap", "Products and insurers side by side"], ["changes", "Changes", "sparkle", "Launches, withdrawals, rating changes"], ["sources", "Sources", "link", "Where the data comes from, latest updates and news"], ["about", "About the data", "doc", "Sources and coverage"]];
+const VIEWS = [["home", "Home", "home", "My company against its peers"], ["grid", "Benchmark grid", "chart", "Any insurers, any KPIs, side by side"], ["benchmark", "Rankings", "trophy", "Index and department scorecard"], ["departments", "Departments", "grid", "Every department and its KPIs"], ["overview", "Market", "chart", "Share, growth, claims, app ratings"], ["network", "Branch network", "map", "Offices and share by state"], ["global", "Global peers", "globe", "Asian and global life insurers"], ["strategy", "Strategy", "target", "Purpose, pillars, stated targets"], ["news", "News", "news", "Headlines and share prices"], ["insurers", "Insurers", "building", "All life insurers"], ["ownership", "Ownership", "users", "Promoters and foreign partners"], ["products", "Products", "doc", "The product catalogue"], ["compare", "Compare", "swap", "Products and insurers side by side"], ["changes", "Changes", "sparkle", "Launches, withdrawals, rating changes"], ["sources", "Sources", "link", "Where the data comes from, latest updates and news"], ["about", "About the data", "doc", "Sources and coverage"]];
 let PAL = null;
 function buildPalette(){
   const q = h("input", {type:"text", id:"palq", placeholder:"Search insurers, departments, KPIs, products…", autocomplete:"off", spellcheck:"false", "aria-label":"Search", "aria-controls":"palres"});
@@ -3804,7 +3944,7 @@ function palSearch(raw){
     S.watch.filter(c => S.comp[c]).forEach(c => out.push(item("Watchlist", cname(c), (bcomp(c) || {}).tier || "", crestOf(c, "sm"), "#insurer-" + c)));
   } else {
     ins.forEach(x => out.push(item("Insurers", cname(x.c.id), x.c.name, crestOf(x.c.id, "sm"), "#insurer-" + x.c.id, x.s)));
-    if (S.b && S.bench && ins[0] && ins[0].c.id !== S.bench && bcomp(ins[0].c.id)) out.push(item("Actions", `Duel: ${cname(S.bench)} vs ${cname(ins[0].c.id)}`, "Head to head by department", icon("swords"), `#duel-${S.bench}-${ins[0].c.id}`, ins[0].s));
+    if (S.b && S.bench && ins[0] && ins[0].c.id !== S.bench && bcomp(ins[0].c.id)) out.push(item("Actions", `Benchmark ${cname(S.bench)} vs ${cname(ins[0].c.id)}`, "Every KPI side by side", icon("chart"), "#grid", 2.5));
     if (S.b){
       allPillars().map(p => ({p, s:score(p.name, pshort(p), p.dept, arr(p.functions).join(" "))})).filter(x => x.s).sort((a, b) => b.s - a.s).slice(0, 5)
         .forEach(x => out.push(item("Departments", x.p.name, x.p.family || "", icon("grid"), x.p.qualitative ? "#strategy" : "#dept-" + x.p.id, x.s)));
@@ -3830,7 +3970,7 @@ function palSearch(raw){
 }
 function bottomNav(){
   const nav = h("nav", {class:"bnav", "aria-label":"Quick navigation"},
-    [["home", "Home", "home", "home"], ["benchmark", "League", "trophy", "benchmark"], ["duel", "Duel", "swords", "duel"], ["departments", "Depts", "grid", "dept"]].map(([hash, l, ic, v]) => h("a", {href:"#" + hash, "data-v":v}, icon(ic), h("span", null, l))),
+    [["home", "Home", "home", "home"], ["grid", "Grid", "chart", "grid"], ["benchmark", "Rankings", "trophy", "benchmark"], ["departments", "Depts", "grid", "dept"]].map(([hash, l, ic, v]) => h("a", {href:"#" + hash, "data-v":v}, icon(ic), h("span", null, l))),
     h("button", {type:"button", "aria-label":"Search"}, icon("search"), h("span", null, "Search")));
   nav.querySelector("button").addEventListener("click", openPal);
   return nav;
@@ -3851,8 +3991,8 @@ function parseHash(){
   if (raw.startsWith("product-")) return {v:"product", id:raw.slice(8)};
   if (raw.startsWith("dept-")) return {v:"dept", id:raw.slice(5)};
   if (raw.startsWith("kpi-")) return {v:"kpi", id:raw.slice(4)};
-  if (raw === "duel" || raw.startsWith("duel-")) return {v:"duel", id:raw.slice(5) || null};
-  return {v:["home","overview","benchmark","departments","network","global","strategy","news","insurers","ownership","products","compare","changes","sources","about"].includes(raw) ? raw : "home", id:null};
+  if (raw === "duel" || raw.startsWith("duel-")) return {v:"grid", id:null};
+  return {v:["home","overview","benchmark","departments","network","global","strategy","news","insurers","ownership","products","compare","changes","sources","about","grid"].includes(raw) ? raw : "home", id:null};
 }
 let lastKey = "";
 function render(){
@@ -3882,7 +4022,7 @@ function render(){
     case "sources": node = viewSources(); break;
     case "about": node = viewAbout(); break;
     case "overview": node = viewOverview(); break;
-    case "duel": node = viewDuel(r.id); break;
+    case "grid": node = viewGrid(); break;
     default: node = viewHome();
   }
   const keepScroll = key === lastKey;
@@ -3907,7 +4047,7 @@ function init(d){
   bsel.addEventListener("change", () => { setBench(bsel.value); render(); });
   S.watch = arr(ls.get("ip.watch", [])).filter(c => S.comp[c]);
   const si = S.b ? seasonInfo() : null;
-  $("#asof").textContent = [si ? "Season " + si.label : null, d.meta.data_as_of ? "data as of " + fmtDate(d.meta.data_as_of) : null].filter(Boolean).join(" · ");
+  $("#asof").textContent = [d.meta.data_as_of ? "data as of " + fmtDate(d.meta.data_as_of) : null].filter(Boolean).join(" · ");
   updateMyCrest();
   document.body.append(bottomNav());
 
