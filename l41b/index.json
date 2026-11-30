@@ -1,0 +1,1008 @@
+[
+ {
+  "n": 1,
+  "url": "https://lifeinsurance.adityabirlacapital.com/uploads/L_41_310095fd52.pdf",
+  "status": 200,
+  "final_url": "https://lifeinsurance.adityabirlacapital.com/uploads/L_41_310095fd52.pdf",
+  "content_type": "application/pdf",
+  "file": "01_L_41_310095fd52.pdf",
+  "bytes": 61601,
+  "sha256": "795cafca8279ef4d899ca40cb33f81449280ef5ad70786bcae28455aa8941291"
+ },
+ {
+  "n": 2,
+  "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_L_41_Grievances_Life_7b2c09f726.pdf",
+  "status": 200,
+  "final_url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_L_41_Grievances_Life_7b2c09f726.pdf",
+  "content_type": "application/pdf",
+  "file": "02_Final_L_41_Grievances_Life_7b2c09f726.pdf",
+  "bytes": 61719,
+  "sha256": "57350b7ab1a765f46a4b982ff142e05984e654deec3a4fe8c86f4290fd29e356"
+ },
+ {
+  "n": 3,
+  "url": "https://lifeinsurance.adityabirlacapital.com/uploads/L_41_cbb2078096.pdf",
+  "status": 200,
+  "final_url": "https://lifeinsurance.adityabirlacapital.com/uploads/L_41_cbb2078096.pdf",
+  "content_type": "application/pdf",
+  "file": "03_L_41_cbb2078096.pdf",
+  "bytes": 61637,
+  "sha256": "07b33c4d654787ba4111b4f18d8d9db3967c8b1f0b2dc73910869fb010d2717b"
+ },
+ {
+  "n": 4,
+  "url": "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf",
+  "status": 404,
+  "final_url": "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf",
+  "content_type": "text/html; charset=utf-8",
+  "file": "04_PD-20Form-20L-1-20To-20L-45-20Sept-26.html",
+  "bytes": 7400,
+  "sha256": "754ce826f9959bd912c0005d535722646888307073c7ff37079662201819ef8d",
+  "title": "Life Insurance Policies & Term Insurance Plans In India At Bharti AXA Life",
+  "links": [
+   [
+    "",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/index"
+   ],
+   [
+    "Buy Online",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/all-online-plans"
+   ],
+   [
+    "View All Plans",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/category-listing"
+   ],
+   [
+    "Claims",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/claims.html"
+   ],
+   [
+    "Customer Service",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/customer-service"
+   ],
+   [
+    "Contact Us",
+    "https://www.bharti-axalife.com/sites/default/files/PublicDisclosure/2026-2027/contact-us"
+   ]
+  ]
+ },
+ {
+  "n": 5,
+  "url": "https://corporatewebsiteblobprod.blob.core.windows.net/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf",
+  "status": 403,
+  "final_url": "https://corporatewebsiteblobprod.blob.core.windows.net/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf",
+  "content_type": "application/xml",
+  "file": "05_Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.xml",
+  "bytes": 246,
+  "sha256": "c2259af7aba7c6ad88db04c255347b9bb897332067fe0f5dffa773ad1f47f65c"
+ },
+ {
+  "n": 6,
+  "url": "https://www.godigit.com/content/dam/godigit/life/financials/grievance-redressal-q2-2026-27.pdf",
+  "status": 403,
+  "final_url": "https://www.godigit.com/content/dam/godigit/life/financials/grievance-redressal-q2-2026-27.pdf",
+  "content_type": "text/html",
+  "file": "06_grievance-redressal-q2-2026-27.html",
+  "bytes": 919,
+  "sha256": "3bfbafaedd9b115de324bd14a71530e383ffdca5e99ecd18b24625f4443f520b",
+  "title": "ERROR: The request could not be satisfied",
+  "links": []
+ },
+ {
+  "n": 7,
+  "url": "https://licindia.in/web/guest/as-at-september-30-2026",
+  "status": 200,
+  "final_url": "https://licindia.in/web/guest/as-at-september-30-2026",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "07_as-at-september-30-2026.html",
+  "bytes": 249400,
+  "sha256": "9c8dc9a3735aeb96c0b874a4c06ffae4ee450cd073273c7e5e48b47c3398e5bc",
+  "title": "As at September 30, 2026 | Official website of Life Insurance Corporation \r\n   of India.",
+  "links": [
+   [
+    "Skip to Content",
+    "https://licindia.in/web/guest/as-at-september-30-2026#main-content"
+   ],
+   [
+    "",
+    "https://licindia.in/home"
+   ],
+   [
+    "Skip to main content",
+    "https://licindia.in/web/guest/as-at-september-30-2026#maincontent"
+   ],
+   [
+    "8976862090",
+    "https://licindia.in/web/guest/as-at-september-30-2026"
+   ],
+   [
+    "+91-22-68276827",
+    "https://licindia.in/phone-help-line"
+   ],
+   [
+    "Branch Locator",
+    "https://licindia.in/branch"
+   ],
+   [
+    "",
+    "https://licindia.in/home"
+   ],
+   [
+    "About Us",
+    "https://licindia.in/web/guest/about-us"
+   ],
+   [
+    "History",
+    "https://licindia.in/web/guest/history"
+   ],
+   [
+    "Objectives Of LIC",
+    "https://licindia.in/web/guest/objectives-of-lic"
+   ],
+   [
+    "Mission/Vision",
+    "https://licindia.in/web/guest/mission/vision"
+   ],
+   [
+    "Who’s who",
+    "https://licindia.in/web/guest/who-s-who"
+   ],
+   [
+    "Operations",
+    "https://licindia.in/web/guest/operations"
+   ],
+   [
+    "Know About Your Life Insurance",
+    "https://licindia.in/web/guest/know-your-life-insurance"
+   ],
+   [
+    "Help us to serve you better",
+    "https://licindia.in/web/guest/help-us-to-serve-you-better"
+   ],
+   [
+    "Information Technology and LIC",
+    "https://licindia.in/web/guest/information-technology-and-lic"
+   ],
+   [
+    "Awards",
+    "https://licindia.in/web/guest/about-us/awards"
+   ],
+   [
+    "Archive Awards and Achievements",
+    "https://licindia.in/web/guest/archive-awards-and-achievements"
+   ],
+   [
+    "Organization chart",
+    "https://licindia.in/web/guest/organization-chart"
+   ],
+   [
+    "Products",
+    "https://licindia.in/web/guest/products"
+   ],
+   [
+    "Insurance Plans",
+    "https://licindia.in/web/guest/insurance-plan"
+   ],
+   [
+    "Endowment Plans",
+    "https://licindia.in/web/guest/endowment-plans"
+   ],
+   [
+    "Whole Life Plans",
+    "https://licindia.in/web/guest/whole-life-plans"
+   ],
+   [
+    "Money Back Plans",
+    "https://licindia.in/web/guest/money-back-plans"
+   ],
+   [
+    "Term Assurance Plans",
+    "https://licindia.in/web/guest/term-assurance-plans"
+   ],
+   [
+    "Riders",
+    "https://licindia.in/web/guest/riders"
+   ],
+   [
+    "Pension Plans",
+    "https://licindia.in/web/guest/pension-plan"
+   ],
+   [
+    "Unit Linked Plans",
+    "https://licindia.in/web/guest/unit-linked-plans"
+   ],
+   [
+    "Health Insurance Plans",
+    "https://licindia.in/health-insurance-plans"
+   ],
+   [
+    "Micro Insurance Plans",
+    "https://licindia.in/web/guest/micro-insurance-plans"
+   ],
+   [
+    "Withdrawn Plans",
+    "https://licindia.in/web/guest/withdrawn-plans"
+   ],
+   [
+    "GIFT City Plans",
+    "https://licindia.in/web/guest/gift-city-plans"
+   ],
+   [
+    "Group Business",
+    "https://licindia.in/web/guest/group-schemes"
+   ],
+   [
+    "Contact for Group Insurance Scheme",
+    "https://licindia.in/web/guest/contact-for-group-insurance-scheme"
+   ],
+   [
+    "Group Customer/Annuitant Login",
+    "https://ebiz.licindia.in/D2CPM/#Login"
+   ],
+   [
+    "87A Declaration for Group Annuity",
+    "https://licindia.in/87a-declaration-for-group-annuity"
+   ],
+   [
+    "Pension & Group Schemes New Product",
+    "https://licindia.in/pension-group-schemes-new-product"
+   ],
+   [
+    "Pension & Group Schemes Withdrawn Products",
+    "https://licindia.in/pension-group-schemes-withdrawn-products"
+   ],
+   [
+    "Gratuity Plus NAV",
+    "https://licindia.in/web/guest/gratuity-plus-nav"
+   ],
+   [
+    "Customer Services",
+    "https://licindia.in/web/guest/customer-services"
+   ],
+   [
+    "Customers Corner",
+    "https://licindia.in/web/guest/customers-corner"
+   ],
+   [
+    "Claims settlement requirements",
+    "https://licindia.in/web/guest/claims-settlement-requirements"
+   ],
+   [
+    "Premium Payment",
+    "https://licindia.in/web/guest/premium-payment"
+   ],
+   [
+    "Payment at Cash Counter",
+    "https://licindia.in/web/guest/payment-at-cash-counter"
+   ],
+   [
+    "Payment Through Alternate Channels",
+    "https://licindia.in/web/guest/payment-through-alternate-channels"
+   ],
+   [
+    "LIC Portal",
+    "https://licindia.in/web/guest/lic-portal"
+   ],
+   [
+    "Pay Premium Through LIC Credit Card",
+    "https://licindia.in/web/guest/pay-premium-through-lic-credit-card1"
+   ],
+   [
+    "Premium Point",
+    "https://licindia.in/web/guest/premium-point"
+   ],
+   [
+    "Spurious Calls",
+    "https://licindia.in/web/guest/spurious-calls"
+   ],
+   [
+    "Update Your Contact details – Offline",
+    "https://licindia.in/web/guest/update-your-contact-details-offline"
+   ],
+   [
+    "Unclaimed Amounts of Policyholders",
+    "https://licindia.in/web/guest/unclaimed-amounts-of-policyholders3"
+   ],
+   [
+    "Satarkata Shikayat Dwar",
+    "https://licindia.in/web/guest/satarkata-shikayat-dwar"
+   ],
+   [
+    "Policy Status",
+    "https://licindia.in/web/guest/policy-status"
+   ],
+   [
+    "Insurance Selector",
+    "https://licindia.in/web/guest/insurance-selector"
+   ],
+   [
+    "Policy Guidelines & Helpline",
+    "https://licindia.in/web/guest/policy-guidelines-helpline"
+   ],
+   [
+    "Tax Benefit",
+    "https://licindia.in/web/guest/tax-benefit"
+   ],
+   [
+    "NRI Centre",
+    "https://licindia.in/web/guest/nri-centre"
+   ],
+   [
+    "Investor Relations",
+    "https://licindia.in/web/guest/investor-relations"
+   ],
+   [
+    "IIO GIFT City",
+    "https://licindia.in/web/guest/lic-ifsc-brach-office"
+   ],
+   [
+    "NRI",
+    "https://licindia.in/c/portal/layout?p_v_l_s_g_id=0&groupId=20121&privateLayout=false&layoutId=11071"
+   ],
+   [
+    "NRI Centre",
+    "https://licindia.in/web/guest/nri-centre2"
+   ],
+   [
+    "NRI Customers",
+    "https://licindia.in/web/guest/nri-customers1"
+   ],
+   [
+    "Quickpay Premium",
+    "https://licindia.in/web/guest/quickpay-premium1"
+   ],
+   [
+    "FATCA/CRS",
+    "https://licindia.in/web/guest/fatca-crs"
+   ],
+   [
+    "Access Country List",
+    "https://licindia.in/web/guest/access-country-list"
+   ],
+   [
+    "NPS",
+    "https://licindia.in/web/guest/nps-subscriber-corner"
+   ],
+   [
+    "NPS Subscriber Corner",
+    "https://licindia.in/web/guest/nps-subscriber-corner"
+   ],
+   [
+    "Certificate of Registration (PoP) with PFRDA",
+    "https://licindia.in/documents/d/guest/certificate-of-registration-pop"
+   ],
+   [
+    "Notices",
+    "https://licindia.in/web/guest/notices"
+   ],
+   [
+    "Pay Premium",
+    "https://ebiz.licindia.in/D2CPM/#DirectPay"
+   ],
+   [
+    "Customer Portal",
+    "https://ebiz.licindia.in/D2CPM/?_ga=2.72703123.1272923387.1677050657-120722208.1677050657#Login"
+   ],
+   [
+    "NRI Customer Portal",
+    "https://nriebiz.licindia.in/D2CPM/#Login"
+   ],
+   [
+    "Online Revival of Policy",
+    "https://renew.licindia.in/licrevival/#Login"
+   ],
+   [
+    "Want to be an LIC Agent",
+    "https://agencycareer.licindia.in/agt_req/index1.php?_ga=2.132252684.382589343.1685778008-998430420.1685778008&_gac=1.91017576.1685872184.Cj0KCQjw7PCjBhDwARIsANo7Cgnay0YVbEoO5MslMzNkmXXG6Ra5XrDaHLDJKjFV-6L6dFlvzbQ0PDAaAi9pEALw_wcB"
+   ],
+   [
+    "Merchant Portal",
+    "https://merchant.licindia.in/merchant/?_ga=2.108944258.1272923387.1677050657-120722208.1677050657"
+   ],
+   [
+    "Employee Portal",
+    "https://licindia.in/employee-s-corner"
+   ],
+   [
+    "Group Customer/Annuitant Login",
+    "https://ebiz.licindia.in/D2CPM/#Login"
+   ],
+   [
+    "Group MasterPolicyholder Portal",
+    "https://ebiz.licindia.in/OrgPortal/#Login"
+   ],
+   [
+    "Retired Employees Portal",
+    "https://rep.licindia.in/penport/login?_ga=2.131348047.1319024671.1679223847-1480379755.1666842318"
+   ],
+   [
+    "",
+    "https://licindia.in/buy-online"
+   ],
+   [
+    "Home",
+    "https://licindia.in/web/guest/home"
+   ],
+   [
+    "Investor Relations",
+    "https://licindia.in/web/guest/investor-relations"
+   ],
+   [
+    "Public Disclosure (IRDAI's)",
+    "https://licindia.in/web/guest/public-disclosure-irdai-s-"
+   ],
+   [
+    "Public Disclosure",
+    "https://licindia.in/web/guest/public-disclosure"
+   ],
+   [
+    "Public Disclosure 2026-27",
+    "https://licindia.in/web/guest/public-disclosure-2026-27"
+   ],
+   [
+    "L-1A - Revenue Account for the period ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-1-RA-Upto+Sept+2026.pdf/9271ea1a-4a5e-d39b-98ff-375a2ec75a8d?t=1793883430352"
+   ],
+   [
+    "L-1A - Revenue Account for the period ended 30.09.2025",
+    "https://licindia.in/documents/20121/1882055/L-1-RA-Upto+Sept+2025.pdf/ca03bd71-c647-5a3e-bbb6-59d7d4c2ddce?t=1793883429619"
+   ],
+   [
+    "L-1A - Revenue Account for the Quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-1-RA-for+the+Qtr+Sept+2026.pdf/76a7c911-2772-2491-661c-fbc25ee3077e?t=1793883428889"
+   ],
+   [
+    "L-1A - Revenue Account for the Quarter ended 30.09.2025",
+    "https://licindia.in/documents/20121/1882055/L-1-RA-for+the+Qtr+Sept+2025.pdf/7ff6dc9c-e54b-3cea-b685-4b52e850ac78?t=1793883428188"
+   ],
+   [
+    "L-2A- Profit & Loss Account for the period ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021"
+   ],
+   [
+    "L-3A- Balance Sheet as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617"
+   ],
+   [
+    "L-4-Premiums up to the Quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-4+Premium.pdf/5ecd935d-94f1-d7e2-5468-d6a5abbacb8c?t=1793883432361"
+   ],
+   [
+    "L-5-Commission up to the Quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-5+Commission.pdf/be39036a-1975-3d9f-4099-74f9582961c0?t=1793883433050"
+   ],
+   [
+    "L-6-Operating Expenses up to the Quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-6+Operating+Exp..pdf/5cceeaf0-71a6-5759-2d64-138a1bb0c653?t=1793883433667"
+   ],
+   [
+    "L-7- Benefits Paid up to the Quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-7+Benefit+paid.pdf/02768666-ced8-1b93-d23f-397d8c58be4d?t=1793883434295"
+   ],
+   [
+    "L-8- Share Capital as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-8-Share+Capital.pdf/18abcdcf-9810-f086-a6aa-6f763194ae70?t=1793883434899"
+   ],
+   [
+    "L-9 Pattern of Shareholding Schedule as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L9-Pattern+of+Shareholding+Schedule_30092026.pdf/3f27a98d-6237-6c02-10ab-3f12fe8dd2c5?t=1793003009720"
+   ],
+   [
+    "L-9A Shareholding Pattern as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L9A-Shareholding+Pattern_30092026.pdf/71e15b2c-3aae-290c-c82f-6cb53dc70ed5?t=1793003008990"
+   ],
+   [
+    "L-10- Reserves & Surplus as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-10-Reserve+%26+Surplus.pdf/a2f96485-c22f-e7c4-0fdd-1888768532f9?t=1793883435613"
+   ],
+   [
+    "L-11- Borrowings as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-11-Borrowing.pdf/4fb5d6cc-fae7-5330-61d9-de27b88baf24?t=1793883436192"
+   ],
+   [
+    "L-12- Investments -Shareholders as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-12-Investment-SH.pdf/a011a240-d532-c83b-667a-31e29697d460?t=1793883436782"
+   ],
+   [
+    "L-13- Investments- Policyholders as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-13-Investments-PH.pdf/dd7290fd-9a4b-1e04-0ef5-d0abd51cfb80?t=1793885253228"
+   ],
+   [
+    "L-14- Investments -Linked Business as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-14-Investments-Linked.pdf/37f87903-3937-dbc9-e3b6-cad2da874fb2?t=1793885254557"
+   ],
+   [
+    "L-14A - Investment Additional Information as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-14A-Additional+Info..pdf/d5a2f531-17a9-2182-283c-d657480a9981?t=1793885253893"
+   ],
+   [
+    "L-15-Loans as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-15-Loan.pdf/71711441-e725-831a-c6d0-7a9786714ece?t=1793885255179"
+   ],
+   [
+    "L-16- Fixed Assets as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-16-Fixed+Assets.pdf/e5a779ef-bafc-bc7b-8b5b-e0c7c6253547?t=1793885255786"
+   ],
+   [
+    "L-17- Cash and Bank Balances as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-17-Cash+%26+Bank+Balance.pdf/6cd167dd-65aa-c406-2da5-6dd73d76b708?t=1793885256363"
+   ],
+   [
+    "L-18- Advances and Other Assets as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-18-Advances.pdf/93ccde2e-b133-9b52-ee4d-8c8c972f30c0?t=1793885256980"
+   ],
+   [
+    "L-19-Current Liabilities as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-19-Current+Liabilities.pdf/e2e9dca9-65de-65ec-59fc-ce2d65f87174?t=1793885257576"
+   ],
+   [
+    "L-20-Provisions as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-20-Provisions.pdf/ce5ddcb2-f03c-ffc1-c8cd-10fe7e4017ff?t=1793885258154"
+   ],
+   [
+    "L-21-Misc Expenditure as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-21-Misc+Exp..pdf/55e7c0f6-0211-8af4-1a36-09ef51bfde58?t=1793885258750"
+   ],
+   [
+    "L-22 Analytical Ratios 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-22+Analytical+Ratios+30.09.2026.pdf/4217bec6-55e2-f87f-8e25-c46e28497df9?t=1793885259321"
+   ],
+   [
+    "L-24 Valuation of Net Liabilities as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-24+Valuation+of+Net+Liabilities+as+on+30.09.2026.pdf/f68037de-7ce0-d7d4-e2ff-e9b6f5b55e69?t=1793879469461"
+   ],
+   [
+    "L-25 i - Geographical Distribution of Business - Individual as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-25+%28i%29++Geographical+Distribution+of+Business+-30.09.2026.pdf/4b69a29e-caca-4f47-b111-02c6b36dd728?t=1793878251801"
+   ],
+   [
+    "L-25 ii - Geographical distribution of New Business -Group as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-25+%28ii%29+Geographical+distribution+of+New+Business+%28Group%29.pdf/233e49bc-6802-6114-62cf-febadc3eb8d1?t=1793882512853"
+   ],
+   [
+    "L-26 Investment Assets as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-26+Investment+Assets+as+on+30.09.2026.pdf/e0a1710e-1345-c686-590a-41503eb0af6e?t=1793886027971"
+   ],
+   [
+    "L-27 Investment Unit Linked Business -SFIN wise as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-27+Investment+Unit+Linked+Business+-SFIN+wise+as+on+30.09.2026.pdf/81f1745a-89c7-786e-e321-95f0c7c351d2?t=1793886028589"
+   ],
+   [
+    "L-28 Statement_of_NAV_of_Segregated_Funds_as_on_30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-28+Statement_of_NAV_of_Segregated_Funds_as_on_30.09.2026.pdf/95585fdc-3751-f5a9-69ee-466e9ae9cbc4?t=1793886029446"
+   ],
+   [
+    "L-29 Debt Securities Linked as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-29+Debt+Securities+Linked+as+on+30.09.2026.pdf/d46289ea-a5ea-5289-b89a-93017c540887?t=1793886030065"
+   ],
+   [
+    "L-29 Debt Securities Non Linked as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-29+Debt+Securities+Non+Linked+as+on+30.09.2026.pdf/736baf9e-853a-9d25-3a9c-1eb063e13ec9?t=1793886030646"
+   ],
+   [
+    "L-30- Related Party Transaction 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-30.pdf/ee9d67f8-e265-5df7-b45d-9550e7d2fecc?t=1793885259940"
+   ],
+   [
+    "L-31 Key Persons for the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-31_Key_Persons_30_09_2026.pdf/559648b2-3fd0-5864-c17c-16494b7c1f2e?t=1791369175304"
+   ],
+   [
+    "L-32- Available Solvency Margin and Solvency Ratio as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-32-+Available+Solvency+Margin+and+Solvency+Ratio+as+on+30.09.2026.pdf/3e6cf9d9-4857-b07d-8fb2-aae0c7332d4a?t=1793879468874"
+   ],
+   [
+    "L-33 NPAs Life as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-33+NPAs+Life+as+on+30.09.2026.pdf/e7ea9158-b0e1-77a8-21df-74b70109330c?t=1793886031207"
+   ],
+   [
+    "L-33 NPAs Linked as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-33+NPAs+Linked+as+on+30.09.2026.pdf/c87b04c5-c66a-6b81-1fdd-071fa744c988?t=1793886031820"
+   ],
+   [
+    "L-33 NPAs Pension as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-33+NPAs+Pension+as+on+30.09.2026.pdf/fbcb5619-96db-7e91-c77c-b03c2fde94db?t=1793886032406"
+   ],
+   [
+    "L-34 Investment and Income on Investment - Life as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-34+Investment+and+Income+on+Investment+-+Life+as+on+30.09.2026.pdf/38a63578-c545-8b57-d0bb-e463bd201c12?t=1793886033011"
+   ],
+   [
+    "L-34 Investment and Income on Investment -Linked as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-34+Investment+and+Income+on+Investment+-+Linked+as+on+30.09.2026.pdf/3762c4cd-f0d8-dfd6-d494-500c9779405b?t=1793886033747"
+   ],
+   [
+    "L-34 Investment and Income on Investment -Pension as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-34+Investment+and+Income+on+Investment+-+Pension+as+on+30.09.2026.pdf/510dc98f-277d-d133-8bc3-3bc72061aa05?t=1793886034401"
+   ],
+   [
+    "L-35 Down Graded Investments - Life as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-35+Down+Graded+Investments+-+Life++as+on+30.09.2026.pdf/bc96706c-2228-56fe-ec2c-f979af041eab?t=1793886035094"
+   ],
+   [
+    "L-35 Down Graded Investments - Linked as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-35+Down+Graded+Investments+-+Linked++as+on+30.09.2026.pdf/9ba6bebf-2fe1-ff0d-5968-01dc629c308b?t=1793886035657"
+   ],
+   [
+    "L-35 Down Graded Investments - Pension as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-35+Down+Graded+Investments+-+Pension+as+on+30.09.2026.pdf/d7e97040-9ab9-a0b1-fb55-e8b06d6f4480?t=1793886036227"
+   ],
+   [
+    "L-36-Premium and number of lives as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-36-Premium+and+number+of+lives+30.09.2026.pdf/7ce54c09-81e9-ebd5-1034-2505c4c9e38d?t=1793878251145"
+   ],
+   [
+    "L-37 Business Aquisition through different channels - Group as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-37+Business+Aquisition+through+different+channels%28Group%29.pdf/e4bdc588-dcbd-fcbf-ea76-bcef60818d50?t=1793882512247"
+   ],
+   [
+    "L-38 Business Acquisition through Different Channel -Individuals as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-30.09.2026.pdf/5e600356-4ea6-52ea-b413-3178a5b13022?t=1793881741966"
+   ],
+   [
+    "L-39 Data on Settlement of Claims for the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-39+Data+on+Settlement+of+Claims+for++the++quarter+30.09.2026.pdf/2f26e447-9e60-aaa5-ca3c-f6a5be0003c2?t=1793877644986"
+   ],
+   [
+    "L-39 Data on Settlement of Claims up to the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-39+Data+on+Settlement+of+Claims+up+to+the++quarter+30.09.2026.pdf/0f48e744-1d35-acd4-7725-0e94a93cbc95?t=1793877644357"
+   ],
+   [
+    "L-40 Quarterly claims data for the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++for+the+quarter+ending+30.09.2026.pdf/dd246b4e-41d0-285d-7fc6-8a8d554d38d3?t=1793877643679"
+   ],
+   [
+    "L-40 Quarterly claims data up to the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++up+to+the++quarter+ending+30.09.2026.pdf/48f35d07-d687-6536-4cd9-25c94aa6378e?t=1793877643031"
+   ],
+   [
+    "L-41 Grievance Disposal as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693"
+   ],
+   [
+    "L-42 Valuation Basis-Individual as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-42+Valuation+Basis-Individual+as+on+30.09.2026.pdf/d2a07c11-c9e3-9b88-0db3-03f28b9c7325?t=1793879468219"
+   ],
+   [
+    "L-42 Valuation Basis-Group as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L42-Public_Disclosure%28group+Business%29.pdf/226ceb03-121e-427c-d41e-31d0f1b196eb?t=1793882511624"
+   ],
+   [
+    "L-43 Voting Activity Disclosure under Stewardship Code for the quarter ended 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L+43+for+the+quarter+ending+as+at+30.09.2026.pdf/32af3897-fbb4-f0cd-3e58-cb87010393d0?t=1793877085479"
+   ],
+   [
+    "L-45 Office Information as on 30.09.2026",
+    "https://licindia.in/documents/20121/1882055/L-45_Office_Information_as_on_30092026.pdf/37eef391-b97e-6c4a-0d16-60ba0676de75?t=1793775812167"
+   ],
+   [
+    "Plan NAV",
+    "https://licindia.in/plan-nav1"
+   ],
+   [
+    "1. UK",
+    "https://www.liciuk.com"
+   ],
+   [
+    "2. SriLanka",
+    "https://www.liclanka.com"
+   ],
+   [
+    "3. Fiji",
+    "https://www.licifiji.com"
+   ],
+   [
+    "4. Mauritius",
+    "https://lici.mu/"
+   ],
+   [
+    "5. Bahrain",
+    "https://www.licinternational.com"
+   ],
+   [
+    "6. Nepal",
+    "https://www.licnepal.com.np"
+   ],
+   [
+    "7. Kenindia Assurance",
+    "https://www.kenindia.com"
+   ],
+   [
+    "8. SICCI",
+    "https://licindia.in/web/guest/as-at-september-30-2026"
+   ],
+   [
+    "9. Singapore",
+    "https://www.licsingapore.com/"
+   ],
+   [
+    "10. Bangladesh",
+    "https://www.licbangladesh.com"
+   ],
+   [
+    "1. Associate Companies",
+    "https://licindia.in/lic-associate-companies"
+   ],
+   [
+    "2. Subsidiaries Companies",
+    "https://licindia.in/lic-subsidiary-companies"
+   ],
+   [
+    "LIC Quick Tips",
+    "https://licindia.in/lic-product-ads-informative-videos"
+   ],
+   [
+    "Things you must know",
+    "https://licindia.in/know-your-life-insurance"
+   ],
+   [
+    "Why Life Insurance",
+    "https://licindia.in/know-your-life-insurance"
+   ],
+   [
+    "Why Invest",
+    "https://licindia.in/know-your-life-insurance"
+   ],
+   [
+    "Contact Us",
+    "https://licindia.in/contact-us"
+   ],
+   [
+    "+91-22-68276827",
+    "https://licindia.in/phone-help-line"
+   ],
+   [
+    "Branch Locator",
+    "https://licindia.in/branch"
+   ],
+   [
+    "Contact Us",
+    "https://licindia.in/contact-us"
+   ],
+   [
+    "Aap ki punji aap ka Adhikar",
+    "https://licindia.in/web/guest/aap-ki-punji-aap-ka-adhikari"
+   ],
+   [
+    "Anti-Bribery And Anti-Corruption Policy",
+    "https://licindia.in/web/guest/anti-bribery-and-anti-corruption-policy"
+   ],
+   [
+    "Anti Fraud Policy",
+    "https://licindia.in/web/guest/anti-fraud-policy"
+   ],
+   [
+    "Careers",
+    "https://licindia.in/web/guest/careers"
+   ],
+   [
+    "Citizens Charter",
+    "https://licindia.in/web/guest/citizens-charter"
+   ],
+   [
+    "Copyright Policy",
+    "https://licindia.in/web/guest/copyright-policy"
+   ],
+   [
+    "Customer Education",
+    "https://licindia.in/web/guest/customer-education"
+   ],
+   [
+    "Central Vigilance Commission",
+    "https://pledge.cvc.nic.in/"
+   ],
+   [
+    "Download Forms",
+    "https://licindia.in/web/guest/download-forms"
+   ],
+   [
+    "View our Ads",
+    "https://licindia.in/web/guest/view-our-ads"
+   ],
+   [
+    "+91-22-68276827",
+    "https://licindia.in/phone-help-line"
+   ],
+   [
+    "Employees Corner",
+    "https://licindia.in/web/guest/employee-s-corner"
+   ],
+   [
+    "Enquiry of Outstanding Claims for the Current Year",
+    "https://licindia.in/web/guest/enquiry-of-outstanding-claims-for-the-current-year1"
+   ],
+   [
+    "Environmental, Social, and Governance",
+    "https://licindia.in/web/guest/environmental-social-and-governance"
+   ],
+   [
+    "Equal Opportunity Policy",
+    "https://licindia.in/web/guest/equal-opportunity-policy"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://licindia.in/web/guest/faqs"
+   ],
+   [
+    "Feedback",
+    "https://licindia.in/web/guest/feedback"
+   ],
+   [
+    "Glossary",
+    "https://licindia.in/web/guest/glossary"
+   ],
+   [
+    "Golden Jubilee Foundation - Community Development",
+    "https://licindia.in/web/guest/golden-jubilee-foundation"
+   ],
+   [
+    "Grievance Redressal",
+    "https://licindia.in/web/guest/grievances"
+   ],
+   [
+    "Help",
+    "https://licindia.in/web/guest/help"
+   ],
+   [
+    "Health Insurance",
+    "https://licindia.in/web/guest/health-insurance"
+   ],
+   [
+    "Hyperlink Policy",
+    "https://licindia.in/web/guest/hyperlink-policy"
+   ],
+   [
+    "International Operations",
+    "https://licindia.in/web/guest/international-operations-associates"
+   ],
+   [
+    "Investee-AMRIT",
+    "https://licindia.in/web/guest/investee-amrit"
+   ],
+   [
+    "IRDAI Consumer Education",
+    "https://policyholder.gov.in/"
+   ],
+   [
+    "Join Our Team",
+    "https://licindia.in/web/guest/join-our-team"
+   ],
+   [
+    "LIC Act",
+    "https://licindia.in/web/guest/lic-act"
+   ],
+   [
+    "List of black-listed agents by IRDAI",
+    "https://irdai.gov.in/list-of-black-listed-agents"
+   ],
+   [
+    "News",
+    "https://licindia.in/web/guest/news"
+   ],
+   [
+    "NRI Centre",
+    "https://licindia.in/web/guest/nri-centre1"
+   ],
+   [
+    "Branch Locator",
+    "https://licindia.in/branch"
+   ],
+   [
+    "Photo Gallery",
+    "https://licindia.in/web/guest/photo-gallery"
+   ],
+   [
+    "Policy for protection of interests of policyholders",
+    "https://licindia.in/web/guest/policy-for-protection-of-interests-of-policyholders"
+   ],
+   [
+    "Press-Release",
+    "https://licindia.in/web/guest/press-release"
+   ],
+   [
+    "Privacy Policy",
+    "https://licindia.in/web/guest/privacy-policy"
+   ],
+   [
+    "Property",
+    "https://licindia.in/web/guest/property"
+   ],
+   [
+    "Rajbhasha Patrika",
+    "https://licindia.in/web/guest/rajbhasha-patrika-new"
+   ],
+   [
+    "Retired Employees Portal",
+    "https://licindia.in/web/guest/retired-employees-portal1"
+   ],
+   [
+    "RTI Center",
+    "https://licindia.in/web/guest/rti-center"
+   ],
+   [
+    "Stewardship Policy & Disclosure",
+    "https://licindia.in/web/guest/stewardship-policy-disclosure"
+   ],
+   [
+    "Swachh Bharat Campaign",
+    "https://licindia.in/web/guest/swachh-bharat-campaign"
+   ],
+   [
+    "Swavalamban",
+    "https://licindia.in/web/guest/swavalamban"
+   ],
+   [
+    "Tender –Award",
+    "https://licindia.in/web/guest/tender-award"
+   ],
+   [
+    "Tenders",
+    "https://licindia.in/web/guest/tenders"
+   ],
+   [
+    "Terms & Conditions",
+    "https://licindia.in/web/guest/terms-conditions"
+   ],
+   [
+    "Unclaimed Amounts of Policyholders",
+    "https://licindia.in/web/guest/unclaimed-amounts-of-policyholders2"
+   ],
+   [
+    "Underwriting Philosophy",
+    "https://licindia.in/web/guest/underwriting-philosophy"
+   ],
+   [
+    "Welcome Kit",
+    "https://licindia.in/web/guest/welcome-kit"
+   ],
+   [
+    "LIC Pension Fund Limited",
+    "https://licindia.in/web/guest/lic-pension-fund-limited"
+   ],
+   [
+    "LIC Cards Services Limited",
+    "https://licindia.in/web/guest/lic-cards-services-limited"
+   ],
+   [
+    "LIC Mutual Fund Trustee Private Limited",
+    "https://licindia.in/web/guest/lic-mutual-fund-trustee-private-limited"
+   ],
+   [
+    "LIC Mutual Fund Asset Management Limited",
+    "https://licindia.in/web/guest/lic-mutual-fund-asset-management-limited"
+   ],
+   [
+    "LIC Housing Finance Limited",
+    "https://licindia.in/web/guest/lic-housing-finance-limited"
+   ],
+   [
+    "LICHFL Asset Management Company Limited",
+    "https://licindia.in/web/guest/lichfl-asset-management-company-limited"
+   ],
+   [
+    "",
+    "http://india.gov.in/"
+   ],
+   [
+    "",
+    "https://www.geotrust.com"
+   ],
+   [
+    "",
+    "https://licindia.in/certificate"
+   ],
+   [
+    "Term & Conditions",
+    "https://licindia.in/terms-conditions"
+   ],
+   [
+    "Sitemap",
+    "https://licindia.in/sitemap"
+   ],
+   [
+    "Privacy policy",
+    "https://licindia.in/privacy-policy"
+   ]
+  ]
+ }
+]
