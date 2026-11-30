@@ -89,6 +89,16 @@ Also rerun `scripts/parse_irdai_states.py <folder> <FY> <url>` (state-level offi
   Sun Life and Dai-ichi/Nippon new business value and solvency, Allianz and Ageas.
 Then `python3 scripts/build_benchmark.py`.
 
+## 6d. Complaints, mis-selling and NPS — first run after each quarter's disclosures (Feb, May, Aug, Nov)
+Insurers publish Form L-41 (Grievance Disposal) within ~45 days of quarter end. For 6–8 insurers a week until all are
+covered, find the latest L-41 (insurer public-disclosure page; links on the Life Insurance Council Public Disclosures page)
+and add to `data/benchmark/research.json` (`src_key: "l41"`, period "H1 FY27 (to 30 Sep 2026)" style, url of the PDF):
+`policy_complaints_per_10k` and `claim_complaints_per_10k` (as stated), `ufbp_share_pct` (unfair business practices ÷ total
+complaints, year to date), `ufbp_per_10k` (UFBP ÷ policies current period × 10,000), `complaints_upheld_pct` (fully + partly
+accepted ÷ resolved in the quarter), `complaints_pending_15d_pct`. Done for Q2 FY27: HDFC Life, LIC.
+Each April check Hansa Research's Life Insurance CuES release for `nps_cues` / `cues_rank`; add insurer-published CSAT or
+transactional NPS (`csat_pct`, `tnps`) when annual or ESG reports give them.
+
 ## 7. Build, publish, report
 ```
 python3 scripts/validate.py data/products/*.json     # fix every ERROR

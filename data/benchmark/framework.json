@@ -100,6 +100,18 @@
    "url": null,
    "freq": "Weekly rotation",
    "auto": false
+  },
+  "l41": {
+   "name": "Insurer public disclosures, Form L-41 Grievance Disposal (quarterly)",
+   "url": "https://www.lifeinscouncil.org/industry%20information/Public_Disclosures.aspx",
+   "freq": "Quarterly",
+   "auto": false
+  },
+  "hansa_cues": {
+   "name": "Hansa Research, Life Insurance Customer Experience Score (CuES)",
+   "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+   "freq": "Annual",
+   "auto": false
   }
  },
  "pillars": [
@@ -1219,6 +1231,72 @@
      "source": "web_audit",
      "freq": "Daily",
      "def": "WhatsApp service link or number on the homepage."
+    },
+    {
+     "id": "policy_complaints_per_10k",
+     "name": "Policy complaints per 10,000 policies",
+     "unit": "per10k",
+     "better": "low",
+     "core": true,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Complaints about policies per 10,000 policies issued in the year to date, as the insurer reports it in Form L-41.",
+     "why": "Latest, quarterly read on complaint intensity; the IRDAI handbook figure is a year older."
+    },
+    {
+     "id": "claim_complaints_per_10k",
+     "name": "Claim complaints per 10,000 claims",
+     "unit": "per10k",
+     "better": "low",
+     "core": true,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Claim-related complaints per 10,000 claims registered in the year to date (Form L-41). Claims include maturity and survival payouts, so the base is large for insurers with many money-back policies.",
+     "why": "How often a payout turns into a complaint."
+    },
+    {
+     "id": "ufbp_share_pct",
+     "name": "Mis-selling share of complaints",
+     "unit": "pct",
+     "better": "low",
+     "core": true,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Complaints classed as unfair business practices (IRDAI's mis-selling category) as a share of all complaints, year to date (Form L-41). Industry: 22.1% of 1,20,429 life grievances in FY2024-25 (IRDAI Annual Report, Table II.16). Insurers classify differently: LIC files almost none under this head.",
+     "why": "The regulator's main mis-selling signal."
+    },
+    {
+     "id": "ufbp_per_10k",
+     "name": "Mis-selling complaints per 10,000 new policies",
+     "unit": "per10k",
+     "better": "low",
+     "core": true,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Unfair business practice complaints in the year to date per 10,000 policies issued in the same period (Form L-41).",
+     "why": "Mis-selling scaled to sales volume, comparable across sizes."
+    },
+    {
+     "id": "complaints_upheld_pct",
+     "name": "Complaints upheld for the customer",
+     "unit": "pct",
+     "better": "none",
+     "core": false,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Complaints resolved fully or partly in the customer's favour as a share of complaints resolved in the quarter (Form L-41).",
+     "why": "High means many complaints were justified, or a generous resolution policy; read with the complaint rate."
+    },
+    {
+     "id": "complaints_pending_15d_pct",
+     "name": "Open complaints older than 15 days",
+     "unit": "pct",
+     "better": "low",
+     "core": true,
+     "source": "l41",
+     "freq": "Quarterly",
+     "def": "Share of complaints still open at quarter end that are more than 15 days old (Form L-41 duration-wise pending).",
+     "why": "IRDAI expects resolution within 14 days."
     }
    ]
   },
@@ -1357,6 +1435,50 @@
      "freq": "Daily",
      "def": "Ratings on Google Play and the App Store combined.",
      "why": "Customer engagement."
+    },
+    {
+     "id": "nps_cues",
+     "name": "Net Promoter Score (independent survey)",
+     "unit": "score",
+     "better": "high",
+     "core": true,
+     "source": "hansa_cues",
+     "freq": "Annual",
+     "def": "Net Promoter Score from Hansa Research's Life Insurance CuES survey of policyholders (2026 edition). Industry NPS 54, flat for two years; only scores the publisher released are shown.",
+     "why": "Comparable, third-party measure of advocacy across insurers."
+    },
+    {
+     "id": "cues_rank",
+     "name": "Customer experience rank (Hansa CuES)",
+     "unit": "count",
+     "better": "low",
+     "core": false,
+     "source": "hansa_cues",
+     "freq": "Annual",
+     "def": "Rank among Indian life insurers in Hansa Research's Life Insurance CuES 2026; ties share a rank.",
+     "why": "Where the published score is withheld, the rank still places the insurer."
+    },
+    {
+     "id": "csat_pct",
+     "name": "Customer satisfaction (CSAT), insurer-reported",
+     "unit": "pct",
+     "better": "high",
+     "core": false,
+     "source": "research",
+     "freq": "Annual",
+     "def": "Customer satisfaction score the insurer or its group publishes (annual report, ESG report). Methods differ by insurer, so compare with care.",
+     "why": "Self-reported service quality; few insurers publish it."
+    },
+    {
+     "id": "tnps",
+     "name": "Transactional NPS (touchpoint), insurer-reported",
+     "unit": "score",
+     "better": "high",
+     "core": false,
+     "source": "research",
+     "freq": "Annual",
+     "def": "NPS measured after a service interaction, where the insurer publishes it. No insurer publishes it consistently yet.",
+     "why": "Service quality at each touchpoint."
     }
    ]
   },

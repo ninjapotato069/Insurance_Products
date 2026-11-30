@@ -2639,7 +2639,7 @@ function viewGrid(){
           ...vals.map((x, i) => {
             if (!x) return h("td", {class:"gc na"}, "—");
             const qn = gridQuart(nums, x.v, k.better), rank = (k.better === "low" ? nums.filter(v => v < x.v).length : nums.filter(v => v > x.v).length) + 1;
-            return h("td", {class:"gc " + (qn || "") + (cos[i] === S.bench ? " mecol" : "") + (best != null && x.v === best ? " best" : ""), title:`${cname(cos[i])} · ${k.name}: ${fmtK(k.id, x.v)}${x.p ? " · " + x.p : ""}${x.src ? " · " + srcName(x.src) : ""}`},
+            return h("td", {class:"gc " + (qn || "") + (cos[i] === S.bench ? " mecol" : "") + (best != null && x.v === best ? " best" : ""), title:`${cname(cos[i])} · ${k.name}: ${fmtK(k.id, x.v)}${x.p ? " · " + x.p : ""}${x.src ? " · " + srcName(x.src) : ""}${x.note ? " · " + x.note : ""}`},
               h("span", {class:"gv"}, fmtK(k.id, x.v)), (k.better === "high" || k.better === "low") && nums.length > 1 ? h("span", {class:"gr"}, `#${rank} of ${nums.length}`) : null);
           }),
           h("td", {class:"gc mid"}, med != null ? fmtK(k.id, med) : "—"),
@@ -2714,6 +2714,7 @@ function sourceIndex(){
   products().forEach(p => arr(p.sources).forEach(u => add(u, "products", p.company_id, p.last_verified, p.name)));
   companies().forEach(c => Object.entries(c.metrics || {}).forEach(([k, m]) => m && add(m.source, "metrics", c.id, null, `${cname(c.id)} · ${k.replace(/_/g, " ")}${m.period ? " (" + m.period + ")" : ""}`)));
   arr(S.d.changelog).forEach(e => add(e.source, "changes", e.company_id, e.date, e.title));
+  if (S.b) Object.entries(S.b.values || {}).forEach(([k, m]) => Object.entries(m || {}).forEach(([c, x]) => x && x.url && add(x.url, "benchmark KPIs", c, null, `${cname(c)} · ${(kmeta(k) || {}).name || k}${x.p ? " (" + x.p + ")" : ""}`)));
   if (S.b) Object.entries(S.b.strategy || {}).forEach(([c, st]) => arr(st && st.sources).forEach(x => add(x && x.url, "strategy", c, null, x && x.title)));
   const rows = Object.values(D).map(d => ({...d, type:srcType(d.host), cos:d.cos.size})).sort((a, b) => b.n - a.n);
   return (S._srcIdx = rows);

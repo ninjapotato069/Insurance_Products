@@ -1,8 +1,176 @@
 {
  "note": "Hand-researched KPI values that no automated source provides. Format: companies.<id>.<kpi_id> = {v, p (period), url, note}. The weekly research run adds to this file; build_benchmark.py merges it over computed values.",
  "companies": {
-  "sbi": {"employees": {"v": 30398, "p": "30 Sep 2026", "url": "https://nsearchives.nseindia.com/corporate/SBILIFE_27102026185900_SEPR271026signed.pdf", "note": "SBI Life H1 FY27 news release"}},
-  "absli": {"employees": {"v": 29000, "p": "Nov 2026", "url": "https://lifeinsurance.adityabirlacapital.com/about-us/", "note": "Website states 29,000+"}},
-  "pramerica": {"employees": {"v": 3451, "p": "Nov 2026", "url": "https://pramericalife.in/about-us", "note": "Website states more than 3,451"}}
+  "sbi": {
+   "employees": {
+    "v": 30398,
+    "p": "30 Sep 2026",
+    "url": "https://nsearchives.nseindia.com/corporate/SBILIFE_27102026185900_SEPR271026signed.pdf",
+    "note": "SBI Life H1 FY27 news release"
+   }
+  },
+  "absli": {
+   "employees": {
+    "v": 29000,
+    "p": "Nov 2026",
+    "url": "https://lifeinsurance.adityabirlacapital.com/about-us/",
+    "note": "Website states 29,000+"
+   }
+  },
+  "pramerica": {
+   "employees": {
+    "v": 3451,
+    "p": "Nov 2026",
+    "url": "https://pramericalife.in/about-us",
+    "note": "Website states more than 3,451"
+   }
+  },
+  "hdfc": {
+   "policy_complaints_per_10k": {
+    "v": 61,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41",
+    "note": "Form L-41: 4,151 complaints YTD on 6,21,421 policies"
+   },
+   "claim_complaints_per_10k": {
+    "v": 1,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41"
+   },
+   "ufbp_share_pct": {
+    "v": 45.1,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41",
+    "note": "1,873 unfair business practice complaints of 4,151"
+   },
+   "ufbp_per_10k": {
+    "v": 30.1,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41"
+   },
+   "complaints_upheld_pct": {
+    "v": 52.8,
+    "p": "Q2 FY27",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41",
+    "note": "417 fully and 705 partly accepted, 1,002 rejected"
+   },
+   "complaints_pending_15d_pct": {
+    "v": 0,
+    "p": "30 Sep 2026",
+    "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf",
+    "src_key": "l41",
+    "note": "111 open, all under 15 days"
+   },
+   "cues_rank": {
+    "v": 3,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues",
+    "note": "HDFC Life, ICICI Prudential and Tata AIA share 3rd"
+   }
+  },
+  "lic": {
+   "policy_complaints_per_10k": {
+    "v": 28.7,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41",
+    "note": "Form L-41: 30,875 complaints YTD on 71,06,292 policies"
+   },
+   "claim_complaints_per_10k": {
+    "v": 4.18,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41"
+   },
+   "ufbp_share_pct": {
+    "v": 0.03,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41",
+    "note": "Only 8 complaints classed as unfair business practices; LIC classifies most under other heads"
+   },
+   "ufbp_per_10k": {
+    "v": 0.011,
+    "p": "H1 FY27 (to 30 Sep 2026)",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41"
+   },
+   "complaints_upheld_pct": {
+    "v": 95.1,
+    "p": "Q2 FY27",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41"
+   },
+   "complaints_pending_15d_pct": {
+    "v": 7.3,
+    "p": "30 Sep 2026",
+    "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+    "src_key": "l41",
+    "note": "18 of 248 open complaints older than 15 days"
+   }
+  },
+  "axismax": {
+   "nps_cues": {
+    "v": 61,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues",
+    "note": "Ranked 1st"
+   },
+   "cues_rank": {
+    "v": 1,
+    "p": "CuES 2026",
+    "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Filing%20_%20Press%20Release%20-%20Axis%20Max%20Life%20Rank%201%20in%20Hansa%20Research%20Report%20.pdf",
+    "src_key": "hansa_cues"
+   }
+  },
+  "kotak": {
+   "nps_cues": {
+    "v": 60,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues",
+    "note": "Ranked 2nd"
+   },
+   "cues_rank": {
+    "v": 2,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues"
+   }
+  },
+  "icici": {
+   "cues_rank": {
+    "v": 3,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues",
+    "note": "HDFC Life, ICICI Prudential and Tata AIA share 3rd"
+   }
+  },
+  "tataaia": {
+   "cues_rank": {
+    "v": 3,
+    "p": "CuES 2026",
+    "url": "https://www.medianews4u.com/axis-max-life-and-kotak-life-lead-in-customer-advocacy-with-nps-of-61-and-60-respectively-hansa-research/",
+    "src_key": "hansa_cues",
+    "note": "HDFC Life, ICICI Prudential and Tata AIA share 3rd"
+   }
+  },
+  "bajaj": {
+   "csat_pct": {
+    "v": 83,
+    "p": "Q4 FY2026 exit",
+    "url": "https://www.bajajfinserv.in/finserv-digital-esg-report-fy26-pdf/Customer-centricity-fy26.pdf",
+    "src_key": "research",
+    "note": "Bajaj Finserv ESG report FY26, customer-centricity section"
+   }
+  }
  }
 }
