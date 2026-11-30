@@ -1533,6 +1533,96 @@
    ],
    "completeness": "full",
    "last_verified": "2026-11-02"
+  },
+  {
+   "uin": "136N099V01",
+   "name": "Promise2Secure",
+   "segment": "Individual",
+   "category": "Term",
+   "plan_structure": "Pure Term",
+   "sub_category": "Term with optional return of premium and spouse cover",
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-07-29",
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Life Secure",
+     "summary": "Life cover with optional spouse cover"
+    },
+    {
+     "name": "Life Secure with Return of Premium",
+     "summary": "Premiums returned on survival to maturity"
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": 99,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 81,
+    "whole_life": null,
+    "ppt_options": [
+     "Regular",
+     "Limited"
+    ],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": 2500000,
+    "max_sum_assured_text": "No limit, subject to underwriting (non-working spouse capped at INR 50 lakh)",
+    "notes": "Min maturity age 28; ROP variant PT 10-81 and min SA INR 15 lakh; non-working spouse maturity age up to 80"
+   },
+   "benefits": {
+    "death": "Sum assured on death as lump sum, monthly income (level or rising 5%/10%) or a mix",
+    "maturity": "ROP variant: total premiums paid; Life Secure: none",
+    "survival_income": null,
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": "Special exit value after year 25 on Life Secure; premium break up to 12 months after year 5"
+   },
+   "category_details": {
+    "term": {
+     "rop_option": true,
+     "ci_or_accelerated_benefit": "Terminal illness and optional critical illness cover",
+     "payout_options": "Lump sum / Monthly income / Lump sum + income",
+     "increasing_cover_option": true
+    },
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Option to cover a spouse under the same policy",
+    "Cover can be raised at life events or grow 10% a year up to 2x",
+    "Return of premium variant",
+    "Zero-cost exit after 25 years",
+    "Optional accidental disability and critical illness covers"
+   ],
+   "riders_available": [],
+   "online_purchase": true,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Pure term plan with spouse cover, increasing-cover and return-of-premium options for young families.",
+   "urls": {
+    "product_page": "https://www.canarahsbclife.com/term-insurance/promise2secure",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.prnewswire.com/in/news-releases/canara-hsbc-life-insurance-unveils-promise2secure-a-holistic-protection-solution-for-todays-evolving-financial-needs-302837584.html",
+    "https://joinditto.in/articles/term-insurance/canara-hsbc-promise2secure/"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   }
  ],
  "notes": "Run-2 batch 1. The official /product-list page and the product-performance PDFs on canarahsbclife.com returned client_error to the fetcher, so this inventory is assembled from individual official product pages, press releases and the IPO abridged prospectus; the complete UIN list, riders list and withdrawn list are NOT yet confirmed. Prospectus (Sep 2025) says: 20 individual products (1 par, 5 non-par savings, 4 non-par protection, 7 ULIP, 3 annuity) plus 2 optional riders; 7 group products plus PMJJBY."

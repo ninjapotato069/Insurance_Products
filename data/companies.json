@@ -7,10 +7,7 @@
   "apps": {
    "android": "com.lic.liccustomer",
    "ios": "1324159013"
-  },
-  "apps_auto": [
-   "ios"
-  ]
+  }
  },
  {
   "id": "sbi",
