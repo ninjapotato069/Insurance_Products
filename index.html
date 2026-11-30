@@ -119,9 +119,9 @@ p{margin:0}
 .wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 
 /* header: the season band */
-.top{position:relative;z-index:30;color:var(--band-ink);background:radial-gradient(70% 160% at 100% 0%,color-mix(in srgb,var(--me) 26%,transparent) 0,transparent 55%),linear-gradient(180deg,var(--band),var(--band-2))}
-@media (min-width:761px){.top{position:sticky;top:env(safe-area-inset-top,0px)}}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-block:12px 0}
+header.top{position:relative;z-index:30;color:var(--band-ink);background:radial-gradient(70% 160% at 100% 0%,color-mix(in srgb,var(--me) 26%,transparent) 0,transparent 55%),linear-gradient(180deg,var(--band),var(--band-2))}
+@media (min-width:761px){header.top{position:sticky;top:env(safe-area-inset-top,0px)}}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-block:12px 0}
 .brand{flex:1 1 240px;min-width:0;display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
 .logo{flex:0 0 40px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,var(--gold),var(--me));color:#1a0d05;box-shadow:0 8px 20px -10px var(--me)}
 .logo svg{width:24px;height:24px}
@@ -540,7 +540,7 @@ a.tile.dept:hover{border-color:var(--accent)}
 .crest.sm{--cs:26px}
 .crest.lg{--cs:60px}
 .crest.xl{--cs:84px}
-.top .crest.me,.hero .crest.me{box-shadow:0 0 0 2px var(--band),0 0 0 4px var(--me),0 6px 18px -6px var(--me)}
+header.top .crest.me,.hero .crest.me{box-shadow:0 0 0 2px var(--band),0 0 0 4px var(--me),0 6px 18px -6px var(--me)}
 .lvl{display:inline-flex;align-items:center;gap:6px;font:700 .7rem/1 var(--font-ui);letter-spacing:.07em;text-transform:uppercase;padding:5px 9px 5px 7px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
 .lvl i{width:9px;height:9px;border-radius:2px;transform:rotate(45deg);background:var(--lc);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--lc) 35%,transparent)}
 .lvl.on-band{background:color-mix(in srgb,var(--band-ink) 12%,transparent);color:var(--band-ink)}
@@ -776,9 +776,60 @@ ol.top3 li b{float:none;margin-left:auto}
 .wcell{font-weight:700}
 .wcell::after{content:" ●";color:var(--good-text);font-size:.7em;vertical-align:middle}
 
+
+/* ---------- controls: one look for every dropdown, no zoom-on-tap on phones ---------- */
+select{appearance:none;-webkit-appearance:none;background-color:var(--surface);background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:30px;max-width:100%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+select:hover{border-color:var(--accent)}
+select:focus-visible,input[type="search"]:focus-visible,input[type="text"]:focus-visible{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-wash)}
+select option{background:var(--surface);color:var(--ink)}
+.dside select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;padding-right:30px}
+.dside select,label.mine select{background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+label.mine select{background-color:transparent;background-image:linear-gradient(45deg,transparent 50%,var(--band-muted) 50%),linear-gradient(135deg,var(--band-muted) 50%,transparent 50%);background-position:calc(100% - 11px) 55%,calc(100% - 6px) 55%;padding-right:22px}
+@media (max-width:760px),(pointer:coarse){
+  select,input[type="search"],input[type="text"],.pal-in input{font-size:16px}
+}
+@media (max-width:760px){
+  .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .filters > input[type="search"],.filters > :only-child{grid-column:1 / -1}
+  .filters select,.filters input[type="search"]{width:100%;min-height:44px}
+  .filters .btn.ghost{justify-self:start}
+  .bnav,.tray{transition:transform .2s ease}
+  html.kbd .bnav,html.kbd .tray{transform:translateY(calc(100% + 80px));pointer-events:none}
+}
+/* tables: header stays put while the list scrolls; edge shadows say there is more to the side */
+.tablewrap{background:linear-gradient(to right,var(--surface) 30%,transparent) left / 40px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right / 40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,color-mix(in srgb,var(--ink) 18%,transparent),transparent) left / 12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,color-mix(in srgb,var(--ink) 18%,transparent),transparent) right / 12px 100% no-repeat scroll;background-color:var(--surface)}
+.tablewrap.tall{max-height:min(78vh,860px);overflow:auto;overscroll-behavior:contain}
+.tablewrap.tall th{z-index:3}
+.tablewrap.tall.sticky1 th:first-child,.tablewrap.tall .sticky1 th:first-child{z-index:4}
+/* section tabs fade at the edge while more tabs are hidden */
+.tabs.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+
+/* ---------- sources ---------- */
+.srcfeed .logitem .what .top{gap:6px}
+a.srcchip,span.srcchip{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:.74rem;font-weight:600;color:var(--accent);background:var(--accent-wash);border-radius:999px;padding:3px 9px 3px 8px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+a.srcchip:hover{text-decoration:underline}
+.srcchip svg{width:12px;height:12px;flex:0 0 auto}
+.srcfeed .ttl{font-weight:600;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.srcfeed a.ttl:hover{color:var(--accent);text-decoration:underline}
+.kind{display:inline-block;font:700 .62rem/1 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:5px;white-space:nowrap}
+.kind.db{background:var(--me-wash);color:var(--me-text)}
+.kind.news{background:var(--surface-2);color:var(--ink-2)}
+.kind.feed{background:var(--accent-wash);color:var(--accent)}
+.segbtns{display:inline-flex;gap:4px;background:var(--surface-2);border-radius:11px;padding:3px}
+.segbtns button{border:0;background:transparent;border-radius:8px;padding:6px 12px;font-size:.84rem;font-weight:600;color:var(--ink-2);min-height:34px}
+.segbtns button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.feeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.feeds a.tile{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px}
+.feeds a.tile:hover{border-color:var(--accent)}
+.feeds .fh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.feeds .fn2{font-weight:700;line-height:1.25}
+.feeds .fm{font-size:.76rem;color:var(--muted)}
+.homesrc .panel-head .btn{flex:0 0 auto}
+td.ex a{display:block;font-size:.78rem;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
 /* search palette */
-.pal{position:fixed;inset:0;z-index:80;background:var(--scrim);display:flex;align-items:flex-start;justify-content:center;padding:max(9vh,calc(env(safe-area-inset-top,0px) + 16px)) max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
-.pal-box{width:min(660px,100%);background:var(--surface);border:1px solid var(--line-strong);border-radius:18px;box-shadow:0 30px 70px -24px rgba(0,0,0,.55);overflow:hidden;display:flex;flex-direction:column;max-height:min(78vh,720px)}
+.pal{position:fixed;inset:0;z-index:80;background:var(--scrim);display:flex;align-items:flex-start;justify-content:center;padding:max(min(9vh,72px),calc(env(safe-area-inset-top,0px) + 16px)) max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+.pal-box{width:min(660px,100%);background:var(--surface);border:1px solid var(--line-strong);border-radius:18px;box-shadow:0 30px 70px -24px rgba(0,0,0,.55);overflow:hidden;display:flex;flex-direction:column;max-height:min(78vh,720px);max-height:min(78dvh,720px)}
 .pal-in{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--muted)}
 .pal-in svg{width:20px;height:20px;flex:0 0 auto}
 .pal-in input{flex:1 1 auto;min-width:0;border:0;background:transparent;font-size:1.05rem;min-height:38px;outline:none;padding:0;color:var(--ink)}
@@ -894,6 +945,7 @@ a.pal-it[aria-selected="true"],a.pal-it:hover{background:var(--accent-wash)}
       <a href="#products" data-v="products">Products</a>
       <a href="#compare" data-v="compare">Compare</a>
       <a href="#changes" data-v="changes">Changes</a>
+      <a href="#sources" data-v="sources">Sources</a>
       <a href="#about" data-v="about">About the data</a>
     </nav>
   </div>
@@ -1499,7 +1551,7 @@ function changeItem(e){
       h("div", {class:"top"}, h("span", {class:"stamp" + (e.status === "needs_review" ? " solid" : "")}, e.status === "needs_review" ? "needs review" : t.s), e.company_id ? linkTo("insurer-" + e.company_id, cname(e.company_id), "small") : null, h("span", {class:"muted small"}, t.l)),
       h("div", null, p ? linkTo("product-" + p.id, e.title || p.name) : (e.title || "")),
       e.details ? h("div", {class:"small ink2"}, e.details) : null,
-      e.source ? h("div", {class:"small"}, ext(e.source, host(e.source))) : null));
+      e.source ? h("div", {class:"chips"}, srcChip(e.source)) : null));
 }
 function recentChanges(n){
   const all = S.d.changelog || [];
@@ -2184,7 +2236,7 @@ function productTable(list, opt={}){
     return h("th", {class:n ? "n" : null}, b);
   };
   const specDot = p => p.completeness === "full" ? "● full" : p.completeness === "partial" ? "◐ partial" : "○ listed";
-  return h("div", {class:"tablewrap"}, h("table", {class:"sticky1"},
+  return h("div", {class:"tablewrap tall"}, h("table", {class:"sticky1"},
     h("thead", null, h("tr", null, th("name", "Product"), h("th", null, "UIN"), h("th", null, "Category"), th("emax", "Entry age", 0), th("mat", "Max age at maturity", 1), h("th", null, "Policy term"), h("th", null, "Premium paying term"), th("prem", "Min premium", 1), th("sa", "Min sum assured", 1), h("th", null, "Online"), lens.map(c => h("th", {class:c.n ? "n" : null}, c.l)), th("launch", "Launched"), h("th", null, "Spec"), h("th", null, ""))),
     h("tbody", null, list.map(p => {
       const e = p.eligibility || {};
@@ -2470,6 +2522,113 @@ function viewChanges(){
   view.append(list.length ? h("section", {class:"panel"}, h("div", {class:"log"}, list.slice(0, 300).map(changeItem))) : h("div", {class:"empty"}, h("h3", null, "Nothing logged for this filter"), h("p", null, "The weekly refresh adds launches, withdrawals and rating changes here.")));
   const lr = S.d.meta.last_refresh;
   view.append(h("p", {class:"small muted", style:"margin-top:12px"}, lr && lr.run_at ? `Last automated check: ${fmtDate((lr.run_at || "").slice(0,10))} · product lists read ${lr.product_pages ? lr.product_pages.ok + "/" + (lr.product_pages.ok + (lr.product_pages.failed || []).length) : "—"} · app ratings refreshed ${lr.ratings ? (lr.ratings.android_ok || 0) + " Android, " + (lr.ratings.ios_ok || 0) + " iOS" : "—"}.` : "The automated weekly check has not run yet."));
+  return view;
+}
+
+
+/* ---------- sources: where the data comes from, newest first ---------- */
+const SRC_KIND = {launch:"Launch", new_version:"New version", withdrawal:"Withdrawal", rating_change:"Rating change", metric_update:"Metric update", spec_update:"Spec update", rename:"Rename"};
+const AGG = /(^|\.)(policybazaar|insurancedekho|joinditto|policyx|coverfox|bankbazaar|beshak|turtlemint|acko|ditto)\./i;
+const REG = /(^|\.)(irdai\.gov\.in|lifeinscouncil\.org|cioins\.co\.in|nseindia\.com|bseindia\.com|sebi\.gov\.in|pib\.gov\.in|indiapost\.gov\.in|rbi\.org\.in|gov\.in)$/i;
+function srcType(hst){
+  if (REG.test(hst)) return "Regulator & exchange";
+  const own = companies().some(c => [c.website, c.urls && c.urls.website].filter(Boolean).some(u => { const w = host(u).replace(/^(www|life|lifeinsurance)\./, ""); return w && (hst === w || hst.endsWith("." + w) || w.endsWith("." + hst)); }));
+  if (own) return "Insurer (official)";
+  if (AGG.test(hst) && !/acko\.com$/.test(hst)) return "Aggregator";
+  if (/(apps\.apple|play\.google|trustpilot|mouthshut)/.test(hst)) return "App store & reviews";
+  return "News & other";
+}
+function srcChip(u, text){ const s = safeUrl(u); return s ? h("a", {class:"srcchip", href:s, target:"_blank", rel:"noopener", title:s}, icon("ext"), text || host(s)) : null; }
+function newsItems(){
+  const N = (S.b && S.b.news) || {};
+  return Object.entries(N).flatMap(([c, n]) => arr(n.items).map(it => ({kind:"news", date:String(it.date || ""), c, title:it.title, url:safeUrl(it.link), via:it.outlet, tag:it.theme})));
+}
+function dbItems(){
+  return arr(S.d.changelog).filter(e => e.type !== "baseline" && e.status !== "needs_review").map(e => ({kind:"db", date:String(e.date || ""), c:e.company_id, title:e.title, url:safeUrl(e.source), via:e.source ? host(e.source) : "", tag:SRC_KIND[e.type] || (CHANGE_TYPES[e.type] || {}).l || e.type, details:e.details, prod:e.uin && S.prod[e.uin] ? S.prod[e.uin].id : null}));
+}
+function feedItems(){
+  const seen = new Set();
+  return [...dbItems(), ...newsItems()].filter(x => { const k = x.kind + "|" + (x.url || x.title); if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => b.date.localeCompare(a.date) || (a.kind === "db" ? -1 : 1));
+}
+function feedRow(x){
+  const title = x.url ? h("a", {class:"ttl", href:x.url, target:"_blank", rel:"noopener"}, x.title || x.url) : h("span", {class:"ttl"}, x.title || "");
+  return h("div", {class:"logitem"}, h("div", {class:"date"}, fmtDate(x.date)),
+    h("div", {class:"what"},
+      h("div", {class:"top"}, h("span", {class:"kind " + x.kind}, x.kind === "db" ? "Database" : "News"), x.tag ? h("span", {class:"stamp neutral"}, x.tag) : null, x.c && S.comp[x.c] ? linkTo("insurer-" + x.c, cname(x.c), "small") : null),
+      title,
+      x.details ? h("div", {class:"small ink2"}, x.details) : null,
+      h("div", {class:"chips"}, x.url ? srcChip(x.url, x.kind === "news" && x.via ? x.via : host(x.url)) : (x.via ? h("span", {class:"srcchip"}, x.via) : null), x.prod ? linkTo("product-" + x.prod, "View in catalogue", "small") : null)));
+}
+function sourceIndex(){
+  if (S._srcIdx) return S._srcIdx;
+  const D = {};
+  const add = (u, kind, c, date, label) => {
+    const s = safeUrl(u); if (!s) return;
+    const k = host(s), d = D[k] || (D[k] = {host:k, n:0, kinds:{}, cos:new Set(), last:"", ex:[]});
+    d.n++; d.kinds[kind] = (d.kinds[kind] || 0) + 1; if (c) d.cos.add(c);
+    if (date && String(date) > d.last) d.last = String(date).slice(0, 10);
+    if (d.ex.length < 2 && !d.ex.some(e => e.u === s)) d.ex.push({u:s, l:label || s});
+  };
+  products().forEach(p => arr(p.sources).forEach(u => add(u, "products", p.company_id, p.last_verified, p.name)));
+  companies().forEach(c => Object.entries(c.metrics || {}).forEach(([k, m]) => m && add(m.source, "metrics", c.id, null, `${cname(c.id)} · ${k.replace(/_/g, " ")}${m.period ? " (" + m.period + ")" : ""}`)));
+  arr(S.d.changelog).forEach(e => add(e.source, "changes", e.company_id, e.date, e.title));
+  if (S.b) Object.entries(S.b.strategy || {}).forEach(([c, st]) => arr(st && st.sources).forEach(x => add(x && x.url, "strategy", c, null, x && x.title)));
+  const rows = Object.values(D).map(d => ({...d, type:srcType(d.host), cos:d.cos.size})).sort((a, b) => b.n - a.n);
+  return (S._srcIdx = rows);
+}
+function homeSources(me){
+  const all = feedItems();
+  const mine = all.filter(x => x.c === me).slice(0, 3);
+  const db = all.filter(x => x.kind === "db" && x.c !== me).slice(0, 3);
+  const news = all.filter(x => x.kind === "news" && x.c !== me && x.tag && x.tag !== "Other").slice(0, Math.max(0, 7 - mine.length - db.length));
+  const items = [...mine, ...db, ...news].sort((a, b) => b.date.localeCompare(a.date));
+  const lr = S.d.meta.last_refresh;
+  const sub = [`Data as of ${fmtDate(S.d.meta.data_as_of)}`, S.b && S.b.news_updated ? `news ${fmtDate(S.b.news_updated)}` : null, lr && lr.run_at ? `product lists checked ${fmtDate(lr.run_at.slice(0, 10))}` : null].filter(Boolean).join(" · ");
+  return h("section", {class:"panel section homesrc"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Latest from the sources"), h("div", {class:"s"}, sub + " · every item links to where it came from")),
+      h("a", {class:"btn", href:"#sources"}, icon("link"), "All sources")),
+    items.length ? h("div", {class:"log srcfeed"}, items.map(feedRow)) : h("p", {class:"muted small"}, "Nothing new yet."));
+}
+function viewSources(){
+  const view = h("div"), idx = sourceIndex(), feed = feedItems();
+  const prodSrc = sum(idx.map(r => r.kinds.products || 0)), offSrc = sum(idx.filter(r => r.type === "Insurer (official)" || r.type === "Regulator & exchange").map(r => r.kinds.products || 0));
+  const lr = S.d.meta.last_refresh;
+  view.append(h("div", {class:"view-head"}, h("div", null, h("h2", null, "Sources"),
+    h("p", null, "Where every product, metric and change in this dashboard comes from. Newest updates first; each one links to the page it was taken from. Headlines come from Google News and link to the publisher."))));
+  view.append(h("div", {class:"kpis k4"},
+    h("div", {class:"kpi"}, h("div", {class:"l"}, "Source websites"), h("div", {class:"v"}, nfIN.format(idx.length)), h("div", {class:"d"}, `${nfIN.format(sum(idx.map(r => r.n)))} links on file`)),
+    h("div", {class:"kpi"}, h("div", {class:"l"}, "Product data from official sites"), h("div", {class:"v"}, prodSrc ? Math.round(offSrc / prodSrc * 100) + "%" : "—"), h("div", {class:"d"}, "insurers and regulators; the rest aggregators or news")),
+    h("div", {class:"kpi"}, h("div", {class:"l"}, "Headlines, 30 days"), h("div", {class:"v"}, nfIN.format(newsItems().length)), h("div", {class:"d"}, S.b && S.b.news_updated ? "updated " + fmtDate(S.b.news_updated) : "news job not run")),
+    h("div", {class:"kpi"}, h("div", {class:"l"}, "Product lists checked"), h("div", {class:"v vtext"}, lr && lr.run_at ? fmtDate(lr.run_at.slice(0, 10)) : "—"), h("div", {class:"d"}, lr && lr.product_pages ? `${lr.product_pages.ok} pages read, ${arr(lr.product_pages.failed).length} unreachable` : ""))));
+  // latest feed
+  S.srcKind = S.srcKind || "all"; S.srcShown = S.srcShown || 40;
+  const seg = h("div", {class:"segbtns", role:"group", "aria-label":"Show"}, [["all", "Everything"], ["db", "Database updates"], ["news", "News"]].map(([k, l]) =>
+    h("button", {type:"button", "aria-pressed":String(S.srcKind === k), onclick:() => { S.srcKind = k; S.srcShown = 40; render(); }}, l)));
+  const csel = h("select", {"aria-label":"Insurer"}, h("option", {value:""}, "All insurers"), [...companies()].sort((a, b) => cname(a.id).localeCompare(cname(b.id))).map(c => { const o = h("option", {value:c.id}, cname(c.id)); if (S.srcCo === c.id) o.selected = true; return o; }));
+  csel.addEventListener("change", () => { S.srcCo = csel.value; S.srcShown = 40; render(); });
+  const list = feed.filter(x => (S.srcKind === "all" || x.kind === S.srcKind) && (!S.srcCo || x.c === S.srcCo));
+  view.append(h("section", {class:"section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Latest updates"), h("div", {class:"s"}, `${nfIN.format(list.length)} items · newest first`))),
+    h("div", {class:"filters"}, seg, csel),
+    list.length ? h("section", {class:"panel"}, h("div", {class:"log srcfeed"}, list.slice(0, S.srcShown).map(feedRow)),
+      list.length > S.srcShown ? h("div", {style:"text-align:center;margin-top:12px"}, h("button", {class:"btn", type:"button", onclick:() => { S.srcShown += 40; render(); }}, `Show ${Math.min(40, list.length - S.srcShown)} more`)) : null)
+      : h("div", {class:"empty"}, h("h3", null, "Nothing for this filter"), h("p", null, "Try all insurers."))));
+  // scheduled feeds
+  const F = S.b ? Object.entries(fwk().sources || {}) : [];
+  if (F.length) view.append(h("section", {class:"section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Scheduled feeds"), h("div", {class:"s"}, "Publications the benchmark reads on a schedule. Automatic ones refresh without manual research."))),
+    h("div", {class:"feeds"}, F.map(([k, f]) => h(safeUrl(f.url) ? "a" : "div", {class:"tile", href:safeUrl(f.url) || null, target:safeUrl(f.url) ? "_blank" : null, rel:"noopener"},
+      h("div", {class:"fh"}, h("span", {class:"fn2"}, f.name || k), h("span", {class:"kind " + (f.auto ? "feed" : "news")}, f.auto ? "Automatic" : "Manual")),
+      h("div", {class:"fm"}, [f.freq, safeUrl(f.url) ? host(f.url) : null].filter(Boolean).join(" · ")))))));
+  // every domain
+  const types = [...new Set(idx.map(r => r.type))].sort();
+  const tsel = h("select", {"aria-label":"Source type"}, h("option", {value:""}, "All source types"), types.map(t => { const o = h("option", {value:t}, t); if (S.srcType === t) o.selected = true; return o; }));
+  tsel.addEventListener("change", () => { S.srcType = tsel.value; render(); });
+  const rows = idx.filter(r => !S.srcType || r.type === S.srcType);
+  const used = r => Object.entries(r.kinds).map(([k, n]) => `${n} ${k}`).join(" · ");
+  view.append(h("section", {class:"section"}, h("div", {class:"panel-head"}, h("div", {class:"t"}, h("h3", null, "Every source website"), h("div", {class:"s"}, `${rows.length} websites · sorted by how many records cite them`))),
+    h("div", {class:"filters"}, tsel),
+    h("div", {class:"tablewrap tall"}, h("table", null, h("thead", null, h("tr", null, h("th", null, "Website"), h("th", null, "Type"), h("th", {class:"n"}, "Records"), h("th", null, "Used for"), h("th", {class:"n"}, "Insurers"), h("th", null, "Last used"), h("th", null, "Examples"))),
+      h("tbody", null, rows.map(r => h("tr", null, h("td", null, srcChip("https://" + r.host, r.host)), h("td", {class:"small"}, r.type), h("td", {class:"n"}, nfIN.format(r.n)), h("td", {class:"small ink2"}, used(r)), h("td", {class:"n"}, String(r.cos || "—")), h("td", {class:"small"}, r.last ? fmtDate(r.last) : "—"),
+        h("td", {class:"ex"}, r.ex.map(e => ext(e.u, e.l))))))))));
   return view;
 }
 
@@ -3176,6 +3335,8 @@ const ICON = {
   sparkle:'<path d="M12 3.5 13.8 10.2 20.5 12 13.8 13.8 12 20.5 10.2 13.8 3.5 12 10.2 10.2z"/>',
   doc:'<path d="M6.5 3h7.5l4 4v14h-11.5z"/><path d="M13.5 3v4.5h4.5M9.5 12h5.5M9.5 16h5.5"/>',
   building:'<path d="M4.5 21V5.5l7.5-3v18.5M12 8.5h7.5V21M3 21h18"/><path d="M8 8h.01M8 11.5h.01M8 15h.01M15.5 12h.01M15.5 15.5h.01"/>',
+  link:'<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/>',
+  ext:'<path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   globe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/>'
 };
 function icon(name, cls){
@@ -3437,6 +3598,7 @@ function viewHome(){
       r ? h("span", {class:"rkp" + (r.rank <= 3 ? " top" : "")}, "#" + r.rank) : null,
       h("div", {class:"pbar"}, h("i", {style:`width:${p != null ? Math.max(2, p) : 0}%;--c:${p == null ? "var(--line-strong)" : p >= 60 ? "var(--div-pos)" : p <= 40 ? "var(--div-neg)" : "var(--muted)"}`})));
   })));
+  view.append(homeSources(me));
   // department grades
   view.append(secHead("Department grades", "Grade per department from its score against peers: S 80+, A 60-80, B 40-60, C 20-40, D under 20. Medals mark a top-three finish.", h("a", {class:"btn", href:"#departments"}, icon("grid"), "All departments")));
   view.append(powerGrid(me, sc));
@@ -3593,7 +3755,7 @@ function viewDuel(arg){
 }
 
 /* ---------- search palette: one box for every insurer, department, KPI, product and view ---------- */
-const VIEWS = [["home", "Home", "home", "League position, grades, missions, rivals"], ["benchmark", "League table", "trophy", "Index, podium, department scorecard"], ["duel", "Duel", "swords", "Two insurers head to head"], ["departments", "Departments", "grid", "Every department and its KPIs"], ["overview", "Market", "chart", "Share, growth, claims, app ratings"], ["network", "Branch network", "map", "Offices and share by state"], ["global", "Global peers", "globe", "Asian and global life insurers"], ["strategy", "Strategy", "target", "Purpose, pillars, stated targets"], ["news", "News", "news", "Headlines and share prices"], ["insurers", "Insurers", "building", "All life insurers"], ["ownership", "Ownership", "users", "Promoters and foreign partners"], ["products", "Products", "doc", "The product catalogue"], ["compare", "Compare", "swap", "Products and insurers side by side"], ["changes", "Changes", "sparkle", "Launches, withdrawals, rating changes"], ["about", "About the data", "doc", "Sources and coverage"]];
+const VIEWS = [["home", "Home", "home", "League position, grades, missions, rivals"], ["benchmark", "League table", "trophy", "Index, podium, department scorecard"], ["duel", "Duel", "swords", "Two insurers head to head"], ["departments", "Departments", "grid", "Every department and its KPIs"], ["overview", "Market", "chart", "Share, growth, claims, app ratings"], ["network", "Branch network", "map", "Offices and share by state"], ["global", "Global peers", "globe", "Asian and global life insurers"], ["strategy", "Strategy", "target", "Purpose, pillars, stated targets"], ["news", "News", "news", "Headlines and share prices"], ["insurers", "Insurers", "building", "All life insurers"], ["ownership", "Ownership", "users", "Promoters and foreign partners"], ["products", "Products", "doc", "The product catalogue"], ["compare", "Compare", "swap", "Products and insurers side by side"], ["changes", "Changes", "sparkle", "Launches, withdrawals, rating changes"], ["sources", "Sources", "link", "Where the data comes from, latest updates and news"], ["about", "About the data", "doc", "Sources and coverage"]];
 let PAL = null;
 function buildPalette(){
   const q = h("input", {type:"text", id:"palq", placeholder:"Search insurers, departments, KPIs, products…", autocomplete:"off", spellcheck:"false", "aria-label":"Search", "aria-controls":"palres"});
@@ -3690,7 +3852,7 @@ function parseHash(){
   if (raw.startsWith("dept-")) return {v:"dept", id:raw.slice(5)};
   if (raw.startsWith("kpi-")) return {v:"kpi", id:raw.slice(4)};
   if (raw === "duel" || raw.startsWith("duel-")) return {v:"duel", id:raw.slice(5) || null};
-  return {v:["home","overview","benchmark","departments","network","global","strategy","news","insurers","ownership","products","compare","changes","about"].includes(raw) ? raw : "home", id:null};
+  return {v:["home","overview","benchmark","departments","network","global","strategy","news","insurers","ownership","products","compare","changes","sources","about"].includes(raw) ? raw : "home", id:null};
 }
 let lastKey = "";
 function render(){
@@ -3717,6 +3879,7 @@ function render(){
     case "product": node = viewProduct(r.id); break;
     case "compare": node = viewCompare(); break;
     case "changes": node = viewChanges(); break;
+    case "sources": node = viewSources(); break;
     case "about": node = viewAbout(); break;
     case "overview": node = viewOverview(); break;
     case "duel": node = viewDuel(r.id); break;
@@ -3747,6 +3910,16 @@ function init(d){
   $("#asof").textContent = [si ? "Season " + si.label : null, d.meta.data_as_of ? "data as of " + fmtDate(d.meta.data_as_of) : null].filter(Boolean).join(" · ");
   updateMyCrest();
   document.body.append(bottomNav());
+
+  (() => {
+    const root = document.documentElement, coarse = matchMedia("(pointer:coarse)");
+    const isField = el => el && el.matches && el.matches("input:not([type=checkbox]):not([type=radio]),select,textarea");
+    document.addEventListener("focusin", e => { if (isField(e.target)) root.classList.add("kbd"); });
+    document.addEventListener("focusout", () => setTimeout(() => { if (!isField(document.activeElement)) root.classList.remove("kbd"); }, 60));
+    document.addEventListener("change", e => { if (coarse.matches && e.target && e.target.tagName === "SELECT") e.target.blur(); });
+    const tabs = document.querySelector(".tabs");
+    if (tabs){ const fade = () => tabs.classList.toggle("more", tabs.scrollWidth - tabs.clientWidth - tabs.scrollLeft > 8); tabs.addEventListener("scroll", fade, {passive:true}); window.addEventListener("resize", fade); setTimeout(fade, 50); }
+  })();
   $("#openpal").addEventListener("click", openPal);
   document.addEventListener("keydown", e => {
     const t = e.target, typing = t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable);
