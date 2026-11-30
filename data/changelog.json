@@ -615,5 +615,115 @@
   "details": "Group term micro insurance plan withdrawn on 5 Nov 2026 per official withdrawn list.",
   "source": "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf",
   "status": "done"
+ },
+ {
+  "id": "2026-11-30-hdfc-new_uin-101L181V01",
+  "date": "2026-11-30",
+  "company_id": "hdfc",
+  "type": "new_uin",
+  "uin": "101L181V01",
+  "title": "101L181V01 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-hdfc-missing_uin-101L191V02",
+  "date": "2026-11-30",
+  "company_id": "hdfc",
+  "type": "missing_uin",
+  "uin": "101L191V02",
+  "title": "HDFC Life Click 2 Invest Plus is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-axismax-new_version-104N125V11",
+  "date": "2026-11-30",
+  "company_id": "axismax",
+  "type": "new_version",
+  "uin": "104N125V11",
+  "title": "104N125V11 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-axismax-missing_uin-104N125V10",
+  "date": "2026-11-30",
+  "company_id": "axismax",
+  "type": "missing_uin",
+  "uin": "104N125V10",
+  "title": "Axis Max Life Smart Total Elite Protection Term Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-new_version-116L209V09",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "new_version",
+  "uin": "116L209V09",
+  "title": "116L209V09 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-new_version-116N198V11",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "new_version",
+  "uin": "116N198V11",
+  "title": "116N198V11 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-new_version-116N208V04",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "new_version",
+  "uin": "116N208V04",
+  "title": "116N208V04 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-missing_uin-116L209V08",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "missing_uin",
+  "uin": "116L209V08",
+  "title": "Bajaj Life Smart Pension is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-missing_uin-116N198V10",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "missing_uin",
+  "uin": "116N198V10",
+  "title": "Bajaj Life eTouch II is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-11-30-bajaj-missing_uin-116N208V03",
+  "date": "2026-11-30",
+  "company_id": "bajaj",
+  "type": "missing_uin",
+  "uin": "116N208V03",
+  "title": "Bajaj Life iSecure II is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
  }
 ]

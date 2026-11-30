@@ -11,7 +11,7 @@
    "512B227V01",
    "512N226V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://licindia.in/pension-group-schemes-new-product": {
   "company_id": "lic",
@@ -33,7 +33,7 @@
    "512N367V01",
    "512N386V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://licindia.in/web/guest/withdrawn-plans": {
   "company_id": "lic",
@@ -271,7 +271,7 @@
    "512N387V01",
    "512N390V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://hdfclife.com/all-insurance-plans": {
   "company_id": "hdfc",
@@ -299,9 +299,9 @@
    "101L164V09",
    "101L170V03",
    "101L180V01",
+   "101L181V01",
    "101L185V02",
    "101L187V04",
-   "101L191V02",
    "101L192V02",
    "101N005V08",
    "101N075V03",
@@ -358,7 +358,7 @@
    "101N210V03",
    "101Y122V05"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.hdfclife.com/group-insurance-plans": {
   "company_id": "hdfc",
@@ -385,7 +385,7 @@
    "101N186V09",
    "101N189V04"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.hdfclife.com/withdrawn-insurance-plans": {
   "company_id": "hdfc",
@@ -998,7 +998,7 @@
    "101Y122V03",
    "101Y122V04"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.axismaxlife.com/all-insurance-plans": {
   "company_id": "axismax",
@@ -1040,7 +1040,7 @@
    "104N122V27",
    "104N123V07",
    "104N124V17",
-   "104N125V10",
+   "104N125V11",
    "104N126V01",
    "104N127V04",
    "104N129V01",
@@ -1054,7 +1054,7 @@
    "104N160V02",
    "104Y134V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.axismaxlife.com/customer-servicing/withdrawn-plans": {
   "company_id": "axismax",
@@ -1462,6 +1462,7 @@
    "104N125V08",
    "104N125V09",
    "104N125V10",
+   "104N125V11",
    "104N127V01",
    "104N127V02",
    "104N127V03",
@@ -1498,7 +1499,7 @@
    "104N159V04",
    "104N160V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bajajlifeinsurance.com/on-sale-plans.html": {
   "company_id": "bajaj",
@@ -1525,7 +1526,7 @@
    "116L204V01",
    "116L206V01",
    "116L207V02",
-   "116L209V08",
+   "116L209V09",
    "116L210V02",
    "116L211V02",
    "116L213V02",
@@ -1551,10 +1552,10 @@
    "116N188V10",
    "116N189V02",
    "116N198V02",
-   "116N198V10",
+   "116N198V11",
    "116N199V01",
    "116N200V11",
-   "116N208V03",
+   "116N208V04",
    "116N212V01",
    "116N216V01",
    "116N217V01",
@@ -1562,14 +1563,14 @@
    "116N242V02",
    "116N243V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bajajlifeinsurance.com/riders-insurance-plans.html": {
   "company_id": "bajaj",
   "uins": [
    "116N198V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bajajlifeinsurance.com/withdrawn-plans.html": {
   "company_id": "bajaj",
@@ -1991,7 +1992,6 @@
    "116N169V14",
    "116N169V15",
    "116N169V16",
-   "116N169V17",
    "116N170V01",
    "116N170V02",
    "116N170V03",
@@ -2051,6 +2051,7 @@
    "116N198V07",
    "116N198V08",
    "116N198V09",
+   "116N198V10",
    "116N200V01",
    "116N200V02",
    "116N200V03",
@@ -2063,9 +2064,10 @@
    "116N200V10",
    "116N208V01",
    "116N208V02",
+   "116N208V03",
    "116N242V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.tataaia.com/active-and-withdrawn-product-status.html": {
   "company_id": "tataaia",
@@ -2599,7 +2601,7 @@
    "110N209V02",
    "110N210V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.tataaia.com/life-insurance-plans/life-insurance-riders.html": {
   "company_id": "tataaia",
@@ -2620,7 +2622,7 @@
    "110N171V09",
    "110N176V06"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.tataaia.com/life-insurance-plans/group-insurance-solutions.html": {
   "company_id": "tataaia",
@@ -2629,7 +2631,7 @@
    "110N173V02",
    "110N173V03"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.tataaia.com/customer-service/download-centre.html?id=withdrawnproducts.html": {
   "company_id": "tataaia",
@@ -3074,7 +3076,7 @@
    "110N208V04",
    "110N209V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.pnbmetlife.com/active-plans.html": {
   "company_id": "pnbmetlife",
@@ -3133,7 +3135,7 @@
    "117N168V01",
    "117N169V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.pnbmetlife.com/insurance-plans/riders.html": {
   "company_id": "pnbmetlife",
@@ -3146,7 +3148,7 @@
    "117B022V03",
    "117B023V03"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.pnbmetlife.com/insurance-plans/group-insurance-plans.html": {
   "company_id": "pnbmetlife",
@@ -3163,7 +3165,7 @@
    "117N132V02",
    "117N140V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.pnbmetlife.com/withdrawn-insurance-plans.html": {
   "company_id": "pnbmetlife",
@@ -3433,7 +3435,7 @@
    "117N141V02",
    "117Y102V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.indiafirstlife.com/download-forms/brochures": {
   "company_id": "indiafirst",
@@ -3441,7 +3443,7 @@
    "143N068V04",
    "143N078V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.edelweisslife.in/product-downloads": {
   "company_id": "edelweiss",
@@ -3478,7 +3480,7 @@
    "147N116V01",
    "147N117V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.edelweisslife.in/riders": {
   "company_id": "edelweiss",
@@ -3494,7 +3496,7 @@
    "147B014V06",
    "147B015V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.edelweisslife.in/en/discontinued-products": {
   "company_id": "edelweiss",
@@ -3590,7 +3592,7 @@
    "147N091V01",
    "147N115V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.acko.com/life/product-disclosures/": {
   "company_id": "acko",
@@ -3609,7 +3611,7 @@
    "164Y007V01",
    "164Y007V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://lifeinsurance.adityabirlacapital.com/forms-and-downloads/brochures-and-specimen-contracts/": {
   "company_id": "absli",
@@ -3909,6 +3911,7 @@
    "109N127V16",
    "109N127V17",
    "109N127V18",
+   "109N127V19",
    "109N131V01",
    "109N132V01",
    "109N132V02",
@@ -3926,6 +3929,8 @@
    "109N132V14",
    "109N132V15",
    "109N132V16",
+   "109N132V17",
+   "109N132V18",
    "109N134V01",
    "109N134V02",
    "109N134V03",
@@ -3938,6 +3943,8 @@
    "109N134V10",
    "109N134V11",
    "109N134V12",
+   "109N134V13",
+   "109N134V14",
    "109N135V01",
    "109N135V02",
    "109N135V03",
@@ -3958,6 +3965,9 @@
    "109N137V10",
    "109N137V11",
    "109N137V12",
+   "109N137V13",
+   "109N137V14",
+   "109N137V15",
    "109N138V01",
    "109N138V02",
    "109N138V03",
@@ -3975,7 +3985,7 @@
    "109N151V03",
    "109N153V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.ageasfederal.com/withdrawn-products": {
   "company_id": "ageasfederal",
@@ -4001,14 +4011,14 @@
    "135N091V02",
    "135N098V02"
   ],
-  "last_ok": "2026-11-09"
+  "last_ok": "2026-11-30"
  },
  "https://pramericalife.in/term-plans/Pramerica-Life-U-Protect": {
   "company_id": "pramerica",
   "uins": [
    "140N075V03"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.avivaindia.com/life-insurance-plans": {
   "company_id": "aviva",
@@ -4190,7 +4200,7 @@
    "128N126V01",
    "128N126V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bandhanlife.com/find-your-plan": {
   "company_id": "bandhan",
@@ -4221,7 +4231,7 @@
    "138N119V01",
    "138N122V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bandhanlife.com/group-insurance-plans": {
   "company_id": "bandhan",
@@ -4252,7 +4262,7 @@
    "138N119V01",
    "138N122V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.bandhanlife.com/withdrawn-products": {
   "company_id": "bandhan",
@@ -4283,13 +4293,28 @@
    "138N119V01",
    "138N122V02"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
  },
  "https://www.policybazaar.com/insurance-companies/sahara-life-insurance": {
   "company_id": "sahara",
   "uins": [
    "111N148V01"
   ],
-  "last_ok": "2026-11-23"
+  "last_ok": "2026-11-30"
+ },
+ "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf": {
+  "company_id": "creditaccess",
+  "uins": [
+   "163N001V01",
+   "163N001V02",
+   "163N004V01",
+   "163N005V01",
+   "163N006V01",
+   "163N007V01",
+   "163N008V01",
+   "163N010V01",
+   "163N011V01"
+  ],
+  "last_ok": "2026-11-30"
  }
 }
