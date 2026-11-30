@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/Form+L-41+Grievance+Disposal_30092026.pdf/42520d35-0d5c-915f-8038-9cd7c5058d1a?t=1793787486693",
+  "content_type": "application/pdf",
+  "file": "01_42520d35-0d5c-915f-8038-9cd7c5058d1a.pdf",
+  "bytes": 226917,
+  "sha256": "14825b817e846195078ca867788a79111e2329a810f22448c7160933254f648a"
+ },
+ {
+  "n": 2,
+  "url": "https://www.bajajfinserv.in/finserv-digital-esg-report-fy26-pdf/Customer-centricity-fy26.pdf",
+  "status": 200,
+  "final_url": "https://www.bajajfinserv.in/finserv-digital-esg-report-fy26-pdf/Customer-centricity-fy26.pdf",
+  "content_type": "application/pdf",
+  "file": "02_Customer-centricity-fy26.pdf",
+  "bytes": 832483,
+  "sha256": "e401bdc848c63f591217db40e06b427b204f567056ef45d8a9c88581b9e7c294"
+ },
+ {
+  "n": 3,
+  "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "status": 200,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "content_type": "application/pdf",
+  "file": "03_Form-20L1-20to-20L-45-20Consolidated.pdf",
+  "bytes": 3663011,
+  "sha256": "4858e63ed0f80b86fc4519a10a93452385bdf315db562ab3ba0f3e364c6df35a"
+ }
+]
