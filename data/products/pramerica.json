@@ -1255,14 +1255,14 @@
    "last_verified": "2026-11-02"
   },
   {
-   "uin": null,
+   "uin": "140N112V01",
    "name": "Pramerica Life Assured Wealth Plus",
    "segment": "Individual",
-   "category": null,
+   "category": "Savings - Non-Par",
    "plan_structure": null,
    "sub_category": null,
-   "linkage": null,
-   "participation": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
    "need_tags": [
     "Savings"
    ],
@@ -1289,9 +1289,9 @@
    },
    "benefits": {
     "death": null,
-    "maturity": null,
+    "maturity": "Guaranteed maturity benefit as lump sum, plus return of mortality and waiver charges",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": true,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -1311,14 +1311,14 @@
    "tax_benefits": null,
    "description": null,
    "urls": {
-    "product_page": null,
+    "product_page": "https://pramericalife.in/saving-plans/pramerica-life-assured-wealth-plus",
     "brochure": null
    },
    "sources": [
-    "https://pramericalife.in/term-plans/Pramerica-Life-U-Protect"
+    "https://pramericalife.in/saving-plans/pramerica-life-assured-wealth-plus"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-11-02"
+   "completeness": "partial",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "140N047V03",
@@ -1481,11 +1481,11 @@
    "uin": "140N075V03",
    "name": "Pramerica Life Rakshak Smart",
    "segment": "Individual",
-   "category": null,
+   "category": "Savings - Non-Par",
    "plan_structure": null,
    "sub_category": null,
-   "linkage": null,
-   "participation": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
    "need_tags": [
     "Child",
     "Savings"
@@ -1515,7 +1515,7 @@
     "death": null,
     "maturity": null,
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": true,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -1535,14 +1535,14 @@
    "tax_benefits": null,
    "description": null,
    "urls": {
-    "product_page": null,
+    "product_page": "https://pramericalife.in/child-insurance-plans/pramerica-life-rakshak-smart",
     "brochure": null
    },
    "sources": [
-    "https://pramericalife.in/term-plans/Pramerica-Life-U-Protect"
+    "https://pramericalife.in"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-11-02"
+   "last_verified": "2026-11-30"
   },
   {
    "uin": null,

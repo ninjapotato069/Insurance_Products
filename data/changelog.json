@@ -541,12 +541,13 @@
   "id": "2026-11-23-tataaia-new_uin-110N134V05",
   "date": "2026-11-23",
   "company_id": "tataaia",
-  "type": "new_uin",
+  "type": "new_version",
   "uin": "110N134V05",
-  "title": "110N134V05 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Tata AIA POS Saat Saath Micro Insurance revised (V05)",
+  "details": "110N134V05 active from 19 Nov 2026; V04 withdrawn 18 Nov 2026 per official product status list.",
   "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-11-30"
  },
  {
   "id": "2026-11-23-tataaia-new_version-110N171V17",
@@ -576,12 +577,13 @@
   "id": "2026-11-23-bandhan-new_uin-138L099V01",
   "date": "2026-11-23",
   "company_id": "bandhan",
-  "type": "new_uin",
+  "type": "launch",
   "uin": "138L099V01",
-  "title": "138L099V01 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bandhan Life iInvest Ultima Plus launched",
+  "details": "Unit-linked non-par savings plan, UIN 138L099V01, now on the official plan list (exact launch date not published).",
   "source": "https://www.bandhanlife.com/find-your-plan",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-11-30"
  },
  {
   "id": "2026-11-23-pramerica-rating-android",
@@ -590,6 +592,28 @@
   "type": "rating_change",
   "title": "Android app rating 3.8 → 4.29",
   "source": "https://play.google.com/store/apps/details?id=com.pramericasuperapp",
+  "status": "done"
+ },
+ {
+  "id": "2026-11-05-creditaccess-withdrawal-163N008V01",
+  "date": "2026-11-05",
+  "company_id": "creditaccess",
+  "type": "withdrawal",
+  "uin": "163N008V01",
+  "title": "CreditAccess Life Samunnati Suraksha withdrawn",
+  "details": "Group term micro insurance plan withdrawn on 5 Nov 2026 per official withdrawn list.",
+  "source": "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf",
+  "status": "done"
+ },
+ {
+  "id": "2026-11-05-creditaccess-withdrawal-163N010V01",
+  "date": "2026-11-05",
+  "company_id": "creditaccess",
+  "type": "withdrawal",
+  "uin": "163N010V01",
+  "title": "CreditAccess Life Suraksha Bharosa Sukshm withdrawn",
+  "details": "Group term micro insurance plan withdrawn on 5 Nov 2026 per official withdrawn list.",
+  "source": "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf",
   "status": "done"
  }
 ]

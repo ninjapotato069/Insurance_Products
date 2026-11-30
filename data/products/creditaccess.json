@@ -4,15 +4,15 @@
  "researched_on": "2026-10-28",
  "urls": {
   "website": "https://www.creditaccesslife.in",
-  "product_list_url": "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
-  "withdrawn_list_url": null,
+  "product_list_url": "https://www.creditaccesslife.in/",
+  "withdrawn_list_url": "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf",
   "riders_url": null,
   "group_url": null,
   "newsroom_url": null
  },
  "products": [
   {
-   "uin": null,
+   "uin": "163N001V02",
    "name": "CreditAccess Raksha Kavach Sukshm",
    "segment": "Micro",
    "category": "Micro Insurance",
@@ -24,9 +24,9 @@
     "Protection"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-07-31",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -72,10 +72,12 @@
     "brochure": null
    },
    "sources": [
-    "https://www.policyx.com/life-insurance/credit-access-life-insurance/"
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://www.creditaccesslife.in/",
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
   },
   {
    "uin": null,
@@ -408,7 +410,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "163N008V01",
    "name": "CreditAccess Life Samunnati Suraksha",
    "segment": "Group",
    "category": "Group Term",
@@ -420,9 +422,9 @@
     "Protection"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-05",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -468,10 +470,12 @@
     "brochure": null
    },
    "sources": [
-    "https://www.policyx.com/life-insurance/credit-access-life-insurance/"
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://www.creditaccesslife.in/",
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
   },
   {
    "uin": null,
@@ -540,7 +544,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "163N010V01",
    "name": "CreditAccess Life Suraksha Bharosa Sukshm",
    "segment": "Micro",
    "category": "Micro Insurance",
@@ -552,9 +556,9 @@
     "Protection"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-05",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -600,10 +604,12 @@
     "brochure": null
    },
    "sources": [
-    "https://www.policyx.com/life-insurance/credit-access-life-insurance/"
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://www.creditaccesslife.in/",
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
   },
   {
    "uin": null,
@@ -672,17 +678,15 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "163N007V02",
    "name": "CreditAccess Sarvochchah Nidhi",
-   "segment": "Individual",
-   "category": "Savings - Non-Par",
-   "plan_structure": null,
+   "segment": "Group",
+   "category": "Group Fund (Gratuity/Superannuation/Leave)",
+   "plan_structure": "Group Scheme",
    "sub_category": "Savings/fund-based per aggregator - segment and category unverified",
    "linkage": null,
    "participation": null,
-   "need_tags": [
-    "Savings"
-   ],
+   "need_tags": [],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
@@ -726,33 +730,226 @@
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": "Savings-linked life cover listed by PolicyX; nature (individual vs group, savings vs unit-linked) not confirmed.",
+   "description": "Group gratuity fund plan helping employers fund gratuity obligations.",
+   "urls": {
+    "product_page": "https://www.creditaccesslife.in/CreditAccess_sarvochchah_nidhi.php",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://www.creditaccesslife.in/"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "uin": "163N012V01",
+   "name": "CreditAccess Life Grameen Sanchay",
+   "segment": "Micro",
+   "category": "Micro Insurance",
+   "plan_structure": "Group Scheme",
+   "sub_category": "Savings plan with maturity and death benefit per aggregator - category unverified",
+   "linkage": null,
+   "participation": null,
+   "need_tags": [],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Group savings micro insurance plan letting members save from INR 200 a week.",
+   "urls": {
+    "product_page": "https://www.creditaccesslife.in/CreditAccess_grameen_sanchay.php",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://www.creditaccessgrameen.in/products/distributor-products/grameen-sanchay/",
+    "https://www.creditaccesslife.in/"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "uin": "163N016V01",
+   "name": "CreditAccess Life Raksha Chakra Plus",
+   "segment": "Group",
+   "category": "Credit Life",
+   "plan_structure": "Group Scheme",
+   "sub_category": null,
+   "linkage": null,
+   "participation": null,
+   "need_tags": [],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Group pure-risk credit life cover for borrowers of MFIs, NBFCs and banks, taken with the loan.",
+   "urls": {
+    "product_page": "https://www.creditaccesslife.in/CreditAccessLifeRakshaChakraPlus.php",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.creditaccesslife.in/CreditAccessLifeRakshaChakraPlus.php"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "uin": "163N011V01",
+   "name": "CreditAccess Nitya Sanchay",
+   "segment": "Micro",
+   "category": "Micro Insurance",
+   "plan_structure": null,
+   "sub_category": null,
+   "linkage": null,
+   "participation": null,
+   "need_tags": [],
+   "standard_product": null,
+   "status": "Withdrawn",
+   "launch_date": "2024-01-01",
+   "withdrawn_date": "2025-03-26",
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
    "urls": {
     "product_page": null,
     "brochure": null
    },
    "sources": [
-    "https://www.policyx.com/life-insurance/credit-access-life-insurance/"
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
   },
   {
-   "uin": null,
-   "name": "CreditAccess Life Grameen Sanchay",
-   "segment": "Individual",
-   "category": "Savings - Non-Par",
+   "uin": "163N005V01",
+   "name": "CreditAccess Sanrakshan Sukshm",
+   "segment": "Micro",
+   "category": "Micro Insurance",
    "plan_structure": null,
-   "sub_category": "Savings plan with maturity and death benefit per aggregator - category unverified",
+   "sub_category": null,
    "linkage": null,
    "participation": null,
-   "need_tags": [
-    "Savings"
-   ],
+   "need_tags": [],
    "standard_product": null,
-   "status": "Active",
-   "launch_date": null,
-   "withdrawn_date": null,
+   "status": "Withdrawn",
+   "launch_date": "2023-12-29",
+   "withdrawn_date": "2025-03-26",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -792,17 +989,80 @@
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": "Savings plan with maturity and death benefits, promoted to rural borrowers via CreditAccess Grameen; details not yet verified.",
+   "description": null,
    "urls": {
-    "product_page": "https://www.creditaccessgrameen.in/products/distributor-products/grameen-sanchay/",
+    "product_page": null,
     "brochure": null
    },
    "sources": [
-    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
-    "https://www.creditaccessgrameen.in/products/distributor-products/grameen-sanchay/"
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
+  },
+  {
+   "uin": "163N006V01",
+   "name": "CreditAccess Group Sanrakshan Sukshm",
+   "segment": "Micro",
+   "category": "Micro Insurance",
+   "plan_structure": null,
+   "sub_category": null,
+   "linkage": null,
+   "participation": null,
+   "need_tags": [],
+   "standard_product": null,
+   "status": "Withdrawn",
+   "launch_date": "2024-01-24",
+   "withdrawn_date": "2025-03-26",
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.creditaccesslife.in/pdf/Our_Products/withdrawn_product_list/CreditAccess_Life_Withdrawn_Products_V1.7.pdf"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-11-30"
   }
  ],
  "notes": "No official product list reachable yet: creditaccesslife.in is not on the fetch allowlist. Inventory = 12 plan names from the PolicyX aggregator page (undated); none carries a UIN, entry age, term or status, so all UINs are null and status Active is assumed from the listing. Segment/category are best guesses from names: Raksha* = group credit life; Suraksha*/Samunnati = group term; names ending Sukshm (micro) treated as Micro insurance; Sarvochchah Nidhi and Grameen Sanchay (savings/fund-based per aggregator; Grameen Sanchay is also shown on creditaccessgrameen.in) are typed Individual savings but unverified - they could be group or unit-linked. PolicyX quotes a Rs 1,000 minimum SA for the Suraksha family and Rs 5,000 for Raksha from FAQs; not plan-specific, so not stored."

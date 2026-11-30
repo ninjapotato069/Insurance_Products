@@ -661,7 +661,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "138L099V01",
    "name": "iInvest Ultima Plus",
    "segment": "Individual",
    "category": "ULIP",
@@ -669,7 +669,9 @@
    "sub_category": null,
    "linkage": "Linked",
    "participation": "Non-Par",
-   "need_tags": [],
+   "need_tags": [
+    "Wealth"
+   ],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
@@ -713,16 +715,16 @@
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Unit-linked non-participating individual savings plan with life cover, offering equity funds including a Multi Cap fund.",
    "urls": {
     "product_page": "https://www.bandhanlife.com/ulip-plans/iinvest-ultima-plus",
     "brochure": null
    },
    "sources": [
-    "https://bandhanlife.com/"
+    "https://www.bandhanlife.com/find-your-plan"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "138L098V01",
@@ -1036,42 +1038,52 @@
    "last_verified": "2026-11-16"
   },
   {
-   "uin": null,
+   "uin": "138N121V01",
    "name": "iGuarantee Assurance",
    "segment": "Individual",
-   "category": null,
-   "plan_structure": null,
+   "category": "Savings - Non-Par",
+   "plan_structure": "Endowment",
    "sub_category": null,
-   "linkage": null,
-   "participation": null,
-   "need_tags": [],
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Savings"
+   ],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 0.25,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 20,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Limited 5",
+     "Limited 10"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 14500,
     "min_single_premium_inr": null,
     "max_premium_text": null,
     "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "max_sum_assured_text": "No limit (POS: INR 25 lakh), subject to underwriting",
+    "notes": "PT 15 or 20 with PPT 5 or 10; minimum maturity age 18; POS maximum maturity age 65"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of sum assured on death (highest of 11x annualised premium and other limbs) or surrender value; lump sum or 5-year monthly income",
+    "maturity": "Guaranteed maturity benefit; maturity multiple 1% higher for women",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "guaranteed": true,
+    "return_of_premium": false,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
@@ -1079,25 +1091,34 @@
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "None"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed lump-sum maturity benefit",
+    "Death benefit as lump sum or 5-year monthly income",
+    "Higher guaranteed maturity multiple for female lives",
+    "Short 5 or 10 year premium payment",
+    "Child cover from 3 months of age"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Non-par guaranteed savings plan paying a fixed maturity amount, for savers wanting certainty over 15-20 years.",
    "urls": {
     "product_page": "https://www.bandhanlife.com/savings-plans/iguarantee-assurance",
-    "brochure": null
+    "brochure": "https://www.bandhanlife.com/sites/default/files/asset/2026-04/Bandhan%20Life%20iGuarantee%20Assurance%20Brochure.pdf"
    },
    "sources": [
-    "https://bandhanlife.com/"
+    "https://www.bandhanlife.com/savings-plans/iguarantee-assurance"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "138N119V01",

@@ -1206,55 +1206,77 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Pure Term",
+     "summary": "Life cover only"
+    },
+    {
+     "name": "Term with Return of Premium",
+     "summary": "Premiums returned at maturity"
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 60,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 10,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 2259,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 1000000,
+    "max_sum_assured_text": "INR 60 lakh (fixed slabs of INR 5 lakh)",
+    "notes": "Fixed 10-year term; ROP option minimum yearly premium INR 10,735"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Sum assured on death as lump sum",
+    "maturity": "ROP option: 100% of total premiums paid; pure term: none",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "guaranteed": true,
+    "return_of_premium": true,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "rop_option": true,
+     "payout_options": "Lump sum"
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Instant online term cover with no medicals for set slabs",
+    "Fixed 10-year policy term",
+    "Cover INR 10-60 lakh in fixed steps",
+    "Optional return of premium at maturity"
+   ],
    "riders_available": [],
-   "online_purchase": null,
+   "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Short 10-year online term plan with quick issuance and an optional return of premium.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/term-insurance/eshield-insta",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-12"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/life-insurance-plans/term-insurance"
+    "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-12"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N128V02",
@@ -1274,53 +1296,71 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 40,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 10",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 1415,
+    "min_single_premium_inr": 5480,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 500000,
+    "max_sum_assured_text": "INR 25 lakh",
+    "notes": "POSP/CSC: max entry 60, max maturity 65; limited 5 needs PT 10+, limited 10 needs PT 15+"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Sum assured on death as lump sum after a 45-day waiting period (accident cover from day one)",
+    "maturity": "No maturity benefit",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "guaranteed": true,
+    "return_of_premium": false,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "rop_option": false,
+     "payout_options": "Lump sum"
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "IRDAI standard term plan with uniform terms",
+    "Cover INR 5-25 lakh",
+    "Single, limited or regular pay",
+    "Waiting period of 45 days except accidental death"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Standard pure term plan for buyers wanting simple, uniform cover up to INR 25 lakh.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/term-insurance/saral-jeevan-bima",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-13"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/life-insurance-plans/term-insurance"
+    "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-13"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N139V02",
@@ -1414,26 +1454,30 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 30,
+    "entry_age_max_years": 95,
     "maturity_age_max_years": null,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Min entry 0 for conversions, 45 for deferred, 55 for QROPS; max entry 75 for deferred options; minimum annuity INR 1,000 monthly / 12,000 yearly"
    },
    "benefits": {
     "death": null,
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "survival_income": "Annuity paid for life (single or joint) monthly to yearly",
+    "guaranteed": true,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -1443,24 +1487,33 @@
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "immediate_or_deferred": "Both",
+     "joint_life": true,
+     "max_deferment_years": 10
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Immediate and deferred annuity options (deferment 1-10 years)",
+    "Single and joint life options",
+    "No upper purchase price limit",
+    "Available to NPS subscribers"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Single-premium annuity plan giving guaranteed lifelong income, immediate or deferred.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/retirement-pension-plans/smart-annuity-plus",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/smart-annuity-plus-product-brochure-prospectus"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/retirement-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/smart-annuity-plus-product-brochure-prospectus"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "partial",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N149V06",
@@ -1486,20 +1539,24 @@
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Only for NPS subscribers; minimum annuity INR 1,000 monthly / 12,000 yearly (lower allowed under PFRDA rules); joint life age gap up to 30 years"
    },
    "benefits": {
     "death": null,
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "survival_income": "Lifelong annuity from NPS corpus, single or joint life",
+    "guaranteed": true,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -1509,24 +1566,31 @@
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Annuity plan for NPS exit corpus",
+    "Single and joint life options",
+    "Monthly to yearly payouts"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Immediate annuity plan for NPS subscribers converting their corpus into lifelong income.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/retirement-pension-plans/sbi-life-smart-annuity-income",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_income_brochure_eng"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/retirement-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_income_brochure_eng"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "partial",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111L144V01",
@@ -1547,29 +1611,39 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 65,
+    "policy_term_min_years": 8,
+    "policy_term_max_years": 25,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5+",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 50000,
+    "min_single_premium_inr": 75000,
+    "max_premium_text": "No limit, subject to underwriting",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Parent is life assured; child age 0-17 at entry, 18-25 at maturity; limited pay 5 years to PT-1; monthly min INR 5,500"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of sum assured or 105% of premiums paid, plus future premiums funded by the insurer so the plan continues for the child",
+    "maturity": "Fund value",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
@@ -1579,21 +1653,26 @@
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Child ULIP with parent as life assured",
+    "Insurer funds future premiums after parent's death",
+    "Policy term 8-25 years tied to child's age",
+    "Single, limited or regular pay"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Unit-linked child plan that keeps investing for the child's goals even if the parent dies.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/child-insurance-plan/smart-scholar-plus",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_scholar_plus_brochure_eng"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/child-insurance-plan"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_scholar_plus_brochure_eng"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N172V01",
@@ -1947,53 +2026,71 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 2,
+    "entry_age_max_years": 55,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 30,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "ppt_options": [
+     "Single",
+     "Limited 7",
+     "Limited 10",
+     "Limited 12",
+     "Limited 15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Single"
+    ],
+    "min_annual_premium_inr": 40000,
+    "min_single_premium_inr": 65000,
+    "max_premium_text": "INR 2.5 lakh, subject to underwriting",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Regular and limited 7/10/12 PT 15-30; limited 15 PT 20-30; single PT 5-30; limited pay min INR 50,000; SA 10x annualised premium"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of fund value, sum assured less partial withdrawals, or 105% of premiums paid",
+    "maturity": "Fund value plus guaranteed additions",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 14,
+     "policy_admin_charge": "Nil for first 5 years (regular and limited pay)"
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed additions credited to the fund, plus one at maturity",
+    "No policy administration charge for 5 years",
+    "14 fund options",
+    "Regular, limited or single pay"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Unit-linked wealth plan with guaranteed additions for annual or single premium investors.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/ulip/smart-fortune-builder",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_fortune_builder_brochure_eng"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/ulip-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_fortune_builder_brochure_eng"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111L146V01",
@@ -2011,55 +2108,83 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Gold",
+     "summary": "Death benefit is highest of fund value, sum assured or 105% of premiums"
+    },
+    {
+     "name": "Platinum",
+     "summary": "Death benefit is fund value plus sum assured"
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 30,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "ppt_options": [
+     "Single",
+     "Limited 7",
+     "Limited 10",
+     "Limited 12"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 250000,
+    "min_single_premium_inr": 250000,
+    "max_premium_text": "No limit, subject to underwriting",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Limited pay PT 15-30, max entry 55; single pay PT 5-30, max entry 60; SA 7x annualised premium (limited) or 1.25x single premium"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Gold: highest of fund value, sum assured or 105% of premiums; Platinum: fund value plus sum assured (min 105% of premiums); plus in-built accident benefit",
+    "maturity": "Fund value",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 15,
+     "premium_allocation_charge": "Nil from 6th policy year"
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Premium ULIP for high-value buyers (from INR 2.5 lakh)",
+    "Two death benefit options",
+    "In-built accidental death and disability benefit",
+    "15 fund options with switches"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "High-premium unit-linked savings plan with two protection options and in-built accident cover.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/ulip/smart-elite-plus",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_elite_plus_brochure_eng"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/ulip-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_elite_plus_brochure_eng"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111L153V01",
@@ -2079,29 +2204,37 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 0.08,
+    "entry_age_max_years": 55,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 30,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Limited 7",
+     "Limited 10",
+     "Limited 12",
+     "Limited 15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 60000,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "INR 20,000 per month",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Monthly premium INR 5,000-20,000; limited 15 needs PT 20-30; SA 10x annualised premium"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of fund value, sum assured less partial withdrawals, or 105% of premiums paid",
+    "maturity": "Fund value",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
@@ -2111,21 +2244,26 @@
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Monthly-premium ULIP from INR 5,000 a month",
+    "Regular or limited pay 7-15 years",
+    "Entry from 30 days of age",
+    "Optional accident benefit rider"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Monthly-pay unit-linked savings plan for salaried investors building wealth over 15-30 years.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/ulip/smart-invest-builder",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_invest_builder_brochure_eng"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/ulip-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_invest_builder_brochure_eng"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N133V06",
@@ -2203,34 +2341,53 @@
    "linkage": "Non-Linked",
    "participation": "Par",
    "need_tags": [
-    "Savings"
+    "Savings",
+    "Protection"
    ],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Life",
+     "summary": "Life cover with reversionary bonuses"
+    },
+    {
+     "name": "Life Plus",
+     "summary": "Adds accidental death and accidental total permanent disability cover"
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 3,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 65,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 30,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Limited 7",
+     "Limited 10",
+     "Limited 15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 12000,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 200000,
+    "max_sum_assured_text": "No limit, subject to underwriting",
+    "notes": "Life Plus minimum entry age 18; limited 10/15 need PT 20-30; limited pay minimum premium INR 15,000"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of sum assured on death (higher of SA or 11x annualised premium) plus vested and terminal bonus, or 105% of premiums paid",
+    "maturity": "Sum assured on maturity plus vested reversionary bonuses and terminal bonus, if declared",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -2239,25 +2396,33 @@
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "Reversionary"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Participating endowment with reversionary and terminal bonus",
+    "Optional in-built accident death and disability cover (Life Plus)",
+    "Limited pay 7, 10, 15 or regular pay",
+    "Entry from age 3"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Participating endowment plan giving a bonus-linked lump sum at maturity with life cover, for long-term savers.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/savings-plan/smart-bachat-plus",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-6"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/individual-life-insurance/savings-plans"
+    "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-6"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-11-30"
   },
   {
    "uin": "111N129V05",
