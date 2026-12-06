@@ -515,12 +515,12 @@
   "sbi": {
    "symbol": "SBILIFE.NS",
    "currency": "INR",
-   "close": 1841.2,
-   "as_of": "2026-12-03",
-   "chg_1d_pct": -0.07,
-   "ret_1m_pct": 9.4,
-   "ret_1y_pct": -6.67,
-   "ret_ytd_pct": -9.76,
+   "close": 1825.3,
+   "as_of": "2026-12-04",
+   "chg_1d_pct": -0.86,
+   "ret_1m_pct": 6.73,
+   "ret_1y_pct": -8.87,
+   "ret_ytd_pct": -10.54,
    "high_52w": 2109.6,
    "low_52w": 1633.0,
    "weekly": [
@@ -761,8 +761,8 @@
      1856.0
     ],
     [
-     "2026-12-03",
-     1841.2
+     "2026-12-04",
+     1825.3
     ]
    ],
    "entity": "SBI Life Insurance Company Ltd",
@@ -771,12 +771,12 @@
   "icici": {
    "symbol": "ICICIPRULI.NS",
    "currency": "INR",
-   "close": 478.5,
-   "as_of": "2026-12-03",
-   "chg_1d_pct": -2.13,
-   "ret_1m_pct": 16.79,
-   "ret_1y_pct": -3.75,
-   "ret_ytd_pct": -3.75,
+   "close": 473.0,
+   "as_of": "2026-12-04",
+   "chg_1d_pct": -1.15,
+   "ret_1m_pct": 11.81,
+   "ret_1y_pct": -4.86,
+   "ret_ytd_pct": -4.86,
    "high_52w": 522.35,
    "low_52w": 407.0,
    "weekly": [
@@ -861,8 +861,8 @@
      468.0
     ],
     [
-     "2026-12-03",
-     478.5
+     "2026-12-04",
+     473.0
     ]
    ],
    "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)",
@@ -1381,6 +1381,6 @@
    "pure_play": false
   }
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
