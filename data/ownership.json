@@ -1,5 +1,5 @@
 {
- "researched_on": "2026-11-02",
+ "researched_on": "2026-12-07",
  "industry": {
   "fdi_cap_timeline": [
    {
@@ -619,7 +619,14 @@
     }
    ],
    "notes": "Only the IRDAI foreign share (26.00% at 31 Dec 2024) was found; the holder's identity (original partner Legal and General or a successor investor) was not verified.",
-   "events": []
+   "events": [
+    {
+     "date": "2025-12",
+     "type": "Stake sale (exploring)",
+     "text": "Warburg Pincus (26% via Carmel Point Investments) reported to be exploring a sale of its IndiaFirst Life stake; strategic and PE buyers approached",
+     "source": "https://finance.yahoo.com/news/warburg-pincus-explores-sale-indiafirst-141628200.html"
+    }
+   ]
   },
   "sud": {
    "shareholders": [
@@ -872,8 +879,15 @@
      "stake_pct": 23.0
     }
    ],
-   "notes": "Foreign % is IRDAI's foreign share at 31 Dec 2024; partner identity per the brief; no later change found.",
-   "events": []
+   "notes": "Foreign % is IRDAI's foreign share at 31 Dec 2024. Dec 2025 agreement for Sanlam to buy Piramal Finance's 14.72% (to ~38%) was pending IRDAI approval; completion not yet confirmed here.",
+   "events": [
+    {
+     "date": "2025-12",
+     "type": "Stake sale",
+     "text": "Piramal Finance agreed to sell its 14.72% of Shriram Life to Sanlam Emerging Markets (Mauritius) for about Rs 600 crore, taking Sanlam to nearly 38%; subject to IRDAI approval",
+     "source": "https://finance.yahoo.com/news/piramal-finance-sell-14-72-095917030.html"
+    }
+   ]
   },
   "bandhan": {
    "foreign_stake_pct": 0,

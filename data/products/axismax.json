@@ -8629,6 +8629,100 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-11-24"
+  },
+  {
+   "uin": "104N125V11",
+   "name": "Axis Max Life Smart Total Elite Protection Term Plan",
+   "segment": "Individual",
+   "category": "Term",
+   "plan_structure": "Pure Term",
+   "sub_category": "Pure term with early/special exit values",
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 85,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 67,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 10",
+     "Limited 12",
+     "Limited 15",
+     "Pay till 60",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": 2000000,
+    "max_sum_assured_text": "No upper limit, subject to underwriting",
+    "notes": "Pay till 60: entry up to 44, term 6-67. Accident Cover add-on: term 5-67, min Rs 50,000, not with single pay. (V11 prospectus)"
+   },
+   "benefits": {
+    "death": "Guaranteed benefit: highest of 10x annualised premium (1.25x single premium), 105% of premiums paid, or the sum assured.",
+    "maturity": "None - pure term.",
+    "survival_income": null,
+    "guaranteed": true,
+    "return_of_premium": false,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": "Terminal illness accelerated benefit up to Rs 1 crore; Special Exit Value returns premiums paid (term 40+ years, exercisable from year 30 excluding last 4 years); optional accident cover; insta payment of Rs 25,000-2 lakh within one working day after 1-year wait."
+   },
+   "category_details": {
+    "term": {
+     "rop_option": "Special Exit Value returns premiums paid on long terms (40+ years); no standard ROP",
+     "ci_or_accelerated_benefit": "Terminal illness accelerates up to Rs 1 crore; critical illness via separate rider",
+     "payout_options": "Lump sum / Monthly income for 10 years / Part lump sum + income (10% multiples)",
+     "women_or_nonsmoker_discount": "15% lifetime discount on male rates for female lives"
+    },
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Customisable cover with optional accident cover and riders",
+    "Cover Continuance Benefit lets one premium be deferred up to 12 months after year 3",
+    "Insta payment within one working day of claim registration after 1-year wait",
+    "Terminal illness benefit accelerates up to Rs 1 crore",
+    "Cover available up to age 85"
+   ],
+   "riders_available": [
+    "Waiver of Premium Plus Rider",
+    "Critical Illness and Disability Rider"
+   ],
+   "online_purchase": true,
+   "channels": [],
+   "tax_benefits": "Section 80C deduction up to Rs 1.5 lakh (old regime) and 10(10D) exemption, subject to conditions and prevailing law.",
+   "description": "Pure term plan with terminal illness acceleration, premium-deferral and exit-value features, aimed at buyers wanting high cover to age 85.",
+   "urls": {
+    "product_page": "https://www.axismaxlife.com/term-insurance-plans/smart-total-elite-protection-plan",
+    "brochure": "https://www.axismaxlife.com/static-page/assets/homepage/STEP-Prospectus.pdf"
+   },
+   "sources": [
+    "https://www.axismaxlife.com/static-page/assets/homepage/STEP-Prospectus.pdf"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-07"
   }
  ],
  "notes": ""

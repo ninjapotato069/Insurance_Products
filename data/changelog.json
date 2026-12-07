@@ -644,10 +644,11 @@
   "company_id": "axismax",
   "type": "new_version",
   "uin": "104N125V11",
-  "title": "104N125V11 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Axis Max Life Smart Total Elite Protection revised (V11)",
+  "details": "Term plan revised to 104N125V11; entry 18-65, cover to age 85, min sum assured Rs 20 lakh, Pay till 60 option, Accident Cover add-on.",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-axismax-missing_uin-104N125V10",
@@ -658,7 +659,8 @@
   "title": "Axis Max Life Smart Total Elite Protection Term Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-new_version-116L209V09",
@@ -666,10 +668,11 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116L209V09",
-  "title": "116L209V09 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life Smart Pension revised (V09)",
+  "details": "Unit-linked pension plan revised to 116L209V09; Classic and Assure variants, 14 funds, min premium Rs 12,000 a year.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-new_version-116N198V11",
@@ -677,10 +680,11 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116N198V11",
-  "title": "116N198V11 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life eTouch II revised (V11)",
+  "details": "Term plan revised to 116N198V11; Life Shield, Life Shield Plus and ROP variants unchanged, entry 18-65, min cover Rs 50 lakh.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-new_version-116N208V04",
@@ -688,10 +692,11 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116N208V04",
-  "title": "116N208V04 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life iSecure II revised (V04)",
+  "details": "Term plan revised to 116N208V04; Life, ROP and Easy variants retained.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-missing_uin-116L209V08",
@@ -702,7 +707,8 @@
   "title": "Bajaj Life Smart Pension is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-missing_uin-116N198V10",
@@ -713,7 +719,8 @@
   "title": "Bajaj Life eTouch II is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-07"
  },
  {
   "id": "2026-11-30-bajaj-missing_uin-116N208V03",
@@ -724,6 +731,27 @@
   "title": "Bajaj Life iSecure II is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-07"
+ },
+ {
+  "id": "2026-11-27-hdfc-launch-72",
+  "date": "2026-11-27",
+  "company_id": "hdfc",
+  "type": "launch",
+  "title": "HDFC Life Click 2 Invest 3.0 launched",
+  "details": "Online ULIP (via Policybazaar) with premium funding benefit (1x-3x premium credited after death), Growth/Loyalty/Loyalty Plus options, 13 funds, min Rs 1,000 a month. UIN not yet published; likely the new 101L181V01 on the product list (unconfirmed).",
+  "source": "https://www.uniindia.com/prnewswire/hdfc-life-launches-click-2-invest-30-offering-enhanced-protection-to-families-302951597/258656",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-07-industry-metric_update-73",
+  "date": "2026-12-07",
+  "company_id": "industry",
+  "type": "metric_update",
+  "title": "Life insurer grievances FY2025-26: 1,19,027",
+  "details": "Industry grievances received by life insurers fell slightly from 1,20,429 in FY2024-25; 598 pending at year end.",
+  "source": "https://cafemutual.com/news/insurance/38460-insurance-industry-disposed-off-287-lakh-complaints-in-fy26-through-bima-bharosa",
+  "status": "done"
  }
 ]

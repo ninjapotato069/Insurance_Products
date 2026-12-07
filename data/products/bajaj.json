@@ -13221,6 +13221,328 @@
    ],
    "completeness": "full",
    "last_verified": "2026-11-24"
+  },
+  {
+   "uin": "116N198V11",
+   "name": "Bajaj Life eTouch II",
+   "segment": "Individual",
+   "category": "Term",
+   "plan_structure": "Pure Term",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Life Shield",
+     "summary": "Pure term cover that can run to age 99, no maturity benefit."
+    },
+    {
+     "name": "Life Shield Plus",
+     "summary": "Life Shield with an added accidental death benefit equal to the base sum assured."
+    },
+    {
+     "name": "Life Shield ROP",
+     "summary": "Term cover for 10-50 years that returns eligible premiums if the life assured survives the term."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 99,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 81,
+    "whole_life": null,
+    "ppt_options": [
+     "Limited 5",
+     "Limited 6",
+     "Limited 10",
+     "Limited 12",
+     "Limited 15",
+     "Limited 20",
+     "Pay till 60",
+     "Regular (ROP option)"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": 5000000,
+    "max_sum_assured_text": "No pre-set limit, subject to underwriting (POS channel: Rs 2 crore on Life Shield Plus)",
+    "notes": "Life Shield and Plus: cover to age 99 (term = 99 minus entry age); ROP: 10-50 years, maturity age up to 85. POS online channel: entry 18-60 and limited pay options 5/6/10/12/15/20 or pay till 60; half-yearly/quarterly/monthly via auto-debit. Sum assured in multiples of Rs 1 lakh. V11 product page (Dec 2026) shows the same entry ages, cover limits and variants as V10."
+   },
+   "benefits": {
+    "death": "Paid as lump sum, monthly income or a mix; Life Shield Plus adds an accidental death benefit of 100% of base cover; accelerated payout on terminal illness.",
+    "maturity": "None on Life Shield and Plus; ROP returns eligible premiums as a lump sum or in instalments.",
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": true,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": "Waiver of premium on accidental total disability or terminal illness; premium holiday of 1-3 years; auto cover continuance up to 12 months; early exit value on Life Shield and Plus."
+   },
+   "category_details": {
+    "term": {
+     "rop_option": true,
+     "whole_life_cover_option": true,
+     "ci_or_accelerated_benefit": "Terminal-illness accelerated payout; critical illness through the optional New Critical Illness Benefit Rider",
+     "payout_options": "Lump sum / Monthly income / Lump sum + income",
+     "women_or_nonsmoker_discount": "Female lives priced with a 3-year age setback; smoker status affects premium",
+     "increasing_cover_option": "Life Stage Upgrade on marriage or childbirth (Life Shield and Plus)"
+    },
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Three options: Life Shield, Life Shield Plus and Life Shield ROP",
+    "Cover can run to age 99 in the non-ROP options",
+    "Payout as lump sum, monthly income or a combination",
+    "Life Stage Upgrade raises cover at marriage or childbirth",
+    "Premium holiday and up to 12 months of auto cover continuance",
+    "First-year discounts for online, salaried and first-time buyers"
+   ],
+   "riders_available": [
+    "New Critical Illness Benefit Rider",
+    "Accidental Death Benefit Rider II",
+    "Accidental Permanent Total/Partial Disability Benefit Rider II",
+    "Family Protect Rider",
+    "Care Plus Rider Non-Linked"
+   ],
+   "online_purchase": true,
+   "channels": [],
+   "tax_benefits": "Premium deduction under Section 123 (old regime) and tax-free death benefit under Section 11 read with Schedule II of the Income-tax Act, 2025, subject to conditions.",
+   "description": "Non-linked term plan with pure-cover, accidental-death-plus and return-of-premium options for people who want high life cover at a low premium, sold largely online.",
+   "urls": {
+    "product_page": "https://www.bajajlifeinsurance.com/term-insurance-plans/etouch-term-insurance-plan.html",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+    "https://www.bajajlifeinsurance.com/content/balic-web/en/term-insurance-plans/etouch-term-insurance-plan.html"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "116N208V04",
+   "name": "Bajaj Life iSecure II",
+   "segment": "Individual",
+   "category": "Term",
+   "plan_structure": "Pure Term",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Life",
+     "summary": "Pure term cover with no maturity benefit."
+    },
+    {
+     "name": "ROP",
+     "summary": "Term cover that returns 100% of premiums paid at maturity."
+    },
+    {
+     "name": "Easy",
+     "summary": "Simplified quick-issue option with a Rs 30 lakh cap on cover and no auto cover continuance or health management services."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 85,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 67,
+    "whole_life": null,
+    "ppt_options": [
+     "Limited 5",
+     "Limited 10",
+     "Limited 15",
+     "Limited 20",
+     "Limited 25",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": 2500000,
+    "max_sum_assured_text": "No maximum on Life and ROP, subject to underwriting; Easy capped at Rs 30 lakh",
+    "notes": "Policy term: Life 10 to (85 minus entry age); ROP 10-50 years; Easy 10-30 years. Minimum maturity age 28. Page tables conflict on the Easy minimum sum assured (Rs 10 lakh vs Rs 25 lakh). V04 policy document keeps the Life, ROP and Easy variants; age and term limits carried from V03 (not restated in V04 documents)."
+   },
+   "benefits": {
+    "death": "Lump sum, monthly income (5-40 years) or a combination; income instalments only on Life and ROP.",
+    "maturity": "Life and Easy: none. ROP: 100% of premiums paid.",
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": true,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": "Auto cover continuance for up to 12 months (Life, ROP); early exit option on Life; health management services on Life and ROP."
+   },
+   "category_details": {
+    "term": {
+     "rop_option": true,
+     "ci_or_accelerated_benefit": "Critical illness through optional New Critical Illness Benefit Rider (up to 60 illnesses)",
+     "payout_options": "Lump sum / Monthly income / Lump sum + income"
+    },
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Three options: Life, ROP and Easy",
+    "Payout as lump sum, monthly income (5-40 years) or a mix",
+    "Auto cover continuance defers premium for up to 12 months (Life, ROP)",
+    "Early exit option on Life",
+    "Optional riders for accident, disability, critical illness and family protection"
+   ],
+   "riders_available": [
+    "Accidental Death Benefit Rider II",
+    "Accidental Permanent Total/Partial Disability Benefit Rider II",
+    "Family Protect Rider",
+    "New Critical Illness Benefit Rider"
+   ],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": "Premium deduction under Section 123 (old regime) and tax-free death benefit under Section 11 read with Schedule II of the Income-tax Act, 2025, subject to conditions.",
+   "description": "Non-linked term plan with Life, return-of-premium and simplified Easy options for buyers wanting affordable protection up to age 85.",
+   "urls": {
+    "product_page": "https://www.bajajlifeinsurance.com/term-insurance-plans/isecure-insurance-plan.html",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+    "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/term-insurance/isecure-insurance-policy-document.pdf",
+    "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/term-insurance/isecure-cis.pdf"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "116L209V09",
+   "name": "Bajaj Life Smart Pension",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Pension Accumulation",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Classic",
+     "summary": "Pays higher of fund value or 105% of premiums paid on death."
+    },
+    {
+     "name": "Assure",
+     "summary": "Guaranteed death benefit paid as lump sum and the company funds remaining premiums."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 70,
+    "maturity_age_max_years": 80,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 57,
+    "whole_life": false,
+    "ppt_options": [
+     "Single",
+     "Limited 5 to (term-1)",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 12000,
+    "min_single_premium_inr": 20000,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Classic: entry 18-70, vesting 45-80, term 10-57. Assure: entry 18-55, vesting 45-70, term 10-52. Quarterly/monthly via auto-debit."
+   },
+   "benefits": {
+    "death": "Classic: higher of fund value or 105% of premiums paid. Assure: guaranteed death benefit as lump sum plus future premiums funded by the insurer.",
+    "maturity": "Fund value at vesting; up to 60% commutable, rest buys an annuity.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": true,
+    "other": "Partial withdrawal up to 25% of fund after 5 years, 3 times in the term, for listed needs only."
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 14,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "0.25% of 3-year average fund value yearly from year 16; 2% vesting booster",
+     "return_of_mortality_charges": null,
+     "free_switches_per_year": "Unlimited",
+     "premium_allocation_charge": "Returned at end of year 15",
+     "policy_admin_charge": null
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Unit-linked pension plan with 14 funds",
+    "Assure variant funds premiums after death",
+    "Loyalty additions from year 16 and a 2% vesting booster",
+    "Allocation charges returned at year 15",
+    "Unlimited free switches"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": "As per prevailing tax laws",
+   "description": "Unit-linked pension plan for building a retirement corpus, with an option that keeps contributions going after death.",
+   "urls": {
+    "product_page": "https://www.bajajlifeinsurance.com/retirement-pension-plans/smart-pension.html",
+    "brochure": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/retirement-plans/smart-pension-brochure-sl.pdf"
+   },
+   "sources": [
+    "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/retirement-plans/smart-pension-brochure-sl.pdf",
+    "https://www.bajajlifeinsurance.com/retirement-pension-plans/smart-pension.html"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-07"
   }
  ],
  "notes": "Inventory from bajajlifeinsurance.com on-sale-plans.html (32 individual, 14 group, 14 riders) and withdrawn-plans.html. The withdrawn page has no category or date columns and its text fetch stops at row 195 (page text truncated mid-link), so later rows, if any, are not captured. Withdrawn rows are collapsed to one row per product number (latest listed version; earlier versions noted in description); older versions of products still on sale (Group Term Life 116N021 V01-V02, Group Credit Protection Plus 116N094 V01-V03, Group Superannuation Secure 116N115V01, riders 116B005, 116B010, 116B026 early versions) are not listed separately. Withdrawn-row categories are inferred from names and UIN letter (N non-linked, L linked); null where unclear. No withdrawal dates are published. Group/rider categories are inferred from names. Company renamed from Bajaj Allianz Life Insurance around Nov 2025; withdrawn products keep the old brand name. | 2026-11-09 deep check: on-sale list matches catalogue except Saral Pension V18 (added)."

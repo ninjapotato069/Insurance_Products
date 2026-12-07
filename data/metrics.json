@@ -39,10 +39,10 @@
     "note": "Life insurance complaints received by Ombudsmen in FY2024-25; 17,237 including 1,895 outstanding at start of year. Includes 23 against Exide Life (merged into HDFC Life)."
    },
    "grievances_total": {
-    "value": 120429,
-    "period": "FY2024-25",
-    "source": "https://www.joinditto.in/articles/general/irdai-annual-report/",
-    "note": "Life insurance grievances registered on Bima Bharosa per IRDAI Annual Report 2024-25 (summarised by Ditto); 26,667 tagged unfair business practices (23,335 in FY2023-24). Life Insurance Council puts FY2023-24 at about 1.23 lakh grievances, i.e. 42 per 10,000 policies (Cafemutual, 10 Jun 2026)."
+    "value": 119027,
+    "period": "FY2025-26",
+    "source": "https://cafemutual.com/news/insurance/38460-insurance-industry-disposed-off-287-lakh-complaints-in-fy26-through-bima-bharosa",
+    "note": "Life insurers' grievances received via Bima Bharosa (IRDAI data in a Lok Sabha reply); 118,429 disposed, 598 pending. FY2024-25: 120,429."
    },
    "new_individual_policies": {
     "value": 27022000,

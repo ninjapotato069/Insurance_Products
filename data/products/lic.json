@@ -1532,6 +1532,7 @@
    "linkage": "Non-Linked",
    "participation": "Par",
    "need_tags": [
+    "Child",
     "Savings"
    ],
    "standard_product": null,
@@ -1540,8 +1541,8 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 0,
+    "entry_age_max_years": 12,
     "maturity_age_max_years": null,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
@@ -1553,14 +1554,14 @@
     "max_premium_text": null,
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Specs from LIC benefits leaflet (V01)."
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "death": "Higher of 10x annualised premium or basic sum assured plus bonuses; at least 105% of premiums paid.",
+    "maturity": "40% of basic sum assured plus bonuses.",
+    "survival_income": "20% of sum assured at ages 18, 20 and 22 (deferrable).",
+    "guaranteed": false,
+    "return_of_premium": false,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
@@ -1568,25 +1569,32 @@
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "bonus_type": "Reversionary"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Money back at child's ages 18, 20 and 22",
+    "Survival benefits can be deferred for a higher payout",
+    "Optional premium waiver rider for the proposer"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Participating child money-back plan paying 20% of cover at ages 18, 20 and 22 and the balance with bonuses at maturity.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-children-s-money-back-plan",
     "brochure": null
    },
    "sources": [
-    "https://licindia.in/web/guest/money-back-plans"
+    "https://licindia.in/documents/d/guest/childmbp_benefits-1-1"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "partial",
+   "last_verified": "2026-12-07",
    "alt_code": "Plan 732"
   },
   {
@@ -1599,62 +1607,88 @@
    "linkage": "Non-Linked",
    "participation": "Par",
    "need_tags": [
+    "Child",
     "Savings"
    ],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Option 1",
+     "summary": "No survival benefit; 100% of sum assured at maturity."
+    },
+    {
+     "name": "Option 2-4",
+     "summary": "5%, 10% or 15% of sum assured yearly from age 20 to 24, rest at maturity."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "entry_age_min_years": 0.25,
+    "entry_age_max_years": 12,
+    "maturity_age_max_years": 25,
+    "policy_term_min_years": 13,
+    "policy_term_max_years": 25,
+    "whole_life": false,
+    "ppt_options": [
+     "Limited (20 minus entry age)"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 75000,
+    "max_sum_assured_text": "No limit",
+    "notes": "Policy term = 25 minus child's entry age. Specs from the V01 brochure; V03 keeps the same structure."
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
+    "death": "Higher of 10x annualised premium or 125% of sum assured plus bonuses; at least 105% of premiums paid.",
+    "maturity": "25-100% of sum assured (by option) plus bonuses.",
+    "survival_income": "Optional 5/10/15% of sum assured yearly at ages 20-24.",
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": true,
+    "partial_withdrawal": false,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "bonus_type": "Reversionary",
+     "income_duration": "5 years (ages 20-24)"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Child plan maturing at age 25",
+    "Choice of four survival benefit options",
+    "Premiums stop at child's age 20",
+    "Participates in LIC bonuses"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
-   "tax_benefits": null,
-   "description": null,
+   "tax_benefits": "As per prevailing tax laws",
+   "description": "Participating child money-back plan that pays for higher education years between ages 20 and 25.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-jeevan-tarun",
     "brochure": null
    },
    "sources": [
-    "https://licindia.in/web/guest/money-back-plans"
+    "https://a2622016.axisbank.com/docs/default-source/life-insurance/lic-jeevan-tarun.pdf"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
-   "alt_code": "Plan 734"
+   "completeness": "partial",
+   "last_verified": "2026-12-07",
+   "alt_code": null
   },
   {
    "uin": "512N356V02",
@@ -2242,53 +2276,73 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
+    "entry_age_min_years": 25,
+    "entry_age_max_years": 75,
+    "maturity_age_max_years": 85,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 42,
+    "whole_life": false,
+    "ppt_options": [
+     "Single",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 30000,
+    "min_single_premium_inr": 100000,
     "max_premium_text": null,
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Vesting age 35-85. Monthly Rs 3,000, quarterly Rs 9,000, half-yearly Rs 16,000 minimum."
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of unit fund value or 105% of premiums paid.",
+    "maturity": "Fund value at vesting; up to 60% commutable, rest buys an annuity.",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
-    "other": null
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": true,
+    "other": "Guaranteed additions from year 6; partial withdrawal after 5 years for specified needs, 3 times in the term."
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 4,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "Guaranteed additions at end of years 6 and 10 and yearly from year 11",
+     "free_switches_per_year": 4
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Unit-linked pension with 4 funds",
+    "Guaranteed additions credited to the fund from year 6",
+    "Single or regular premium",
+    "Vesting proceeds buy an annuity, up to 60% commutable",
+    "No loans or top-ups"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
-   "tax_benefits": null,
-   "description": null,
+   "tax_benefits": "As per prevailing tax laws",
+   "description": "Unit-linked deferred pension plan for building a retirement corpus with guaranteed additions to the fund.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-pension-plus-867-512l347v01",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/104988/Sales-Brochure_New-Pension-Plus_Revised.pdf"
    },
    "sources": [
-    "https://licindia.in/web/guest/pension-plan"
+    "https://licindia.in/documents/20121/104988/Sales-Brochure_New-Pension-Plus_Revised.pdf"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-07",
    "alt_code": "Plan 867"
   },
   {
@@ -2441,55 +2495,81 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Option I",
+     "summary": "Life annuity with return of 100% of purchase price on death."
+    },
+    {
+     "name": "Option II",
+     "summary": "Joint life last survivor annuity with spouse, purchase price returned after second death."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 40,
+    "entry_age_max_years": 80,
     "maturity_age_max_years": null,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "whole_life": true,
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Minimum annuity Rs 1,000 a month / 3,000 a quarter / 6,000 a half-year / 12,000 a year; minimum purchase price depends on age and option."
    },
    "benefits": {
-    "death": null,
+    "death": "100% of purchase price to nominee after death of the (last surviving) annuitant.",
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
-    "other": null
+    "survival_income": "Guaranteed annuity for life.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": true,
+    "partial_withdrawal": false,
+    "other": "Surrender at 95% of purchase price after 6 months only on specified critical illness of annuitant, spouse or child."
    },
    "category_details": {
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "annuity_options_count": 2,
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true,
+     "return_of_purchase_price": true,
+     "min_purchase_price_inr": null,
+     "max_deferment_years": null
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "IRDAI standard immediate annuity",
+    "Annuity rates guaranteed for life",
+    "Joint life option with spouse",
+    "2% higher annuity when bought online",
+    "Loan available after 6 months"
+   ],
    "riders_available": [],
-   "online_purchase": null,
+   "online_purchase": true,
    "channels": [],
-   "tax_benefits": null,
-   "description": null,
+   "tax_benefits": "As per prevailing tax laws",
+   "description": "Standard single-premium immediate annuity that pays a guaranteed lifelong pension and returns the purchase price on death.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-saral-pension",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1319704/Final+Sales+brochure_LIC's+Saral+Pension_+CC_09012025.pdf/81aa851c-62f7-988f-7dcc-f6ae722f3790"
    },
    "sources": [
-    "https://licindia.in/web/guest/pension-plan"
+    "https://licindia.in/documents/20121/1319704/Final+Sales+brochure_LIC's+Saral+Pension_+CC_09012025.pdf/81aa851c-62f7-988f-7dcc-f6ae722f3790"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "partial",
+   "last_verified": "2026-12-07",
    "alt_code": "Plan 862"
   },
   {

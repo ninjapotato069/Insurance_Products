@@ -3176,7 +3176,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "117A027V01",
    "name": "PNB MetLife Linked Critical Illness Rider",
    "segment": "Rider",
    "category": "Critical Illness",
@@ -3235,13 +3235,14 @@
    },
    "sources": [
     "https://www.pnbmetlife.com/insurance-plans/riders.html",
-    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html"
+    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html",
+    "https://newsite.pnbmetlife.com/active-plans.html"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-07"
   },
   {
-   "uin": null,
+   "uin": "117A026V01",
    "name": "PNB MetLife Linked Surgicash Benefit Rider",
    "segment": "Rider",
    "category": "Health/Hospital",
@@ -3300,13 +3301,14 @@
    },
    "sources": [
     "https://www.pnbmetlife.com/insurance-plans/riders.html",
-    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html"
+    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html",
+    "https://newsite.pnbmetlife.com/active-plans.html"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-07"
   },
   {
-   "uin": null,
+   "uin": "117A025V01",
    "name": "PNB MetLife Linked Hospicash Benefit Rider",
    "segment": "Rider",
    "category": "Health/Hospital",
@@ -3365,13 +3367,14 @@
    },
    "sources": [
     "https://www.pnbmetlife.com/insurance-plans/riders.html",
-    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html"
+    "https://www.pnbmetlife.com/insurance-plans/pnb-metlife-360-health-saving-plan.html",
+    "https://newsite.pnbmetlife.com/active-plans.html"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-07"
   },
   {
-   "uin": null,
+   "uin": "117B029V01",
    "name": "PNB MetLife Group Accidental Benefit Rider",
    "segment": "Rider",
    "category": "Accidental Death/Disability",
@@ -3429,10 +3432,11 @@
     "brochure": null
    },
    "sources": [
-    "https://www.pnbmetlife.com/insurance-plans/riders.html"
+    "https://www.pnbmetlife.com/insurance-plans/riders.html",
+    "https://newsite.pnbmetlife.com/active-plans.html"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-07"
   },
   {
    "uin": "117B016V02",
@@ -3499,7 +3503,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "117B017V02",
    "name": "MetLife Group Accidental Permanent and Partial Disability Plus",
    "segment": "Rider",
    "category": "Accidental Death/Disability",
@@ -3557,10 +3561,11 @@
     "brochure": null
    },
    "sources": [
-    "https://www.pnbmetlife.com/insurance-plans/riders.html"
+    "https://www.pnbmetlife.com/insurance-plans/riders.html",
+    "https://newsite.pnbmetlife.com/active-plans.html"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-07"
   },
   {
    "uin": "117B018V02",
@@ -4292,6 +4297,396 @@
    ],
    "completeness": "full",
    "last_verified": "2026-11-16"
+  },
+  {
+   "uin": "117L125V06",
+   "name": "PNB MetLife Smart Platinum Plus",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://newsite.pnbmetlife.com/active-plans.html"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "117L133V09",
+   "name": "PNB MetLife Goal Ensuring Multiplier",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://newsite.pnbmetlife.com/active-plans.html"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "117L142V03",
+   "name": "PNB MetLife Smart Platinum Pro",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Wealth",
+     "summary": "Market-linked savings with cover of 7x (5x at 50+) premium."
+    },
+    {
+     "name": "Wealth Plus",
+     "summary": "Higher cover up to 40x premium."
+    },
+    {
+     "name": "Goal Assured",
+     "summary": "Insurer funds premiums after death so the goal stays on track."
+    },
+    {
+     "name": "Income Assured",
+     "summary": "Adds monthly income to the family after death."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 70,
+    "maturity_age_max_years": 99,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5+",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 18000,
+    "min_single_premium_inr": 8000,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Wealth Plus entry up to 60; Goal Assured up to 45/50 by PPT. Wealth options run to age 80 or 99."
+   },
+   "benefits": {
+    "death": "Wealth: highest of fund value, sum assured or 105% of premiums; Goal/Income: sum assured, future premiums funded, Income adds monthly income.",
+    "maturity": "Fund value.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": true,
+    "other": "Smart Withdrawal Facility up to 12% a year on Wealth options."
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 9,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "Fund booster 0.25% of average fund value from year 15",
+     "return_of_mortality_charges": "Goal/Income options with term over 15 years",
+     "premium_allocation_charge": "12% year 1, 9.75% year 2, 4% years 3-10; 50% returned at years 15 and 20",
+     "policy_admin_charge": "1.10% a year in years 1-10, capped at Rs 6,000"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Four options including goal and income protection",
+    "9 funds and three investment strategies",
+    "Return of allocation charges at years 15 and 20",
+    "Smart Withdrawal Facility"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Unit-linked savings plan with wealth, goal-protection and family-income options.",
+   "urls": {
+    "product_page": null,
+    "brochure": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/product/Download_Brochure/SPPro-Brochure.pdf"
+   },
+   "sources": [
+    "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/product/Download_Brochure/SPPro-Brochure.pdf"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "117L143V02",
+   "name": "PNB MetLife 360 Health Saving Plan",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Health",
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 99,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 7",
+     "Limited 10",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 12000,
+    "min_single_premium_inr": 80000,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Term = 80 or 99 minus entry age. Spouse 18-65 and children 91 days-17 years can be covered."
+   },
+   "benefits": {
+    "death": "Accidental death: highest of fund value, ADB sum assured or 105% of premiums; other death: higher of fund value or 105% of premiums.",
+    "maturity": "Fund value.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": true,
+    "other": "Lump sum on accidental total and permanent disability (11 listed conditions); optional family ATPD cover; wellness services."
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 9,
+     "fmc_max_pct": 1.35,
+     "premium_allocation_charge": "Years 1-10, returned from year 11",
+     "policy_admin_charge": "Capped at Rs 6,000 a year"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "ULIP with accidental disability cover for the family",
+    "Optional hospital cash, surgery cash and critical illness riders",
+    "Allocation charges returned from year 11",
+    "Free switches and partial withdrawals"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Unit-linked savings plan bundled with accidental death and disability cover for the family.",
+   "urls": {
+    "product_page": null,
+    "brochure": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/product/Download_Brochure/360health-saving-plan-Brochure.pdf"
+   },
+   "sources": [
+    "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/product/Download_Brochure/360health-saving-plan-Brochure.pdf"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "117N104V05",
+   "name": "PNB MetLife Complete Loan Protection Plan",
+   "segment": "Group",
+   "category": "Credit Life",
+   "plan_structure": "Group Scheme",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://newsite.pnbmetlife.com/active-plans.html"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-07"
   }
  ],
  "notes": ""
