@@ -753,5 +753,137 @@
   "details": "Industry grievances received by life insurers fell slightly from 1,20,429 in FY2024-25; 598 pending at year end.",
   "source": "https://cafemutual.com/news/insurance/38460-insurance-industry-disposed-off-287-lakh-complaints-in-fy26-through-bima-bharosa",
   "status": "done"
+ },
+ {
+  "id": "2026-12-07-hdfc-new_version-101N084V40",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "new_version",
+  "uin": "101N084V40",
+  "title": "101N084V40 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-new_version-101N142V10",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "new_version",
+  "uin": "101N142V10",
+  "title": "101N142V10 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-new_version-101N146V12",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "new_version",
+  "uin": "101N146V12",
+  "title": "101N146V12 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-new_version-101N186V10",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "new_version",
+  "uin": "101N186V10",
+  "title": "101N186V10 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-missing_uin-101N084V39",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "missing_uin",
+  "uin": "101N084V39",
+  "title": "HDFC Life New Immediate Annuity Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-missing_uin-101N142V09",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "missing_uin",
+  "uin": "101N142V09",
+  "title": "HDFC Life Sanchay Fixed Maturity Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-missing_uin-101N146V11",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "missing_uin",
+  "uin": "101N146V11",
+  "title": "HDFC Life Guaranteed Income Insurance Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-hdfc-missing_uin-101N186V09",
+  "date": "2026-12-07",
+  "company_id": "hdfc",
+  "type": "missing_uin",
+  "uin": "101N186V09",
+  "title": "HDFC Life Click 2 Achieve is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://hdfclife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-bajaj-new_uin-116N244V01",
+  "date": "2026-12-07",
+  "company_id": "bajaj",
+  "type": "new_uin",
+  "uin": "116N244V01",
+  "title": "116N244V01 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-tataaia-new_version-110L164V12",
+  "date": "2026-12-07",
+  "company_id": "tataaia",
+  "type": "new_version",
+  "uin": "110L164V12",
+  "title": "110L164V12 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-bandhan-new_version-138L099V02",
+  "date": "2026-12-07",
+  "company_id": "bandhan",
+  "type": "new_version",
+  "uin": "138L099V02",
+  "title": "138L099V02 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bandhanlife.com/find-your-plan",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-07-bandhan-missing_uin-138L099V01",
+  "date": "2026-12-07",
+  "company_id": "bandhan",
+  "type": "missing_uin",
+  "uin": "138L099V01",
+  "title": "iInvest Ultima Plus is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bandhanlife.com/find-your-plan",
+  "status": "needs_review"
  }
 ]
