@@ -885,5 +885,14 @@
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bandhanlife.com/find-your-plan",
   "status": "needs_review"
+ },
+ {
+  "id": "2026-12-09-bajaj-rating-android",
+  "date": "2026-12-09",
+  "company_id": "bajaj",
+  "type": "rating_change",
+  "title": "Android app rating 4.05 → 4.21",
+  "source": "https://play.google.com/store/apps/details?id=com.bajaj.life",
+  "status": "done"
  }
 ]
