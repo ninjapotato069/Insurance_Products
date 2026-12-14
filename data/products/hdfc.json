@@ -2517,9 +2517,9 @@
     "Child"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-17",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -2572,12 +2572,10 @@
     "brochure": null
    },
    "sources": [
-    "https://hdfclife.com/all-insurance-plans",
-    "https://www.hdfclife.com/ulip-plans.html",
-    "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/customer-services/customer-information-sheet/savings-and-investment-live/HDFC-Life-Click-2-Invest-Plus-101L191V02-Customer-Information-Sheet.pdf"
+    "https://www.hdfclife.com/withdrawn-insurance-plans"
    ],
    "completeness": "partial",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "101L192V02",
@@ -2692,9 +2690,9 @@
     "Retirement"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-24",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -2740,10 +2738,10 @@
     "brochure": null
    },
    "sources": [
-    "https://hdfclife.com/all-insurance-plans"
+    "https://www.hdfclife.com/withdrawn-insurance-plans"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "101N089V06",
@@ -3753,9 +3751,9 @@
     "Savings"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-16",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -3801,11 +3799,10 @@
     "brochure": null
    },
    "sources": [
-    "https://hdfclife.com/all-insurance-plans",
-    "https://www.hdfclife.com/bandhan-bank-products"
+    "https://www.hdfclife.com/withdrawn-insurance-plans"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "101N143V10",
@@ -3952,9 +3949,9 @@
     "Savings"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-11",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -4000,10 +3997,10 @@
     "brochure": null
    },
    "sources": [
-    "https://hdfclife.com/all-insurance-plans"
+    "https://www.hdfclife.com/withdrawn-insurance-plans"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "101N149V02",
@@ -4944,9 +4941,9 @@
     "Savings"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
-   "withdrawn_date": null,
+   "withdrawn_date": "2026-11-16",
    "variants": [],
    "eligibility": {
     "entry_age_min_years": null,
@@ -5002,10 +4999,10 @@
     "brochure": null
    },
    "sources": [
-    "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/products-page/leaflet-pdf/click-2-achieve-dream-achiever-leaflet-V09.pdf"
+    "https://www.hdfclife.com/withdrawn-insurance-plans"
    ],
    "completeness": "partial",
-   "last_verified": "2026-12-07"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "101N189V03",
@@ -14705,6 +14702,388 @@
    ],
    "completeness": "full",
    "last_verified": "2026-11-16"
+  },
+  {
+   "uin": "101N084V40",
+   "name": "HDFC Life New Immediate Annuity Plan",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Immediate Annuity",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": null,
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://hdfclife.com/all-insurance-plans"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "uin": "101N142V10",
+   "name": "HDFC Life Sanchay Fixed Maturity Plan",
+   "segment": "Individual",
+   "category": "Savings - Non-Par",
+   "plan_structure": null,
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Savings"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Non-participating guaranteed savings plan on single or joint life, with terms up to 40 years and single, limited or regular premium payment.",
+   "urls": {
+    "product_page": "https://www.hdfclife.com/bandhan-bank-products/sanchay-fixed-maturity-plan",
+    "brochure": null
+   },
+   "sources": [
+    "https://hdfclife.com/all-insurance-plans",
+    "https://www.hdfclife.com/bandhan-bank-products"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "uin": "101N146V12",
+   "name": "HDFC Life Guaranteed Income Insurance Plan",
+   "segment": "Individual",
+   "category": "Savings - Non-Par",
+   "plan_structure": "Guaranteed Income",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": null,
+   "need_tags": [
+    "Savings"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": null,
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://hdfclife.com/all-insurance-plans"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "uin": "101N186V10",
+   "name": "HDFC Life Click 2 Achieve",
+   "segment": "Individual",
+   "category": "Savings - Non-Par",
+   "plan_structure": "Guaranteed Income",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Savings"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Limited 5 to 35"
+    ],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": "Highest of chosen sum assured, 105% of premiums paid or surrender value; income can continue to nominee.",
+    "maturity": "Lump sum, regular income or money-back by option.",
+    "survival_income": "Level or increasing (up to 10% a year) guaranteed income.",
+    "guaranteed": true,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "bonus_type": "None"
+    },
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Guaranteed level or increasing income",
+    "Premium offset from survival payouts",
+    "Premium can be cut by up to 50% after 5 years",
+    "Return of part of first premium option"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Guaranteed non-par savings plan with lump sum, income or money-back payouts.",
+   "urls": {
+    "product_page": "https://www.hdfclife.com/bandhan-bank-products/click-2-achieve",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/products-page/leaflet-pdf/click-2-achieve-dream-achiever-leaflet-V09.pdf",
+    "https://hdfclife.com/all-insurance-plans"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "uin": "101L181V01",
+   "name": "HDFC Life Click 2 Invest 3.0",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Wealth",
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-11-27",
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Growth",
+     "summary": "No admin charge; mortality charges from age 56-70 returned at maturity; high-cover booster."
+    },
+    {
+     "name": "Loyalty",
+     "summary": "Fund value enhancer every 5 years from year 10 and admin charges returned by year 25."
+    },
+    {
+     "name": "Loyalty Plus",
+     "summary": "1% fund value enhancer every 5 years from year 10, admin charges returned, 40% mortality charge return."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 0.08,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 40,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5 to term-1",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Single",
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 12000,
+    "min_single_premium_inr": 24000,
+    "max_premium_text": "No limit, subject to underwriting",
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": "Regular/limited: 7x annualised premium (5x at entry 50+); single: 1.25x (1.10x at 50+)",
+    "notes": "Classic death benefit option allows term up to 99 minus entry age; waiver options need entry age 18+; monthly minimum Rs 1,000."
+   },
+   "benefits": {
+    "death": "Depends on option: Classic pays highest of sum assured, fund value or 105% of premiums; Classic Plus pays sum assured plus fund value; Waiver options keep crediting 1x-3x premiums after death.",
+    "maturity": "Fund value plus any returned mortality charges, lump sum or in instalments.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": true,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 13,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "Fund value enhancer every 5 years from year 10 (Loyalty, Loyalty Plus)",
+     "return_of_mortality_charges": true,
+     "premium_allocation_charge": "Nil",
+     "policy_admin_charge": "Nil (Growth); up to 0.25%/month of annualised premium (Loyalty), capped Rs 500/month"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Three plan options trading admin charges for fund value enhancers",
+    "Four death benefit options incl. premium funding after death",
+    "13 funds with switches",
+    "Nil premium allocation charge",
+    "Partial withdrawals after year 5"
+   ],
+   "riders_available": [],
+   "online_purchase": true,
+   "channels": [
+    "Direct/Online"
+   ],
+   "tax_benefits": "Section 80C / 10(10D) as per prevailing law",
+   "description": "Online ULIP with nil allocation charges and optional premium funding on death, for investors wanting market-linked growth with life cover.",
+   "urls": {
+    "product_page": null,
+    "brochure": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/customer-services/key-feature-document/unit-linked-plans/HDFC-Life-Click-2-Invest-3.0-Policy-At-Glance.pdf"
+   },
+   "sources": [
+    "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/customer-services/key-feature-document/unit-linked-plans/HDFC-Life-Click-2-Invest-3.0-Policy-At-Glance.pdf",
+    "https://www.uniindia.com/prnewswire/hdfc-life-launches-click-2-invest-30-offering-enhanced-protection-to-families-302951597/258656"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-14"
   }
  ],
  "notes": "Researched 2026-10-28. ACTIVE inventory = official 'HDFC Life Active Products & Riders' table (81 rows incl. riders/group; no category column, no as-on date). Category/plan_structure for rows without brochure data are inferred from names, the UIN letter (L linked, N non-linked, A/B rider) and site nav menus - verify; lowest confidence: New Fulfilling Life, Sampoorna Jeevan, Saral Jeevan, Easy Protect, Aajeevan Growth Nivesh and Income, Click 2 Protect Optima Secure (UIN letter Y), Uday, Pragati, Star Saver, Smart Income Plan. WITHDRAWN table (cols: UIN, name, launch, withdrawal) is cut off by the fetch tool: only rows up to 101L100V02 were retrievable; later ULIPs and all 101N withdrawn products are NOT captured. Same-UIN lifecycles merged (earliest launch, latest withdrawal); many 30-Sep-2024 end dates look like the end of the pre-Oct-2024 filing regime. UINs in both lists (101G107V02 PMJJBY, 101L082V03 Smart Woman) kept Active. Bandhan Bank partner page lists UINs absent from the active list (Click 2 Protect Super 101N145V06, Sampoorn Nivesh 101L103V03) - status unverified, not added; its other UINs are older versions than the active list. Click 2 Protect Supreme Plus: table says 101N189V03, page banner V04."

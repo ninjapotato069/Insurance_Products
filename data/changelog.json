@@ -620,23 +620,25 @@
   "id": "2026-11-30-hdfc-new_uin-101L181V01",
   "date": "2026-11-30",
   "company_id": "hdfc",
-  "type": "new_uin",
+  "type": "launch",
   "uin": "101L181V01",
-  "title": "101L181V01 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
-  "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "title": "HDFC Life Click 2 Invest 3.0 launched",
+  "details": "Online ULIP, nil allocation charge, 3 plan options and 4 death benefit options incl. premium funding; launched 27 Nov 2026.",
+  "source": "https://www.uniindia.com/prnewswire/hdfc-life-launches-click-2-invest-30-offering-enhanced-protection-to-families-302951597/258656",
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-11-30-hdfc-missing_uin-101L191V02",
   "date": "2026-11-30",
   "company_id": "hdfc",
-  "type": "missing_uin",
+  "type": "withdrawal",
   "uin": "101L191V02",
-  "title": "HDFC Life Click 2 Invest Plus is no longer on the product list",
-  "details": "Possible withdrawal or new version; needs confirmation.",
-  "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "title": "HDFC Life Click 2 Invest Plus withdrawn",
+  "details": "On HDFC Life's withdrawn list from 17 Nov 2026; succeeded by Click 2 Invest 3.0.",
+  "source": "https://www.hdfclife.com/withdrawn-insurance-plans",
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-11-30-axismax-new_version-104N125V11",
@@ -760,10 +762,11 @@
   "company_id": "hdfc",
   "type": "new_version",
   "uin": "101N084V40",
-  "title": "101N084V40 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "HDFC Life New Immediate Annuity Plan revised (101N084V40)",
+  "details": "New version on the official product list; previous version withdrawn Nov 2026.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-new_version-101N142V10",
@@ -771,10 +774,11 @@
   "company_id": "hdfc",
   "type": "new_version",
   "uin": "101N142V10",
-  "title": "101N142V10 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "HDFC Life Sanchay Fixed Maturity Plan revised (101N142V10)",
+  "details": "New version on the official product list; previous version withdrawn Nov 2026.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-new_version-101N146V12",
@@ -782,10 +786,11 @@
   "company_id": "hdfc",
   "type": "new_version",
   "uin": "101N146V12",
-  "title": "101N146V12 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "HDFC Life Guaranteed Income Insurance Plan revised (101N146V12)",
+  "details": "New version on the official product list; previous version withdrawn Nov 2026.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-new_version-101N186V10",
@@ -793,10 +798,11 @@
   "company_id": "hdfc",
   "type": "new_version",
   "uin": "101N186V10",
-  "title": "101N186V10 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "HDFC Life Click 2 Achieve revised (101N186V10)",
+  "details": "New version on the official product list; previous version withdrawn Nov 2026.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-missing_uin-101N084V39",
@@ -807,7 +813,8 @@
   "title": "HDFC Life New Immediate Annuity Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-missing_uin-101N142V09",
@@ -818,7 +825,8 @@
   "title": "HDFC Life Sanchay Fixed Maturity Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-missing_uin-101N146V11",
@@ -829,7 +837,8 @@
   "title": "HDFC Life Guaranteed Income Insurance Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-hdfc-missing_uin-101N186V09",
@@ -840,18 +849,20 @@
   "title": "HDFC Life Click 2 Achieve is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://hdfclife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-bajaj-new_uin-116N244V01",
   "date": "2026-12-07",
   "company_id": "bajaj",
-  "type": "new_uin",
+  "type": "launch",
   "uin": "116N244V01",
-  "title": "116N244V01 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
-  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "title": "Bajaj Life Super Pension launched",
+  "details": "Non-par annuity, immediate or deferred, 6 options incl. NIFTY Next 50-linked variable annuity. Product list now shows version 116N244V02.",
+  "source": "https://www.bajajlifeinsurance.com/retirement-pension-plans/super-pension-plan.html",
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-tataaia-new_version-110L164V12",
@@ -859,10 +870,11 @@
   "company_id": "tataaia",
   "type": "new_version",
   "uin": "110L164V12",
-  "title": "110L164V12 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Tata AIA iSIP revised (110L164V12)",
+  "details": "New version on the official product status list.",
   "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-bandhan-new_version-138L099V02",
@@ -870,10 +882,11 @@
   "company_id": "bandhan",
   "type": "new_version",
   "uin": "138L099V02",
-  "title": "138L099V02 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bandhan Life iInvest Ultima Plus revised (138L099V02)",
+  "details": "New version on the official product list.",
   "source": "https://www.bandhanlife.com/find-your-plan",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-07-bandhan-missing_uin-138L099V01",
@@ -884,7 +897,8 @@
   "title": "iInvest Ultima Plus is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bandhanlife.com/find-your-plan",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-14"
  },
  {
   "id": "2026-12-09-bajaj-rating-android",
@@ -920,6 +934,17 @@
   "type": "rating_change",
   "title": "Android app rating 4.38 → 4",
   "source": "https://play.google.com/store/apps/details?id=com.pramericasuperapp",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-04-bajaj-launch-116L220V01",
+  "date": "2026-12-04",
+  "company_id": "bajaj",
+  "type": "launch",
+  "uin": "116L220V01",
+  "title": "Bajaj Life Smart Wealth Goal VIII launched",
+  "details": "ULIP with wealth, child and joint-life variants; child variant adds 1x-3x premium funding and yearly income on parent's death or ATPD.",
+  "source": "https://insurance-edge.net/2026/12/04/india-bajaj-life-launches-premium-funding-benefits/",
   "status": "done"
  }
 ]

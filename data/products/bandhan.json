@@ -673,7 +673,7 @@
     "Wealth"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
    "withdrawn_date": null,
    "variants": [],
@@ -724,7 +724,7 @@
     "https://www.bandhanlife.com/find-your-plan"
    ],
    "completeness": "list-only",
-   "last_verified": "2026-11-30"
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "138L098V01",
@@ -2202,6 +2202,101 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-11-09"
+  },
+  {
+   "uin": "138L099V02",
+   "name": "iInvest Ultima Plus",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": 0.25,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 40,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 7",
+     "Limited 10",
+     "Limited 15",
+     "Limited 20",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
+    "min_annual_premium_inr": 18000,
+    "min_single_premium_inr": 50000,
+    "max_premium_text": "No limit, subject to underwriting",
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": "10-20x annualised premium; 1.25x single premium",
+    "notes": "Specs from the V01 brochure; entry max 60 (65 single pay); term in multiples of 5."
+   },
+   "benefits": {
+    "death": "Higher of base fund value or sum assured (min 105% of premiums), plus top-up cover.",
+    "maturity": "Total fund value, lump sum or settlement over up to 5 years.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": true,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 10,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "From year 10, every 5 years, % of 36-month average fund value",
+     "return_of_mortality_charges": true,
+     "free_switches_per_year": "Unlimited",
+     "premium_allocation_charge": "Up to 12% in year 1 offline; nil online",
+     "policy_admin_charge": "Capped Rs 500/month; nil online"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Mortality charges returned from year 15",
+    "2.5x allocation charges returned at year 15",
+    "Loyalty additions every 5 years from year 10",
+    "Self-managed or lifestyle strategy",
+    "Nil allocation and admin charges online"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Unit-linked non-participating individual savings plan with life cover, offering equity funds including a Multi Cap fund.",
+   "urls": {
+    "product_page": "https://www.bandhanlife.com/ulip-plans/iinvest-ultima-plus",
+    "brochure": null
+   },
+   "sources": [
+    "https://www.bandhanlife.com/find-your-plan",
+    "https://www.bandhan.bank.in/sites/default/files/2026-08/Bandhan-Life-iInvest-Ultima-Plus.pdf"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-14"
   }
  ],
  "notes": "Inventory from homepage navigation (fetched via bandhanlife.com). WebFetch refused (URL_NOT_ON_ALLOWLIST) every www.bandhanlife.com HTML page tried (/withdrawn-products, /downloads, /public-disclosure, /group-insurance-plans, plan pages), so no withdrawn list or group details captured: weekly job should read /withdrawn-products, /downloads, /public-disclosure. Specs so far come from search-result PDFs: iTerm Prime, Comfort, Return of Premium (leaflets); iInvest Ultima, iInvest Advantage, ULIP Plus (CIS; age/term/premium fields were blank placeholders in the CIS, so ULIPs are partial - use product pages). Run stopped when the account usage limit was hit. Not yet fetched (PDFs under www.bandhanlife.com/sites/default/files/asset/): Saral Jeevan CIS (2026-01), iGuarantee Vishwas CIS (2026-01) and policy doc iGV_PD (2026-04), Insta Pension CIS and Saral Pension CIS (2025-12), Rural Term Insurance Plan CIS and policy doc (2025-12), Group Terminal Illness Rider CIS (2025-12), AD Rider CIS (2025-11). No spec source yet: iTerm Elite, iInvest Ultima Plus, iInvest II, Secure 'N' Grow, iGuarantee Assurance, iIncome Wealth, Guaranteed Income Plan, Shubh Samriddhi, iRetire, iInvest Pension, Akhil Bharat Term Plan. Category (Par vs Non-Par) unset for the 6 savings plans; Akhil Bharat and Rural Term segment unconfirmed (could be micro). Group/micro products have no UIN. Riders seen: AD Rider 138B006V05, CI Care Rider 138B016V01. Aggregator pages from search (Policybazaar iTerm Elite launch news, Business Today iRetire article, PolicyX iTerm Comfort, Ditto reviews) not yet used. | 2026-11-09: homepage gives iInvest II as 138L089V01 in its card but 138L091V01 (ULIP Plus) in a disclaimer; 138L089V01 used."
