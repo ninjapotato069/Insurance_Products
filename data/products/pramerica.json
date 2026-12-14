@@ -1189,14 +1189,14 @@
    "last_verified": "2026-11-02"
   },
   {
-   "uin": null,
+   "uin": "140N042V06",
    "name": "Pramerica Life Smart Assure",
    "segment": "Individual",
-   "category": null,
-   "plan_structure": null,
+   "category": "Savings - Non-Par",
+   "plan_structure": "Endowment",
    "sub_category": null,
-   "linkage": null,
-   "participation": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
    "need_tags": [
     "Savings"
    ],
@@ -1204,55 +1204,80 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Limited Pay",
+     "summary": "Shorter premium term; minimum cover Rs 75,000."
+    },
+    {
+     "name": "Regular Pay",
+     "summary": "Premiums for the full term; minimum cover Rs 1 lakh."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 8,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 24,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Limited 5-15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 4806,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
+    "min_sum_assured_inr": 75000,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Terms 10-24 years; max entry falls from 60 to 46 with term."
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Highest of sum assured, 11x (7x at 45+) annual premium or maturity sum assured, plus accrued maturity additions; min 105% of premiums.",
+    "maturity": "Sum assured plus guaranteed maturity additions, lump sum.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": true,
     "return_of_premium": null,
-    "loan": null,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "None"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed maturity additions",
+    "Guaranteed lump-sum maturity",
+    "Loan up to 80% of surrender value",
+    "Optional accident and critical illness riders"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Non-par guaranteed endowment with maturity additions for savers wanting a fixed lump sum.",
    "urls": {
-    "product_page": null,
-    "brochure": null
+    "product_page": "https://pramericalife.in/saving-plans/pramerica-life-smart-assure",
+    "brochure": "https://pramericalife.in/admin/assets/fileUpload/1773380401-PRAMERICA_SMART_ ASSURE_2026_MAR_BROCHURE_V11.pdf"
    },
    "sources": [
-    "https://pramericalife.in/term-plans/Pramerica-Life-U-Protect"
+    "https://pramericalife.in/admin/assets/fileUpload/1773380401-PRAMERICA_SMART_ ASSURE_2026_MAR_BROCHURE_V11.pdf"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-11-02"
+   "completeness": "full",
+   "last_verified": "2026-12-14"
   },
   {
    "uin": "140N112V01",

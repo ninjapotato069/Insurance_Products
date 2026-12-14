@@ -946,5 +946,26 @@
   "details": "ULIP with wealth, child and joint-life variants; child variant adds 1x-3x premium funding and yearly income on parent's death or ATPD.",
   "source": "https://insurance-edge.net/2026/12/04/india-bajaj-life-launches-premium-funding-benefits/",
   "status": "done"
+ },
+ {
+  "id": "2026-12-09-icici-launch-91",
+  "date": "2026-12-09",
+  "company_id": "icici",
+  "type": "launch",
+  "title": "ICICI Life Global Wealth Accelerator launched",
+  "details": "USD-denominated ULIP for NRIs from the GIFT City IFSC office; Growth and Protect plans, nil allocation and admin charges.",
+  "source": "https://m.thewire.in/article/ptiprnews/icici-life-insurance-launched-global-wealth-accelerator-enabling-nri-customers-to-build-wealth-in-us-dollars-through-globally-diversified-investments-with-life-insurance-protection",
+  "status": "done"
+ },
+ {
+  "id": "2026-10-19-canarahsbc-launch-2026L002V01",
+  "date": "2026-10-19",
+  "company_id": "canarahsbc",
+  "type": "launch",
+  "uin": "2026L002V01",
+  "title": "Canara HSBC Life Global Wealth Plan launched",
+  "details": "USD-denominated ULIP from GIFT City for NRIs, sold via Policybazaar; Wealth, Wealth Plus and Wealth Forever options.",
+  "source": "https://www.uniindia.com/prnewswire/canara-hsbc-life-insurance-introduces-global-wealth-plan-on-policybazaar-offers-access-to-insurance/218678",
+  "status": "done"
  }
 ]

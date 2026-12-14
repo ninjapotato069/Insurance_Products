@@ -1339,53 +1339,69 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 8,
+    "entry_age_max_years": 55,
+    "maturity_age_max_years": 69,
+    "policy_term_min_years": 14,
+    "policy_term_max_years": 28,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Limited (term minus 4)"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 1000000,
+    "max_sum_assured_text": "No limit",
+    "notes": "Terms 14,16,18,20,24,28; max entry falls from 55 to 41 with term."
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "death": "Higher of 125% of sum assured or 7x annual premium, plus guaranteed and loyalty additions; min 105% of premiums.",
+    "maturity": "10-40% of sum assured plus guaranteed and loyalty additions.",
+    "survival_income": "30-45% of sum assured paid twice in the last years of the term.",
+    "guaranteed": false,
     "return_of_premium": null,
-    "loan": null,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "bonus_type": "Reversionary",
+     "illustrative_return": null
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Money-back payouts in the final years",
+    "Guaranteed additions Rs 50-55 per 1,000 sum assured during premium term",
+    "Loyalty addition on exit",
+    "High minimum cover aimed at affluent buyers"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Participating money-back plan for higher-income buyers wanting periodic payouts plus life cover.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-bima-shree",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1319704/LIC_Bima+Shree+_Sales+Brochure_Eng_06112025.pdf/7c136d9b-1ae4-f086-e225-dc4b5b45b9fd?t=1762425186846"
    },
    "sources": [
-    "https://licindia.in/web/guest/money-back-plans"
+    "https://licindia.in/documents/20121/1319704/LIC_Bima+Shree+_Sales+Brochure_Eng_06112025.pdf/7c136d9b-1ae4-f086-e225-dc4b5b45b9fd?t=1762425186846"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 748"
   },
   {
@@ -1913,55 +1929,82 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Level Sum Assured",
+     "summary": "Fixed cover through the term."
+    },
+    {
+     "name": "Increasing Sum Assured",
+     "summary": "Cover rises over the term."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 45,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 40,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single",
+     "Limited 10",
+     "Limited 15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 5000000,
+    "max_sum_assured_text": "Rs 5 crore (higher case by case)",
+    "notes": "Specs from the V01 brochure; 15-year limited pay needs term 20+."
    },
    "benefits": {
-    "death": null,
+    "death": "Sum assured (level or increasing), lump sum or instalments over 5-15 years.",
     "maturity": null,
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "guaranteed": true,
+    "return_of_premium": false,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "payout_options": "Lump sum or instalments over 5/10/15 years",
+     "women_or_nonsmoker_discount": true,
+     "increasing_cover_option": true
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Level or increasing cover",
+    "Instalment payout option",
+    "Lower rates for women and non-smokers",
+    "High sum assured rebate"
+   ],
    "riders_available": [],
-   "online_purchase": null,
+   "online_purchase": false,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Offline pure term plan for young buyers aged 18-45 wanting high cover.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-yuva-term-875-512n355v01",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1456130/Sales_brochure_LICs_Yuva+Term_30092025.pdf/d5d21b37-def6-fcf1-fd03-a4632db92e2a?t=1745398050726"
    },
    "sources": [
-    "https://licindia.in/web/guest/term-assurance-plans"
+    "https://licindia.in/documents/20121/1456130/Sales_brochure_LICs_Yuva+Term_30092025.pdf/d5d21b37-def6-fcf1-fd03-a4632db92e2a?t=1745398050726"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 875"
   },
   {
@@ -1980,55 +2023,85 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Level Sum Assured",
+     "summary": "Fixed cover."
+    },
+    {
+     "name": "Increasing Sum Assured",
+     "summary": "Cover rises 10% a year from year 6 to 15, reaching 2x."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 80,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 40,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single",
+     "Limited (term-5 or term-10)",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
+    "min_sum_assured_inr": 5000000,
+    "max_sum_assured_text": "No limit",
     "notes": null
    },
    "benefits": {
-    "death": null,
+    "death": "Sum assured (level or increasing), lump sum or instalments over 5-15 years.",
     "maturity": null,
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
+    "guaranteed": true,
+    "return_of_premium": false,
     "loan": null,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "payout_options": "Lump sum or instalments over 5/10/15 years",
+     "women_or_nonsmoker_discount": true,
+     "increasing_cover_option": true
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
-   "riders_available": [],
-   "online_purchase": null,
-   "channels": [],
+   "key_features": [
+    "Online-only term plan",
+    "Level or increasing cover",
+    "Instalment payout option",
+    "Accident benefit rider"
+   ],
+   "riders_available": [
+    "LIC's Accident Benefit Rider"
+   ],
+   "online_purchase": true,
+   "channels": [
+    "Direct/Online"
+   ],
    "tax_benefits": null,
-   "description": null,
+   "description": "Online pure term plan with level or increasing cover for buyers wanting low-cost protection.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-tech-term-954-512n351v01",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/290753/LIC_New+Tech+Term_Sales+Brochure_4+inch+x+9+inch_Eng+(2).pdf/d75b9948-b9e3-2ba1-9886-066a1bee6909?t=1741085687365"
    },
    "sources": [
-    "https://licindia.in/web/guest/term-assurance-plans"
+    "https://licindia.in/documents/20121/290753/LIC_New+Tech+Term_Sales+Brochure_4+inch+x+9+inch_Eng+(2).pdf/d75b9948-b9e3-2ba1-9886-066a1bee6909?t=1741085687365"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 954"
   },
   {
@@ -2361,30 +2434,39 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Options A-J",
+     "summary": "Ten immediate annuity options: life, guaranteed periods, increasing, return of purchase price and joint life."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 25,
+    "entry_age_max_years": 100,
     "maturity_age_max_years": null,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "min_single_premium_inr": 100000,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Entry 25-85 for most options (100 for Option F); minimum purchase price Rs 10 lakh at ages 25-29; minimum annuity Rs 1,000/month or Rs 12,000/year."
    },
    "benefits": {
-    "death": null,
+    "death": "Depends on option: nil, balance of guaranteed period, return of purchase price (F, J) or continued annuity to the joint life.",
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
+    "survival_income": "Annuity for life paid monthly to yearly in arrears.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
@@ -2392,24 +2474,35 @@
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "annuity_options_count": 10,
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true,
+     "return_of_purchase_price": true,
+     "min_purchase_price_inr": 100000
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Single-premium immediate annuity",
+    "Ten annuity options",
+    "Single or joint life",
+    "Loan under return-of-purchase-price options"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Single-premium immediate annuity giving guaranteed lifelong pension, for retirees converting a lump sum into income.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-jeevan-akshay-vii-plan-no.-857-uin-512n337v07-",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1319704/LIC_Jeevan+Akshay+VII_Sales+Brochure_4+inch+x+9+inch_Eng+_20082025.pdf"
    },
    "sources": [
-    "https://licindia.in/web/guest/pension-plan"
+    "https://licindia.in/documents/20121/1319704/LIC_Jeevan+Akshay+VII_Sales+Brochure_4+inch+x+9+inch_Eng+_20082025.pdf"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 857"
   },
   {
@@ -2428,30 +2521,43 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Single life",
+     "summary": "Deferred annuity for one life."
+    },
+    {
+     "name": "Joint life",
+     "summary": "Annuity continues to the second annuitant."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 30,
+    "entry_age_max_years": 79,
+    "maturity_age_max_years": 80,
+    "policy_term_min_years": 1,
+    "policy_term_max_years": 5,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "min_single_premium_inr": 150000,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Deferment 1-5 years; vesting by age 80; minimum annuity Rs 1,000/month."
    },
    "benefits": {
-    "death": null,
+    "death": "Higher of purchase price plus additional benefit less annuity paid, or 105% of purchase price; lump sum, annuity or instalments.",
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
+    "survival_income": "Guaranteed annuity for life after deferment.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
@@ -2459,24 +2565,36 @@
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "annuity_options_count": 2,
+     "immediate_or_deferred": "Deferred",
+     "joint_life": true,
+     "return_of_purchase_price": true,
+     "min_purchase_price_inr": 150000,
+     "max_deferment_years": 5
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Single-premium deferred annuity",
+    "Rates locked at purchase",
+    "Single or joint life",
+    "Flexible death benefit payout"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Single-premium deferred annuity that locks in pension rates for people planning income a few years ahead.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-jeevan-shanti-plan-no.-758-uin-512n338v08-",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/102400/Lic+NEW+Jeevan+Shanti++2025+_Eng_Singal+page+21.08.2025.pdf/fc28fe4a-0416-e098-38fd-f17603b84ab9?t=1755870219109"
    },
    "sources": [
-    "https://licindia.in/web/guest/pension-plan"
+    "https://licindia.in/documents/20121/102400/Lic+NEW+Jeevan+Shanti++2025+_Eng_Singal+page+21.08.2025.pdf/fc28fe4a-0416-e098-38fd-f17603b84ab9?t=1755870219109"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 758"
   },
   {
@@ -2819,55 +2937,79 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Option 1",
+     "summary": "Sum assured 1.25x single premium; entry up to 70."
+    },
+    {
+     "name": "Option 2",
+     "summary": "Sum assured 10x single premium; entry up to 35, 10-year term."
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 0.25,
+    "entry_age_max_years": 70,
+    "maturity_age_max_years": 85,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 25,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "min_single_premium_inr": 125000,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of sum assured or fund value after risk start.",
+    "maturity": "Unit fund value.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
-    "other": null
+    "partial_withdrawal": true,
+    "other": "Guaranteed additions of 3-7% of single premium at years 6, 10, 15, 20, 25."
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 4,
+     "fmc_max_pct": 1.35,
+     "loyalty_additions": "Guaranteed additions 3-7% of single premium",
+     "free_switches_per_year": 4,
+     "premium_allocation_charge": "3.3% offline, 1.5% online"
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Single-premium ULIP",
+    "Choice of 1.25x or 10x cover",
+    "Guaranteed additions at set years",
+    "Four funds, four free switches a year"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Single-premium ULIP with guaranteed additions for lump-sum investors wanting market returns and life cover.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-nivesh-plus",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/103490/LIC_Nivesh+Plus+_Sales+Brochure+Eng..pdf/648a7ca6-8776-5cd4-a017-b2346dc8120a?t=1760361290296"
    },
    "sources": [
-    "https://licindia.in/web/guest/unit-linked-plans"
+    "https://licindia.in/documents/20121/103490/LIC_Nivesh+Plus+_Sales+Brochure+Eng..pdf/648a7ca6-8776-5cd4-a017-b2346dc8120a?t=1760361290296"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 749"
   },
   {
