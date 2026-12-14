@@ -898,53 +898,69 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 0.08,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 20,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Limited (term minus 5)"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
+    "min_sum_assured_inr": 125000,
+    "max_sum_assured_text": "No limit",
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of 125% of sum assured or 7x annual premium, plus guaranteed additions; min 105% of premiums.",
+    "maturity": "Sum assured plus guaranteed additions.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": true,
     "return_of_premium": null,
-    "loan": null,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "None",
+     "illustrative_return": "Guaranteed additions 6% of annual premiums paid each year plus incentives"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed additions of 6% of premiums each year",
+    "Extra additions for high cover and online purchase",
+    "15-20 year terms, pay for 5 years less",
+    "Instalment payout option"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Non-par guaranteed endowment with yearly guaranteed additions for savers wanting a fixed maturity sum.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-bima-jyoti",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1850013/New+Bima+Jyoti+Sales+Brochure_English.pdf/05d091ee-bcb3-281d-999f-4027f78cd07a?t=1786362691791"
    },
    "sources": [
-    "https://licindia.in/lic-s-bima-jyoti-new"
+    "https://licindia.in/documents/20121/1850013/New+Bima+Jyoti+Sales+Brochure_English.pdf/05d091ee-bcb3-281d-999f-4027f78cd07a?t=1786362691791"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-11-16",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 890"
   },
   {
@@ -1422,53 +1438,68 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 13,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 70,
+    "policy_term_min_years": 20,
+    "policy_term_max_years": 20,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Limited 15"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
+    "min_sum_assured_inr": 200000,
+    "max_sum_assured_text": "No limit",
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "death": "Higher of 125% of sum assured or 7x annual premium, plus bonuses; min 105% of premiums.",
+    "maturity": "40% of sum assured plus bonuses.",
+    "survival_income": "20% of sum assured at years 5, 10 and 15.",
+    "guaranteed": false,
     "return_of_premium": null,
-    "loan": null,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "bonus_type": "Reversionary"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Money-back of 20% every 5 years",
+    "Simple reversionary and final bonuses",
+    "High sum assured rebate",
+    "Optional riders"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Participating 20-year money-back plan for savers wanting periodic payouts with life cover.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-money-back-plan-20-years",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1319704/LIC_Money+Back+20+yrs+Sales+Brochure+Eng_06112025.pdf/f5e34f06-86b6-c2d3-6531-3351d36a5e77?t=1762495378862"
    },
    "sources": [
-    "https://licindia.in/web/guest/money-back-plans"
+    "https://licindia.in/documents/20121/1319704/LIC_Money+Back+20+yrs+Sales+Brochure+Eng_06112025.pdf/f5e34f06-86b6-c2d3-6531-3351d36a5e77?t=1762495378862"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 720"
   },
   {
@@ -2695,7 +2726,7 @@
    "name": "LIC's Smart Pension",
    "segment": "Individual",
    "category": "Pension & Annuity",
-   "plan_structure": null,
+   "plan_structure": "Immediate Annuity",
    "sub_category": null,
    "linkage": "Non-Linked",
    "participation": "Non-Par",
@@ -2708,53 +2739,68 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 100,
     "maturity_age_max_years": null,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "min_single_premium_inr": 100000,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Max entry 85 for most options (65-70 for E options, 100 for F); minimum annuity Rs 1,000/month."
    },
    "benefits": {
-    "death": null,
+    "death": "Depends on option: nil, balance or full return of purchase price.",
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
-    "other": null
+    "survival_income": "Immediate annuity for life.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": true,
+    "partial_withdrawal": true,
+    "other": "Liquidity option (F, J): up to 60% of purchase price after 5 years."
    },
    "category_details": {
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "annuity_options_count": 21,
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true,
+     "return_of_purchase_price": true,
+     "min_purchase_price_inr": 100000
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "21 annuity options (14 single, 7 joint)",
+    "Liquidity option for partial access",
+    "Higher rates for bigger purchase prices",
+    "Loan on return-of-purchase-price options"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Single-premium immediate annuity with many options and partial liquidity, for retirees wanting lifelong income.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-smart-pension",
-    "brochure": null
+    "brochure": "https://licindia.in/documents/20121/1308934/Group-Sales_Literature_Smart+Pesnion_04122024.pdf/ce3421cc-b61a-9c8d-2014-eafeac8aa594?t=1740392394089"
    },
    "sources": [
-    "https://licindia.in/web/guest/pension-plan"
+    "https://licindia.in/documents/20121/1308934/Group-Sales_Literature_Smart+Pesnion_04122024.pdf/ce3421cc-b61a-9c8d-2014-eafeac8aa594?t=1740392394089"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-14",
    "alt_code": "Plan 879"
   },
   {
