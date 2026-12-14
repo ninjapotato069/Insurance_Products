@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-07T17:28+05:30",
+ "run_at": "2026-12-14T23:24+05:30",
  "source": "github-actions",
  "product_pages": {
-  "ok": 33,
+  "ok": 32,
   "failed": [
    {
     "company_id": "icici",
@@ -137,9 +137,13 @@
    {
     "company_id": "creditaccess",
     "url": "https://www.creditaccesslife.in/"
+   },
+   {
+    "company_id": "sahara",
+    "url": "https://www.policybazaar.com/insurance-companies/sahara-life-insurance"
    }
   ],
-  "flags_added": 12,
+  "flags_added": 10,
   "unmatched": []
  },
  "apps_discovered": [],
@@ -147,6 +151,5 @@
   "android_ok": 18,
   "ios_ok": 18,
   "failed": []
- },
- "ratings_run_at": "2026-12-14T20:27+05:30"
+ }
 }

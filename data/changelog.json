@@ -967,5 +967,115 @@
   "details": "USD-denominated ULIP from GIFT City for NRIs, sold via Policybazaar; Wealth, Wealth Plus and Wealth Forever options.",
   "source": "https://www.uniindia.com/prnewswire/canara-hsbc-life-insurance-introduces-global-wealth-plan-on-policybazaar-offers-access-to-insurance/218678",
   "status": "done"
+ },
+ {
+  "id": "2026-12-14-axismax-new_version-104N122V28",
+  "date": "2026-12-14",
+  "company_id": "axismax",
+  "type": "new_version",
+  "uin": "104N122V28",
+  "title": "104N122V28 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-axismax-missing_uin-104N122V27",
+  "date": "2026-12-14",
+  "company_id": "axismax",
+  "type": "missing_uin",
+  "uin": "104N122V27",
+  "title": "Axis Max Life Smart Guaranteed Pension Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-bajaj-new_version-116N169V19",
+  "date": "2026-12-14",
+  "company_id": "bajaj",
+  "type": "new_version",
+  "uin": "116N169V19",
+  "title": "116N169V19 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-bajaj-missing_uin-116L218V01",
+  "date": "2026-12-14",
+  "company_id": "bajaj",
+  "type": "missing_uin",
+  "uin": "116L218V01",
+  "title": "Bajaj Life Smart Wealth Goal VII is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-bajaj-missing_uin-116N169V18",
+  "date": "2026-12-14",
+  "company_id": "bajaj",
+  "type": "missing_uin",
+  "uin": "116N169V18",
+  "title": "Bajaj Life Saral Pension is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-tataaia-new_version-110N150V09",
+  "date": "2026-12-14",
+  "company_id": "tataaia",
+  "type": "new_version",
+  "uin": "110N150V09",
+  "title": "110N150V09 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-tataaia-new_version-110N161V14",
+  "date": "2026-12-14",
+  "company_id": "tataaia",
+  "type": "new_version",
+  "uin": "110N161V14",
+  "title": "110N161V14 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-tataaia-new_version-110N163V16",
+  "date": "2026-12-14",
+  "company_id": "tataaia",
+  "type": "new_version",
+  "uin": "110N163V16",
+  "title": "110N163V16 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-pnbmetlife-new_version-117N095V11",
+  "date": "2026-12-14",
+  "company_id": "pnbmetlife",
+  "type": "new_version",
+  "uin": "117N095V11",
+  "title": "117N095V11 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.pnbmetlife.com/active-plans.html",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-14-pnbmetlife-missing_uin-117N095V10",
+  "date": "2026-12-14",
+  "company_id": "pnbmetlife",
+  "type": "missing_uin",
+  "uin": "117N095V10",
+  "title": "PNB MetLife Immediate Annuity Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.pnbmetlife.com/active-plans.html",
+  "status": "needs_review"
  }
 ]
