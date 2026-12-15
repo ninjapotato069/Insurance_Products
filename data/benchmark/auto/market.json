@@ -771,12 +771,12 @@
   "icici": {
    "symbol": "ICICIPRULI.NS",
    "currency": "INR",
-   "close": 458.0,
-   "as_of": "2026-12-11",
-   "chg_1d_pct": 0.7,
-   "ret_1m_pct": 1.78,
-   "ret_1y_pct": -7.87,
-   "ret_ytd_pct": -7.87,
+   "close": 464.0,
+   "as_of": "2026-12-14",
+   "chg_1d_pct": 1.31,
+   "ret_1m_pct": 0.63,
+   "ret_1y_pct": -6.67,
+   "ret_ytd_pct": -6.67,
    "high_52w": 522.35,
    "low_52w": 407.0,
    "weekly": [
@@ -867,6 +867,10 @@
     [
      "2026-12-11",
      458.0
+    ],
+    [
+     "2026-12-14",
+     464.0
     ]
    ],
    "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)",
@@ -1385,6 +1389,6 @@
    "pure_play": false
   }
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
