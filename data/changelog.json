@@ -1086,5 +1086,14 @@
   "title": "Android app rating 4.72 → 4.56",
   "source": "https://play.google.com/store/apps/details?id=com.bajaj.life",
   "status": "done"
+ },
+ {
+  "id": "2026-12-18-bajaj-rating-android",
+  "date": "2026-12-18",
+  "company_id": "bajaj",
+  "type": "rating_change",
+  "title": "Android app rating 4.56 → 4.43",
+  "source": "https://play.google.com/store/apps/details?id=com.bajaj.life",
+  "status": "done"
  }
 ]

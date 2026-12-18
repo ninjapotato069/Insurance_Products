@@ -3,7 +3,7 @@
   "axismax": {
    "url": "https://www.axismaxlife.com/",
    "readable": true,
-   "text_chars": 191529,
+   "text_chars": 191457,
    "links": 389,
    "signals": {
     "whatsapp": true,
@@ -31,8 +31,8 @@
    "https": true,
    "html_kb": 1619,
    "status": 200,
-   "load_seconds": 2.42,
-   "checked_on": "2026-12-17"
+   "load_seconds": 2.31,
+   "checked_on": "2026-12-18"
   },
   "creditaccess": {
    "url": "https://www.creditaccesslife.in/",
@@ -64,8 +64,8 @@
    "https": true,
    "html_kb": 139,
    "status": 200,
-   "load_seconds": 1.16,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.25,
+   "checked_on": "2026-12-18"
   },
   "bajaj": {
    "url": "https://www.bajajlifeinsurance.com/",
@@ -98,8 +98,8 @@
    "https": true,
    "html_kb": 942,
    "status": 200,
-   "load_seconds": 0.03,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.42,
+   "checked_on": "2026-12-18"
   },
   "lic": {
    "url": "https://licindia.in/",
@@ -132,14 +132,14 @@
    "https": true,
    "html_kb": 361,
    "status": 200,
-   "load_seconds": 0.04,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.21,
+   "checked_on": "2026-12-18"
   },
   "tataaia": {
    "url": "https://www.tataaia.com/",
    "readable": true,
    "text_chars": 101563,
-   "links": 1154,
+   "links": 1159,
    "signals": {
     "whatsapp": false,
     "chatbot": true,
@@ -164,10 +164,10 @@
     "youtube"
    ],
    "https": true,
-   "html_kb": 1060,
+   "html_kb": 1066,
    "status": 200,
-   "load_seconds": 0.12,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.23,
+   "checked_on": "2026-12-18"
   },
   "indiafirst": {
    "url": "https://www.indiafirstlife.com/",
@@ -200,8 +200,8 @@
    "https": true,
    "html_kb": 1409,
    "status": 200,
-   "load_seconds": 2.91,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.77,
+   "checked_on": "2026-12-18"
   },
   "generalicentral": {
    "url": "https://www.generalicentrallife.com/",
@@ -234,13 +234,13 @@
    "https": true,
    "html_kb": 280,
    "status": 200,
-   "load_seconds": 0.05,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.77,
+   "checked_on": "2026-12-18"
   },
   "hdfc": {
    "url": "https://www.hdfclife.com/",
    "readable": true,
-   "text_chars": 95346,
+   "text_chars": 95372,
    "links": 1177,
    "signals": {
     "whatsapp": true,
@@ -268,8 +268,8 @@
    "https": true,
    "html_kb": 1623,
    "status": 200,
-   "load_seconds": 0.04,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.09,
+   "checked_on": "2026-12-18"
   },
   "pramerica": {
    "url": "https://pramericalife.in/",
@@ -302,8 +302,8 @@
    "https": true,
    "html_kb": 303,
    "status": 200,
-   "load_seconds": 3.23,
-   "checked_on": "2026-12-17"
+   "load_seconds": 3.44,
+   "checked_on": "2026-12-18"
   },
   "pnbmetlife": {
    "url": "https://www.pnbmetlife.com/",
@@ -336,8 +336,8 @@
    "https": true,
    "html_kb": 455,
    "status": 200,
-   "load_seconds": 0.04,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.24,
+   "checked_on": "2026-12-18"
   },
   "indiapost": {
    "url": "https://pli.indiapost.gov.in/",
@@ -364,8 +364,8 @@
    "https": true,
    "html_kb": 3,
    "status": 200,
-   "load_seconds": 1.33,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.75,
+   "checked_on": "2026-12-18"
   },
   "sbi": {
    "url": "https://www.sbilife.co.in/",
@@ -398,13 +398,13 @@
    "https": true,
    "html_kb": 951,
    "status": 200,
-   "load_seconds": 1.35,
-   "checked_on": "2026-12-17"
+   "load_seconds": 2.53,
+   "checked_on": "2026-12-18"
   },
   "bandhan": {
    "url": "https://www.bandhanlife.com/",
    "readable": true,
-   "text_chars": 74550,
+   "text_chars": 74466,
    "links": 268,
    "signals": {
     "whatsapp": true,
@@ -430,10 +430,10 @@
     "youtube"
    ],
    "https": true,
-   "html_kb": 527,
+   "html_kb": 526,
    "status": 200,
-   "load_seconds": 0.84,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.94,
+   "checked_on": "2026-12-18"
   },
   "acko": {
    "url": "https://www.acko.com/life-insurance/",
@@ -466,8 +466,8 @@
    "https": true,
    "html_kb": 681,
    "status": 200,
-   "load_seconds": 0.63,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.08,
+   "checked_on": "2026-12-18"
   },
   "absli": {
    "url": "https://lifeinsurance.adityabirlacapital.com/",
@@ -500,14 +500,14 @@
    "https": true,
    "html_kb": 405,
    "status": 200,
-   "load_seconds": 2.21,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.46,
+   "checked_on": "2026-12-18"
   },
   "indusindnippon": {
    "url": "https://www.indusindnipponlife.com/",
    "readable": true,
-   "text_chars": 66975,
-   "links": 428,
+   "text_chars": 67094,
+   "links": 432,
    "signals": {
     "whatsapp": true,
     "chatbot": true,
@@ -532,10 +532,10 @@
     "youtube"
    ],
    "https": true,
-   "html_kb": 1106,
+   "html_kb": 1109,
    "status": 200,
-   "load_seconds": 1.34,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.41,
+   "checked_on": "2026-12-18"
   },
   "aviva": {
    "url": "https://www.avivaindia.com/",
@@ -568,8 +568,8 @@
    "https": true,
    "html_kb": 32,
    "status": 200,
-   "load_seconds": 1.44,
-   "checked_on": "2026-12-17"
+   "load_seconds": 0.91,
+   "checked_on": "2026-12-18"
   },
   "ageasfederal": {
    "url": "https://www.ageasfederal.com/",
@@ -602,8 +602,8 @@
    "https": true,
    "html_kb": 2118,
    "status": 200,
-   "load_seconds": 1.6,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.87,
+   "checked_on": "2026-12-18"
   },
   "bharti": {
    "url": "https://www.bhartiaxa.com/",
@@ -630,13 +630,13 @@
    "https": true,
    "html_kb": 190,
    "status": 200,
-   "load_seconds": 1.77,
-   "checked_on": "2026-12-17"
+   "load_seconds": 2.89,
+   "checked_on": "2026-12-18"
   },
   "shriram": {
    "url": "https://www.shriramlife.com/",
    "readable": true,
-   "text_chars": 19813,
+   "text_chars": 19798,
    "links": 327,
    "signals": {
     "whatsapp": true,
@@ -662,10 +662,10 @@
     "youtube"
    ],
    "https": true,
-   "html_kb": 646,
+   "html_kb": 655,
    "status": 200,
-   "load_seconds": 1.22,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.36,
+   "checked_on": "2026-12-18"
   },
   "edelweiss": {
    "url": "https://www.edelweisslife.in/",
@@ -697,12 +697,12 @@
    "https": true,
    "html_kb": 377,
    "status": 200,
-   "load_seconds": 1.71,
-   "checked_on": "2026-12-17"
+   "load_seconds": 1.99,
+   "checked_on": "2026-12-18"
   },
   "canarahsbc": {
    "url": "https://www.canarahsbclife.com/",
-   "readable": true,
+   "readable": false,
    "text_chars": 46736,
    "links": 613,
    "signals": {
@@ -730,36 +730,37 @@
    ],
    "https": true,
    "html_kb": 726,
-   "status": 200,
+   "status": 403,
    "load_seconds": 0.33,
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-18",
+   "note": "page returned HTTP 403; earlier signals kept"
   },
   "godigit": {
    "status": 403,
    "readable": false,
-   "checked_on": "2026-12-17",
+   "checked_on": "2026-12-18",
    "note": "page returned HTTP 403"
   },
   "icici": {
    "status": 403,
    "readable": false,
-   "checked_on": "2026-12-17",
+   "checked_on": "2026-12-18",
    "note": "page returned HTTP 403"
   },
   "kotak": {
    "status": 202,
    "readable": false,
-   "checked_on": "2026-12-17",
+   "checked_on": "2026-12-18",
    "note": "page returned HTTP 202"
   },
   "sud": {
    "status": 403,
    "readable": false,
-   "checked_on": "2026-12-17",
+   "checked_on": "2026-12-18",
    "note": "page returned HTTP 403"
   }
  },
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "signals": [
   {
    "key": "whatsapp",
