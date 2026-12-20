@@ -259,12 +259,12 @@
   "lic": {
    "symbol": "LICI.NS",
    "currency": "INR",
-   "close": 413.9,
-   "as_of": "2026-12-17",
-   "chg_1d_pct": -0.02,
-   "ret_1m_pct": 4.07,
-   "ret_1y_pct": -1.98,
-   "ret_ytd_pct": -2.93,
+   "close": 414.6,
+   "as_of": "2026-12-18",
+   "chg_1d_pct": 0.17,
+   "ret_1m_pct": 3.65,
+   "ret_1y_pct": -2.15,
+   "ret_ytd_pct": -2.77,
    "high_52w": 450.92,
    "low_52w": 362.83,
    "weekly": [
@@ -505,8 +505,8 @@
      406.75
     ],
     [
-     "2026-12-17",
-     413.9
+     "2026-12-18",
+     414.6
     ]
    ],
    "entity": "Life Insurance Corporation of India",
@@ -515,12 +515,12 @@
   "sbi": {
    "symbol": "SBILIFE.NS",
    "currency": "INR",
-   "close": 1812.5,
-   "as_of": "2026-12-17",
-   "chg_1d_pct": 0.47,
-   "ret_1m_pct": -0.14,
-   "ret_1y_pct": -9.83,
-   "ret_ytd_pct": -11.17,
+   "close": 1809.7,
+   "as_of": "2026-12-18",
+   "chg_1d_pct": -0.15,
+   "ret_1m_pct": 1.21,
+   "ret_1y_pct": -10.16,
+   "ret_ytd_pct": -11.31,
    "high_52w": 2109.6,
    "low_52w": 1633.0,
    "weekly": [
@@ -761,8 +761,8 @@
      1787.0
     ],
     [
-     "2026-12-17",
-     1812.5
+     "2026-12-18",
+     1809.7
     ]
    ],
    "entity": "SBI Life Insurance Company Ltd",
@@ -771,12 +771,12 @@
   "icici": {
    "symbol": "ICICIPRULI.NS",
    "currency": "INR",
-   "close": 455.2,
-   "as_of": "2026-12-17",
-   "chg_1d_pct": -2.56,
-   "ret_1m_pct": 0.44,
-   "ret_1y_pct": -8.44,
-   "ret_ytd_pct": -8.44,
+   "close": 451.9,
+   "as_of": "2026-12-18",
+   "chg_1d_pct": -0.72,
+   "ret_1m_pct": 1.7,
+   "ret_1y_pct": -9.1,
+   "ret_ytd_pct": -9.1,
    "high_52w": 522.35,
    "low_52w": 407.0,
    "weekly": [
@@ -869,8 +869,8 @@
      458.0
     ],
     [
-     "2026-12-17",
-     455.2
+     "2026-12-18",
+     451.9
     ]
    ],
    "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)",
@@ -1389,6 +1389,6 @@
    "pure_play": false
   }
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
