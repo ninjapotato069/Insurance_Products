@@ -1,0 +1,1485 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-2A-+Profit+and+Loss+Account+for+the+period+ended+31.03.2026.pdf/1e25f4e5-a505-7174-d98d-8a947568cd5e?t=1779365561111",
+  "error": "HTTPSConnectionPool(host='www.licindia.in', port=443): Max retries exceeded with url: /documents/20121/1772783/L-2A-+Profit+and+Loss+Account+for+the+period+ended+31.03.2026.pdf/1e25f4e5-a505-7174-d98d",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-2A-+Profit+and+Loss+Account+for+the+period+ended+31.03.2026.pdf/1e25f4e5-a505-7174-d98d-8a947568cd5e?t=1779365561111",
+  "content_type": "application/pdf",
+  "file": "01_1e25f4e5-a505-7174-d98d-8a947568cd5e.pdf",
+  "bytes": 241263,
+  "sha256": "e0d02da67d2723a7b2a9dc63c2dc645b9cfadba91fd6a3180f26df9ad03a513d"
+ },
+ {
+  "n": 2,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-3A-+Balance+Sheet+as+on+31.03.2026.pdf/60097514-6380-0828-cb6c-8339386b0dc9?t=1779365560483",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-3A-+Balance+Sheet+as+on+31.03.2026.pdf/60097514-6380-0828-cb6c-8339386b0dc9?t=1779365560483",
+  "content_type": "application/pdf",
+  "file": "02_60097514-6380-0828-cb6c-8339386b0dc9.pdf",
+  "bytes": 249601,
+  "sha256": "bd2b707ca9569e766bb40deb8b701ad69133ca3f11a2a5cb3c3a19e3d702dafe"
+ },
+ {
+  "n": 3,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-4-+Premiums+up+to+the+quarter+ended+31.03.2026.pdf/74e18736-a082-fb17-6476-0786b39b7e7b?t=1779365559907",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-4-+Premiums+up+to+the+quarter+ended+31.03.2026.pdf/74e18736-a082-fb17-6476-0786b39b7e7b?t=1779365559907",
+  "content_type": "application/pdf",
+  "file": "03_74e18736-a082-fb17-6476-0786b39b7e7b.pdf",
+  "bytes": 137235,
+  "sha256": "e64f512a5155b75991c897042e498817830d20a6fe2d7d25b59ec61fe420b913"
+ },
+ {
+  "n": 4,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-5-+Commission+up+to+the+quarter+ended+31.03.2026.pdf/8a96582b-907a-9551-1189-6385f23a430d?t=1779365559316",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-5-+Commission+up+to+the+quarter+ended+31.03.2026.pdf/8a96582b-907a-9551-1189-6385f23a430d?t=1779365559316",
+  "content_type": "application/pdf",
+  "file": "04_8a96582b-907a-9551-1189-6385f23a430d.pdf",
+  "bytes": 424271,
+  "sha256": "6d0f52bfc4ece7876aa413bbea60deb372c3f7ca19ef18da2fc18346118d5077"
+ },
+ {
+  "n": 5,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-6-+Operating+Esxpenses+up+to+the+quarter+ended+31.03.2026.pdf/d4803df1-b7fd-360d-5d88-5acb97e015d1?t=1779365558738",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-6-+Operating+Esxpenses+up+to+the+quarter+ended+31.03.2026.pdf/d4803df1-b7fd-360d-5d88-5acb97e015d1?t=1779365558738",
+  "content_type": "application/pdf",
+  "file": "05_d4803df1-b7fd-360d-5d88-5acb97e015d1.pdf",
+  "bytes": 151495,
+  "sha256": "4c7e6a3ba1967e21bca32852017d06f1a974e75fe26064f82307f72db1c0bb5e"
+ },
+ {
+  "n": 6,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-7-+Benefits+Paid+up+to+the+quarter+ended+31.03.2026.pdf/51078304-800c-8714-d09c-1b8dc0521db3?t=1779365558166",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-7-+Benefits+Paid+up+to+the+quarter+ended+31.03.2026.pdf/51078304-800c-8714-d09c-1b8dc0521db3?t=1779365558166",
+  "content_type": "application/pdf",
+  "file": "06_51078304-800c-8714-d09c-1b8dc0521db3.pdf",
+  "bytes": 147260,
+  "sha256": "ae13aed99ab601b0f048d22ebf5e774173614cc32bdeb8971c83104ca652145e"
+ },
+ {
+  "n": 7,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-22-+Analytical+Ratios+31.03.2026.pdf/d23e95ff-2a16-997c-7872-a1fa4e261a10?t=1779365546858",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-22-+Analytical+Ratios+31.03.2026.pdf/d23e95ff-2a16-997c-7872-a1fa4e261a10?t=1779365546858",
+  "content_type": "application/pdf",
+  "file": "07_d23e95ff-2a16-997c-7872-a1fa4e261a10.pdf",
+  "bytes": 386001,
+  "sha256": "8000247fcb3fed27399950859cfc019c3f4f5181ed79b4c6a2b69ccd9d9dddad"
+ },
+ {
+  "n": 8,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-37+Business+Aquisition+through+different+channels%28Group%29_31032026.pdf/440c357d-8049-df12-9061-0358888c8b44?t=1779368033777",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-37+Business+Aquisition+through+different+channels%28Group%29_31032026.pdf/440c357d-8049-df12-9061-0358888c8b44?t=1779368033777",
+  "content_type": "application/pdf",
+  "file": "08_440c357d-8049-df12-9061-0358888c8b44.pdf",
+  "bytes": 533034,
+  "sha256": "570af279c9efe5f1f7b976521f04ad99581ded1386edd0199aa6db21a892dce6"
+ },
+ {
+  "n": 9,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-31.03.2026.pdf/d8cddd8d-6d81-dada-41c4-8ea1ed02a826?t=1779370480628",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-31.03.2026.pdf/d8cddd8d-6d81-dada-41c4-8ea1ed02a826?t=1779370480628",
+  "content_type": "application/pdf",
+  "file": "09_d8cddd8d-6d81-dada-41c4-8ea1ed02a826.pdf",
+  "bytes": 308180,
+  "sha256": "139c6fe58c33bc2b5aac10e8c5140b62be11f921dbb0edbe9c4ee6b8dd1cc53e"
+ },
+ {
+  "n": 10,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-40+Quarterly+claims+data++for+the+quarter+ending+31.03.2026.pdf/0444866e-c2e4-0584-ac01-feb52b7322de?t=1779369869416",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-40+Quarterly+claims+data++for+the+quarter+ending+31.03.2026.pdf/0444866e-c2e4-0584-ac01-feb52b7322de?t=1779369869416",
+  "content_type": "application/pdf",
+  "file": "10_0444866e-c2e4-0584-ac01-feb52b7322de.pdf",
+  "bytes": 336930,
+  "sha256": "2f32568e751ddfd7b0c1335187c312325ec1af872769dcbe98e586830ea798e2"
+ },
+ {
+  "n": 11,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-40+Quarterly+claims+data++up+to+the++quarter+ending+31.03.2026.pdf/847518b5-2088-88f0-5b8d-88b7b549cf19?t=1779369868773",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-40+Quarterly+claims+data++up+to+the++quarter+ending+31.03.2026.pdf/847518b5-2088-88f0-5b8d-88b7b549cf19?t=1779369868773",
+  "content_type": "application/pdf",
+  "file": "11_847518b5-2088-88f0-5b8d-88b7b549cf19.pdf",
+  "bytes": 334458,
+  "sha256": "a3e957fff5f82350b7c773bdbf477d2317dfcab6f26e5b86186431f6d46548a9"
+ },
+ {
+  "n": 12,
+  "url": "https://www.licindia.in/documents/20121/1772783/L-45_Office_Information_as_on_31_03_2026.pdf/d55d9680-f87e-f91b-b76f-f8c01e847063?t=1777894372468",
+  "status": 200,
+  "final_url": "https://www.licindia.in/documents/20121/1772783/L-45_Office_Information_as_on_31_03_2026.pdf/d55d9680-f87e-f91b-b76f-f8c01e847063?t=1777894372468",
+  "content_type": "application/pdf",
+  "file": "12_d55d9680-f87e-f91b-b76f-f8c01e847063.pdf",
+  "bytes": 144134,
+  "sha256": "de77254b538ecf6b9337b43687d53932cc85ac0e840f1b8089e8b7f8ee50e823"
+ },
+ {
+  "n": 13,
+  "url": "https://licindia.in/documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021",
+  "error": "HTTPSConnectionPool(host='licindia.in', port=443): Max retries exceeded with url: /documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021 (Caused by SSLError(SSLEOFErr",
+  "status": 503,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021",
+  "content_type": "",
+  "file": "13_eaef46f2-6850-35b7-8d2b-2ffc052e2bd3.bin",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "n": 14,
+  "url": "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617",
+  "content_type": "application/pdf",
+  "file": "14_329143a0-34df-1136-622c-f11e9188a90a.pdf",
+  "bytes": 595616,
+  "sha256": "344f3854c3831fdde339fe66f14972e4859a9247c52dfdc5208b895a9d6b9f2b"
+ },
+ {
+  "n": 15,
+  "url": "https://licindia.in/documents/20121/1882055/L-4+Premium.pdf/5ecd935d-94f1-d7e2-5468-d6a5abbacb8c?t=1793883432361",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-4+Premium.pdf/5ecd935d-94f1-d7e2-5468-d6a5abbacb8c?t=1793883432361",
+  "content_type": "application/pdf",
+  "file": "15_5ecd935d-94f1-d7e2-5468-d6a5abbacb8c.pdf",
+  "bytes": 521061,
+  "sha256": "b4a1835ad0752bec14cbec40eafb6f1102abf242bccd9f40eddff6c4bc759f4e"
+ },
+ {
+  "n": 16,
+  "url": "https://licindia.in/documents/20121/1882055/L-5+Commission.pdf/be39036a-1975-3d9f-4099-74f9582961c0?t=1793883433050",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-5+Commission.pdf/be39036a-1975-3d9f-4099-74f9582961c0?t=1793883433050",
+  "content_type": "application/pdf",
+  "file": "16_be39036a-1975-3d9f-4099-74f9582961c0.pdf",
+  "bytes": 769637,
+  "sha256": "56a499d4496aef93c9f45e6b9ac80fe4865f99154e7201fa3d36403797f0c82a"
+ },
+ {
+  "n": 17,
+  "url": "https://licindia.in/documents/20121/1882055/L-6+Operating+Exp..pdf/5cceeaf0-71a6-5759-2d64-138a1bb0c653?t=1793883433667",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-6+Operating+Exp..pdf/5cceeaf0-71a6-5759-2d64-138a1bb0c653?t=1793883433667",
+  "content_type": "application/pdf",
+  "file": "17_5cceeaf0-71a6-5759-2d64-138a1bb0c653.pdf",
+  "bytes": 573891,
+  "sha256": "aba3e64d3c581228e9c0cccc486b5e257f2ef4f75ea25a540c19b2032c8e89f1"
+ },
+ {
+  "n": 18,
+  "url": "https://licindia.in/documents/20121/1882055/L-7+Benefit+paid.pdf/02768666-ced8-1b93-d23f-397d8c58be4d?t=1793883434295",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-7+Benefit+paid.pdf/02768666-ced8-1b93-d23f-397d8c58be4d?t=1793883434295",
+  "content_type": "application/pdf",
+  "file": "18_02768666-ced8-1b93-d23f-397d8c58be4d.pdf",
+  "bytes": 551539,
+  "sha256": "c1532c712b19c1b4081dbe5f0bd3cae3d680b4750c9afc026005ca18395cd9b2"
+ },
+ {
+  "n": 19,
+  "url": "https://licindia.in/documents/20121/1882055/L-22+Analytical+Ratios+30.09.2026.pdf/4217bec6-55e2-f87f-8e25-c46e28497df9?t=1793885259321",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-22+Analytical+Ratios+30.09.2026.pdf/4217bec6-55e2-f87f-8e25-c46e28497df9?t=1793885259321",
+  "content_type": "application/pdf",
+  "file": "19_4217bec6-55e2-f87f-8e25-c46e28497df9.pdf",
+  "bytes": 377123,
+  "sha256": "5b68f0db362472667ba5b8667f3752444c6b664e07afda815616900a10decc01"
+ },
+ {
+  "n": 20,
+  "url": "https://licindia.in/documents/20121/1882055/L-37+Business+Aquisition+through+different+channels%28Group%29.pdf/e4bdc588-dcbd-fcbf-ea76-bcef60818d50?t=1793882512247",
+  "status": 503,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-37+Business+Aquisition+through+different+channels%28Group%29.pdf/e4bdc588-dcbd-fcbf-ea76-bcef60818d50?t=1793882512247",
+  "content_type": "",
+  "file": "20_e4bdc588-dcbd-fcbf-ea76-bcef60818d50.bin",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "n": 21,
+  "url": "https://licindia.in/documents/20121/1882055/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-30.09.2026.pdf/5e600356-4ea6-52ea-b413-3178a5b13022?t=1793881741966",
+  "status": 503,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-30.09.2026.pdf/5e600356-4ea6-52ea-b413-3178a5b13022?t=1793881741966",
+  "content_type": "",
+  "file": "21_5e600356-4ea6-52ea-b413-3178a5b13022.bin",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "n": 22,
+  "url": "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++for+the+quarter+ending+30.09.2026.pdf/dd246b4e-41d0-285d-7fc6-8a8d554d38d3?t=1793877643679",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++for+the+quarter+ending+30.09.2026.pdf/dd246b4e-41d0-285d-7fc6-8a8d554d38d3?t=1793877643679",
+  "content_type": "application/pdf",
+  "file": "22_dd246b4e-41d0-285d-7fc6-8a8d554d38d3.pdf",
+  "bytes": 252198,
+  "sha256": "121aac0e90b00001d9ee7daa9d91eb47a6e083a3c363a02e71b19bff3e2648cc"
+ },
+ {
+  "n": 23,
+  "url": "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++up+to+the++quarter+ending+30.09.2026.pdf/48f35d07-d687-6536-4cd9-25c94aa6378e?t=1793877643031",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-40+Quarterly+claims+data++up+to+the++quarter+ending+30.09.2026.pdf/48f35d07-d687-6536-4cd9-25c94aa6378e?t=1793877643031",
+  "content_type": "application/pdf",
+  "file": "23_48f35d07-d687-6536-4cd9-25c94aa6378e.pdf",
+  "bytes": 249248,
+  "sha256": "69fb46d8eef886e2690425e45eb163777dbd951ae27f1bd9e30b26eed4a8cbfb"
+ },
+ {
+  "n": 24,
+  "url": "https://licindia.in/documents/20121/1882055/L-45_Office_Information_as_on_30092026.pdf/37eef391-b97e-6c4a-0d16-60ba0676de75?t=1793775812167",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-45_Office_Information_as_on_30092026.pdf/37eef391-b97e-6c4a-0d16-60ba0676de75?t=1793775812167",
+  "content_type": "application/pdf",
+  "file": "24_37eef391-b97e-6c4a-0d16-60ba0676de75.pdf",
+  "bytes": 144257,
+  "sha256": "cb37a83eefcbab29b2b23058bf1acfdc61639b2355e5d452c325ae0b4d40dd12"
+ },
+ {
+  "n": 25,
+  "url": "https://www.edelweisslife.in/documents/20121/5563814/Quarter-1+Apr+2026+-+June+2026.pdf/85bddc2b-d55e-7a23-b161-ef0466d292a6?download=true",
+  "status": 200,
+  "final_url": "https://www.edelweisslife.in/documents/20121/5563814/Quarter-1+Apr+2026+-+June+2026.pdf/85bddc2b-d55e-7a23-b161-ef0466d292a6?download=true",
+  "content_type": "application/pdf",
+  "file": "25_85bddc2b-d55e-7a23-b161-ef0466d292a6.pdf",
+  "bytes": 10405407,
+  "sha256": "aa2eddf57aad181ba5d22fd8e2805ef96d32e47f9ea491a4a18b4c0d1595038a"
+ },
+ {
+  "n": 26,
+  "url": "https://www.edelweisslife.in/documents/20121/4820477/Quarter-3+October+2025+-+December+2025.pdf/95a6c94e-9d04-7b2a-248a-479dc4b25c0d?download=true",
+  "status": 200,
+  "final_url": "https://www.edelweisslife.in/documents/20121/4820477/Quarter-3+October+2025+-+December+2025.pdf/95a6c94e-9d04-7b2a-248a-479dc4b25c0d?download=true",
+  "content_type": "application/pdf",
+  "file": "26_95a6c94e-9d04-7b2a-248a-479dc4b25c0d.pdf",
+  "bytes": 4765006,
+  "sha256": "c3f6eb2a569390bface568b6a1012c615bc098c590e322edeb9d1c3668b70643"
+ },
+ {
+  "n": 27,
+  "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_June_26_c02d533e0d.pdf",
+  "status": 200,
+  "final_url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_June_26_c02d533e0d.pdf",
+  "content_type": "application/pdf",
+  "file": "27_Final_Public_Disclosure_June_26_c02d533e0d.pdf",
+  "bytes": 7234205,
+  "sha256": "477a0d2955674111ed7af8e444140f6d4c0c4184d534a956431aab27c6b408c2"
+ },
+ {
+  "n": 28,
+  "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY26-27/June_26_Q1_Website_Public_Disclosure_V2.pdf",
+  "status": 200,
+  "final_url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY26-27/June_26_Q1_Website_Public_Disclosure_V2.pdf",
+  "content_type": "application/pdf",
+  "file": "28_June_26_Q1_Website_Public_Disclosure_V2.pdf",
+  "bytes": 2117563,
+  "sha256": "f3587cd500b462f762d1f2bd9f1c6d7aa026f43e44ee95cf8f2fd6016b64bc08"
+ },
+ {
+  "n": 29,
+  "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY25-26/Dec_25_Q3_Website_Public_Disclosure.pdf",
+  "status": 200,
+  "final_url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY25-26/Dec_25_Q3_Website_Public_Disclosure.pdf",
+  "content_type": "application/pdf",
+  "file": "29_Dec_25_Q3_Website_Public_Disclosure.pdf",
+  "bytes": 2225710,
+  "sha256": "05be86ee1448933c9e8f9a4b3d66c46cbec89a27ff84285881be3df30b422b74"
+ },
+ {
+  "n": 30,
+  "url": "https://pramericalife.in//admin/assets/pdf/pdfST/1779353653-Public-Disclosure-FY-2025-26.pdf",
+  "status": 200,
+  "final_url": "https://pramericalife.in//admin/assets/pdf/pdfST/1779353653-Public-Disclosure-FY-2025-26.pdf",
+  "content_type": "application/pdf",
+  "file": "30_1779353653-Public-Disclosure-FY-2025-26.pdf",
+  "bytes": 1833541,
+  "sha256": "6137bb943a9689b96b4c45c382b0f61db67a9789a4ec2c9bdfa3eb2f0cae0cc7"
+ },
+ {
+  "n": 31,
+  "url": "https://www.canarahsbclife.com/content/dam/chli/pdf/public-disclosure/disclosure/67/website-disclosures-june-2026.pdf",
+  "status": 403,
+  "final_url": "https://www.canarahsbclife.com/content/dam/chli/pdf/public-disclosure/disclosure/67/website-disclosures-june-2026.pdf",
+  "content_type": "text/html",
+  "file": "31_website-disclosures-june-2026.html",
+  "bytes": 919,
+  "sha256": "00622de678909088fc51a2720f270578543e6ce30ad81cd45628ede87ddbcfdb",
+  "title": "ERROR: The request could not be satisfied",
+  "links": []
+ },
+ {
+  "n": 32,
+  "url": "https://www.shriramlife.com/discover/about-us/public-disclosures",
+  "status": 200,
+  "final_url": "https://www.shriramlife.com/discover/about-us/public-disclosures",
+  "content_type": "text/html; charset=utf-8",
+  "file": "32_public-disclosures.html",
+  "bytes": 400619,
+  "sha256": "bf0f4a4a59a645ac0f65a855324ed0d1314709d72be5c93b8184f597278f8df1",
+  "title": "Public Disclosures | Shriram Life Insurance",
+  "links": [
+   [
+    "",
+    "https://www.shriramlife.com/"
+   ],
+   [
+    "Chat with us",
+    "https://wa.me/message/E2PWUG6NIL36B1"
+   ],
+   [
+    "Service Request",
+    "https://www.shriramlife.com/contact-us/service-request"
+   ],
+   [
+    "Branch Locator",
+    "https://www.shriramlife.com/contact-us/branches"
+   ],
+   [
+    "Reach Us",
+    "https://www.shriramlife.com/reach-us"
+   ],
+   [
+    "Sales and Service",
+    "https://www.shriramlife.com/contact-us/sales-service-enquiry"
+   ],
+   [
+    "FAQ's",
+    "https://www.shriramlife.com/contact-us/faq"
+   ],
+   [
+    "Savings Plans",
+    "https://www.shriramlife.com/savings-plan"
+   ],
+   [
+    "Shriram Life Sunishchit Laabh",
+    "https://www.shriramlife.com/life-insurance/sunishchit-laabh"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life Premier Assured Benefit",
+    "https://www.shriramlife.com/life-insurance/premier-assured-benefit-plan"
+   ],
+   [
+    "Shriram Life New Shri Vidya Plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-vidya-plan"
+   ],
+   [
+    "Shriram Life Assured Savings Plan",
+    "https://www.shriramlife.com/life-insurance/assured-savings-plan"
+   ],
+   [
+    "Shriram New Shri Life plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-life-plan"
+   ],
+   [
+    "Shriram Life Super Income Plan",
+    "https://www.shriramlife.com/life-insurance/super-income-plan"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.shriramlife.com/retirement-plans"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life Saral Pension",
+    "https://www.shriramlife.com/life-insurance/saral-pension"
+   ],
+   [
+    "Shriram Life Pension Plus",
+    "https://www.shriramlife.com/life-insurance/pension-plus"
+   ],
+   [
+    "Shriram Life Immediate Annuity Plus",
+    "https://www.shriramlife.com/life-insurance/immediate-annuity-plus"
+   ],
+   [
+    "Shriram Life Deferred Annuity Plan",
+    "https://www.shriramlife.com/life-insurance/deferred-annuity-plan"
+   ],
+   [
+    "Child Plans",
+    "https://www.shriramlife.com/child-plans"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life New Shri Vidya Plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-vidya-plan"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.shriramlife.com/ulip-plans"
+   ],
+   [
+    "Shriram Life Wealth Elite",
+    "https://www.shriramlife.com/life-insurance/wealth-elite"
+   ],
+   [
+    "Shriram Life Growth Plus",
+    "https://www.shriramlife.com/life-insurance/growth-plus"
+   ],
+   [
+    "Shriram Life Fortune Builder",
+    "https://www.shriramlife.com/life-insurance/fortune-builder"
+   ],
+   [
+    "Shriram Life Golden Jubilee Plan",
+    "https://www.shriramlife.com/life-insurance/golden-jubilee-plan"
+   ],
+   [
+    "Shriram Life Wealth Pro",
+    "https://www.shriramlife.com/life-insurance/wealth-pro"
+   ],
+   [
+    "Term Insurance Plans",
+    "https://www.shriramlife.com/term-insurance-plans"
+   ],
+   [
+    "Shriram Life Flexi Shield Plan",
+    "https://www.shriramlife.com/life-insurance/flexi-shield-plan"
+   ],
+   [
+    "Shriram Life Smart Protection Plan",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan"
+   ],
+   [
+    "Shriram Life Online Term Plan",
+    "https://www.shriramlife.com/life-insurance/online-term-plan"
+   ],
+   [
+    "Shriram Life Comprehensive Cancer Care",
+    "https://www.shriramlife.com/life-insurance/comprehensive-cancer-care"
+   ],
+   [
+    "Shriram Life Family Protection Plan",
+    "https://www.shriramlife.com/life-insurance/family-protection-plan"
+   ],
+   [
+    "Shriram Life Cash Back Term",
+    "https://www.shriramlife.com/life-insurance/cash-back-term-plan"
+   ],
+   [
+    "Shriram Life My Spouse Term Plan",
+    "https://www.shriramlife.com/life-insurance/my-spouse-term-plan"
+   ],
+   [
+    "Shriram Life Smart Protection Plan SP",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-sp"
+   ],
+   [
+    "Shriram Life Saral Jeevan Bima",
+    "https://www.shriramlife.com/life-insurance/saral-jeevan-bima"
+   ],
+   [
+    "Shriram Life Group Life Protector SP",
+    "https://www.shriramlife.com/life-insurance/group-life-protector-sp"
+   ],
+   [
+    "Shriram Life Group Term Life Insurance Plan",
+    "https://www.shriramlife.com/life-insurance/group-term-life-insurance-plan"
+   ],
+   [
+    "Shriram Life Smart Choice Plan",
+    "https://www.shriramlife.com/life-insurance/smart-choice-plan"
+   ],
+   [
+    "Microinsurance Plans",
+    "https://www.shriramlife.com/micro-insurance-plans"
+   ],
+   [
+    "Shriram Life Sujana",
+    "https://www.shriramlife.com/life-insurance/sujana"
+   ],
+   [
+    "Shriram Life Jana Sahay",
+    "https://www.shriramlife.com/life-insurance/jana-sahay"
+   ],
+   [
+    "Special Plans",
+    "https://www.shriramlife.com/life-insurance/special-plan"
+   ],
+   [
+    "Shriram Life Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "https://www.shriramlife.com/life-insurance/pradhan-mantri-jeevan-jyoti-bima-yojana"
+   ],
+   [
+    "Employee Benefits Plans",
+    "https://www.shriramlife.com/life-insurance/employee-benefit-plan"
+   ],
+   [
+    "Shriram Life New Group Gratuity Plan",
+    "https://www.shriramlife.com/life-insurance/new-group-gratuity"
+   ],
+   [
+    "Shriram Life Group Traditional Empolyee Benefit Plan",
+    "https://www.shriramlife.com/life-insurance/group-traditional-employee-benefit-plan"
+   ],
+   [
+    "Shriram Life Group Superannuation Plan",
+    "https://www.shriramlife.com/life-insurance/group-superannuation-plan"
+   ],
+   [
+    "Shriram Life Group Term Life Insurance in lieu of EDLI",
+    "https://www.shriramlife.com/life-insurance/group-term-life-insurance-plan-edli"
+   ],
+   [
+    "Traditional Riders",
+    "https://www.shriramlife.com/life-insurance/rider"
+   ],
+   [
+    "Shriram Life Waiver of Premium Rider",
+    "https://www.shriramlife.com/life-insurance/shriram-life-waiver-of-premium-rider"
+   ],
+   [
+    "Shriram Life Step Up Rider",
+    "https://www.shriramlife.com/life-insurance/step-up-rider"
+   ],
+   [
+    "Shriram Life Accident Benefit Rider",
+    "https://www.shriramlife.com/life-insurance/accident-benefit-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Plus Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-plus-rider"
+   ],
+   [
+    "Shriram Life Family Income Benefit Rider",
+    "https://www.shriramlife.com/life-insurance/family-income-benefit-rider"
+   ],
+   [
+    "Shriram Life Extra Insurance Cover Rider",
+    "https://www.shriramlife.com/life-insurance/extra-insurance-cover-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Woman Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-woman-rider"
+   ],
+   [
+    "Shriram Life Arogya Saathi Rider",
+    "https://www.shriramlife.com/life-insurance/arogya-saathi-rider"
+   ],
+   [
+    "ULIP Riders",
+    "https://www.shriramlife.com/life-insurance/rider"
+   ],
+   [
+    "Shriram Life Accidental Death And Disability Rider",
+    "https://www.shriramlife.com/life-insurance/accidental-death-and-disability-rider"
+   ],
+   [
+    "Shriram Life Accident Death And Disability Income Rider",
+    "https://www.shriramlife.com/life-insurance/accident-death-and-disability-income-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Care Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-care-rider"
+   ],
+   [
+    "Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/combi-solutions"
+   ],
+   [
+    "Flexi Fortune - Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/flexi-fortune-plan"
+   ],
+   [
+    "Flexi Wealth - Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/flexi-wealth-plan"
+   ],
+   [
+    "Term Insurance",
+    "https://www.shriramlife.com/term-insurance-plans"
+   ],
+   [
+    "Children's Saving Calculator",
+    "https://www.shriramlife.com/child-education-calculator"
+   ],
+   [
+    "Savings Plans Calculator",
+    "https://www.shriramlife.com/savings-calculator"
+   ],
+   [
+    "Retirement Calculator",
+    "https://www.shriramlife.com/retirement-calculator"
+   ],
+   [
+    "Double Your Money Calculator",
+    "https://www.shriramlife.com/double-your-money-calculator"
+   ],
+   [
+    "HLV Calculator",
+    "https://www.shriramlife.com/hlv-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.shriramlife.com/bmi-calculator"
+   ],
+   [
+    "Smoking Calculator",
+    "https://www.shriramlife.com/smoking-calculator"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.shriramlife.com/income-tax-calculator"
+   ],
+   [
+    "HRA Calculator",
+    "https://www.shriramlife.com/hra-calculator"
+   ],
+   [
+    "Compound Interest Calculator",
+    "https://www.shriramlife.com/compound-interest-calculator"
+   ],
+   [
+    "ULIP Calculator",
+    "https://www.shriramlife.com/ulip-calculator"
+   ],
+   [
+    "Investment Calculator",
+    "https://www.shriramlife.com/investment-calculator"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.shriramlife.com/nps-calculator"
+   ],
+   [
+    "Annuity Calculator",
+    "https://www.shriramlife.com/annuity-calculator"
+   ],
+   [
+    "Term Insurance Calculator",
+    "https://www.shriramlife.com/term-insurance-calculator"
+   ],
+   [
+    "Shriram Life Sunishchit Laabh Calculator",
+    "https://www.shriramlife.com/life-insurance/sunishchit-laabh-calculator"
+   ],
+   [
+    "Shriram Life Assured Income Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan-calculator"
+   ],
+   [
+    "Shriram Life Premier Assured Benefit Calculator",
+    "https://www.shriramlife.com/life-insurance/premier-assured-benefit-plan-calculator"
+   ],
+   [
+    "Shriram Life Assured Savings Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/assured-savings-plan-calculator"
+   ],
+   [
+    "Shriram Life Flexi Shield Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/flexi-shield-plan-calculator"
+   ],
+   [
+    "Shriram Life Early Cash Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan-calculator"
+   ],
+   [
+    "Shriram Life Smart Choice Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-choice-plan-calculator"
+   ],
+   [
+    "Shriram Life Super Income Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/super-income-plan-calculator"
+   ],
+   [
+    "Shriram New Shri Life Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/new-shri-life-plan-calculator"
+   ],
+   [
+    "Shriram Life Wealth Pro calculator",
+    "https://www.shriramlife.com/life-insurance/wealth-pro-calculator"
+   ],
+   [
+    "Shriram Life Smart protection Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-calculator"
+   ],
+   [
+    "Shriram Life Family Protection Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/family-protection-plan-calculator"
+   ],
+   [
+    "Shriram Life Smart Protection Plan SP Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-sp-calculator"
+   ],
+   [
+    "Shriram Life Growth Plus Calculator",
+    "https://www.shriramlife.com/life-insurance/growth-plus-calculator"
+   ],
+   [
+    "Shriram Life Fortune Builder Calculator",
+    "https://www.shriramlife.com/life-insurance/fortune-builder-calculator"
+   ],
+   [
+    "Shriram Life Golden Jubilee Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/golden-jubilee-plan-calculator"
+   ],
+   [
+    "Claim Centre",
+    "https://www.shriramlife.com/services/claim-centre"
+   ],
+   [
+    "Grievance Redressal",
+    "https://www.shriramlife.com/services/grievance-redressal"
+   ],
+   [
+    "Group Claims",
+    "https://www.shriramlife.com/services/group-claims"
+   ],
+   [
+    "Initiate claims",
+    "https://myaccount.shriramlife.com/CustomerPortal/ClaimIntimation"
+   ],
+   [
+    "NAV History",
+    "https://www.shriramlife.com/services/nav-history"
+   ],
+   [
+    "Quick Pay",
+    "https://shriramlife.in/SLP/Digital/SLICInstaRenew.aspx"
+   ],
+   [
+    "Unclaimed Amounts",
+    "https://www.shriramlife.com/services/unclaimed-amounts"
+   ],
+   [
+    "Track Policy",
+    "https://cops.shriramlife.me/quoteredirect"
+   ],
+   [
+    "NRI Zone",
+    "https://www.shriramlife.com/services/nri-zone"
+   ],
+   [
+    "Renewal Payment Options",
+    "https://www.shriramlife.com/services/renewal-payment-options-online"
+   ],
+   [
+    "E-Nach Mandate Activation",
+    "https://www.shriramlife.com/services/nach-mandate-activation"
+   ],
+   [
+    "E-Nach Mandate Deactivation",
+    "https://www.shriramlife.com/services/nach-mandate-deactivation"
+   ],
+   [
+    "Online DGH",
+    "https://shriramlife.in/SLP/Digital/OnlinePSGH.aspx"
+   ],
+   [
+    "Register for Whatsapp Notifications",
+    "https://www.shriramlife.com/services/register-for-whatsapp"
+   ],
+   [
+    "Premium Paid Certificate",
+    "https://www.shriramlife.com/services/premium-paid-certificate"
+   ],
+   [
+    "SLIC Handy Service Manual",
+    "https://cdn.shriramlife.com/slic-kalam/files/2024-01/SLIC_Handy_Service_Manual.pdf"
+   ],
+   [
+    "Bonus Information",
+    "https://www.shriramlife.com/services/bonus-information"
+   ],
+   [
+    "Downloads",
+    "https://www.shriramlife.com/download-forms"
+   ],
+   [
+    "Resume Journey",
+    "https://buy.shriramlife.com/OnlineInsurance/Resume-Application"
+   ],
+   [
+    "Citizen's Charter",
+    "https://www.shriramlife.com/services/citizens-charter"
+   ],
+   [
+    "Aadhaar E-KYC Consent Revoking Mechanism/Process",
+    "https://www.shriramlife.com/services/aadhaar-ekyc-consent-revoking"
+   ],
+   [
+    "Complaint Status",
+    "https://www.shriramlife.com/services/grievance-redressal-complaint-status"
+   ],
+   [
+    "Quick Pay",
+    "https://shriramlife.in/SLP/Digital/SLICInstaRenew.aspx"
+   ],
+   [
+    "Resume Application",
+    "https://buy.shriramlife.com/OnlineInsurance/Resume-Application"
+   ],
+   [
+    "Login",
+    "https://myaccount.shriramlife.com/CustomerPortal/login"
+   ],
+   [
+    "",
+    "https://www.shriramlife.com/"
+   ],
+   [
+    "Initiate Claim",
+    "https://myaccount.shriramlife.com/CustomerPortal/ClaimIntimation"
+   ],
+   [
+    "Become an agent",
+    "https://www.shriramlife.com/legal/become-an-advisor"
+   ],
+   [
+    "Quick Pay",
+    "https://shriramlife.in/SLP/Digital/SLICInstaRenew.aspx"
+   ],
+   [
+    "Resume Application",
+    "https://buy.shriramlife.com/OnlineInsurance/Resume-Application"
+   ],
+   [
+    "Savings Plans",
+    "https://www.shriramlife.com/savings-plan"
+   ],
+   [
+    "Shriram Life Sunishchit Laabh",
+    "https://www.shriramlife.com/life-insurance/sunishchit-laabh"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life Premier Assured Benefit",
+    "https://www.shriramlife.com/life-insurance/premier-assured-benefit-plan"
+   ],
+   [
+    "Shriram Life New Shri Vidya Plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-vidya-plan"
+   ],
+   [
+    "Shriram Life Assured Savings Plan",
+    "https://www.shriramlife.com/life-insurance/assured-savings-plan"
+   ],
+   [
+    "Shriram New Shri Life plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-life-plan"
+   ],
+   [
+    "Shriram Life Super Income Plan",
+    "https://www.shriramlife.com/life-insurance/super-income-plan"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.shriramlife.com/retirement-plans"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life Saral Pension",
+    "https://www.shriramlife.com/life-insurance/saral-pension"
+   ],
+   [
+    "Shriram Life Pension Plus",
+    "https://www.shriramlife.com/life-insurance/pension-plus"
+   ],
+   [
+    "Shriram Life Immediate Annuity Plus",
+    "https://www.shriramlife.com/life-insurance/immediate-annuity-plus"
+   ],
+   [
+    "Shriram Life Deferred Annuity Plan",
+    "https://www.shriramlife.com/life-insurance/deferred-annuity-plan"
+   ],
+   [
+    "Child Plans",
+    "https://www.shriramlife.com/child-plans"
+   ],
+   [
+    "Shriram Life Assured Income Plan",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan"
+   ],
+   [
+    "Shriram Life Early Cash Plan",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan"
+   ],
+   [
+    "Shriram Life New Shri Vidya Plan",
+    "https://www.shriramlife.com/life-insurance/new-shri-vidya-plan"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.shriramlife.com/ulip-plans"
+   ],
+   [
+    "Shriram Life Wealth Elite",
+    "https://www.shriramlife.com/life-insurance/wealth-elite"
+   ],
+   [
+    "Shriram Life Growth Plus",
+    "https://www.shriramlife.com/life-insurance/growth-plus"
+   ],
+   [
+    "Shriram Life Fortune Builder",
+    "https://www.shriramlife.com/life-insurance/fortune-builder"
+   ],
+   [
+    "Shriram Life Golden Jubilee Plan",
+    "https://www.shriramlife.com/life-insurance/golden-jubilee-plan"
+   ],
+   [
+    "Shriram Life Wealth Pro",
+    "https://www.shriramlife.com/life-insurance/wealth-pro"
+   ],
+   [
+    "Term Insurance Plans",
+    "https://www.shriramlife.com/term-insurance-plans"
+   ],
+   [
+    "Shriram Life Flexi Shield Plan",
+    "https://www.shriramlife.com/life-insurance/flexi-shield-plan"
+   ],
+   [
+    "Shriram Life Smart Protection Plan",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan"
+   ],
+   [
+    "Shriram Life Online Term Plan",
+    "https://www.shriramlife.com/life-insurance/online-term-plan"
+   ],
+   [
+    "Shriram Life Comprehensive Cancer Care",
+    "https://www.shriramlife.com/life-insurance/comprehensive-cancer-care"
+   ],
+   [
+    "Shriram Life Family Protection Plan",
+    "https://www.shriramlife.com/life-insurance/family-protection-plan"
+   ],
+   [
+    "Shriram Life Cash Back Term",
+    "https://www.shriramlife.com/life-insurance/cash-back-term-plan"
+   ],
+   [
+    "Shriram Life My Spouse Term Plan",
+    "https://www.shriramlife.com/life-insurance/my-spouse-term-plan"
+   ],
+   [
+    "Shriram Life Smart Protection Plan SP",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-sp"
+   ],
+   [
+    "Shriram Life Saral Jeevan Bima",
+    "https://www.shriramlife.com/life-insurance/saral-jeevan-bima"
+   ],
+   [
+    "Shriram Life Group Life Protector SP",
+    "https://www.shriramlife.com/life-insurance/group-life-protector-sp"
+   ],
+   [
+    "Shriram Life Group Term Life Insurance Plan",
+    "https://www.shriramlife.com/life-insurance/group-term-life-insurance-plan"
+   ],
+   [
+    "Shriram Life Smart Choice Plan",
+    "https://www.shriramlife.com/life-insurance/smart-choice-plan"
+   ],
+   [
+    "Microinsurance Plans",
+    "https://www.shriramlife.com/micro-insurance-plans"
+   ],
+   [
+    "Shriram Life Sujana",
+    "https://www.shriramlife.com/life-insurance/sujana"
+   ],
+   [
+    "Shriram Life Jana Sahay",
+    "https://www.shriramlife.com/life-insurance/jana-sahay"
+   ],
+   [
+    "Special Plans",
+    "https://www.shriramlife.com/life-insurance/special-plan"
+   ],
+   [
+    "Shriram Life Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "https://www.shriramlife.com/life-insurance/pradhan-mantri-jeevan-jyoti-bima-yojana"
+   ],
+   [
+    "Employee Benefits Plans",
+    "https://www.shriramlife.com/life-insurance/employee-benefit-plan"
+   ],
+   [
+    "Shriram Life New Group Gratuity Plan",
+    "https://www.shriramlife.com/life-insurance/new-group-gratuity"
+   ],
+   [
+    "Shriram Life Group Traditional Empolyee Benefit Plan",
+    "https://www.shriramlife.com/life-insurance/group-traditional-employee-benefit-plan"
+   ],
+   [
+    "Shriram Life Group Superannuation Plan",
+    "https://www.shriramlife.com/life-insurance/group-superannuation-plan"
+   ],
+   [
+    "Shriram Life Group Term Life Insurance in lieu of EDLI",
+    "https://www.shriramlife.com/life-insurance/group-term-life-insurance-plan-edli"
+   ],
+   [
+    "Traditional Riders",
+    "https://www.shriramlife.com/life-insurance/rider"
+   ],
+   [
+    "Shriram Life Waiver of Premium Rider",
+    "https://www.shriramlife.com/life-insurance/shriram-life-waiver-of-premium-rider"
+   ],
+   [
+    "Shriram Life Step Up Rider",
+    "https://www.shriramlife.com/life-insurance/step-up-rider"
+   ],
+   [
+    "Shriram Life Accident Benefit Rider",
+    "https://www.shriramlife.com/life-insurance/accident-benefit-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Plus Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-plus-rider"
+   ],
+   [
+    "Shriram Life Family Income Benefit Rider",
+    "https://www.shriramlife.com/life-insurance/family-income-benefit-rider"
+   ],
+   [
+    "Shriram Life Extra Insurance Cover Rider",
+    "https://www.shriramlife.com/life-insurance/extra-insurance-cover-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Woman Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-woman-rider"
+   ],
+   [
+    "Shriram Life Arogya Saathi Rider",
+    "https://www.shriramlife.com/life-insurance/arogya-saathi-rider"
+   ],
+   [
+    "ULIP Riders",
+    "https://www.shriramlife.com/life-insurance/rider"
+   ],
+   [
+    "Shriram Life Accidental Death And Disability Rider",
+    "https://www.shriramlife.com/life-insurance/accidental-death-and-disability-rider"
+   ],
+   [
+    "Shriram Life Accident Death And Disability Income Rider",
+    "https://www.shriramlife.com/life-insurance/accident-death-and-disability-income-rider"
+   ],
+   [
+    "Shriram Life Critical Illness Care Rider",
+    "https://www.shriramlife.com/life-insurance/critical-illness-care-rider"
+   ],
+   [
+    "Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/combi-solutions"
+   ],
+   [
+    "Flexi Fortune - Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/flexi-fortune-plan"
+   ],
+   [
+    "Flexi Wealth - Combi Solutions",
+    "https://www.shriramlife.com/life-insurance/flexi-wealth-plan"
+   ],
+   [
+    "Children's Saving Calculator",
+    "https://www.shriramlife.com/child-education-calculator"
+   ],
+   [
+    "Savings Plans Calculator",
+    "https://www.shriramlife.com/savings-calculator"
+   ],
+   [
+    "Retirement Calculator",
+    "https://www.shriramlife.com/retirement-calculator"
+   ],
+   [
+    "Double Your Money Calculator",
+    "https://www.shriramlife.com/double-your-money-calculator"
+   ],
+   [
+    "HLV Calculator",
+    "https://www.shriramlife.com/hlv-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.shriramlife.com/bmi-calculator"
+   ],
+   [
+    "Smoking Calculator",
+    "https://www.shriramlife.com/smoking-calculator"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.shriramlife.com/income-tax-calculator"
+   ],
+   [
+    "HRA Calculator",
+    "https://www.shriramlife.com/hra-calculator"
+   ],
+   [
+    "Compound Interest Calculator",
+    "https://www.shriramlife.com/compound-interest-calculator"
+   ],
+   [
+    "ULIP Calculator",
+    "https://www.shriramlife.com/ulip-calculator"
+   ],
+   [
+    "Investment Calculator",
+    "https://www.shriramlife.com/investment-calculator"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.shriramlife.com/nps-calculator"
+   ],
+   [
+    "Annuity Calculator",
+    "https://www.shriramlife.com/annuity-calculator"
+   ],
+   [
+    "Term Insurance Calculator",
+    "https://www.shriramlife.com/term-insurance-calculator"
+   ],
+   [
+    "Shriram Life Sunishchit Laabh Calculator",
+    "https://www.shriramlife.com/life-insurance/sunishchit-laabh-calculator"
+   ],
+   [
+    "Shriram Life Assured Income Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/assured-income-plan-calculator"
+   ],
+   [
+    "Shriram Life Premier Assured Benefit Calculator",
+    "https://www.shriramlife.com/life-insurance/premier-assured-benefit-plan-calculator"
+   ],
+   [
+    "Shriram Life Assured Savings Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/assured-savings-plan-calculator"
+   ],
+   [
+    "Shriram Life Flexi Shield Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/flexi-shield-plan-calculator"
+   ],
+   [
+    "Shriram Life Early Cash Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/early-cash-plan-calculator"
+   ],
+   [
+    "Shriram Life Smart Choice Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-choice-plan-calculator"
+   ],
+   [
+    "Shriram Life Super Income Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/super-income-plan-calculator"
+   ],
+   [
+    "Shriram New Shri Life Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/new-shri-life-plan-calculator"
+   ],
+   [
+    "Shriram Life Wealth Pro calculator",
+    "https://www.shriramlife.com/life-insurance/wealth-pro-calculator"
+   ],
+   [
+    "Shriram Life Smart protection Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-calculator"
+   ],
+   [
+    "Shriram Life Family Protection Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/family-protection-plan-calculator"
+   ],
+   [
+    "Shriram Life Smart Protection Plan SP Calculator",
+    "https://www.shriramlife.com/life-insurance/smart-protection-plan-sp-calculator"
+   ],
+   [
+    "Shriram Life Growth Plus Calculator",
+    "https://www.shriramlife.com/life-insurance/growth-plus-calculator"
+   ],
+   [
+    "Shriram Life Fortune Builder Calculator",
+    "https://www.shriramlife.com/life-insurance/fortune-builder-calculator"
+   ],
+   [
+    "Shriram Life Golden Jubilee Plan Calculator",
+    "https://www.shriramlife.com/life-insurance/golden-jubilee-plan-calculator"
+   ],
+   [
+    "Testimonials",
+    "https://www.shriramlife.com/testimonials/customer-testimonials"
+   ],
+   [
+    "Blogs",
+    "https://www.shriramlife.com/blog"
+   ],
+   [
+    "Investor Relations",
+    "https://www.shriramlife.com/investors-disclosures-under-regulation-62-lodr"
+   ],
+   [
+    "KMP Disclosure",
+    "https://www.shriramlife.com/kmp-performance-disclosure"
+   ],
+   [
+    "About Us",
+    "https://www.shriramlife.com/discover/about-us"
+   ],
+   [
+    "Media",
+    "https://www.shriramlife.com/discover/media/press-coverage"
+   ],
+   [
+    "Careers",
+    "https://www.shriramlife.com/discover/careers"
+   ],
+   [
+    "Distribution Channels",
+    "https://www.shriramlife.com/discover/distribution-channels"
+   ],
+   [
+    "Videos",
+    "https://www.shriramlife.com/discover/videos"
+   ],
+   [
+    "Service Request",
+    "https://www.shriramlife.com/contact-us/service-request"
+   ],
+   [
+    "Branch Locator",
+    "https://www.shriramlife.com/contact-us/branches"
+   ],
+   [
+    "Reach Us",
+    "https://www.shriramlife.com/reach-us"
+   ],
+   [
+    "Sales and Service",
+    "https://www.shriramlife.com/contact-us/sales-service-enquiry"
+   ],
+   [
+    "FAQ's",
+    "https://www.shriramlife.com/contact-us/faq"
+   ],
+   [
+    "Claim Centre",
+    "https://www.shriramlife.com/services/claim-centre"
+   ],
+   [
+    "Grievance Redressal",
+    "https://www.shriramlife.com/services/grievance-redressal"
+   ],
+   [
+    "Group Claims",
+    "https://www.shriramlife.com/services/group-claims"
+   ],
+   [
+    "Initiate claims",
+    "https://myaccount.shriramlife.com/CustomerPortal/ClaimIntimation"
+   ],
+   [
+    "NAV History",
+    "https://www.shriramlife.com/services/nav-history"
+   ],
+   [
+    "Quick Pay",
+    "https://shriramlife.in/SLP/Digital/SLICInstaRenew.aspx"
+   ],
+   [
+    "Unclaimed Amounts",
+    "https://www.shriramlife.com/services/unclaimed-amounts"
+   ],
+   [
+    "Track Policy",
+    "https://cops.shriramlife.me/quoteredirect"
+   ],
+   [
+    "NRI Zone",
+    "https://www.shriramlife.com/services/nri-zone"
+   ],
+   [
+    "Renewal Payment Options",
+    "https://www.shriramlife.com/services/renewal-payment-options-online"
+   ],
+   [
+    "E-Nach Mandate Activation",
+    "https://www.shriramlife.com/services/nach-mandate-activation"
+   ],
+   [
+    "E-Nach Mandate Deactivation",
+    "https://www.shriramlife.com/services/nach-mandate-deactivation"
+   ],
+   [
+    "Online DGH",
+    "https://shriramlife.in/SLP/Digital/OnlinePSGH.aspx"
+   ],
+   [
+    "Register for Whatsapp Notifications",
+    "https://www.shriramlife.com/services/register-for-whatsapp"
+   ],
+   [
+    "Premium Paid Certificate",
+    "https://www.shriramlife.com/services/premium-paid-certificate"
+   ],
+   [
+    "SLIC Handy Service Manual",
+    "https://cdn.shriramlife.com/slic-kalam/files/2024-01/SLIC_Handy_Service_Manual.pdf"
+   ],
+   [
+    "Bonus Information",
+    "https://www.shriramlife.com/services/bonus-information"
+   ],
+   [
+    "Downloads",
+    "https://www.shriramlife.com/download-forms"
+   ],
+   [
+    "Resume Journey",
+    "https://buy.shriramlife.com/OnlineInsurance/Resume-Application"
+   ],
+   [
+    "Citizen's Charter",
+    "https://www.shriramlife.com/services/citizens-charter"
+   ],
+   [
+    "Aadhaar E-KYC Consent Revoking Mechanism/Process",
+    "https://www.shriramlife.com/services/aadhaar-ekyc-consent-revoking"
+   ],
+   [
+    "Complaint Status",
+    "https://www.shriramlife.com/services/grievance-redressal-complaint-status"
+   ],
+   [
+    "New Policy Payment",
+    "https://shriramlife.in/SLP/PaymentProcess"
+   ],
+   [
+    "Term Insurance",
+    "https://www.shriramlife.com/term-insurance-plans"
+   ],
+   [
+    "Chat with us",
+    "https://wa.me/message/E2PWUG6NIL36B1"
+   ],
+   [
+    "",
+    "https://www.shriramlife.com/"
+   ],
+   [
+    "Discover Shriram Life",
+    "https://www.shriramlife.com/discover-shriram-life"
+   ],
+   [
+    "",
+    "https://www.facebook.com/Shriramlife"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/shriram-life-insurance/posts/?feedView=all"
+   ],
+   [
+    "",
+    "https://twitter.com/shriramlifeins"
+   ],
+   [
+    "",
+    "https://www.instagram.com/shriramlifeinsurance/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/@shriramlifeinsuranceofficial"
+   ],
+   [
+    "",
+    "https://whatsapp.com/channel/0029Vb7xeCWE50UhFlWYkj1q"
+   ],
+   [
+    "Android",
+    "https://www.shriramlife.com/discover/about-us/public-disclosures"
+   ],
+   [
+    "IRDAI Grievance Redressal",
+    "https://irdai.gov.in/grievance-redressal"
+   ],
+   [
+    "",
+    "https://bimabharosa.irdai.gov.in"
+   ],
+   [
+    "Service Request",
+    "https://www.shriramlife.com/contact-us/service-request"
+   ],
+   [
+    "Branch Locator",
+    "https://www.shriramlife.com/contact-us/branches"
+   ],
+   [
+    "Reach Us",
+    "https://www.shriramlife.com/reach-us"
+   ],
+   [
+    "Sales and Service",
+    "https://www.shriramlife.com/contact-us/sales-service-enquiry"
+   ],
+   [
+    "FAQ's",
+    "https://www.shriramlife.com/contact-us/faq"
+   ],
+   [
+    "Quick Pay",
+    "https://shriramlife.in/SLP/Digital/SLICInstaRenew.aspx"
+   ]
+  ]
+ },
+ {
+  "n": 33,
+  "url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_FY_26_Q114.pdf",
+  "status": 202,
+  "final_url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_FY_26_Q114.pdf",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "33_Public_Disclosure_FY_26_Q114.html",
+  "bytes": 2019,
+  "sha256": "629d31da0d9ed675baf6a747b8bc29126ea983a5d17cd3a3e984eeb11fa573ee",
+  "title": "",
+  "links": []
+ }
+]
