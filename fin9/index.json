@@ -1,0 +1,84 @@
+[
+ {
+  "n": 1,
+  "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_Mar_26_fcd154fb31.pdf",
+  "status": 200,
+  "final_url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_Mar_26_fcd154fb31.pdf",
+  "content_type": "application/pdf",
+  "file": "01_Final_Public_Disclosure_Mar_26_fcd154fb31.pdf",
+  "bytes": 7658721,
+  "sha256": "4acf553bef4c492fd2524a0b221e29f7a28a25c659762c146d3f1567f15bbf85"
+ },
+ {
+  "n": 2,
+  "url": "https://www.shriramlife.in/slp/PublicDisclosurePdfView.aspx?pdf=2026-2027%5C2026-2027*Q2%5CPublic*Disclosures*Website*Q2*2026-27.pdf",
+  "status": 200,
+  "final_url": "https://shriramlife.in/SLP/ErrorInfoPage.aspx?aspxerrorpath=/slp/PublicDisclosurePdfView.aspx",
+  "content_type": "text/html; charset=utf-8",
+  "file": "02_ErrorInfoPage.html",
+  "bytes": 6610,
+  "sha256": "eaaa09c6162e1b18bbc1c6fd45d45ec1a55fcd3b56dd339064ed7ec1b3f4cbfc",
+  "title": "",
+  "links": []
+ },
+ {
+  "n": 3,
+  "url": "https://www.shriramlife.in/slp/PublicDisclosurePdfView.aspx?pdf=2025-2026%5C2025-2026*Q4%5CPublic*Disclosures*Website*Q4*2025-26.pdf",
+  "status": 200,
+  "final_url": "https://shriramlife.in/SLP/ErrorInfoPage.aspx?aspxerrorpath=/slp/PublicDisclosurePdfView.aspx",
+  "content_type": "text/html; charset=utf-8",
+  "file": "03_ErrorInfoPage.html",
+  "bytes": 6610,
+  "sha256": "b4774e2cc69f95a58f7426e4843d1f096c0c83472a7ffed68a97ebbbc2abe363",
+  "title": "",
+  "links": []
+ },
+ {
+  "n": 4,
+  "url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_Q2_FY_2026-27.pdf",
+  "status": 202,
+  "final_url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_Q2_FY_2026-27.pdf",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "04_Public_Disclosure_Q2_FY_2026-27.html",
+  "bytes": 2019,
+  "sha256": "4b1ec19b594a33b68c5ff632a48fc4ebf90bebd5c77abae14f31b6e9960794e5",
+  "title": "",
+  "links": []
+ },
+ {
+  "n": 5,
+  "url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosur_Q2_FY_2026-27.pdf",
+  "status": 202,
+  "final_url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosur_Q2_FY_2026-27.pdf",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "05_Public_Disclosur_Q2_FY_2026-27.html",
+  "bytes": 2019,
+  "sha256": "826949a5ee142dc9de34eb40af8714782c071dcec91025d4977fd88b7d7289b5",
+  "title": "",
+  "links": []
+ },
+ {
+  "n": 6,
+  "url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_Q4_FY_2025-26.pdf",
+  "status": 202,
+  "final_url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_Q4_FY_2025-26.pdf",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "06_Public_Disclosure_Q4_FY_2025-26.html",
+  "bytes": 2019,
+  "sha256": "c026109b45a52c474cde09f7255213bda83e1335657908d5357d1c41d01edbec",
+  "title": "",
+  "links": []
+ },
+ {
+  "n": 7,
+  "url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_FY_27_Q1.pdf",
+  "status": 202,
+  "final_url": "https://www.kotaklife.com/assets/images/uploads/why_kotak/Public_Disclosure_FY_27_Q1.pdf",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "07_Public_Disclosure_FY_27_Q1.html",
+  "bytes": 2019,
+  "sha256": "56be7adeab6e11df34e635e71948c289eaaf5eddf3aee61f6db3260e1c47c0e3",
+  "title": "",
+  "links": []
+ }
+]
