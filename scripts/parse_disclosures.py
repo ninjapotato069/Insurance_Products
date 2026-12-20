@@ -475,7 +475,7 @@ def parse_l22(doc, out):
 CHANNELS = [("agents", r"individual\s*agents?"), ("banks", r"corporate\s*agents?\s*[-–]?\s*banks"),
             ("other_ca", r"corporate\s*agents?\s*[-–]?\s*others"), ("brokers", r"^\s*\d*\s*brokers"),
             ("online", r"online"), ("direct_other", r"^\s*[-–]?\s*others\b(?!.*specify)"),             ("imf", r"\bimf\b|insurance\s*marketing"), ("posp", r"point\s*of\s*sales?|\bpos\b"), ("web_agg", r"web\s*aggregator"),
-            ("total", r"grand\s*total|^\s*total\s*\(?a\)?")]
+            ("total", r"grand\s*total|^\s*total\s*(?:\(a\))?(?:\s{2}|$)")]
 
 
 def parse_channels(doc, out):
@@ -609,7 +609,7 @@ def parse_l40(doc, out):
 # ---------------------------------------------------------------- SEBI results format (listed insurers)
 RES_ROWS = [("fyp", r"\(a\)\s*first\s*year\s*premium"), ("renewal_prem", r"\(b\)\s*renewal\s*premium"), ("single_prem", r"\(c\)\s*single\s*premium"),
             ("net_premium", r"net\s*premium\s*income"), ("commission", r"net\s*commission"), ("opex", r"operating\s*expenses\s*related"),
-            ("emp_cost", r"employees?\s*remuneration"), ("benefits_net", r"benefits\s*paid"), ("surplus", r"surplus\s*/?\s*\(?deficit\)?\s*\(?6"),
+            ("emp_cost", r"employees?\s*remuneration"), ("eom_amt", r"expenses\s*of\s*management\s*(?:\(|\s{2})|total\s*expenses\s*of\s*management"), ("benefits_net", r"benefits\s*paid"), ("surplus", r"surplus\s*/?\s*\(?deficit\)?\s*\(?6"),
             ("ph_transfer", r"transfer(?:red)?\s*(?:from|to)\s*(?:the\s*)?(?:policyholders|shareholders)\s*a"), ("pbt", r"profit\s*/?\s*\(?loss\)?\s*before\s*tax"),
             ("pat", r"profit\s*/?\s*\(?loss\)?\s*after\s*tax\s*and\s*extraordinary|profit\s*/?\s*\(?loss\)?\s*after\s*tax"),
             ("bs_share_capital", r"paid\s*up\s*equity\s*share\s*capital"), ("bs_reserves", r"reserves?\s*(?:&|and)\s*surplus"),
@@ -645,11 +645,23 @@ def result_cols(doc, lines):
 
 
 def parse_results(doc, out):
-    i0 = next((i for i, l in enumerate(doc.lines) if re.search(r"statement\s*of\s*(?:un)?audited\s*(?:standalone\s*)?financial\s*results", l, re.I)), None)
+    i0 = next((i for i, l in enumerate(doc.lines) if re.search(r"statement\s*of\s*(?:standalone\s*)?(?:un)?audited\s*(?:standalone\s*)?(?:financial\s*)?results", l, re.I)
+               and any(re.search(r"first\s*year\s*premium", x, re.I) for x in doc.lines[i:i + 40])), None)
     if i0 is None:
         return False
     lines = doc.lines[i0:i0 + 400]
-    cols = result_cols(doc, lines)
+    fyl = next((l for l in lines if re.search(r"first\s*year\s*premium", l, re.I)), "")
+    k = len(tokens(re.split(r"premium", fyl, flags=re.I)[-1]))
+    y, m = doc.qend
+    Q, Y = fy_label(y, m)
+    pQ, pY = fy_label(y - 1, m)
+    prevq = (y, m - 3) if m > 3 else (y - 1, 12)
+    std = {6: [Q, fy_label(*prevq)[0], pQ, Y, pY, fy_label(y if m > 3 else y - 1, 3)[1]], 5: [Q, fy_label(*prevq)[0], pQ, Y, pY], 4: [Q, Y, pQ, pY]}
+    if m == 3:
+        std[5] = [Q, fy_label(*prevq)[0], pQ, Y, pY]
+    if m == 6:
+        std[4] = [Q, fy_label(*prevq)[0], pQ, fy_label(y, 3)[1]]
+    cols = std.get(k) or result_cols(doc, lines)
     if not cols:
         return False
     n = len(cols)
@@ -703,13 +715,75 @@ def parse_results(doc, out):
             d["bs_net_worth"] = round(d["bs_share_capital"] + d["bs_reserves"] + (d.get("bs_fvca") or 0), 2)
         if d.get("benefits_net") is not None and "benefits_gross" not in d:
             d["benefits_gross"] = d["benefits_net"]
+        if d.get("eom_amt") is not None and d.get("commission") is not None:
+            d["opex"] = round(d["eom_amt"] - d["commission"], 4)
     return done
+
+
+def parse_ixbrl(doc, out):
+    """NSE integrated filing (XBRL rendered as HTML): 'Current Quarter' and 'Year to Date' columns, Rs lakh."""
+    fy_i = next((i for i, l in enumerate(doc.lines) if re.search(r"first\s*year\s*premium", l, re.I)), None)
+    if fy_i is None:
+        return False
+    i0 = next((i for i in range(fy_i, max(0, fy_i - 40), -1) if "Date of end of reporting period" in doc.lines[i]), None)
+    if i0 is None:
+        return False
+    end = next((i for i in range(i0 + 1, len(doc.lines)) if "Segment Income" in doc.lines[i]), i0 + 300)
+    lines = doc.lines[i0:end]
+    m = next((re.search(r"(\d\d)-(\d\d)-(20\d\d)", l) for l in lines if "Date of end of reporting period" in l), None)
+    if not m:
+        return False
+    y, mo = int(m.group(3)), int(m.group(2))
+    doc.qend = (y, mo)
+    cq, cy = fy_label(y, mo)
+    cols = [cq, cy] if cq != cy else [cq]
+    sc = 0.01 if re.search(r"lakh", " ".join(lines[:12]), re.I) else doc.scale(lines)
+    stock = {"bs_share_capital": r"paid\s*up\s*equity\s*share\s*capital", "bs_reserves": r"reserves?\s*(?:&|and)\s*surplus",
+             "bs_fvca": r"fair\s*value\s*change\s*account", "bs_inv_sh": r"^\(a\)\s+shareholders\b", "bs_inv_ph": r"policyholders\s*fund\s*excluding\s*linked",
+             "bs_inv_linked": r"assets\s*held\s*to\s*cover\s*linked"}
+    for name, lab in stock.items():
+        for ln in lines:
+            mm = re.search(lab, ln, re.I)
+            if mm:
+                t = tokens(ln[mm.end():])
+                if t and parse_num(t[0]) is not None:
+                    for c in cols:
+                        out.setdefault(c, {})[name] = round(parse_num(t[0]) * sc, 4)
+                break
+    for ln in lines:
+        mm = re.search(r"\b(13|25|37|49|61)\s*(?:st|th|nd|rd)?\s*month", ln, re.I)
+        if mm:
+            t = tokens(ln[mm.end():])
+            if len(t) >= len(cols):
+                for c, v in zip(cols, [parse_num(x) for x in t[-len(cols):]]):
+                    if v is not None:
+                        out.setdefault(c, {}).setdefault(f"persist{mm.group(1)}_prem", v)
+    rows = [("opex", r"total\s*operating\s*expenses\s*related"), ("gwp", r"^\s*gross\s*premium\s*income\s{2}")] + \
+        [r for r in RES_ROWS if not r[0].startswith("bs_") and r[0] != "opex"]
+    for name, lab in rows:
+        _, vals = row(lines, lab, len(cols))
+        if not vals:
+            continue
+        amount = name not in ("solvency_ratio", "eom_ratio_pct", "ph_to_sh_fund_pct", "eps_basic")
+        for c, v in zip(cols, vals):
+            if v is not None:
+                out.setdefault(c, {}).setdefault(name, round(v * sc, 4) if amount else v)
+    for c, d in out.items():
+        if all(d.get(k) is not None for k in ("bs_share_capital", "bs_reserves")) and "bs_net_worth" not in d:
+            d["bs_net_worth"] = round(d["bs_share_capital"] + d["bs_reserves"] + (d.get("bs_fvca") or 0), 2)
+        if d.get("benefits_net") is not None and "benefits_gross" not in d:
+            d["benefits_gross"] = d["benefits_net"]
+        if d.get("eom_amt") is not None and d.get("commission") is not None:
+            d["opex"] = round(d["eom_amt"] - d["commission"], 4)
+    return True
 
 
 def parse(text):
     doc = Doc(text)
     out = {}
-    if len(doc.sections) < 6:
+    if "Date of end of reporting period" in text and "Format for financial results by life insurance" in text:
+        parse_ixbrl(doc, out)
+    elif len(doc.sections) < 6:
         parse_results(doc, out)
     for key, spec in SPEC.items():
         idx = 0 if key == "L2" else None
@@ -751,12 +825,25 @@ def parse(text):
         for k in list(d):
             if k.startswith("persist") and d[k] is not None and 0 < d[k] <= 1:
                 d[k] = round(d[k] * 100, 2)
+            if k.startswith("persist") and d[k] == 0:
+                d[k] = None
     return {"quarter_end": f"{doc.qend[0]}-{doc.qend[1]:02d}" if doc.qend else None, "unit": doc.unit_default,
             "forms": sorted(doc.sections), "periods": out}
 
 
+def html_tables_to_text(s):
+    import html as _h
+    out = []
+    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S | re.I):
+        cells = [_h.unescape(re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", c))).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S | re.I)]
+        out.append("    ".join(c for c in cells if c))
+    return "\n".join(out)
+
+
 def to_text(p):
     p = Path(p)
+    if p.suffix.lower() in (".html", ".htm"):
+        return html_tables_to_text(p.read_text(errors="ignore"))
     if p.suffix.lower() == ".pdf":
         return subprocess.run(["pdftotext", "-layout", str(p), "-"], capture_output=True, text=True).stdout
     return p.read_text(errors="ignore")
@@ -902,6 +989,11 @@ def build():
             c["sources"][lab] = doc.get("url") or doc["files"][0]
     for cid, c in comp.items():
         derive(c["periods"])
+        # keep the last two years: FY25, Q4 FY25 and everything from FY26 on (older columns only feed growth rates)
+        for lab in list(c["periods"]):
+            if period_sort_key(lab)[0] < 26 and lab not in ("FY25", "Q4 FY25"):
+                del c["periods"][lab]
+                c["sources"].pop(lab, None)
         c["periods"] = dict(sorted(c["periods"].items(), key=lambda kv: period_sort_key(kv[0])))
     labels = sorted({l for c in comp.values() for l in c["periods"]}, key=period_sort_key)
     out = {"built_at": date.today().isoformat(), "unit": "Rs crore unless stated", "periods": labels,
@@ -923,7 +1015,7 @@ METRIC_META = {
     "nbp_yoy_pct": ["New business growth", "Premium", "%", 1, "Change in first-year + single premium against the same period last year."],
     "ape": ["APE (approx.)", "Premium", "cr", 1, "First-year premium + 10% of single premium. Approximation from L-4, includes group; insurers' own APE may differ."],
     "ape_yoy_pct": ["APE growth (approx.)", "Premium", "%", 1, "Change in approximate APE against the same period last year."],
-    "renewal_yoy_pct": ["Renewal growth", "Premium", "%", 1, "Change in renewal premium against last year."],
+    "renewal_prem_yoy_pct": ["Renewal growth", "Premium", "%", 1, "Change in renewal premium against last year."],
     "renewal_share_pct": ["Renewal share of premium", "Premium", "%", 1, "Renewal premium as a share of gross premium; higher means a more stable book."],
     "single_share_pct": ["Single-premium share", "Premium", "%", 0, "Single premium as a share of gross premium."],
     "nb_linked_share_pct": ["ULIP share of individual NB", "Premium", "%", 0, "Linked new business premium as a share of individual new business (L-22)."],

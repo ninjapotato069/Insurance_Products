@@ -232,7 +232,10 @@
     "fin3/19_4217bec6-55e2-f87f-8e25-c46e28497df9.pdf",
     "fin3/22_dd246b4e-41d0-285d-7fc6-8a8d554d38d3.pdf",
     "fin3/23_48f35d07-d687-6536-4cd9-25c94aa6378e.pdf",
-    "fin3/24_37eef391-b97e-6c4a-0d16-60ba0676de75.pdf"
+    "fin3/24_37eef391-b97e-6c4a-0d16-60ba0676de75.pdf",
+    "fin8/01_eaef46f2-6850-35b7-8d2b-2ffc052e2bd3.pdf",
+    "fin8/02_e4bdc588-dcbd-fcbf-ea76-bcef60818d50.pdf",
+    "fin8/03_5e600356-4ea6-52ea-b413-3178a5b13022.pdf"
    ],
    "url": "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617"
   },
@@ -299,6 +302,62 @@
     "fin7/13_PD-20Form-20L-1-20To-20L-45-20Sept-26.pdf"
    ],
    "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf"
+  },
+  {
+   "company": "icici",
+   "qend": "2026-09",
+   "files": [
+    "fin8/04_INTEGRATED_FILING_LI_200813_13102026160430_iXBRL_WEB.html"
+   ],
+   "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200813_13102026160430_iXBRL_WEB.html"
+  },
+  {
+   "company": "icici",
+   "qend": "2026-03",
+   "files": [
+    "fin8/06_ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf"
+   ],
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf"
+  },
+  {
+   "company": "canarahsbc",
+   "qend": "2026-09",
+   "files": [
+    "fin8/05_INTEGRATED_FILING_LI_200249_09102026164812_iXBRL_WEB.html"
+   ],
+   "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200249_09102026164812_iXBRL_WEB.html"
+  },
+  {
+   "company": "generalicentral",
+   "qend": "2026-09",
+   "files": [
+    "fin8/09_Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf"
+   ],
+   "url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf"
+  },
+  {
+   "company": "generalicentral",
+   "qend": "2026-06",
+   "files": [
+    "fin8/10_Public_Disclosure_for_AMJ_26_fcb99ea129.pdf"
+   ],
+   "url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_AMJ_26_fcb99ea129.pdf"
+  },
+  {
+   "company": "bajaj",
+   "qend": "2025-09",
+   "files": [
+    "fin8/15_Public-Disclosure-For-Q2-FY26.pdf"
+   ],
+   "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q2/Public-Disclosure-For-Q2-FY26.pdf"
+  },
+  {
+   "company": "absli",
+   "qend": "2026-03",
+   "files": [
+    "fin9/01_Final_Public_Disclosure_Mar_26_fcd154fb31.pdf"
+   ],
+   "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_Mar_26_fcd154fb31.pdf"
   }
  ]
 }
