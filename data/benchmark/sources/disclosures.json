@@ -1,0 +1,304 @@
+{
+ "note": "Insurer public disclosure filings (IRDAI forms L-1 to L-45, or SEBI results for listed insurers) parsed by scripts/parse_disclosures.py. Files live on the raw-sources branch.",
+ "documents": [
+  {
+   "company": "hdfc",
+   "qend": "2026-09",
+   "files": [
+    "l41a/01_website-publication-life-quarter-ended-sep-2026-upload.pdf"
+   ],
+   "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf"
+  },
+  {
+   "company": "hdfc",
+   "qend": "2026-03",
+   "files": [
+    "fin1/01_Website-publication-life-Quarter-ended-March-26.pdf"
+   ],
+   "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2026/FY/Website-publication-life-Quarter-ended-March-26.pdf"
+  },
+  {
+   "company": "hdfc",
+   "qend": "2026-06",
+   "files": [
+    "fin1/02_website-publication-life-quarter-ended-June-2026.pdf"
+   ],
+   "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/Q1/website-publication-life-quarter-ended-June-2026.pdf"
+  },
+  {
+   "company": "acko",
+   "qend": "2026-03",
+   "files": [
+    "fin1/03_Public_Disclosure_ACKO_Life_Mar_26_f_3cce76b308.pdf"
+   ],
+   "url": "https://acko-cms.ackoassets.com/Public_Disclosure_ACKO_Life_Mar_26_f_3cce76b308.pdf"
+  },
+  {
+   "company": "acko",
+   "qend": "2026-09",
+   "files": [
+    "fin1/04_Public_Disclosure_ACKO_Life_Sep_26_7daa48d78f.pdf"
+   ],
+   "url": "https://acko-cms.ackoassets.com/Public_Disclosure_ACKO_Life_Sep_26_7daa48d78f.pdf"
+  },
+  {
+   "company": "absli",
+   "qend": "2026-09",
+   "files": [
+    "fin1/05_Final_Public_Disclosure_Sep26_9b8eb03180.pdf"
+   ],
+   "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_Sep26_9b8eb03180.pdf"
+  },
+  {
+   "company": "absli",
+   "qend": "2026-06",
+   "files": [
+    "fin3/27_Final_Public_Disclosure_June_26_c02d533e0d.pdf"
+   ],
+   "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_June_26_c02d533e0d.pdf"
+  },
+  {
+   "company": "ageasfederal",
+   "qend": "2026-03",
+   "files": [
+    "fin1/06_Public_Disclosure_31st_March_2026_Final_1_2be9708fe8.pdf"
+   ],
+   "url": "https://content.ageasfederal.com/blob/Public_Disclosure_31st_March_2026_Final_1_2be9708fe8.pdf"
+  },
+  {
+   "company": "ageasfederal",
+   "qend": "2026-09",
+   "files": [
+    "fin1/07_Public_Disclosure_Sep_26_3_c99519bae9.pdf"
+   ],
+   "url": "https://content.ageasfederal.com/blob/Public_Disclosure_Sep_26_3_c99519bae9.pdf"
+  },
+  {
+   "company": "creditaccess",
+   "qend": "2026-03",
+   "files": [
+    "fin1/08_Mar_26_Q4_Website_Public_Disclosure.pdf"
+   ],
+   "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY25-26/Mar_26_Q4_Website_Public_Disclosure.pdf"
+  },
+  {
+   "company": "creditaccess",
+   "qend": "2026-06",
+   "files": [
+    "fin3/28_June_26_Q1_Website_Public_Disclosure_V2.pdf"
+   ],
+   "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY26-27/June_26_Q1_Website_Public_Disclosure_V2.pdf"
+  },
+  {
+   "company": "creditaccess",
+   "qend": "2025-12",
+   "files": [
+    "fin3/29_Dec_25_Q3_Website_Public_Disclosure.pdf"
+   ],
+   "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY25-26/Dec_25_Q3_Website_Public_Disclosure.pdf"
+  },
+  {
+   "company": "edelweiss",
+   "qend": "2026-09",
+   "files": [
+    "fin1/09_aaece302-008e-e99a-2974-700f876ee595.pdf"
+   ],
+   "url": "https://www.edelweisslife.in/documents/20121/5563814/Quarter-2+July+2026+-+September+2026.pdf/aaece302-008e-e99a-2974-700f876ee595?download=true"
+  },
+  {
+   "company": "edelweiss",
+   "qend": "2026-03",
+   "files": [
+    "fin1/10_859db4cc-f0fa-3d75-dc85-f7bec74479f6.pdf"
+   ],
+   "url": "https://www.edelweisslife.in/documents/20121/4820477/Quarter-4+January+2026+-+March+2026.pdf/859db4cc-f0fa-3d75-dc85-f7bec74479f6?download=true"
+  },
+  {
+   "company": "edelweiss",
+   "qend": "2026-06",
+   "files": [
+    "fin3/25_85bddc2b-d55e-7a23-b161-ef0466d292a6.pdf"
+   ],
+   "url": "https://www.edelweisslife.in/documents/20121/5563814/Quarter-1+Apr+2026+-+June+2026.pdf/85bddc2b-d55e-7a23-b161-ef0466d292a6?download=true"
+  },
+  {
+   "company": "edelweiss",
+   "qend": "2025-12",
+   "files": [
+    "fin3/26_95a6c94e-9d04-7b2a-248a-479dc4b25c0d.pdf"
+   ],
+   "url": "https://www.edelweisslife.in/documents/20121/4820477/Quarter-3+October+2025+-+December+2025.pdf/95a6c94e-9d04-7b2a-248a-479dc4b25c0d?download=true"
+  },
+  {
+   "company": "pramerica",
+   "qend": "2026-09",
+   "files": [
+    "fin1/11_1793371112-Public-20Disclosure-20-E2-80-93-20Q2-20FY-2026-27.pdf"
+   ],
+   "url": "https://pramericalife.in//admin/assets/pdf/pdfST/1793371112-Public%20Disclosure%20%E2%80%93%20Q2%20FY%2026-27.pdf"
+  },
+  {
+   "company": "pramerica",
+   "qend": "2026-03",
+   "files": [
+    "fin3/30_1779353653-Public-Disclosure-FY-2025-26.pdf"
+   ],
+   "url": "https://pramericalife.in//admin/assets/pdf/pdfST/1779353653-Public-Disclosure-FY-2025-26.pdf"
+  },
+  {
+   "company": "bajaj",
+   "qend": "2026-03",
+   "files": [
+    "fin2/09_Public-20Disclosure-20For-20Q4-20FY26.pdf"
+   ],
+   "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q4/Public%20Disclosure%20For%20Q4%20FY26.pdf"
+  },
+  {
+   "company": "axismax",
+   "qend": "2026-03",
+   "files": [
+    "fin2/12_Website-20Disclosures-20March-2026.pdf"
+   ],
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20March-2026.pdf"
+  },
+  {
+   "company": "axismax",
+   "qend": "2026-06",
+   "files": [
+    "fin2/14_Website-20Disclosures-20June-2026.pdf"
+   ],
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20June-2026.pdf"
+  },
+  {
+   "company": "pnbmetlife",
+   "qend": "2026-03",
+   "files": [
+    "fin2/15_Q4-Mar26.pdf"
+   ],
+   "url": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/financial_disclosure/Q4-Mar26.pdf"
+  },
+  {
+   "company": "pnbmetlife",
+   "qend": "2026-09",
+   "files": [
+    "fin2/16_Q2-Sep26.pdf"
+   ],
+   "url": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/financial_disclosure/Q2-Sep26.pdf"
+  },
+  {
+   "company": "pnbmetlife",
+   "qend": "2026-06",
+   "files": [
+    "fin2/17_Q1-Jun26.pdf"
+   ],
+   "url": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/financial_disclosure/Q1-Jun26.pdf"
+  },
+  {
+   "company": "sbi",
+   "qend": "2026-09",
+   "files": [
+    "fin2/05_SBILIFE_27102026185210_SEBM27102026_signed.pdf"
+   ],
+   "url": "https://nsearchives.nseindia.com/corporate/SBILIFE_27102026185210_SEBM27102026_signed.pdf"
+  },
+  {
+   "company": "lic",
+   "qend": "2026-03",
+   "files": [
+    "fin3/01_1e25f4e5-a505-7174-d98d-8a947568cd5e.pdf",
+    "fin3/02_60097514-6380-0828-cb6c-8339386b0dc9.pdf",
+    "fin3/03_74e18736-a082-fb17-6476-0786b39b7e7b.pdf",
+    "fin3/04_8a96582b-907a-9551-1189-6385f23a430d.pdf",
+    "fin3/05_d4803df1-b7fd-360d-5d88-5acb97e015d1.pdf",
+    "fin3/06_51078304-800c-8714-d09c-1b8dc0521db3.pdf",
+    "fin3/07_d23e95ff-2a16-997c-7872-a1fa4e261a10.pdf",
+    "fin3/08_440c357d-8049-df12-9061-0358888c8b44.pdf",
+    "fin3/09_d8cddd8d-6d81-dada-41c4-8ea1ed02a826.pdf",
+    "fin3/10_0444866e-c2e4-0584-ac01-feb52b7322de.pdf",
+    "fin3/11_847518b5-2088-88f0-5b8d-88b7b549cf19.pdf",
+    "fin3/12_d55d9680-f87e-f91b-b76f-f8c01e847063.pdf"
+   ],
+   "url": "https://www.licindia.in/documents/20121/1772783/L-2A-+Profit+and+Loss+Account+for+the+period+ended+31.03.2026.pdf/1e25f4e5-a505-7174-d98d-8a947568cd5e?t=1779365561111"
+  },
+  {
+   "company": "lic",
+   "qend": "2026-09",
+   "files": [
+    "fin3/14_329143a0-34df-1136-622c-f11e9188a90a.pdf",
+    "fin3/15_5ecd935d-94f1-d7e2-5468-d6a5abbacb8c.pdf",
+    "fin3/16_be39036a-1975-3d9f-4099-74f9582961c0.pdf",
+    "fin3/17_5cceeaf0-71a6-5759-2d64-138a1bb0c653.pdf",
+    "fin3/18_02768666-ced8-1b93-d23f-397d8c58be4d.pdf",
+    "fin3/19_4217bec6-55e2-f87f-8e25-c46e28497df9.pdf",
+    "fin3/22_dd246b4e-41d0-285d-7fc6-8a8d554d38d3.pdf",
+    "fin3/23_48f35d07-d687-6536-4cd9-25c94aa6378e.pdf",
+    "fin3/24_37eef391-b97e-6c4a-0d16-60ba0676de75.pdf"
+   ],
+   "url": "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617"
+  },
+  {
+   "company": "indusindnippon",
+   "qend": "2026-03",
+   "files": [
+    "fin4/01_Q4-Final-Public-Disclosure-formsv5.pdf"
+   ],
+   "url": "https://www.indusindnipponlife.com/documents/34625/1100927/Q4+Final+Public+Disclosure+formsv5.pdf"
+  },
+  {
+   "company": "bajaj",
+   "qend": "2026-06",
+   "files": [
+    "fin6/07_Public-Disclosure-For-Q1-FY27.pdf"
+   ],
+   "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2026-27/Q1/Public-Disclosure-For-Q1-FY27.pdf"
+  },
+  {
+   "company": "bajaj",
+   "qend": "2026-09",
+   "files": [
+    "fin6/14_Public-Disclosure-For-Q2-FY27.pdf"
+   ],
+   "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2026-27/Q2/Public-Disclosure-For-Q2-FY27.pdf"
+  },
+  {
+   "company": "bharti",
+   "qend": "2026-06",
+   "files": [
+    "l41c/03_Form-20L1-20to-20L-45-20Consolidated.pdf"
+   ],
+   "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Form%20L1%20to%20L-45%20Consolidated.pdf"
+  },
+  {
+   "company": "bharti",
+   "qend": "2025-12",
+   "files": [
+    "fin2/18_L1-20to-20L-45-20Consolidated.pdf"
+   ],
+   "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/L1%20to%20L-45%20Consolidated.pdf"
+  },
+  {
+   "company": "axismax",
+   "qend": "2026-09",
+   "files": [
+    "fin7/03_Website-20Disclosures-20September-202026.pdf"
+   ],
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20September%202026.pdf"
+  },
+  {
+   "company": "axismax",
+   "qend": "2025-12",
+   "files": [
+    "fin7/06_Website-20Disclosures-20December-2025.pdf"
+   ],
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20December-2025.pdf"
+  },
+  {
+   "company": "bharti",
+   "qend": "2026-09",
+   "files": [
+    "fin7/13_PD-20Form-20L-1-20To-20L-45-20Sept-26.pdf"
+   ],
+   "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf"
+  }
+ ]
+}
