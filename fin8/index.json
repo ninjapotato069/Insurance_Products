@@ -1,0 +1,1440 @@
+[
+ {
+  "n": 1,
+  "url": "https://licindia.in/documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-2-PL.pdf/eaef46f2-6850-35b7-8d2b-2ffc052e2bd3?t=1793883431021",
+  "content_type": "application/pdf",
+  "file": "01_eaef46f2-6850-35b7-8d2b-2ffc052e2bd3.pdf",
+  "bytes": 583254,
+  "sha256": "d45e79fb830ea1133e6af36fbc94bf125339fea207f8a9ad81c62b8db25d6d6f"
+ },
+ {
+  "n": 2,
+  "url": "https://licindia.in/documents/20121/1882055/L-37+Business+Aquisition+through+different+channels%28Group%29.pdf/e4bdc588-dcbd-fcbf-ea76-bcef60818d50?t=1793882512853",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-37+Business+Aquisition+through+different+channels%28Group%29.pdf/e4bdc588-dcbd-fcbf-ea76-bcef60818d50?t=1793882512853",
+  "content_type": "application/pdf",
+  "file": "02_e4bdc588-dcbd-fcbf-ea76-bcef60818d50.pdf",
+  "bytes": 546389,
+  "sha256": "2a869435895c2057c2c76c07d9d34b505fea9ef69a720890a1d8f7a3736187e7"
+ },
+ {
+  "n": 3,
+  "url": "https://licindia.in/documents/20121/1882055/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-30.09.2026.pdf/5e600356-4ea6-52ea-b413-3178a5b13022",
+  "status": 200,
+  "final_url": "https://licindia.in/documents/20121/1882055/L-38-Business+Acquisition+through+Different+Channels+%28Individual%29+-30.09.2026.pdf/5e600356-4ea6-52ea-b413-3178a5b13022",
+  "content_type": "application/pdf",
+  "file": "03_5e600356-4ea6-52ea-b413-3178a5b13022.pdf",
+  "bytes": 308352,
+  "sha256": "e3612563d6903c506129bb4bf8fc0a12f3006e8e67629f85f1bc9c1cdcbf2ec9"
+ },
+ {
+  "n": 4,
+  "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200813_13102026160430_iXBRL_WEB.html",
+  "status": 200,
+  "final_url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200813_13102026160430_iXBRL_WEB.html",
+  "content_type": "text/html",
+  "file": "04_INTEGRATED_FILING_LI_200813_13102026160430_iXBRL_WEB.html",
+  "bytes": 191749,
+  "sha256": "1ed8a6c7fe79decb048635c2258cfb912e23e8fccfe0fb67a6fe260b1862de17",
+  "title": "LI Details",
+  "links": []
+ },
+ {
+  "n": 5,
+  "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200249_09102026164812_iXBRL_WEB.html",
+  "status": 200,
+  "final_url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_LI_200249_09102026164812_iXBRL_WEB.html",
+  "content_type": "text/html",
+  "file": "05_INTEGRATED_FILING_LI_200249_09102026164812_iXBRL_WEB.html",
+  "bytes": 135093,
+  "sha256": "dc1c784f361c318e102e633b45ea5bf3deac2e51453894547e3a23e91610b60d",
+  "title": "LI Details",
+  "links": []
+ },
+ {
+  "n": 6,
+  "url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf",
+  "status": 200,
+  "final_url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf",
+  "content_type": "application/pdf",
+  "file": "06_ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf",
+  "bytes": 4974725,
+  "sha256": "0175497cbe2ec76c8e33823aa5580c3775586e1fd633abc6d762cc4c229e7553"
+ },
+ {
+  "n": 7,
+  "url": "https://nsearchives.nseindia.com/corporate/CANARAHSBCLIFE_28042026182437_OutcomeReg30NSE.pdf",
+  "status": 200,
+  "final_url": "https://nsearchives.nseindia.com/corporate/CANARAHSBCLIFE_28042026182437_OutcomeReg30NSE.pdf",
+  "content_type": "application/pdf",
+  "file": "07_CANARAHSBCLIFE_28042026182437_OutcomeReg30NSE.pdf",
+  "bytes": 14175967,
+  "sha256": "49c891c2135e33ce262f0ace6b0397e7d1377792aee7d3ef7c2a63fed16e96ee"
+ },
+ {
+  "n": 8,
+  "url": "https://www.canarahsbclife.com/content/dam/chli/pdfs/investor-relations/financials/quarterly-financial-results/4/regulation-33-financial-results.pdf",
+  "status": 403,
+  "final_url": "https://www.canarahsbclife.com/content/dam/chli/pdfs/investor-relations/financials/quarterly-financial-results/4/regulation-33-financial-results.pdf",
+  "content_type": "text/html",
+  "file": "08_regulation-33-financial-results.html",
+  "bytes": 919,
+  "sha256": "746d79ab56993a0593fed7cdb96f56cb3e9b8dc6fb01b9a1d5bda2bb16767c14",
+  "title": "ERROR: The request could not be satisfied",
+  "links": []
+ },
+ {
+  "n": 9,
+  "url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf",
+  "status": 200,
+  "final_url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf",
+  "content_type": "application/pdf",
+  "file": "09_Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf",
+  "bytes": 2787989,
+  "sha256": "1b17512db178c5d424d6ba2f136d59fa627e90fc2debce3072e73589aff0d2d6"
+ },
+ {
+  "n": 10,
+  "url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_AMJ_26_fcb99ea129.pdf",
+  "status": 200,
+  "final_url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_AMJ_26_fcb99ea129.pdf",
+  "content_type": "application/pdf",
+  "file": "10_Public_Disclosure_for_AMJ_26_fcb99ea129.pdf",
+  "bytes": 2821316,
+  "sha256": "f17001b0998b6486f25164641cf7a87f355135f80f69d6878b07dd6067ca9a4b"
+ },
+ {
+  "n": 11,
+  "url": "https://www.generalicentrallife.com/documents/about-us/public-disclosures",
+  "status": 200,
+  "final_url": "https://www.generalicentrallife.com/documents/about-us/public-disclosures",
+  "content_type": "text/html; charset=utf-8",
+  "file": "11_public-disclosures.html",
+  "bytes": 147754,
+  "sha256": "369737bf4a6a5e398e969f21f7a5f7d7381739b2705b70cbe4965dbcf4245bdb",
+  "title": "Generali Central Life Insurance - Public Disclosures",
+  "links": [
+   [
+    "",
+    "https://www.generalicentrallife.com/"
+   ],
+   [
+    "About Us",
+    "https://www.generalicentrallife.com/about-us"
+   ],
+   [
+    "Contact Us",
+    "https://www.generalicentrallife.com/contact-us"
+   ],
+   [
+    "",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Common/Login.aspx"
+   ],
+   [
+    "Pay Premium",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Transaction/QuickPay.aspx"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-lifetime-partner-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/lifetime-partner-plan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assure-plus-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/new-assure-plus-plan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-long-term-income-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/long-term-income-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-money-back-super-plan-pos-variant"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-money-back-super-plan-non-pos-variant"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/money-back-super-plan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-single-premium-anchor-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/single-premium-anchor-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assured-wealth-plan-non-pos-variant"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/new-assured-wealth-plan-non-pos-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assured-wealth-plan-pos-variant"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-assured-income-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/assured-income-plan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/child-insurance-plans/generali-central-assured-education-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/assured-education-plan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/retirement-and-pension-plans/generali-central-saral-pension-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/saral-pension-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/retirement-and-pension-plans/generali-central-sunehra-pension-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/sunehra-pension-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-big-dreams-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/bdp-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-dhan-vridhi-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/dhan-vridhi-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-bima-advantage-plus-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/bima-advantage-plus-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-prestige-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/prestige-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-sampoorna-samadhaan-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/sampoorna-samadhaan-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/sampoorn-loan-suraksha"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-superannuation-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-leave-encashment-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-gratuity-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-term-life-insurance-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/comprehensive-employee-benefits-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/group-term-micro-insurance-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/group-traditional-guarantee-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-accidental-death-benefit-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-accidental-death-benefit-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-accidental-total-permanent-disability-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-accidental-total-permanent-disability-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-term-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-term-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-linked-critical-illness-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-non-linked-critical-illness-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-group-critical-illness-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/group-critical-illness-plus-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-waiver-of-premium-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-waiver-of-premium-rider"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-care-plus-term-plan"
+   ],
+   [
+    "Calculate Premium",
+    "https://www.generalicentrallife.com/tools-and-calculators/care-plus-premium-calculator"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-saral-jeevan-bima-plan"
+   ],
+   [
+    "Know More",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-saral-ashray-yojana"
+   ],
+   [
+    "Pay Premium",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Transaction/QuickPay.aspx"
+   ],
+   [
+    "",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Common/Login.aspx"
+   ],
+   [
+    "About Us",
+    "https://www.generalicentrallife.com/about-us"
+   ],
+   [
+    "Contact Us",
+    "https://www.generalicentrallife.com/contact-us"
+   ],
+   [
+    "All Plans",
+    "https://www.generalicentrallife.com/insurance-plans"
+   ],
+   [
+    "Careers",
+    "https://www.generalicentrallife.com/careers"
+   ],
+   [
+    "Career Restart",
+    "https://www.generalicentrallife.com/careers/restart/Restart.html"
+   ],
+   [
+    "Branch Locator",
+    "https://www.generalicentrallife.com/branch-locator"
+   ],
+   [
+    "Claims",
+    "https://www.generalicentrallife.com/claims"
+   ],
+   [
+    "Knowledge Centre",
+    "https://www.generalicentrallife.com/blog"
+   ],
+   [
+    "Media Centre",
+    "https://www.generalicentrallife.com/about-us/media-centre"
+   ],
+   [
+    "Talk to advisor",
+    "https://www.generalicentrallife.com/customer-service/send-an-advisor"
+   ],
+   [
+    "Fund performance",
+    "https://www.generalicentrallife.com/fund-performance"
+   ],
+   [
+    "Customer Portal Login",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Common/Login.aspx"
+   ],
+   [
+    "Partners",
+    "https://www.generalicentrallife.com/partners"
+   ],
+   [
+    "Complimentary Wellness Services",
+    "https://www.generalicentrallife.com/campaign/complimentary-wellness-services"
+   ],
+   [
+    "Bima Katha Comic Series",
+    "https://www.generalicentrallife.com/campaign/comics"
+   ],
+   [
+    "SME Enterprize India",
+    "https://www.generalicentrallife.com/campaign/smeenterprizeindia"
+   ],
+   [
+    "❯",
+    "https://www.generalicentrallife.com/"
+   ],
+   [
+    "about us ❯",
+    "https://www.generalicentrallife.com/about-us"
+   ],
+   [
+    "public disclosures",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Download",
+    "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_AMJ_26_fcb99ea129.pdf"
+   ],
+   [
+    "Download",
+    "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf"
+   ],
+   [
+    "Download",
+    "https://www.generalicentrallife.com/img/cwprod/List_of_Individual_Agents_as_on_30_09_26_9540ae2a65.pdf"
+   ],
+   [
+    "About us",
+    "https://www.generalicentrallife.com/about-us"
+   ],
+   [
+    "Generali Group",
+    "https://www.generalicentrallife.com/about-us/about-generali-group"
+   ],
+   [
+    "Central Bank Of India",
+    "https://www.generalicentrallife.com/about-us/central-bank-of-india"
+   ],
+   [
+    "Bonus Declaration",
+    "https://www.generalicentrallife.com/documents/about-us/bonus-declaration"
+   ],
+   [
+    "Careers",
+    "https://www.generalicentrallife.com/careers"
+   ],
+   [
+    "Alumni",
+    "https://alumni.fglife.in"
+   ],
+   [
+    "Awards and Recognitions",
+    "https://www.generalicentrallife.com/about-us/awards-recognitions"
+   ],
+   [
+    "Stewardship Policy",
+    "https://www.generalicentrallife.com/documents/about-us/stewardship-policy"
+   ],
+   [
+    "THSN",
+    "https://www.generalicentrallife.com/the-human-safety-net"
+   ],
+   [
+    "Sitemap",
+    "https://www.generalicentrallife.com/sitemap.xml"
+   ],
+   [
+    "Here Now - Retirement Plans",
+    "https://www.generalicentrallife.com/campaign/here-now/retirement-plan"
+   ],
+   [
+    "Here Now - Child Plans",
+    "https://www.generalicentrallife.com/campaign/here-now/child-plan"
+   ],
+   [
+    "Partners",
+    "https://www.generalicentrallife.com/partners"
+   ],
+   [
+    "Bima Katha Comic Series",
+    "https://www.generalicentrallife.com/campaign/comics"
+   ],
+   [
+    "SME Enterprize India",
+    "https://www.generalicentrallife.com/campaign/smeenterprizeindia"
+   ],
+   [
+    "Pdf-Sitemap",
+    "https://www.generalicentrallife.com/pdf-sitemap.xml"
+   ],
+   [
+    "Customer Service",
+    "https://www.generalicentrallife.com/contact-us"
+   ],
+   [
+    "Claims",
+    "https://www.generalicentrallife.com/claims"
+   ],
+   [
+    "Glossary",
+    "https://www.generalicentrallife.com/glossary"
+   ],
+   [
+    "FAQs",
+    "https://www.generalicentrallife.com/campaign/faqs"
+   ],
+   [
+    "Epolicy",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Common/Login.aspx"
+   ],
+   [
+    "Customer Portal",
+    "https://customer.generalicentrallife.com/WebAppln/Pages/Common/Login.aspx"
+   ],
+   [
+    "GC Life App",
+    "https://www.generalicentrallife.com/fg-customer-app-download/index.html?utm_source=website&utm_medium=homepage&utm_campaign=appadoption&utm_id=homepage_menu"
+   ],
+   [
+    "GC Life Code of Conduct",
+    "https://www.generalicentrallife.com/media/mswjfqkk/code-of-conduct-eng-version-india-life.pdf"
+   ],
+   [
+    "Withdrawn Products",
+    "https://www.generalicentrallife.com/withdrawn-products"
+   ],
+   [
+    "Insurance Awareness and Consumer Education Policy",
+    "https://www.generalicentrallife.com/media/miuphwp3/insurance-awareness-consumer-education-policy.pdf"
+   ],
+   [
+    "Fund Performance",
+    "https://www.generalicentrallife.com/fund-performance"
+   ],
+   [
+    "Unclaimed Amount",
+    "https://www.generalicentrallife.com/customer-service/unclaimed-amount"
+   ],
+   [
+    "Public Disclosures",
+    "https://www.generalicentrallife.com/about-us/public-disclosures"
+   ],
+   [
+    "Complimentary Wellness Services",
+    "https://www.generalicentrallife.com/campaign/complimentary-wellness-services"
+   ],
+   [
+    "Products :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Big Dreams Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/bdp-calculator"
+   ],
+   [
+    "Generali Central Dhan Vridhi",
+    "https://www.generalicentrallife.com/tools-and-calculators/dhan-vridhi-calculator"
+   ],
+   [
+    "Generali Central Bima Advantage Plus",
+    "https://www.generalicentrallife.com/tools-and-calculators/bima-advantage-plus-calculator"
+   ],
+   [
+    "Generali Central Single Premium Anchor Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/single-premium-anchor-calculator"
+   ],
+   [
+    "Generali Central Long Term Income Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/long-term-income-calculator"
+   ],
+   [
+    "Generali Central Assured Income Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/assured-income-plan-calculator"
+   ],
+   [
+    "Generali Central Money Back Super Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/money-back-super-plan-calculator"
+   ],
+   [
+    "Generali Central Assured Education Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/assured-education-plan-calculator"
+   ],
+   [
+    "Generali Central Care Plus",
+    "https://www.generalicentrallife.com/tools-and-calculators/care-plus-premium-calculator"
+   ],
+   [
+    "Generali Central Saral Pension Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/saral-pension-calculator"
+   ],
+   [
+    "Generali Central New Assured Wealth Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/new-assured-wealth-plan-non-pos-calculator"
+   ],
+   [
+    "Generali Central Lifetime Partner Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/lifetime-partner-plan-calculator"
+   ],
+   [
+    "Generali Central New Assure Plus",
+    "https://www.generalicentrallife.com/tools-and-calculators/new-assure-plus-plan-calculator"
+   ],
+   [
+    "Generali Central Sampoorna Samadhaan Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/sampoorna-samadhaan-calculator"
+   ],
+   [
+    "Generali Central Sunehra Pension Plan",
+    "https://www.generalicentrallife.com/tools-and-calculators/sunehra-pension-calculator"
+   ],
+   [
+    "Events :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Plan for your child’s education",
+    "https://www.generalicentrallife.com/tools-and-calculators/child-education-calculator"
+   ],
+   [
+    "Save for a retirement",
+    "https://www.generalicentrallife.com/tools-and-calculators/retirement-planning-calculator"
+   ],
+   [
+    "Intermediary List",
+    "https://www.generalicentrallife.com/img/cwprod/Corporate_list_d77b6f6045.pdf"
+   ],
+   [
+    "Individual Agents",
+    "https://www.generalicentrallife.com/img/cwprod/List_of_Individual_Agents_as_on_30_11_26_7cfa5a19f5.pdf"
+   ],
+   [
+    "Terminated Agents",
+    "https://www.generalicentrallife.com/media/5pnj51uk/terminated-agents-as-on-31-10-23.pdf"
+   ],
+   [
+    "Order of Suspension or Cancellation of Appointment",
+    "https://www.generalicentrallife.com/about-us/order-of-suspension-or-cancellation-of-appointment"
+   ],
+   [
+    "List of Blacklisted Agents",
+    "https://irdai.gov.in/list-of-black-listed-agents"
+   ],
+   [
+    "Term :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Care Plus",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-care-plus-term-plan"
+   ],
+   [
+    "Generali Central Saral Jeevan Bima",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-saral-jeevan-bima-plan"
+   ],
+   [
+    "Generali Central Saral Ashray Yojana",
+    "https://www.generalicentrallife.com/insurance-plans/term-insurance-plans/generali-central-saral-ashray-yojana"
+   ],
+   [
+    "Child :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Assured Education Plan",
+    "https://www.generalicentrallife.com/insurance-plans/child-insurance-plans/generali-central-assured-education-plan"
+   ],
+   [
+    "Retirement :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Saral Pension",
+    "https://www.generalicentrallife.com/insurance-plans/retirement-and-pension-plans/saral-pension-plan"
+   ],
+   [
+    "Generali Central Sunehra Pension Plan",
+    "https://www.generalicentrallife.com/insurance-plans/retirement-and-pension-plans/generali-central-sunehra-pension-plan"
+   ],
+   [
+    "Savings :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Long Term Income Plan",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-long-term-income-plan"
+   ],
+   [
+    "Generali Central Money Back Super Plan (POS Variant)",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-money-back-super-plan-(pos-variant)"
+   ],
+   [
+    "Generali Central Money Back Super Plan (NON-POS Variant)",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-money-back-super-plan-non-pos-variant"
+   ],
+   [
+    "Generali Central Single Premium Anchor Plan",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-single-premium-anchor-plan"
+   ],
+   [
+    "Generali Central New Assured Wealth Plan (NON-POS Variant)",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assured-wealth-plan-(non-pos-variant)"
+   ],
+   [
+    "Generali Central New Assured Wealth Plan (POS Variant)",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assured-wealth-plan-(pos-variant)"
+   ],
+   [
+    "Generali Central Assured Income Plan",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-assured-income-plan"
+   ],
+   [
+    "Generali Central Lifetime Partner Plan",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-lifetime-partner-plan"
+   ],
+   [
+    "Generali Central New Assure Plus",
+    "https://www.generalicentrallife.com/insurance-plans/savings-plans/generali-central-new-assure-plus-plan"
+   ],
+   [
+    "ULIP :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Big Dreams Plan",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-big-dreams-plan"
+   ],
+   [
+    "Generali Central Dhan Vridhi",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-dhan-vridhi-plan"
+   ],
+   [
+    "Generali Central Bima Advantage Plus",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-bima-advantage-plus-plan"
+   ],
+   [
+    "Generali Central Prestige Plan",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-prestige-plan"
+   ],
+   [
+    "Generali Central Sampoorna Samadhaan Plan",
+    "https://www.generalicentrallife.com/insurance-plans/ulip-plans/generali-central-sampoorna-samadhaan-plan"
+   ],
+   [
+    "Group :",
+    "https://www.generalicentrallife.com/documents/about-us/public-disclosures"
+   ],
+   [
+    "Generali Central Sampoorn Loan Suraksha",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/sampoorn-loan-suraksha"
+   ],
+   [
+    "Generali Central Group Superannuation Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-superannuation-plan"
+   ],
+   [
+    "Generali Central Group Leave Encashment Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-leave-encashment-plan"
+   ],
+   [
+    "Generali Central Group Gratuity Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-gratuity-plan"
+   ],
+   [
+    "Generali Central Group Term Life Insurance Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/generali-central-group-term-life-insurance-plan"
+   ],
+   [
+    "Generali Central Comprehensive Employee Benefits Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/comprehensive-employee-benefits-plan"
+   ],
+   [
+    "Generali Central Group Term Micro Insurance Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/group-term-micro-insurance-plan"
+   ],
+   [
+    "Generali Central Group Traditional Guarantee Plan",
+    "https://www.generalicentrallife.com/insurance-plans/group-insurance-plans/group-traditional-guarantee-plan"
+   ],
+   [
+    "Generali Central Linked Accidental Death Benefit Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-accidental-death-benefit-rider"
+   ],
+   [
+    "Generali Central Linked Accidental Total and Permanent Disability Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-accidental-total-permanent-disability-rider"
+   ],
+   [
+    "Generali Central Non-Linked Accidental Death Benefit Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-accidental-death-benefit-rider"
+   ],
+   [
+    "Generali Central Non-Linked Accidental Total and Permanent Disability Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-accidental-total-permanent-disability-rider"
+   ],
+   [
+    "Generali Central Linked Term Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-term-rider"
+   ],
+   [
+    "Generali Central Non Linked Term Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-term-rider"
+   ],
+   [
+    "Generali Central Linked Critical Illness Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-linked-critical-illness-rider"
+   ],
+   [
+    "Generali Central Non-Linked Critical Illness Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-non-linked-critical-illness-rider"
+   ],
+   [
+    "Generali Central Group Critical Illness Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/generali-central-group-critical-illness-rider"
+   ],
+   [
+    "Generali Central Group Critical Illness Plus Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/group-critical-illness-plus-rider"
+   ],
+   [
+    "Generali Central Non Linked Waiver of Premium Rider",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/non-linked-waiver-of-premium-rider"
+   ],
+   [
+    "Generali Central Linked Waiver of Premium",
+    "https://www.generalicentrallife.com/insurance-plans/insurance-plan-riders/linked-waiver-of-premium-rider"
+   ],
+   [
+    "Life Insurance",
+    "https://www.generalicentrallife.com/blog/life-insurance"
+   ],
+   [
+    "Tax Hacks",
+    "https://www.generalicentrallife.com/blog/tax-hacks"
+   ],
+   [
+    "Smart Living",
+    "https://www.generalicentrallife.com/blog/smart-living"
+   ],
+   [
+    "Savings and Investments",
+    "https://www.generalicentrallife.com/blog/savings-and-investments"
+   ],
+   [
+    "Retirement Planning",
+    "https://www.generalicentrallife.com/blog/retirement-planning"
+   ],
+   [
+    "Financial Planning",
+    "https://www.generalicentrallife.com/blog/financial-planning"
+   ],
+   [
+    "IRDAI",
+    "https://irdai.gov.in"
+   ],
+   [
+    "Life Insurance Council",
+    "https://www.lifeinscouncil.org/code/HomePage"
+   ],
+   [
+    "Insurance Ombudsman",
+    "https://www.generalicentrallife.com/media/ftcbo2r0/address-of-oios.pdf"
+   ],
+   [
+    "Consumer Education- IRDAI",
+    "https://www.policyholder.gov.in"
+   ],
+   [
+    "Bima Bharosa",
+    "https://bimabharosa.irdai.gov.in"
+   ],
+   [
+    "Spurious Calls",
+    "https://www.generalicentrallife.com/media/1332/spurious-calls.pdf"
+   ],
+   [
+    "Anti Fraud Policy",
+    "https://www.generalicentrallife.com/docs/anti-fraud-policy.pdf"
+   ],
+   [
+    "Goods & Services Tax (GST)",
+    "https://www.generalicentrallife.com/disclaimers/gst"
+   ],
+   [
+    "Privacy Policy",
+    "https://www.generalicentrallife.com/info/disclaimers/privacy-policy"
+   ],
+   [
+    "Contact Charter",
+    "https://www.generalicentrallife.com/info/disclaimers/contact-charter"
+   ],
+   [
+    "",
+    "https://play.google.com/store/apps/details?id=com.fgli&hl=en_IN&gl=US"
+   ],
+   [
+    "",
+    "https://apps.apple.com/in/app/fg-life/id1524802982"
+   ],
+   [
+    "",
+    "https://www.generalicentrallife.com/linked-in"
+   ],
+   [
+    "",
+    "https://www.generalicentrallife.com/youtube"
+   ],
+   [
+    "",
+    "https://www.generalicentrallife.com/twitter"
+   ],
+   [
+    "",
+    "https://www.generalicentrallife.com/facebook"
+   ],
+   [
+    "",
+    "https://www.generalicentrallife.com/instagram"
+   ],
+   [
+    "+91 8108198633",
+    "https://api.whatsapp.com/send/?phone=918108198633&text=hi&type=phone_number&app_absent=0"
+   ],
+   [
+    "www.generalicentrallife.com",
+    "https://www.generalicentrallife.com"
+   ]
+  ]
+ },
+ {
+  "n": 12,
+  "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2026/9M/website-publication-life-quarter-ended-december-2025.pdf",
+  "status": 404,
+  "final_url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2026/9M/website-publication-life-quarter-ended-december-2025.pdf",
+  "content_type": "application/pdf;charset=iso-8859-1",
+  "file": "12_website-publication-life-quarter-ended-december-2025.pdf",
+  "bytes": 13,
+  "sha256": "2814049e5d717357b15e490fb3de549c151d4d211c6b4dee0584fd48802d71a6"
+ },
+ {
+  "n": 13,
+  "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/PD%20Form%20L-1%20To%20L-45%20Mar-26.pdf",
+  "status": 404,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/PD%20Form%20L-1%20To%20L-45%20Mar-26.pdf",
+  "content_type": "text/html; charset=utf-8",
+  "file": "13_PD-20Form-20L-1-20To-20L-45-20Mar-26.html",
+  "bytes": 71499,
+  "sha256": "e83043e7bfb9cc82eb2f8bc8b05df4b34822f18606a449e5b81e67813beea22e",
+  "title": "",
+  "links": [
+   [
+    "",
+    "https://www.bhartiaxa.com/"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/contact-us?flag=0"
+   ],
+   [
+    "My Account",
+    "https://www.bhartiaxa.com/customer-service-login/?page=app_promotion"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Download Statements",
+    "https://www.bhartiaxa.com/customer-service-login"
+   ],
+   [
+    "Claim Center",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Apply for Loan",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=lor&source=website&login_mode=primary"
+   ],
+   [
+    "Check Unclaimed Amount",
+    "https://www.bhartiaxa.com/unclaimed-amount"
+   ],
+   [
+    "Pay Premium Options",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Auto Pay",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=mmc&source=website&login_mode=primary"
+   ],
+   [
+    "Advisor Login",
+    "https://mysales.bharti-axalife.com/Login.aspx"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://www.bhartiaxa.com/faqs"
+   ],
+   [
+    "Fund Factsheet",
+    "https://www.bhartiaxa.com/manage-funds/newsletter-and-fund-factsheet"
+   ],
+   [
+    "About Us",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Customer Login",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/PD%20Form%20L-1%20To%20L-45%20Mar-26.pdf"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/PD%20Form%20L-1%20To%20L-45%20Mar-26.pdf"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Bachat Plan",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-bachat-plan"
+   ],
+   [
+    "Bharti AXA Life Income Laabh",
+    "https://www.bhartiaxa.com/savings-plans/income-laabh"
+   ],
+   [
+    "Bharti AXA Life Vantage Income Plan",
+    "https://www.bhartiaxa.com/savings-plans/vantage-income-plan"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Wealth Pro",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-wealth-pro"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Child Education Plan",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Types Of Pension Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-pension-plans"
+   ],
+   [
+    "Types of Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-insurance"
+   ],
+   [
+    "Types of Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-retirement-plans"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Bharti AXA Life Swabhimaan Retirement Plan",
+    "https://www.bhartiaxa.com/retirement-plans/swabhimaan-retirement-plan"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Bharti AXA Life Suraksha",
+    "https://www.bhartiaxa.com/term-insurance/suraksha"
+   ],
+   [
+    "Bharti AXA Life Flexi Term Pro",
+    "https://www.bhartiaxa.com/term-insurance/flexi-term-pro-1"
+   ],
+   [
+    "1 Crore Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance/1-crore-term-insurance"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Term Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-term-insurance-and-health-insurance"
+   ],
+   [
+    "Term Plan with Return of Premium",
+    "https://www.bhartiaxa.com/term-insurance/return-of-premium-term-plan"
+   ],
+   [
+    "What is Insurance?",
+    "https://www.bhartiaxa.com/life-insurance/what-is-insurance"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Bharti AXA Life Dream Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/dream-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth Ultra",
+    "https://www.bhartiaxa.com/ulip-plans/grow-wealth-ultra"
+   ],
+   [
+    "Bharti AXA Life Growth Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/growth-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Wealth Pro",
+    "https://www.bhartiaxa.com/investment-plans/wealth-pro"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth",
+    "https://www.bhartiaxa.com/investment-plans/grow-wealth"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Short-Term Investment Plans",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/best-short-term-investment-plans"
+   ],
+   [
+    "What is ROI?",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/what-is-return-on-investments-and-benefits"
+   ],
+   [
+    "One time Investment Plan",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/one-time-investment-plan-for-new-born-baby"
+   ],
+   [
+    "Monthly Income Investment Options",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/invest-40lakhs-for-regular-monthly-income"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Group Plans",
+    "https://www.bhartiaxa.com/group-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Ulip Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Child Plans",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Life Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-life-insurance-and-health-insurance"
+   ],
+   [
+    "Types of Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-life-insurance-policy"
+   ],
+   [
+    "Tax Savings",
+    "https://www.bhartiaxa.com/tax-savings"
+   ],
+   [
+    "Investment Options",
+    "https://www.bhartiaxa.com/investments"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "EMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-loan-emi-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-bmi-calculator"
+   ],
+   [
+    "Human Life Value (HLV) Calculator",
+    "https://www.bhartiaxa.com/tools/human-life-value-calculator"
+   ],
+   [
+    "Power of Compounding Calculator",
+    "https://www.bhartiaxa.com/tools/power-of-compounding-calculator"
+   ],
+   [
+    "Systematic Investment Plan Calculator",
+    "https://www.bhartiaxa.com/tools/online-sip-calculator"
+   ],
+   [
+    "Fixed Deposit (FD) Calculator",
+    "https://www.bhartiaxa.com/tools/online-fixed-deposit-fd-calculator"
+   ],
+   [
+    "Public Provident Fund Calculator",
+    "https://www.bhartiaxa.com/tools/public-provident-fund-ppf-calculator-online"
+   ],
+   [
+    "Salary Calculator",
+    "https://www.bhartiaxa.com/tools/online-salary-calculator"
+   ],
+   [
+    "Gratuity Calculator",
+    "https://www.bhartiaxa.com/tools/online-gratuity-calculator"
+   ],
+   [
+    "RD Calculator",
+    "https://www.bhartiaxa.com/tools/recurring-deposit-rd-calculator-online"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.bhartiaxa.com/tools/online-nps-calculator"
+   ],
+   [
+    "House Rent Allowance (HRA) Calculator",
+    "https://www.bhartiaxa.com/tools/hra-calculator-online"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.bhartiaxa.com/tools/income-tax-calculator"
+   ],
+   [
+    "Savings Calculator",
+    "https://www.bhartiaxa.com/savings-plans/savings-calculator"
+   ],
+   [
+    "Online ULIP Calculator",
+    "https://www.bhartiaxa.com/ulip-plans/online-ulip-calculator"
+   ],
+   [
+    "Child Marriage Expense Calculator",
+    "https://www.bhartiaxa.com/tools/marriage-expense-calculator"
+   ],
+   [
+    "Child Education Planning Calculator",
+    "https://www.bhartiaxa.com/tools/child-education-planning-calculator"
+   ],
+   [
+    "About Bharti AXA",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "02248815768",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Click here to receive WhatsApp communication from us",
+    "https://online.bharti-axalife.com/RPRDownloadApp/Opt.aspx"
+   ],
+   [
+    "Buy Online",
+    "https://www.bhartiaxa.com/online-insurance-plans"
+   ],
+   [
+    "View All Plans",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Claims",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Customer Service",
+    "https://www.bhartiaxa.com/customer-service"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/contact-us"
+   ],
+   [
+    "",
+    "https://www.facebook.com/BhartiAXALife"
+   ],
+   [
+    "",
+    "https://x.com/bhartiaxalife"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/bharti-axa-life-insurance/?trk=top_nav_home"
+   ],
+   [
+    "",
+    "https://www.youtube.com/c/bhartiaxalifeinsuranceindia"
+   ]
+  ]
+ },
+ {
+  "n": 14,
+  "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q3/Public-Disclosure-For-Q3-FY26.pdf",
+  "status": 404,
+  "final_url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q3/Public-Disclosure-For-Q3-FY26.pdf",
+  "content_type": "application/pdf;charset=iso-8859-1",
+  "file": "14_Public-Disclosure-For-Q3-FY26.pdf",
+  "bytes": 81,
+  "sha256": "0b7be5b5d19e43969415a377bf5694706d013a10f193664fa6920e6d3d152963"
+ },
+ {
+  "n": 15,
+  "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q2/Public-Disclosure-For-Q2-FY26.pdf",
+  "status": 200,
+  "final_url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2025-26/Q2/Public-Disclosure-For-Q2-FY26.pdf",
+  "content_type": "application/pdf",
+  "file": "15_Public-Disclosure-For-Q2-FY26.pdf",
+  "bytes": 9218294,
+  "sha256": "9273f4b5aa19a409389eabbf1b5af5a696390bb5157c071e92e899c76f5531b0"
+ }
+]
