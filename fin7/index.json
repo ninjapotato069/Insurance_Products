@@ -1,0 +1,1491 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sep-2026.pdf",
+  "status": 403,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sep-2026.pdf",
+  "content_type": "application/xml",
+  "file": "01_Website-20Disclosures-20Sep-2026.xml",
+  "bytes": 111,
+  "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+ },
+ {
+  "n": 2,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sept-2026.pdf",
+  "status": 403,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sept-2026.pdf",
+  "content_type": "application/xml",
+  "file": "02_Website-20Disclosures-20Sept-2026.xml",
+  "bytes": 111,
+  "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+ },
+ {
+  "n": 3,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20September%202026.pdf",
+  "status": 200,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20September%202026.pdf",
+  "content_type": "application/pdf",
+  "file": "03_Website-20Disclosures-20September-202026.pdf",
+  "bytes": 10600237,
+  "sha256": "aea5bb125dfc9f4eda83113dbf4a7e307fd3e0da81a3fcdc0d865ed0979d7e33"
+ },
+ {
+  "n": 4,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website+Disclosures+Sep%2726+Final.pdf",
+  "status": 403,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website+Disclosures+Sep%2726+Final.pdf",
+  "content_type": "application/xml",
+  "file": "04_Website-Disclosures-Sep-2726-Final.xml",
+  "bytes": 111,
+  "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+ },
+ {
+  "n": 5,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sep%2726.pdf",
+  "status": 403,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20Sep%2726.pdf",
+  "content_type": "application/xml",
+  "file": "05_Website-20Disclosures-20Sep-2726.xml",
+  "bytes": 111,
+  "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+ },
+ {
+  "n": 6,
+  "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20December-2025.pdf",
+  "status": 200,
+  "final_url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20December-2025.pdf",
+  "content_type": "application/pdf",
+  "file": "06_Website-20Disclosures-20December-2025.pdf",
+  "bytes": 2587625,
+  "sha256": "8e61818d26aff92cb816df7065896644b371058f9ad407ec4db07179097b437f"
+ },
+ {
+  "n": 7,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2027.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2027.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "07_public-disclosure-q2-2027.html",
+  "bytes": 716,
+  "sha256": "3614fc4bb520c0be2bd210253fa526c6cc3a072630f92abd5944daa0e0cead49",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2027.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 8,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2026-27.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2026-27.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "08_public-disclosure-q2-2026-27.html",
+  "bytes": 725,
+  "sha256": "a1b1125e18e24c69fb65d30fe755fe5b090d3280174353bec8ceaeba905dd048",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q2/public-disclosure-q2-2026-27.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 9,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2026.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2026.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "09_public-disclosure-q4-2026.html",
+  "bytes": 716,
+  "sha256": "4b513029aa4d59b2de9d2985872019e0f4f3e2e94e5e34c6235692add4f67035",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2026.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 10,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2025-26.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2025-26.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "10_public-disclosure-q4-2025-26.html",
+  "bytes": 725,
+  "sha256": "10f35d8c8d66fdf727c30824a7355ce0052ec5770794b7c8bb4fa7515464f8f6",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2025-2026/q4/public-disclosure-q4-2025-26.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 11,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2026.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2026.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "11_public-disclosure-q1-2026.html",
+  "bytes": 716,
+  "sha256": "99c56896f84d56b26e82d685d6e861bf361d717171d3df7b7ffc62df6a5c67f6",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2026.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 12,
+  "url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2027.pdf",
+  "status": 404,
+  "final_url": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2027.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "12_public-disclosure-q1-2027.html",
+  "bytes": 716,
+  "sha256": "861edc23930f3b4cb254e39bf62a494f35618ed14996f5eda811d4a61e5c0372",
+  "title": "404 Resource at '/content/dam/ifliwebsite/in/en/public-disclosure/2026-2027/q1/public-disclosure-q1-2027.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 13,
+  "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf",
+  "status": 200,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf",
+  "content_type": "application/pdf",
+  "file": "13_PD-20Form-20L-1-20To-20L-45-20Sept-26.pdf",
+  "bytes": 7955226,
+  "sha256": "a328ec6c6e8443f4b40b0ea4ffbc2826779c5fa5c94f418f6237e31949d82f6c"
+ },
+ {
+  "n": 14,
+  "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Q2/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "status": 404,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Q2/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "content_type": "text/html; charset=utf-8",
+  "file": "14_Form-20L1-20to-20L-45-20Consolidated.html",
+  "bytes": 71499,
+  "sha256": "6b193172427bd586a7f273c19be5ddccd5f52d212c37d4062912180b917dcb0d",
+  "title": "",
+  "links": [
+   [
+    "",
+    "https://www.bhartiaxa.com/"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/contact-us?flag=0"
+   ],
+   [
+    "My Account",
+    "https://www.bhartiaxa.com/customer-service-login/?page=app_promotion"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Download Statements",
+    "https://www.bhartiaxa.com/customer-service-login"
+   ],
+   [
+    "Claim Center",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Apply for Loan",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=lor&source=website&login_mode=primary"
+   ],
+   [
+    "Check Unclaimed Amount",
+    "https://www.bhartiaxa.com/unclaimed-amount"
+   ],
+   [
+    "Pay Premium Options",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Auto Pay",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=mmc&source=website&login_mode=primary"
+   ],
+   [
+    "Advisor Login",
+    "https://mysales.bharti-axalife.com/Login.aspx"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://www.bhartiaxa.com/faqs"
+   ],
+   [
+    "Fund Factsheet",
+    "https://www.bhartiaxa.com/manage-funds/newsletter-and-fund-factsheet"
+   ],
+   [
+    "About Us",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Customer Login",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Q2/Form%20L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Q2/Form%20L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Bachat Plan",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-bachat-plan"
+   ],
+   [
+    "Bharti AXA Life Income Laabh",
+    "https://www.bhartiaxa.com/savings-plans/income-laabh"
+   ],
+   [
+    "Bharti AXA Life Vantage Income Plan",
+    "https://www.bhartiaxa.com/savings-plans/vantage-income-plan"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Wealth Pro",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-wealth-pro"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Child Education Plan",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Types Of Pension Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-pension-plans"
+   ],
+   [
+    "Types of Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-insurance"
+   ],
+   [
+    "Types of Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-retirement-plans"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Bharti AXA Life Swabhimaan Retirement Plan",
+    "https://www.bhartiaxa.com/retirement-plans/swabhimaan-retirement-plan"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Bharti AXA Life Suraksha",
+    "https://www.bhartiaxa.com/term-insurance/suraksha"
+   ],
+   [
+    "Bharti AXA Life Flexi Term Pro",
+    "https://www.bhartiaxa.com/term-insurance/flexi-term-pro-1"
+   ],
+   [
+    "1 Crore Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance/1-crore-term-insurance"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Term Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-term-insurance-and-health-insurance"
+   ],
+   [
+    "Term Plan with Return of Premium",
+    "https://www.bhartiaxa.com/term-insurance/return-of-premium-term-plan"
+   ],
+   [
+    "What is Insurance?",
+    "https://www.bhartiaxa.com/life-insurance/what-is-insurance"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Bharti AXA Life Dream Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/dream-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth Ultra",
+    "https://www.bhartiaxa.com/ulip-plans/grow-wealth-ultra"
+   ],
+   [
+    "Bharti AXA Life Growth Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/growth-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Wealth Pro",
+    "https://www.bhartiaxa.com/investment-plans/wealth-pro"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth",
+    "https://www.bhartiaxa.com/investment-plans/grow-wealth"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Short-Term Investment Plans",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/best-short-term-investment-plans"
+   ],
+   [
+    "What is ROI?",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/what-is-return-on-investments-and-benefits"
+   ],
+   [
+    "One time Investment Plan",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/one-time-investment-plan-for-new-born-baby"
+   ],
+   [
+    "Monthly Income Investment Options",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/invest-40lakhs-for-regular-monthly-income"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Group Plans",
+    "https://www.bhartiaxa.com/group-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Ulip Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Child Plans",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Life Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-life-insurance-and-health-insurance"
+   ],
+   [
+    "Types of Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-life-insurance-policy"
+   ],
+   [
+    "Tax Savings",
+    "https://www.bhartiaxa.com/tax-savings"
+   ],
+   [
+    "Investment Options",
+    "https://www.bhartiaxa.com/investments"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "EMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-loan-emi-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-bmi-calculator"
+   ],
+   [
+    "Human Life Value (HLV) Calculator",
+    "https://www.bhartiaxa.com/tools/human-life-value-calculator"
+   ],
+   [
+    "Power of Compounding Calculator",
+    "https://www.bhartiaxa.com/tools/power-of-compounding-calculator"
+   ],
+   [
+    "Systematic Investment Plan Calculator",
+    "https://www.bhartiaxa.com/tools/online-sip-calculator"
+   ],
+   [
+    "Fixed Deposit (FD) Calculator",
+    "https://www.bhartiaxa.com/tools/online-fixed-deposit-fd-calculator"
+   ],
+   [
+    "Public Provident Fund Calculator",
+    "https://www.bhartiaxa.com/tools/public-provident-fund-ppf-calculator-online"
+   ],
+   [
+    "Salary Calculator",
+    "https://www.bhartiaxa.com/tools/online-salary-calculator"
+   ],
+   [
+    "Gratuity Calculator",
+    "https://www.bhartiaxa.com/tools/online-gratuity-calculator"
+   ],
+   [
+    "RD Calculator",
+    "https://www.bhartiaxa.com/tools/recurring-deposit-rd-calculator-online"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.bhartiaxa.com/tools/online-nps-calculator"
+   ],
+   [
+    "House Rent Allowance (HRA) Calculator",
+    "https://www.bhartiaxa.com/tools/hra-calculator-online"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.bhartiaxa.com/tools/income-tax-calculator"
+   ],
+   [
+    "Savings Calculator",
+    "https://www.bhartiaxa.com/savings-plans/savings-calculator"
+   ],
+   [
+    "Online ULIP Calculator",
+    "https://www.bhartiaxa.com/ulip-plans/online-ulip-calculator"
+   ],
+   [
+    "Child Marriage Expense Calculator",
+    "https://www.bhartiaxa.com/tools/marriage-expense-calculator"
+   ],
+   [
+    "Child Education Planning Calculator",
+    "https://www.bhartiaxa.com/tools/child-education-planning-calculator"
+   ],
+   [
+    "About Bharti AXA",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "02248815768",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Click here to receive WhatsApp communication from us",
+    "https://online.bharti-axalife.com/RPRDownloadApp/Opt.aspx"
+   ],
+   [
+    "Buy Online",
+    "https://www.bhartiaxa.com/online-insurance-plans"
+   ],
+   [
+    "View All Plans",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Claims",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Customer Service",
+    "https://www.bhartiaxa.com/customer-service"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/Q2/contact-us"
+   ],
+   [
+    "",
+    "https://www.facebook.com/BhartiAXALife"
+   ],
+   [
+    "",
+    "https://x.com/bhartiaxalife"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/bharti-axa-life-insurance/?trk=top_nav_home"
+   ],
+   [
+    "",
+    "https://www.youtube.com/c/bhartiaxalifeinsuranceindia"
+   ]
+  ]
+ },
+ {
+  "n": 15,
+  "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/Q4/L1%20to%20L-45%20Consolidated.pdf",
+  "status": 404,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/Q4/L1%20to%20L-45%20Consolidated.pdf",
+  "content_type": "text/html; charset=utf-8",
+  "file": "15_L1-20to-20L-45-20Consolidated.html",
+  "bytes": 71499,
+  "sha256": "f6e3348acf44c133f36bdbba4798edf85e07922677aa8e35a581c849b3189ecf",
+  "title": "",
+  "links": [
+   [
+    "",
+    "https://www.bhartiaxa.com/"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/contact-us?flag=0"
+   ],
+   [
+    "My Account",
+    "https://www.bhartiaxa.com/customer-service-login/?page=app_promotion"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Download Statements",
+    "https://www.bhartiaxa.com/customer-service-login"
+   ],
+   [
+    "Claim Center",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Apply for Loan",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=lor&source=website&login_mode=primary"
+   ],
+   [
+    "Check Unclaimed Amount",
+    "https://www.bhartiaxa.com/unclaimed-amount"
+   ],
+   [
+    "Pay Premium Options",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Auto Pay",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=mmc&source=website&login_mode=primary"
+   ],
+   [
+    "Advisor Login",
+    "https://mysales.bharti-axalife.com/Login.aspx"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://www.bhartiaxa.com/faqs"
+   ],
+   [
+    "Fund Factsheet",
+    "https://www.bhartiaxa.com/manage-funds/newsletter-and-fund-factsheet"
+   ],
+   [
+    "About Us",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Customer Login",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/Q4/L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/Q4/L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Bachat Plan",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-bachat-plan"
+   ],
+   [
+    "Bharti AXA Life Income Laabh",
+    "https://www.bhartiaxa.com/savings-plans/income-laabh"
+   ],
+   [
+    "Bharti AXA Life Vantage Income Plan",
+    "https://www.bhartiaxa.com/savings-plans/vantage-income-plan"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Wealth Pro",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-wealth-pro"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Child Education Plan",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Types Of Pension Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-pension-plans"
+   ],
+   [
+    "Types of Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-insurance"
+   ],
+   [
+    "Types of Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-retirement-plans"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Bharti AXA Life Swabhimaan Retirement Plan",
+    "https://www.bhartiaxa.com/retirement-plans/swabhimaan-retirement-plan"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Bharti AXA Life Suraksha",
+    "https://www.bhartiaxa.com/term-insurance/suraksha"
+   ],
+   [
+    "Bharti AXA Life Flexi Term Pro",
+    "https://www.bhartiaxa.com/term-insurance/flexi-term-pro-1"
+   ],
+   [
+    "1 Crore Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance/1-crore-term-insurance"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Term Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-term-insurance-and-health-insurance"
+   ],
+   [
+    "Term Plan with Return of Premium",
+    "https://www.bhartiaxa.com/term-insurance/return-of-premium-term-plan"
+   ],
+   [
+    "What is Insurance?",
+    "https://www.bhartiaxa.com/life-insurance/what-is-insurance"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Bharti AXA Life Dream Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/dream-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth Ultra",
+    "https://www.bhartiaxa.com/ulip-plans/grow-wealth-ultra"
+   ],
+   [
+    "Bharti AXA Life Growth Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/growth-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Wealth Pro",
+    "https://www.bhartiaxa.com/investment-plans/wealth-pro"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth",
+    "https://www.bhartiaxa.com/investment-plans/grow-wealth"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Short-Term Investment Plans",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/best-short-term-investment-plans"
+   ],
+   [
+    "What is ROI?",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/what-is-return-on-investments-and-benefits"
+   ],
+   [
+    "One time Investment Plan",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/one-time-investment-plan-for-new-born-baby"
+   ],
+   [
+    "Monthly Income Investment Options",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/invest-40lakhs-for-regular-monthly-income"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Group Plans",
+    "https://www.bhartiaxa.com/group-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Ulip Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Child Plans",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Life Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-life-insurance-and-health-insurance"
+   ],
+   [
+    "Types of Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-life-insurance-policy"
+   ],
+   [
+    "Tax Savings",
+    "https://www.bhartiaxa.com/tax-savings"
+   ],
+   [
+    "Investment Options",
+    "https://www.bhartiaxa.com/investments"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "EMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-loan-emi-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-bmi-calculator"
+   ],
+   [
+    "Human Life Value (HLV) Calculator",
+    "https://www.bhartiaxa.com/tools/human-life-value-calculator"
+   ],
+   [
+    "Power of Compounding Calculator",
+    "https://www.bhartiaxa.com/tools/power-of-compounding-calculator"
+   ],
+   [
+    "Systematic Investment Plan Calculator",
+    "https://www.bhartiaxa.com/tools/online-sip-calculator"
+   ],
+   [
+    "Fixed Deposit (FD) Calculator",
+    "https://www.bhartiaxa.com/tools/online-fixed-deposit-fd-calculator"
+   ],
+   [
+    "Public Provident Fund Calculator",
+    "https://www.bhartiaxa.com/tools/public-provident-fund-ppf-calculator-online"
+   ],
+   [
+    "Salary Calculator",
+    "https://www.bhartiaxa.com/tools/online-salary-calculator"
+   ],
+   [
+    "Gratuity Calculator",
+    "https://www.bhartiaxa.com/tools/online-gratuity-calculator"
+   ],
+   [
+    "RD Calculator",
+    "https://www.bhartiaxa.com/tools/recurring-deposit-rd-calculator-online"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.bhartiaxa.com/tools/online-nps-calculator"
+   ],
+   [
+    "House Rent Allowance (HRA) Calculator",
+    "https://www.bhartiaxa.com/tools/hra-calculator-online"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.bhartiaxa.com/tools/income-tax-calculator"
+   ],
+   [
+    "Savings Calculator",
+    "https://www.bhartiaxa.com/savings-plans/savings-calculator"
+   ],
+   [
+    "Online ULIP Calculator",
+    "https://www.bhartiaxa.com/ulip-plans/online-ulip-calculator"
+   ],
+   [
+    "Child Marriage Expense Calculator",
+    "https://www.bhartiaxa.com/tools/marriage-expense-calculator"
+   ],
+   [
+    "Child Education Planning Calculator",
+    "https://www.bhartiaxa.com/tools/child-education-planning-calculator"
+   ],
+   [
+    "About Bharti AXA",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "02248815768",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Click here to receive WhatsApp communication from us",
+    "https://online.bharti-axalife.com/RPRDownloadApp/Opt.aspx"
+   ],
+   [
+    "Buy Online",
+    "https://www.bhartiaxa.com/online-insurance-plans"
+   ],
+   [
+    "View All Plans",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Claims",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Customer Service",
+    "https://www.bhartiaxa.com/customer-service"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2025-2026/Q4/contact-us"
+   ],
+   [
+    "",
+    "https://www.facebook.com/BhartiAXALife"
+   ],
+   [
+    "",
+    "https://x.com/bhartiaxalife"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/bharti-axa-life-insurance/?trk=top_nav_home"
+   ],
+   [
+    "",
+    "https://www.youtube.com/c/bhartiaxalifeinsuranceindia"
+   ]
+  ]
+ },
+ {
+  "n": 16,
+  "url": "https://www.bhartiaxa.com/sites/default/files/2026-11/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "status": 404,
+  "final_url": "https://www.bhartiaxa.com/sites/default/files/2026-11/Form%20L1%20to%20L-45%20Consolidated.pdf",
+  "content_type": "text/html; charset=utf-8",
+  "file": "16_Form-20L1-20to-20L-45-20Consolidated.html",
+  "bytes": 71499,
+  "sha256": "8b0e9fac1c0bb0b46696bc73b272e133cccda1e16d8cc361fde8f64d790127bc",
+  "title": "",
+  "links": [
+   [
+    "",
+    "https://www.bhartiaxa.com/"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/contact-us?flag=0"
+   ],
+   [
+    "My Account",
+    "https://www.bhartiaxa.com/customer-service-login/?page=app_promotion"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Download Statements",
+    "https://www.bhartiaxa.com/customer-service-login"
+   ],
+   [
+    "Claim Center",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Apply for Loan",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=lor&source=website&login_mode=primary"
+   ],
+   [
+    "Check Unclaimed Amount",
+    "https://www.bhartiaxa.com/unclaimed-amount"
+   ],
+   [
+    "Pay Premium Options",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "Auto Pay",
+    "https://www.bhartiaxa.com/customer-service-login/?requestType=mmc&source=website&login_mode=primary"
+   ],
+   [
+    "Advisor Login",
+    "https://mysales.bharti-axalife.com/Login.aspx"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://www.bhartiaxa.com/faqs"
+   ],
+   [
+    "Fund Factsheet",
+    "https://www.bhartiaxa.com/manage-funds/newsletter-and-fund-factsheet"
+   ],
+   [
+    "About Us",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "Pay Premium",
+    "https://www.bhartiaxa.com/pay-premium-online"
+   ],
+   [
+    "",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Customer Login",
+    "https://www.bhartiaxa.com/sites/default/files/2026-11/Form%20L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "",
+    "https://www.bhartiaxa.com/sites/default/files/2026-11/Form%20L1%20to%20L-45%20Consolidated.pdf"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Bachat Plan",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-bachat-plan"
+   ],
+   [
+    "Bharti AXA Life Income Laabh",
+    "https://www.bhartiaxa.com/savings-plans/income-laabh"
+   ],
+   [
+    "Bharti AXA Life Vantage Income Plan",
+    "https://www.bhartiaxa.com/savings-plans/vantage-income-plan"
+   ],
+   [
+    "Bharti AXA Life Guaranteed Wealth Pro",
+    "https://www.bhartiaxa.com/savings-plans/guaranteed-wealth-pro"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Child Education Plan",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Types Of Pension Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-pension-plans"
+   ],
+   [
+    "Types of Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-insurance"
+   ],
+   [
+    "Types of Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans/types-of-retirement-plans"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Bharti AXA Life Swabhimaan Retirement Plan",
+    "https://www.bhartiaxa.com/retirement-plans/swabhimaan-retirement-plan"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Bharti AXA Life Suraksha",
+    "https://www.bhartiaxa.com/term-insurance/suraksha"
+   ],
+   [
+    "Bharti AXA Life Flexi Term Pro",
+    "https://www.bhartiaxa.com/term-insurance/flexi-term-pro-1"
+   ],
+   [
+    "1 Crore Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance/1-crore-term-insurance"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Term Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-term-insurance-and-health-insurance"
+   ],
+   [
+    "Term Plan with Return of Premium",
+    "https://www.bhartiaxa.com/term-insurance/return-of-premium-term-plan"
+   ],
+   [
+    "What is Insurance?",
+    "https://www.bhartiaxa.com/life-insurance/what-is-insurance"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "ULIP Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Bharti AXA Life Dream Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/dream-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth Ultra",
+    "https://www.bhartiaxa.com/ulip-plans/grow-wealth-ultra"
+   ],
+   [
+    "Bharti AXA Life Growth Shield Plus",
+    "https://www.bhartiaxa.com/ulip-plans/growth-shield-plus"
+   ],
+   [
+    "Bharti AXA Life Wealth Pro",
+    "https://www.bhartiaxa.com/investment-plans/wealth-pro"
+   ],
+   [
+    "Bharti AXA Life Grow Wealth",
+    "https://www.bhartiaxa.com/investment-plans/grow-wealth"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Short-Term Investment Plans",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/best-short-term-investment-plans"
+   ],
+   [
+    "What is ROI?",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/what-is-return-on-investments-and-benefits"
+   ],
+   [
+    "One time Investment Plan",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/one-time-investment-plan-for-new-born-baby"
+   ],
+   [
+    "Monthly Income Investment Options",
+    "https://www.bhartiaxa.com/knowledge-hub/investments/invest-40lakhs-for-regular-monthly-income"
+   ],
+   [
+    "Explore More",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Group Plans",
+    "https://www.bhartiaxa.com/group-plans"
+   ],
+   [
+    "Term Insurance",
+    "https://www.bhartiaxa.com/term-insurance"
+   ],
+   [
+    "Savings Plans",
+    "https://www.bhartiaxa.com/savings-plans"
+   ],
+   [
+    "Ulip Plans",
+    "https://www.bhartiaxa.com/ulip-plans"
+   ],
+   [
+    "Retirement Plans",
+    "https://www.bhartiaxa.com/retirement-plans"
+   ],
+   [
+    "Investment Plans",
+    "https://www.bhartiaxa.com/investment-plans"
+   ],
+   [
+    "Protection Plans",
+    "https://www.bhartiaxa.com/protection-plans"
+   ],
+   [
+    "Child Plans",
+    "https://www.bhartiaxa.com/child-education-plans"
+   ],
+   [
+    "Life Insurance vs Health Insurance",
+    "https://www.bhartiaxa.com/life-insurance/difference-between-life-insurance-and-health-insurance"
+   ],
+   [
+    "Types of Life Insurance",
+    "https://www.bhartiaxa.com/life-insurance/types-of-life-insurance-policy"
+   ],
+   [
+    "Tax Savings",
+    "https://www.bhartiaxa.com/tax-savings"
+   ],
+   [
+    "Investment Options",
+    "https://www.bhartiaxa.com/investments"
+   ],
+   [
+    "Calculators",
+    "https://www.bhartiaxa.com/insurance-calculators"
+   ],
+   [
+    "EMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-loan-emi-calculator"
+   ],
+   [
+    "BMI Calculator",
+    "https://www.bhartiaxa.com/tools/online-bmi-calculator"
+   ],
+   [
+    "Human Life Value (HLV) Calculator",
+    "https://www.bhartiaxa.com/tools/human-life-value-calculator"
+   ],
+   [
+    "Power of Compounding Calculator",
+    "https://www.bhartiaxa.com/tools/power-of-compounding-calculator"
+   ],
+   [
+    "Systematic Investment Plan Calculator",
+    "https://www.bhartiaxa.com/tools/online-sip-calculator"
+   ],
+   [
+    "Fixed Deposit (FD) Calculator",
+    "https://www.bhartiaxa.com/tools/online-fixed-deposit-fd-calculator"
+   ],
+   [
+    "Public Provident Fund Calculator",
+    "https://www.bhartiaxa.com/tools/public-provident-fund-ppf-calculator-online"
+   ],
+   [
+    "Salary Calculator",
+    "https://www.bhartiaxa.com/tools/online-salary-calculator"
+   ],
+   [
+    "Gratuity Calculator",
+    "https://www.bhartiaxa.com/tools/online-gratuity-calculator"
+   ],
+   [
+    "RD Calculator",
+    "https://www.bhartiaxa.com/tools/recurring-deposit-rd-calculator-online"
+   ],
+   [
+    "NPS Calculator",
+    "https://www.bhartiaxa.com/tools/online-nps-calculator"
+   ],
+   [
+    "House Rent Allowance (HRA) Calculator",
+    "https://www.bhartiaxa.com/tools/hra-calculator-online"
+   ],
+   [
+    "Income Tax Calculator",
+    "https://www.bhartiaxa.com/tools/income-tax-calculator"
+   ],
+   [
+    "Savings Calculator",
+    "https://www.bhartiaxa.com/savings-plans/savings-calculator"
+   ],
+   [
+    "Online ULIP Calculator",
+    "https://www.bhartiaxa.com/ulip-plans/online-ulip-calculator"
+   ],
+   [
+    "Child Marriage Expense Calculator",
+    "https://www.bhartiaxa.com/tools/marriage-expense-calculator"
+   ],
+   [
+    "Child Education Planning Calculator",
+    "https://www.bhartiaxa.com/tools/child-education-planning-calculator"
+   ],
+   [
+    "About Bharti AXA",
+    "https://www.bhartiaxa.com/about-us"
+   ],
+   [
+    "Careers",
+    "https://www.bhartiaxa.com/about-us/careers"
+   ],
+   [
+    "Media Center",
+    "https://www.bhartiaxa.com/media-center"
+   ],
+   [
+    "Knowledge Hub",
+    "https://www.bhartiaxa.com/knowledge-hub"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/contact-us"
+   ],
+   [
+    "02248815768",
+    "https://wa.me/+9102248815768"
+   ],
+   [
+    "Click here to receive WhatsApp communication from us",
+    "https://online.bharti-axalife.com/RPRDownloadApp/Opt.aspx"
+   ],
+   [
+    "Buy Online",
+    "https://www.bhartiaxa.com/online-insurance-plans"
+   ],
+   [
+    "View All Plans",
+    "https://www.bhartiaxa.com/life-insurance"
+   ],
+   [
+    "Claims",
+    "https://www.bhartiaxa.com/claims"
+   ],
+   [
+    "Customer Service",
+    "https://www.bhartiaxa.com/customer-service"
+   ],
+   [
+    "Contact Us",
+    "https://www.bhartiaxa.com/sites/default/files/2026-11/contact-us"
+   ],
+   [
+    "",
+    "https://www.facebook.com/BhartiAXALife"
+   ],
+   [
+    "",
+    "https://x.com/bhartiaxalife"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/bharti-axa-life-insurance/?trk=top_nav_home"
+   ],
+   [
+    "",
+    "https://www.youtube.com/c/bhartiaxalifeinsuranceindia"
+   ]
+  ]
+ }
+]
