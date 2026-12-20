@@ -1,0 +1,6236 @@
+<html>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+ <title>LI Details</title>
+<style type="text/css" media="screen">
+
+table {
+    border: 1px solid #d6d6d6;
+    border-collapse: collapse;
+    page-break-after: always;
+    overflow-wrap: break-word;
+    align: center;
+    width: 1075px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-white{
+background: white;
+}
+
+td:has(b) {
+background-color: #e5e5e5;
+}
+
+
+
+table:not(.no-style) tr:has(td b) th,
+table:not(.no-style) tr:has(td b) td,
+table:not(.no-style) tr:has(th b) th,
+table:not(.no-style) tr:has(th b) td {
+    background-color: #e5e5e5;
+}
+
+
+
+.textalingright{
+   text-align: right;
+}
+/* table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)tbody tr td:nth-last-child(1),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)tbody tr td:nth-last-child(2),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)thead tr th:nth-last-child(1),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)thead tr th:nth-last-child(2){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+} */
+
+.stockExchnageTableLastColwidth tbody tr td:nth-child(3),
+.stockExchnageTableLastColwidth tbody tr td:nth-child(3){
+    width: 15% !important;
+}
+.stockExchnageTableLastColwidth tbody tr td:nth-child(4),
+.stockExchnageTableLastColwidth tbody tr td:nth-child(4){
+    width: 15% !important;
+}
+.customTablewidth3Col tbody tr td:first-child,
+.customTablewidth3Col thead tr th:first-child{
+    width: 5% !important;
+    max-width: 5% !important;
+    word-wrap: break-word;
+}
+
+.customTablewidth3Col tbody tr td:nth-child(2),
+.customTablewidth3Col thead tr th:nth-child(2){
+    width: 60% !important;
+    max-width: 60% !important;
+    word-wrap: break-word;
+}
+.customTablewidth3Col tbody tr td:nth-child(3),
+.customTablewidth3Col thead tr th:nth-child(3){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+}
+.customTablewidth3Col tbody tr td:nth-child(4),
+.customTablewidth3Col thead tr th:nth-child(4){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+}
+
+th {
+
+    border-right: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+    text-align: left;
+    font-weight: normal;
+    background: white;
+    word-break: initial;
+}
+
+td {
+    border-right: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+    font-size: 15px;
+    text-align: right;
+    word-break: initial;
+
+}
+body {
+   margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* First column: left-aligned */
+table td:first-child {
+text-align: left;
+}
+
+.no-align-left{
+ text-align:right !important;
+}
+
+/* Second column: left-aligned */
+table td:nth-child(2):not(.no-align-left) {
+text-align: left !important;
+}
+
+/* All other columns: right-aligned */
+/* table td:nth-child(n+3) {
+text-align: right;
+} */
+
+h1 {
+    margin: 8px;
+    text-align: center;
+}
+
+.l{
+  background: white;
+}
+
+
+
+h3 {
+    margin: 8px;
+    font-size: 18px;
+    height: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.table-container-1{
+  width: 1075px;
+   overflow-x: auto;
+   border: 1px solid #d6d6d6;
+   margin:auto;
+}
+.table-container{
+width: 1073px;
+overflow-x: auto;
+overflow-y: auto;
+height: 400px;
+border: 1px solid #d6d6d6;
+margin:auto;
+}
+
+
+.table-container-anx{
+width: 1073px;
+overflow-x: auto;
+overflow-y: auto;
+height: 700px;
+border: 1px solid #d6d6d6;
+margin:auto;
+}
+
+.tablescroll {
+    border-collapse: collapse;
+    width: 2500px;
+}
+ .firstColumn {
+    border-right: 1px solid #d6d6d6;
+    position: sticky;
+    left: 0;
+    z-index: 1;
+}
+
+  .secColumn {
+   top: 45px;
+    border-right: 1px solid #d6d6d6;
+    left: -1;
+    z-index: 100;
+}
+
+
+  .fix4row{
+  position: sticky;
+  top:0px;
+}
+.fixTableHead{
+  position: sticky;
+  top: 64px;
+}
+  .fixTableHeadMain{
+    position: sticky;
+    top: 165px;
+
+}
+
+.txtAlign{
+  text-align: left;
+
+}
+ .fixTableHeadrpt{
+  position: sticky;
+  top: 0;
+  border:1px solid black;
+}
+ .fixthirdrowrpt{
+  position: sticky;
+  top: 61px;
+  border:1px solid black;
+}
+
+.fixfourthrowrpt {
+  position: sticky;
+  top: 121px;
+}
+.fixfourthrowrptNew{
+  position: sticky;
+  top: 123px;
+   border:1px solid black;
+}
+.subtitle_bg{
+    background-color: #e5e5e5;
+}
+
+.gITable td {
+text-align: right;
+}
+
+.remarksTable
+    th{
+        width: 20%;
+        text-align:left;
+    }
+
+    .textblocktable td,
+    .auditqualificationtable td,
+    .signatureDetailsTable td
+    .tdAlingLeft td,
+    .signatoryDetails td{
+        text-align: left;
+    }
+.textblocktable th{
+    width: 20% !important;
+    text-align: left;
+}
+.auditqualificationtable
+    th{
+        text-align:left;
+}
+.signatureDetailsTable{
+        width: 20% !important;
+        text-align:left;
+    }
+.tdAlingLeft th{
+        width: 20% !important;
+        text-align:left;
+    }
+
+.signatoryDetails th{
+        min-width: 20% !important;
+        text-align:left;
+    }
+
+.full-width-table{
+  width: 100vh;
+  margin-left: calc(-47vw + 500px);
+  position: relative;
+}
+
+.wrapper-container{max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.d-flex-table-head{
+    display: flex;
+    width: 1075px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+}
+
+</style>
+
+<body>
+
+
+
+ 
+
+
+
+
+
+ 
+    <br>
+    <h1> INTEGRATED FILING &mdash; LI </h1>
+    <br>
+    <br>
+
+    <div align='center'>
+     <h3  style="font-weight: bold;text-align: center;"> General information about company </h3>
+        <table class="gridtable gITable" cellspacing="5" cellpadding="5">
+            <tr>
+                <th style="width:85%">Scrip code</th>
+                <td style="width:15%">540133</td>
+            </tr>
+            <tr>
+                <th>NSE Symbol</th>
+                <td>ICICIPRULI</td>
+            </tr>
+            <tr>
+                <th>MSEI Symbol</th>
+                <td>NOTLISTED</td>
+            </tr>
+            <tr>
+                <th>ISIN</th>
+                <td>INE726G01019</td>
+            </tr>
+            <tr>
+                <th>Name of Company</th>
+                <td>ICICI Life Insurance Limited</td>
+            </tr>
+              <tr>
+                <th>Type of company</th>
+                <td>Main Board</td>
+            </tr>
+            <tr>
+                <th>Class of security</th>
+                <td>Equity</td>
+            </tr>
+              <tr>
+                <th>Type Of Insurance</th>
+                <td>Non-Linked Policy And Linked Policy</td>
+            </tr>
+            <tr>
+                <th>Date of start of financial year</th>
+                <td>01-04-2026</td>
+            </tr>
+            <tr>
+                <th>Date of end of financial year</th>
+                <td>31-03-2027</td>
+            </tr>
+            <tr>
+                <th>Date of board meeting when results were approved</th>
+                <td>13-10-2026</td>
+            </tr>
+            <tr>
+                <th>Date on which prior intimation of the meeting for considering financial results was
+                    informed to the exchange</th>
+                <td>24-09-2026</td>
+            </tr>
+            <tr>
+                           <th>Description of presentation currency</th>
+                           <td>INR</td>
+                       </tr>
+                      <tr>
+                           <th>Level of rounding used in financial results</th>
+                           <td>Lakhs</td>
+                       </tr>
+            <tr>
+                <th>Reporting Type</th>
+                <td>Quarterly</td>
+            </tr>
+            <tr>
+                <th>Reporting Quarter</th>
+                <td>Second quarter</td>
+            </tr>
+            <tr>
+                <th>Nature of report standalone or consolidated</th>
+                <td>Standalone</td>
+            </tr>
+            <tr>
+                <th>Whether results are audited or unaudited for the quarter ended</th>
+                <td>Unaudited</td>
+            </tr>
+            <tr>
+                <th>Whether results are audited or unaudited for the Year to date for current period ended/year ended</th>
+                <td>Unaudited</td>
+            </tr>
+
+          
+
+            <tr>
+                <th>Start date and time of board meeting</th>
+                <td>13-10-2026 &nbsp;
+                    11:05:00</td>
+            </tr>
+                        <tr>
+                <th>End date and time of board meeting</th>
+                <td>13-10-2026 &nbsp; 13:07:00
+                </td>
+            </tr>
+            <tr>
+                <th>Whether cash flow statement is applicable on company</th>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <th>Type of cash flow statement</th>
+                <td>Cash Flow Direct</td>
+            </tr>
+            <tr>
+                <th>Declaration of unmodified opinion or statement on impact of audit qualification</th>
+                <td> Declaration of unmodified opinion</td>
+            </tr>
+
+
+    
+             <tr>
+                <th>Whether the company has any related party?</th>
+                <td> Yes</td>
+            </tr>
+            <tr>
+                <th class="l">Whether the company has entered into any Related Party transaction during the selected
+                    half year for which it wants to submit disclosure?</th>
+                <td >Yes</td>
+            </tr>
+            <tr>
+                <th class="l">(I) We declare that the acceptance of fixed deposits by the bans/Non-Banking Finance
+                    Company are at the terms uniformly applicable/offered to all shareholders/public</th>
+                <td>NA</td>
+            </tr>
+            <tr>
+                <th class="l">(II) We declare that the scheduled commercial bank, as per RBI circular RBI/DBR/2015-16/19
+                    dated March 03, 2016, has allowed additional interest of one per cent per annum, over and above the
+                    rate of interest mentioned in the schedule of interest rates on savings or a term deposits of banks
+                    staff and their exclusive associations as well as on deposits of Chairman, Chairman &amp; Managing
+                    Director, Executive Director or such other Executives appointed for a fixed tenure.</th>
+                <td >NA</td>
+            </tr>
+            <tr>
+                <th class="l">(III) Whether the company is a high value debt listed entity according to regulation 15 (1A)?</th>
+                <td >No</td>
+            </tr>
+            <tr>
+                <th class="l">(a) If answer to above question is Yes, whether complying with proviso to regulation 23
+                    (9), i.e., submitting RPT disclosures on the day of results publication?</th>
+                <td ></td>
+            </tr>
+          <tr>
+                <th class="l">(b) If answer to above question is No, please explain the reason for not complying.</th>
+                <td ></td>
+            </tr>
+            <tr>
+                <th class="l">Whether the updated Related Party Transactions (RPT) Policy (in compliance with Reg. 23 of
+                    SEBI LODR) has been uploaded on the website of the Company?</th>
+                <td >Yes</td>
+            </tr>
+            <tr>
+                <th class="l">Latest Date on which RPT policy is updated</th>
+                <td >13-01-2026</td>
+            </tr>
+            <tr>
+                <th class="l">Indicate Company website link for updated RPT policy of the Company</th>
+                <td >https://www.icicilife.com/content/dam/icicipru/about-us/corporate_policies/Policy_on_dealing_with_related_party_transactions_January_13_2026.pdf</td>
+            </tr>
+                        <tr>
+                <th class="l">Whether statement on deviation or variation for proceeds of public issue, rights issue,
+                    preferential issue, qualified institutions placement etc. is applicable to the company for the
+                    current quarter?</th>
+                <td >No</td>
+            </tr>
+            <tr>
+                <th class="l">No. of times funds raised during the quarter</th>
+                <td ></td>
+            </tr>
+            <tr>
+                <th class="l">Whether the disclosure for the Default on Loans and Debt Securities is applicable to the
+                    entity?</th>
+                   <td>No</td>
+            </tr>
+             <tr>
+                   <td colspan='2'>None</td>
+            </tr>
+
+
+        </table>
+    </div>
+    <br><br>
+
+
+
+
+
+
+         
+
+
+
+
+   
+       
+             
+
+
+
+
+
+    <br /><br /><br />
+
+
+
+
+
+        <div class="d-flex-table-head">
+         <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+         <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+
+        <tr>
+            <th colspan='2' class="subtitle_bg"><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+            <th>Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of start of reporting period</th>
+            <td class="no-align-left">01-07-2026</td>
+            <td class="no-align-left">01-04-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of end of reporting period</th>
+            <td class="no-align-left">30-09-2026</td>
+            <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Whether results are audited or unaudited</th>
+            <td class="no-align-left">Unaudited</td>
+            <td class="no-align-left">Unaudited</td>
+        </tr>
+
+       <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'><b>Policyholders&apos; Accounts</b></th>
+            <th colspan='2'></th>
+        </tr>
+        <tr>
+            <th><b>1</b></th>
+            <th><b>Income</b></th>
+            <th colspan='2'></th>
+        </tr>
+        <tr>
+            <th><b>(i)</b></th>
+            <th><b>Gross premium income </b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>First Year Premium</th>
+            <td>2,14,570.00</td>
+            <td>3,85,756.00</td>
+        </tr>
+        <tr>
+            <th  style="width:5%;"  >(b)</th>
+            <th  style="width:65%;">Renewal Premium</th>
+            <td  style="width:15%;">7,29,647.00</td>
+            <td  style="width:15%;">12,68,007.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Single Premium</th>
+            <td>4,81,242.00</td>
+            <td>7,96,759.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign" ><b>Gross premium income</b></th>
+            <td>14,25,459.00</td>
+            <td>24,50,522.00</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th >Net premium income</th>
+            <td>13,80,390.00</td>
+            <td>23,55,323.00</td>
+        </tr>
+        <tr>
+            <th>(iii)</th>
+            <th>Income from investments (Net) </th>
+            <td>(2,12,329.00)</td>
+            <td>16,37,695.00</td>
+        </tr>
+        <tr>
+            <th><b>(iv)</b></th>
+            <th><b>Other income</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+                        <tr>
+            <th>1</th>
+            <td>Other income</td>
+            <td>6,625.00</td>
+
+
+
+                                <td>15,985.00</td>
+                            </tr>
+                
+
+        <tr>
+            <th></th>
+            <th class="txtAlign"> <b>Total other income</b></th>
+            <td>6,625.00</td>
+            <td>15,985.00</td>
+        </tr>
+        <tr>
+            <th>(v)</th>
+            <th>Transfer Of Funds From Shareholders Account</th>
+            <td>(421.00)</td>
+            <td>4,752.00</td>
+        </tr>
+        <tr>
+            <th>(vi)</th>
+            <th  class="txtAlign" ><b>Total Income</b></th>
+            <td>11,74,265.00</td>
+            <td>40,13,755.00</td>
+        </tr>
+        <tr>
+            <th><b>2</b></th>
+            <th><b>Expenses</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th><b>(i)</b></th>
+            <th><b>Commission on</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>First Year Premium </th>
+            <td>51,886.00</td>
+            <td>82,309.00</td>
+        </tr>
+        <tr>
+            <th>(b)</th>
+            <th>Renewal Premium</th>
+            <td>14,736.00</td>
+            <td>25,100.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Single Premium</th>
+            <td>70,933.00</td>
+            <td>1,31,562.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Commission</b></th>
+            <td>1,37,555.00</td>
+            <td>2,38,971.00</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th>Net Commission</th>
+            <td>1,37,555.00</td>
+            <td>2,38,971.00</td>
+        </tr>
+        <tr>
+            <th><b>(iii)</b></th>
+            <th><b>Operating Expenses related to insurance business</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>Employees remuneration and welfare expenses </th>
+            <td>55,108.00</td>
+            <td>1,06,279.00</td>
+        </tr>
+        <tr>
+            <th> (b) </th>
+            <th>Administration expenses</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th> (c) </th>
+            <th>Advertisement and publicity</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b>(b)</b></th>
+            <th><b> Other operating expenses</b></th>
+            <td colspan='2'></td>
+        </tr>
+
+
+                        <tr>
+            <th>1</th>
+            <td>Other operating expenses</td>
+            <td>72,754.00</td>
+                              <td> 1,42,915.00 </td>
+                           </tr>
+                
+
+        <tr>
+            <th></th>
+            <th  class="txtAlign"	><b>Total other operating expenses</b></th>
+            <td>72,754.00</td>
+            <td>1,42,915.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th  class="txtAlign"><b>Total operating expenses related to insurance business</b></th>
+            <td>1,27,862.00</td>
+            <td>2,49,194.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Expenses of Management</b></th>
+            <td>2,65,417.00</td>
+            <td>4,88,165.00</td>
+        </tr>
+        <tr>
+            <th>(iv)</th>
+            <th>Provisions for doubtful debts (including bad debts written off)</th>
+            <td>570.00</td>
+            <td>1,211.00</td>
+        </tr>
+        <tr>
+            <th>(v)</th>
+            <th>Provisions for diminution in value of investments </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th>(vi)</th>
+            <th>Goods & Service tax charge on linked charges</th>
+            <td>896.00</td>
+            <td>1,741.00</td>
+        </tr>
+        <tr>
+            <th><b>(vii)</b></th>
+            <th><b>Provision for taxes</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Current Tax</th>
+            <td>1,045.00</td>
+            <td>4,890.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Deffered Tax</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign">Total provision of taxes</th>
+            <td>1,045.00</td>
+            <td>4,890.00</td>
+        </tr>
+        <tr>
+            <th>(viii)</th>
+            <th>Benefits Paid (Net)</th>
+            <td>12,92,389.00</td>
+            <td>21,87,374.00</td>
+        </tr>
+        <tr>
+            <th>(ix)</th>
+            <th>Change in actuarial liability</th>
+            <td>(4,05,023.00)</td>
+            <td>12,63,791.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Expenses</b></th>
+            <td>11,55,294.00</td>
+            <td>39,47,172.00</td>
+        </tr>
+        <tr>
+            <th>3</th>
+            <th  class="txtAlign"><b>Net Surplus(Deficit)</b></th>
+            <td>18,971.00</td>
+            <td>66,583.00</td>
+        </tr>
+    </table>
+    <br />
+    <br />
+    <br />
+
+
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+        <tr>
+            <th><b>4</b></th>
+            <th colspan='3' ><b>Appropriations </b></th>
+
+        </tr>
+        <tr>
+            <th>(a)</th>
+            <th>Transferred to Shareholders A/c</th>
+            <td>13,100.00</td>
+            <td>37,604.00</td>
+        </tr>
+        <tr>
+            <th style="width:5%;"  >(b)</th>
+            <th  style="width:65%;">Funds for Future Appropriation</th>
+            <td  style="width:15%;">5,871.00</td>
+            <td  style="width:15%;">28,979.00</td>
+        </tr>
+        <tr>
+            <th><b>5</b></th>
+            <th><b>Details of Surplus / Deficit </b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th>(a)</th>
+            <th>Interim bonus paid</th>
+            <td>22,098.00</td>
+            <td>42,035.00</td>
+        </tr>
+        <tr>
+            <th>(b)</th>
+            <th>Allocation of bonus to policyholders</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Surplus shown in the Revenue Account</th>
+            <td>18,971.00</td>
+            <td>66,583.00</td>
+        </tr>
+        <tr>
+            <th>(d) </th>
+            <th>Terminal bonus paid</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th >Total Surplus (Deficit )</th>
+            <td>41,069.00</td>
+            <td>1,08,618.00</td>
+        </tr>
+    </table><br /> <br />
+    <br />
+
+
+
+    
+
+
+        <div class="d-flex-table-head">
+            <h3 style="font-weight: bold;text-align: center;">SHAREHOLDERS &apos; Account</h3>
+            <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+        <table cellspacing="5" cellpadding="5"  >
+
+
+        <tr>
+            <th ><b>1</b></th>
+            <th ><b>Income</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th style="width:0%">(i)</th>
+            <th style="width:65%">Transfer from Poliycholders' Account</th>
+            <td style="width:15%">13,100.00</td>
+            <td style="width:15%">37,604.00</td>
+        </tr>
+        <tr>
+            <th ><b>(ii)</b></th>
+            <th ><b>Income under Shareholders&apos; Account</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Investment Income</th>
+            <td>35,073.00</td>
+            <td>61,387.00</td>
+        </tr>
+        <tr>
+            <th ><b>(b)</b></th>
+            <th ><b>Other income</b></th>
+            <th colspan='2' ></th>
+        </tr>
+
+        <!-- not found row json -->
+                             <tr>
+            <th >1</th>
+            <td >Other income</td>
+            <td >197.00</td>
+                             <td>3,303.00</td>
+                           </tr>
+                         
+
+        <!-- not found row json -->
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign"  >Total Other income</th>
+            <td>197.00</td>
+            <td>3,303.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total income under shareholders account</th>
+            <td>35,270.00</td>
+            <td>64,690.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total Income</th>
+            <td>48,370.00</td>
+            <td>1,02,294.00</td>
+        </tr>
+        <tr>
+            <th ><b>2</b></th>
+            <th ><b>Expenses</b></th>
+            <th colspan="2"></th>
+
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Expenses other than those related to insurance business</th>
+            <td>5,259.00</td>
+            <td>10,888.00</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Transfer of funds to policyholders account</th>
+            <td>(421.00)</td>
+            <td>4,752.00</td>
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Provisions for doubtful debts (including write off)</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Provisions for diminution in value of investments </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total Expenses</th>
+            <td>4,838.00</td>
+            <td>15,640.00</td>
+        </tr>
+        <tr>
+            <th >3</th>
+            <th class="txtAlign" >Profit/ (loss) before tax</th>
+            <td>43,532.00</td>
+            <td>86,654.00</td>
+        </tr>
+        <!-- findd rpoper key -->
+        <tr>
+            <th >4</th>
+            <th class="txtAlign" >Provisions for tax</th>
+            <td>6,110.00</td>
+            <td>10,614.00</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Current tax</th>
+            <td>6,110.00</td>
+            <td>10,614.00</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Deffered tax</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >5</th>
+            <th >Profit / (loss) after tax and before Extraordinary Items</th>
+            <td>37,422.00</td>
+            <td>76,040.00</td>
+        </tr>
+        <tr>
+            <th >6</th>
+            <th >Extraordinary Items (Net of tax expenses) </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >7</th>
+            <th >Profit/ (loss) after tax and Extraordinary Items</th>
+            <td>37,422.00</td>
+            <td>76,040.00</td>
+        </tr>
+        <tr>
+            <th ><b>8</b></th>
+            <th ><b>Dividend per share</b></th>
+
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Interim Dividend</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Final Dividend</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <td ><b></b></td>
+            <td ><b></b></td>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >9</th>
+            <th >Profit/(Loss) carried to Balance Sheet</th>
+            <td>8,67,633.00</td>
+            <td>8,67,633.00</td>
+        </tr>
+        <tr>
+            <th >10</th>
+            <th >Paid up equity share capital</th>
+            <td>1,45,123.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >11</th>
+            <th >Reserve & Surplus (excluding Revaluation Reserve)</th>
+            <td>12,78,566.00</td>
+            <td>12,78,566.00</td>
+        </tr>
+        <tr>
+            <th >12</th>
+            <th >Fair Value Change Account and Revaluation Reserve (Shareholders)</th>
+            <td>39,639.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ><b>13</b></th>
+            <th ><b>Assets</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th ><b>(i)</b></th>
+            <th ><b>Investments:</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Shareholders</th>
+            <td>16,44,753.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Policyholders Fund excluding Linked Assets</th>
+            <td>1,47,61,149.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(c) </th>
+            <th >Assets held to cover Linked Liabilities</th>
+            <td>1,58,48,413.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th  class="txtAlign" >Total Investments</th>
+            <td>3,22,54,315.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Other Assets (Net of current liabilities and provisions)</th>
+            <td>4,31,912.00</td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign" ><b>Total Assets</b></th>
+            <td>3,26,86,227.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ><b>14</b></th>
+            <th ><b>Analytical Ratios</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Solvency Ratio</th>
+            <td>229.900</td>
+            <td>229.900</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Expenses of Management Ratio</th>
+            <td>18.600</td>
+            <td>19.900</td>
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Policyholder &apos;s liabilities to shareholders&apos; fund </th>
+            <td>2,116.00</td>
+            <td>2,116.00</td>
+        </tr>
+        <tr>
+            <th ><b>(iv)</b></th>
+            <th ><b>Earnings per share (Rs.):</b></th>
+            <th colspan="2"></th>
+
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Basic and diluted EPS before extraordinary items (net of tax expense) for
+                the
+                period (not to be annualized)</th>
+            <td>2.58</td>
+            <td>5.24</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Basic and diluted EPS after extraordinary items (net of tax expense) for
+                the
+                period (not to be annualized)</th>
+            <td>2.57</td>
+            <td>5.23</td>
+        </tr>
+        <tr>
+            <th ><b>(v)</b></th>
+            <th ><b>NPA ratios: (for policyholders' fund)</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b>(a)</b></th>
+            <th ><b>Gross NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Net NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>% of Gross NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>% of Net NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+           <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td >0</td>
+            <td >0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td ><b></b></td>
+            <td ><b></b></td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <th ><b>(vi)</b></th>
+            <th ><b>Yield on Investments (on policyholders' fund)</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b>(a)</b></th>
+            <th ><b> Without unrealised gains</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+
+            <th ></th>
+            <th >Par</th>
+            <td>9.400</td>
+            <td>8.600</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>7.00</td>
+            <td>7.200</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>10.500</td>
+            <td>9.300</td>
+        </tr>
+        <tr>
+            <th ><b>(b)</b></th>
+            <th ><b> With unrealised gains</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>-3.900</td>
+            <td>8.900</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>-4.100</td>
+            <td>7.500</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>-12.100</td>
+            <td>13.700</td>
+        </tr>
+        <tr>
+            <th ><b>(vii)</b></th>
+            <th ><b>NPA ratios: (for shareholders' fund)</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Gross NPAs</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Net NPAs</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th > Percentage of Gross NPAs</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th > Percentage of Net NPAs</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ><b>(viii)</b></th>
+            <th ><b>Yield on Investments (on shareholders' fund)</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Without unrealised gains</th>
+            <td>8.60</td>
+            <td>7.60</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >With unrealised gains</th>
+            <td>(1.80)</td>
+            <td>12.50</td>
+        </tr>
+        <tr>
+            <th ><b>(ix)</b></th>
+            <th ><b>Persistency Ratio</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >1</th>
+            <th >13th Month</th>
+            <td>83.900</td>
+            <td>84.500</td>
+        </tr>
+        <tr>
+            <th >2</th>
+            <th >25th Month</th>
+            <td>74.500</td>
+            <td>76.200</td>
+        </tr>
+        <tr>
+            <th >3</th>
+            <th >37th Month</th>
+            <td>72.900</td>
+            <td>77.00</td>
+        </tr>
+        <tr>
+            <th >4</th>
+            <th >49th Month</th>
+            <td>70.700</td>
+            <td>71.600</td>
+        </tr>
+        <tr>
+            <th >5</th>
+            <th >61st Month</th>
+            <td >62.300</td>
+            <td >62.500</td>
+        </tr>
+        <tr>
+            <th ><b>(ix)</b></th>
+            <th ><b>Other Rations</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(x)</th>
+            <th >Conservation Ratio </th>
+            <td>82.600</td>
+            <td>83.300</td>
+        </tr>
+        <tr>
+            <th >(xi)</th>
+            <th >Percentage of shares held by Government of India (in case of public sector
+                insurance companies)</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+    </table> <br /> <br />
+
+
+    
+
+
+        <table cellspacing="5" cellpadding="5"  >
+
+        <tr class="main-row">
+            <th colspan="4" style="font-weight: bold;text-align: center;">
+                <b>Investor Compliants</b></th>
+        </tr>
+        <tr>
+            <th style="width:5%">(i)</th>
+            <th  style="width:65%">No of investor complaints pending at the beginning of the period</th>
+            <td style="width:15%">0</td>
+            <td style="width:15%">0</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th>No of investor complaints during the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>(iii)</th>
+            <th>No of investor complaints disposed off during the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>(iv)</th>
+            <th>No of investor complaints remaining unresolved at the end of the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+    </table><br /> <br /> <br />
+
+
+
+    <div>
+        <table  cellspacing="5" cellpadding="5" >
+
+                <tr>
+                    <th  class="l">(c)</th>
+                    <th align="Left" class="l">Notes Format for financial results by life insurance companies filed with
+                        stock exchanges</th>  </tr>
+                                  <tr>
+                    <td colspan="2">
+                        1.Net of reinsurance   2.Net of amortisation and losses (including capital gains)   3.Inclusive of rewards and/or remuneration to agents, brokers or other intermediaries   4.Inclusive of interim and other bonuses
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    <br /> <br /> <br />
+
+
+
+
+
+
+
+
+         <div class="d-flex-table-head">
+          <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+          <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+         </div>
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+
+        <tr>
+            <th colspan='2' ><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+            <th>Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-07-2026</td>
+            <td class="no-align-left">01-04-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">30-09-2026</td>
+            <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Unaudited</td>
+            <td class="no-align-left">Unaudited</td>
+        </tr>
+         <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th colspan='2' ><b>Segment Income</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+            
+
+        
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>1 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Par Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >1,40,160.00</td>
+        <td >2,24,060.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >86,167.00</td>
+                        <td >1,55,130.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >3,550.00</td>
+                       <td>9,886.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>2 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Par Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >11,395.00</td>
+        <td >17,243.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >2,961.00</td>
+                        <td >5,776.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >14.00</td>
+                       <td>27.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>3 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Par Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >4,89,843.00</td>
+        <td >8,47,952.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >1,24,230.00</td>
+                        <td >2,85,452.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >(3,958.00)</td>
+                          <td >1,215.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >2,804.00</td>
+                       <td>5,595.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>4 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Par Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >6,704.00</td>
+        <td >18,986.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >3,899.00</td>
+                        <td >7,641.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >3.00</td>
+                          <td >3.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>5 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Par Variable Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >4.00</td>
+                        <td >7.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>6 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Par Variable Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >41.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >22.00</td>
+                        <td >51.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>7 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Annuity Non Par</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >78,369.00</td>
+        <td >1,28,409.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >33,756.00</td>
+                        <td >67,911.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >3,443.00</td>
+                          <td >3,443.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >187.00</td>
+                       <td>337.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>8 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Health Non Par</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >797.00</td>
+        <td >1,433.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >238.00</td>
+                        <td >474.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>1.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>9 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >5,00,489.00</td>
+        <td >8,90,898.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(4,34,339.00)</td>
+                        <td >10,14,416.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >70.00</td>
+                       <td>139.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>10 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >6,080.00</td>
+        <td >10,218.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(14,119.00)</td>
+                        <td >36,567.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>11 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Health</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >(157.00)</td>
+        <td >(384.00)</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(2,564.00)</td>
+                        <td >8,667.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>12 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Group Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >1,35,002.00</td>
+        <td >1,84,922.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(10,156.00)</td>
+                        <td >39,609.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >91.00</td>
+                          <td >91.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>13 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Group Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >11,708.00</td>
+        <td >31,545.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(2,428.00)</td>
+                        <td >15,994.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                                    <tr style="font-weight: bold;" >
+            <th ><b>14</b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" >Shareholders</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+
+
+
+                         <td >   0.00</td>
+            
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >35,073.00</td>
+                        <td >61,387.00</td>
+            
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+            
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >197.00</td>
+                        <td >3,303.00</td>
+            
+
+        </tr>
+                <tr  style="font-weight: bold;">
+            <th ><b>15</b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" >Unallocated</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+            
+
+
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+
+
+                       <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+
+                             <td >0.00</td>
+               
+
+
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+
+                                <td >0.00</td>
+               
+        </tr>
+    </table><br /> <br> <br>
+
+      
+
+
+
+
+
+
+        <div class="d-flex-table-head">
+        <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+        <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+
+        <table cellspacing="5" cellpadding="5"  >
+
+
+        <tr>
+            <th colspan='2' style="width:65%"><b>Partiuclars</b></th>
+            <th class="textalingright" style="width:15%">Current Quarter</th>
+            <th style="width:15%">Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-07-2026</td>
+            <td class="no-align-left">01-04-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">30-09-2026</td>
+            <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Unaudited</td>
+            <td class="no-align-left">Unaudited</td>
+        </tr>
+          <tr>
+            <th colspan='2'>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'>
+            <b>Segment Surplus/(Deficit) (net of transfer from shareholders'  A/c) </b></th>
+            <th colspan='2'></th>
+        </tr>
+                        <tr>
+            <th>1</th>
+            <td>Par Life</td>
+            <td>6,000.00</td>
+                        <td>28,533.00  </td>
+                            </tr>
+                        <tr>
+            <th>2</th>
+            <td>Par Pension</td>
+            <td>(587.00)</td>
+                        <td>(613.00)  </td>
+                            </tr>
+                        <tr>
+            <th>3</th>
+            <td>Non Par Life</td>
+            <td>3,958.00</td>
+                        <td>(1,215.00)  </td>
+                            </tr>
+                        <tr>
+            <th>4</th>
+            <td>Non Par Pension</td>
+            <td>(54.00)</td>
+                        <td>(3.00)  </td>
+                            </tr>
+                        <tr>
+            <th>5</th>
+            <td>Non Par Variable Life</td>
+            <td>1.00</td>
+                        <td>8.00  </td>
+                            </tr>
+                        <tr>
+            <th>6</th>
+            <td>Non Par Variable Pension</td>
+            <td>0.00</td>
+                        <td>2.00  </td>
+                            </tr>
+                        <tr>
+            <th>7</th>
+            <td>Annuity Non Par</td>
+            <td>(5,685.00)</td>
+                        <td>(3,443.00)  </td>
+                            </tr>
+                        <tr>
+            <th>8</th>
+            <td>Health Non Par</td>
+            <td>315.00</td>
+                        <td>728.00  </td>
+                            </tr>
+                        <tr>
+            <th>9</th>
+            <td>Linked Life</td>
+            <td>13,400.00</td>
+                        <td>32,806.00  </td>
+                            </tr>
+                        <tr>
+            <th>10</th>
+            <td>Linked Pension</td>
+            <td>1,125.00</td>
+                        <td>2,754.00  </td>
+                            </tr>
+                        <tr>
+            <th>11</th>
+            <td>Linked Health</td>
+            <td>1,048.00</td>
+                        <td>1,793.00  </td>
+                            </tr>
+                        <tr>
+            <th>12</th>
+            <td>Linked Group Life</td>
+            <td>(545.00)</td>
+                        <td>(91.00)  </td>
+                            </tr>
+                        <tr>
+            <th>13</th>
+            <td>Linked Group Pension</td>
+            <td>416.00</td>
+                        <td>572.00  </td>
+                            </tr>
+                
+
+        <tr>
+            <th>14</th>
+            <th>Shareholders</th>
+            <td>23,901.00</td>
+
+                        <td>43,188.00  </td>
+                            </tr>
+                <tr>
+            <th>15</th>
+            <th>Unallocated</th>
+            <td>0.00</td>
+                        <td>0.00         </td>
+                            </tr>
+    </table><br /><br><br>
+
+     <div class="d-flex-table-head">
+ <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+ <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+</div>
+
+    <table cellspacing="5" cellpadding="5">
+
+        <tr>
+            <th colspan='2' style="width:85%"><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-07-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Unaudited</td>
+        </tr>
+
+         <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'><b>Segment Assets</b></th>
+            <td></td>
+        </tr>
+
+
+                        <tr>
+            <th >1 </th>
+            <td >Par Life</td>
+            <td>41,00,405.00</td>
+        </tr>
+                        <tr>
+            <th >2 </th>
+            <td >Par Pension</td>
+            <td>1,80,665.00</td>
+        </tr>
+                        <tr>
+            <th >3 </th>
+            <td >Non Par Life</td>
+            <td>83,88,638.00</td>
+        </tr>
+                        <tr>
+            <th >4 </th>
+            <td >Non Par Pension</td>
+            <td>2,16,207.00</td>
+        </tr>
+                        <tr>
+            <th >5 </th>
+            <td >Non Par Variable Life</td>
+            <td>200.00</td>
+        </tr>
+                        <tr>
+            <th >6 </th>
+            <td >Non Par Variable Pension</td>
+            <td>1,016.00</td>
+        </tr>
+                        <tr>
+            <th >7 </th>
+            <td >Annuity Non Par</td>
+            <td>20,65,117.00</td>
+        </tr>
+                        <tr>
+            <th >8 </th>
+            <td >Health Non Par</td>
+            <td>13,916.00</td>
+        </tr>
+                        <tr>
+            <th >9 </th>
+            <td >Linked Life</td>
+            <td>1,37,61,055.00</td>
+        </tr>
+                        <tr>
+            <th >10 </th>
+            <td >Linked Pension</td>
+            <td>5,12,060.00</td>
+        </tr>
+                        <tr>
+            <th >11 </th>
+            <td >Linked Health</td>
+            <td>1,29,021.00</td>
+        </tr>
+                        <tr>
+            <th >12 </th>
+            <td >Linked Group Life</td>
+            <td>11,70,770.00</td>
+        </tr>
+                        <tr>
+            <th >13 </th>
+            <td >Linked Group Pension</td>
+            <td>4,24,329.00</td>
+        </tr>
+                
+        <tr>
+            <td colspan='3'></td>
+        </tr>
+        <tr>
+            <th> 14 </th>
+            <th>Shareholders</th>
+            <td> 17,22,828.00</td>
+        </tr>
+                <tr>
+            <th> 15 </th>
+            <th>Unallocated</th>
+            <td> 0.00</td>
+        </tr>
+    </table>
+    <br><br>
+     
+
+
+    <div class="d-flex-table-head">
+    <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+    <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+    </div>
+
+    <table  cellspacing="5" cellpadding="5" >
+
+        <tr>
+            <th colspan='2' style="width:85%"><b>Partiuclars</b></th>
+            <td class="textalingright">Current Quarter</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of start of reporting period</th>
+              <td class="no-align-left">01-07-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of end of reporting period</th>
+           <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Whether results are audited or unaudited</th>
+              <td class="no-align-left">Unaudited</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th colspan='2'><b>Segment Liabilities</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+                        <tr>
+            <th>1</th>
+            <td>Par Life</td>
+            <td>41,00,405.00</td>
+        </tr>
+                        <tr>
+            <th>2</th>
+            <td>Par Pension</td>
+            <td>1,80,665.00</td>
+        </tr>
+                        <tr>
+            <th>3</th>
+            <td>Non Par Life</td>
+            <td>83,88,638.00</td>
+        </tr>
+                        <tr>
+            <th>4</th>
+            <td>Non Par Pension</td>
+            <td>2,16,207.00</td>
+        </tr>
+                        <tr>
+            <th>5</th>
+            <td>Non Par Variable Life</td>
+            <td>200.00</td>
+        </tr>
+                        <tr>
+            <th>6</th>
+            <td>Non Par Variable Pension</td>
+            <td>1,016.00</td>
+        </tr>
+                        <tr>
+            <th>7</th>
+            <td>Annuity Non Par</td>
+            <td>20,65,117.00</td>
+        </tr>
+                        <tr>
+            <th>8</th>
+            <td>Health Non Par</td>
+            <td>13,916.00</td>
+        </tr>
+                        <tr>
+            <th>9</th>
+            <td>Linked Life</td>
+            <td>1,37,61,055.00</td>
+        </tr>
+                        <tr>
+            <th>10</th>
+            <td>Linked Pension</td>
+            <td>5,12,060.00</td>
+        </tr>
+                        <tr>
+            <th>11</th>
+            <td>Linked Health</td>
+            <td>1,29,021.00</td>
+        </tr>
+                        <tr>
+            <th>12</th>
+            <td>Linked Group Life</td>
+            <td>11,70,770.00</td>
+        </tr>
+                        <tr>
+            <th>13</th>
+            <td>Linked Group Pension</td>
+            <td>4,24,329.00</td>
+        </tr>
+                
+
+
+        <tr>
+            <td colspan='3'></td>
+        </tr>
+        <tr>
+            <th>14</th>
+            <th >Shareholders</th>
+            <td>0.00</td>
+        </tr>
+                <tr>
+            <th>15</th>
+            <th >Unallocated</th>
+            <td>0.00</td>
+        </tr>
+    </table><br /><br />
+
+
+        
+
+
+             <div class="d-flex-table-head">
+     <h3 style="font-weight: bold;text-align: center;">Cash flow statement, direct</h3>
+     <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+     </div>
+    <table  cellspacing="5" cellpadding="5" >
+        <tr>
+            <th colspan="2">Particulars</th>
+            <th>Year ended (dd-mm-yyyy)</th>
+        </tr>
+        <tr>
+            <th style="width:5%;">A</th>
+            <th style="width:65%;">Date of start of reporting period</th>
+            <td class="no-align-left" style="width:13%;">01-04-2026</td>
+        </tr>
+        <tr>
+            <th>B</th>
+            <th>Date of end of reporting period</th>
+            <td class="no-align-left">30-09-2026</td>
+        </tr>
+        <tr>
+            <th>C</th>
+            <th>Whether results are audited or unaudited</th>
+            <td class="no-align-left">Unaudited</td>
+        </tr>
+        <tr>
+            <th>D</th>
+            <th>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th><b></b></th>
+            <th><b>Statement of cash flows</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in operating activities</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Classes of cash receipts from operating activities</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from sales of goods and rendering of services</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from royalties fees, commissions and other revenue</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from contracts held for dealing or trading purpose</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from premiums and claims annuities and other policy benefits
+            </th>
+            <td>25,20,242.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from rents and subsequent sales of assets held for rental to
+                others and subsequently held for sale</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from operating activities</th>
+            <td>38,875.00</td>
+        </tr>
+
+        <tr>
+            <th><b></b></th>
+            <th><b>Classes of cash payments from operating activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to suppliers for goods and services</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments from contracts held for dealing or trading purpose</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to and on behalf of employees</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments for premiums and claims, annuities and other policy benefits
+            </th>
+            <td>22,73,196.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to manufacture or acquire assets held for rental to others and
+                subsequently held for sale</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments from operating activities</th>
+            <td>5,31,315.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) operations</b></th>
+            <td>(2,45,394.00)</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends received</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest paid</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest received</th>
+            <td>5,928.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>(30,631.00)</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>(43,173.00)</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) operating activities</b></th>
+            <td>(2,52,008.00)</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in investing activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash flows from losing control of subsidiaries or other businesses</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash flows used in obtaining control of subsidiaries or other businesses
+            </th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from sales of equity or debt instruments of other
+                entities</th>
+            <td>76,05,532.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments to acquire equity or debt instruments of other
+                entities</th>
+            <td>78,02,536.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from sales of interests in joint ventures</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments to acquire interests in joint ventures</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of property, plant and equipment</th>
+            <td>30.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of property, plant and equipment</th>
+            <td>8,086.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of investment property</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of investment property</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of goodwill</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of goodwill</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of intangible assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of intangible assets</th>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Proceeds from biological assets other than bearer plants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of biological assets other than bearer plants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of other long-term assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of other long-term assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash advances and loans made to other parties</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash receipts from repayment of advances and loans made to other parties
+                </td>
+            <td>(21,043.00)</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash payments for future contracts, forward contracts, option contracts
+                and swap contracts</td>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash receipts from future contracts, forward contracts, option contracts
+                and swap contracts</td>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends received</th>
+            <td>6,95,312.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest received</th>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>(1,69,294.00)</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from government grants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) investing activities</b></th>
+            <td style="text-align:right">2,99,915.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in financing activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from changes in ownership interests in subsidiaries that do not
+                result in loss of control</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments from changes in ownership interests in subsidiaries that do not
+                result in loss of control</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing shares</th>
+            <td>6,634.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing other equity instruments</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to acquire or redeem entity's shares</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments of other equity instruments</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from exercise of stock options</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing debentures notes bonds etc</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from borrowings</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Repayments of borrowings</th>
+            <td>0.00</td>
+        </tr>
+
+         <!--    <tr>
+            <th></th>
+            <th>Payments of finance lease liabilities</th>
+            <td></td>
+        </tr> -->
+     <tr>
+            <th></th>
+            <th>Payments of lease liabilities</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends paid</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest paid</th>
+            <td>23,938.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) financing activities</b></th>
+            <td>(17,304.00)</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"><b>Net increase (decrease) in cash and cash equivalents before effect of
+                    exchange rate changes</b></th>
+            <td>30,603.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Effect of exchange rate changes on cash and cash equivalents</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th></th>
+            <th> Effect of exchange rate changes on cash and cash equivalents /th>
+            <td>79.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"> <b>Net increase (decrease) in cash and cash equivalents</b> </th>
+            <td>30,682.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash and cash equivalents cash flow statement at beginning of period</th>
+            <td>9,92,442.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"><b>Cash and cash equivalents cash flow statement at end of period</b>
+            </th>
+            <td>10,23,124.00</td>
+        </tr>
+        </tbody>
+    </table>
+
+
+
+  <br><br>
+
+
+
+
+<div class="d-flex-table-head">
+<h3 style="font-weight: bold;text-align: center;"> Format for financial results by life insurance companies filed with stock exchanges</h3>
+<h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+</div>
+        <table   cellspacing="5" cellpadding="5" >
+            <tr>
+                <th colspan='2'  ><b>Partiuclars</b></th>
+                <td>Year ended (dd-mm-yyyy)</td>
+            </tr>
+             <tr>
+                <th colspan='2'>Date of start of reporting period	</th>
+                <td class="no-align-left"> 01-04-2026</td>
+            </tr>
+            <tr>
+                <th colspan='2'  >Date of end of reporting period</th>
+                <td class="no-align-left">30-09-2026</td>
+            </tr>
+            <tr>
+                <th colspan='2'  >Whether results are audited or unaudited</th>
+                <td class="no-align-left">Unaudited</td>
+            </tr>
+       <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+            <tr>
+                <th colspan='2'  ><b>Sources of Funds</b></th>
+                <th colspan='2' ></th>
+            </tr>
+            <tr>
+                <th style="width:5%;"  >1</th>
+                <th   style="width:65%;" >Share capital </th>
+                <td   style="width:13%;">1,45,123.00 </td>
+            </tr>
+            <tr>
+                <th  >2</th>
+                <th  >Reserves and surplus</th>
+                 <td >12,91,502.00 </td>
+            </tr>
+            <tr>
+                <th  >3</th>
+                <th  >Share application money received pending allotment of shares</th>
+                 <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  >4</th>
+                <th  >Credit (Debit) Fair value change account</th>
+                 <td >26,703.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub total</b></th>
+                <td >14,63,328.00 </td>
+            </tr>
+            <tr>
+                <th  >5</th>
+                <th  >Borrowings</th>
+                  <td >2,59,500.00 </td>
+            </tr>
+            <tr>
+                <th  >6</th>
+                <th  >Policyholders' funds</th>
+                <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Credit (Debit) Fair value change account</th>
+                  <td >2,10,941.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Policy Liabilities</th>
+              <td >1,46,75,711.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Insurance Reserve</th>
+            <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Revaluation reserve - Investment property</th>
+               <td >5,347.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  ><b>Linked Liabilities</b></th>
+                 <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Provision for Linked Liabilities</th>
+                  <td >1,35,06,153.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Change in fairvalue account</th>
+                <td >17,22,043.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  ><b>Funds for Discontinued Policies</b></th>
+                <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(i) Discontinued on account of non-payment of premium</th>
+               <td >6,19,897.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(ii) Credit (Debit) Fair value change account</th>
+           <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(iii) Others discontinuance</th>
+                  <td >320.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total Linked Liabilities</b></th>
+               <td >1,58,48,413.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub total</b></th>
+                <td >3,07,40,412.00 </td>
+            </tr>
+            <tr>
+                <th  >7</th>
+                <th  >Funds for Future Appropriations</th>
+                 <td >2,22,987.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total Sources of Funds</b></th>
+                 <td >3,26,86,227.00 </td>
+            </tr>
+            <tr>
+                <th colspan='2'  ><b>APPLICATION OF FUNDS</b></th>
+                <th></th>
+            </tr>
+
+            <tr>
+                <th>1</th>
+                <th>Investments shareholders</th>
+               <td>16,44,753.00 </td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <th>Investments policyholders</th>
+               <td>1,47,61,149.00 </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><b></b></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th  >3</th>
+                <th  >Assets Held to cover link Liabilities</th>
+                <td >1,58,48,413.00 </td>
+            </tr>
+            <tr>
+                <th  >4</th>
+                <th  >Loans</th>
+              <td >3,21,666.00 </td>
+            </tr>
+            <tr>
+                <th  >5</th>
+                <th  >Fixed assets</th>
+                <td >71,540.00 </td>
+            </tr>
+            <tr>
+                <th  >6</th>
+                <th  >Deferred Tax Asset</th>
+               <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  >7</th>
+                <th  >Current assets</th>
+                 <td > </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Cash and bank balances</th>
+              <td >15,311.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Advances and other assets</th>
+               <td >5,96,554.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub-total (a)</b></th>
+                <td  >6,11,865.00</td>
+            </tr>
+            <tr>
+                <th  >8</th>
+                <th  >Current liabilities</th>
+                <td  >5,68,643.00</td>
+            </tr>
+            <tr>
+                <th  >9</th>
+                <th  >Provisions</th>
+             <td  >4,516.00</td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub-total (b)</b></th>
+              <td  >5,73,159.00</td>
+            </tr>
+            <tr>
+                <th  >10</th>
+                <th  ><b>Net current assets (c) = (a&mdash;b)</b></th>
+                 <td  >38,706.00</td>
+            </tr>
+            <tr>
+                <th  >11</th>
+                <th  >Miscellaneous expenditure (to the extent not written off or adjusted)</th>
+             <td  >0.00</td>
+            </tr>
+            <tr>
+                <th  >12</th>
+                <th  >Debit balance in profit & loss account (shareholders  account)</th>
+             <td  >0.00</td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total</b></th>
+             <td  >3,26,86,227.00</td>
+            </tr>
+            <tr>
+                <th  >14</th>
+                <th  ><b>Contigent Liabilities</b></th>
+                <td  >76,823.00</td>
+            </tr>
+        </table><br /><br />
+       
+
+
+               
+                    
+<div class="d-flex-table-head">
+<h3 style="font-weight: bold;text-align: center;">Details of Impact of Audit Qualification</h3>
+<h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+</div>
+
+          <table cellspacing="5" cellpadding="5" >
+            <tr>
+                <th style="width: 85%;">Whether results are audited or unaudited</th>
+                <td style="width: 15%;" class="subtitle_bg">  Unaudited</td>
+            </tr>
+            <tr>
+                <th>Declaration of unmodified opinion or statement on impact of audit qualification</th>
+                <td class="no-align-left subtitle_bg">Declaration of unmodified opinion</td>
+            </tr>
+            <tr>
+                <th>Auditor's opinion</th>
+                <td class="no-align-left"></td>
+            </tr>
+            <tr style="border-bottom; none;">
+                <th>Declaration pursuant to Regulation 33 (3) (d) of SEBI (LODR) Regulation, 2015:
+                    The company declares that its Statutory Auditor/s have issued an Audit Report with unmodified
+                    opinion for the period on Standalone results</th>
+                <td style="border-bottom; none;" class="subtitle_bg">Yes</td>
+            </tr>
+
+    </table>
+    <table cellspacing="5" cellpadding="5"  style="border-top: none;">
+            <tr style="text-align:center;border-top:1px solid;">
+                    <td class="l">Sr No.</td>
+                    <td>Audit firm's name</td>
+                    <td>Whether the firm holds a valid peer review certificate issued by Peer Review Board of ICAI</td>
+                    <td colspan="3">Certificate valid upto</td>
+                </tr>
+
+                                    <tr style="text-align:center;">
+                <th>1</th>
+                <td>M.P. Chitale & Co.</td>
+                <td>Yes</td>
+                <td>31-07-2028</td>
+            </tr>
+                                    <tr style="text-align:center;">
+                <th>2</th>
+                <td>Chaturvedi & Co LLP</td>
+                <td>Yes</td>
+                <td>31-12-2028</td>
+            </tr>
+                            </table>
+    <br> <br>
+
+  
+ 
+
+
+
+            
+    
+
+
+                 
+
+
+  
+  <h3 style="color: red; text-align: right;width: 1075px;text-align: right;margin-left: auto;margin-right: auto;">Amount in (Lakhs)</h3>
+<table cellspacing='5' cellpadding='5' style= 'margin-left: auto; margin-right: auto;' >
+            <tr  style="  ">
+                <td >
+                    <h3 align='center'>Format for Disclosure of Related Party Transactions (applicable only for half-yearly filings i.e., 2nd and 4th quarter)</h3>
+                </td>
+            </tr>
+</table>
+   
+
+        <div class=" table-container" style='border-top: none;'>
+          <table cellspacing='5' cellpadding='5' style='border-top: none;' class="tablescroll">
+            <tr >
+                <td rowspan='3' class="l secColumn fixTableHeadrpt"   > <b>Sr No. </b></td>
+                <td colspan='15' class="l fixTableHeadrpt" ></td>
+                <td colspan='10' class="fixTableHeadrpt"   style='background-color: lightgrey;'>Additional disclosure of related
+                    party transactions - applicable only in case the related party transaction relates to loans,
+                    inter-corporate deposits, advances or investments made or given by the listed entity/subsidiary.
+                    These details need to be disclosed only once, during the reporting period when such transaction was
+                    undertaken.</td>
+            </tr>
+            <tr>
+                             <td colspan='2' class="l fixthirdrowrpt" style='background-color: lightgrey;' > <b>Details of the party (listed entity
+                    /subsidiary) entering into the transaction </b></td>
+                <td colspan='3'  class="l fixthirdrowrpt"  style='background-color: lightgrey;' ><b>Details of the counterparty</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Type of related party transaction</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Details of other related party transaction</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of the related party transaction as approved by the audit committee</b> </td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Remarks on approval by audit committee</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of the related party transaction ratified by the audit committee</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Date of Audit Committee Meeting where the ratification was approved</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of transaction during the reporting period</b></td>
+                <td colspan='2'  class="l fixthirdrowrpt" style='background-color: lightgrey;' ><b>In case monies are due to either  party as a result of the transaction</b></td>
+                <td colspan='4' class="l fixthirdrowrpt" style='background-color: lightgrey;' ><b>In case any financial indebtedness
+                    is incurred to make or give loans, inter-corporate deposits, advances or investments</b></td>
+                <td colspan='5' class="l fixthirdrowrpt" style='background-color: lightgrey;' > <b>Details of the loans,
+                    inter-corporate deposits, advances or investments </b></td>
+                <th  rowspan='2' class="l fixthirdrowrpt">  <b>Notes</b></th>
+            </tr>
+            <tr >
+                <th class="l fixfourthrowrptNew"> <b>Name</b> </th>
+                <th class="l fixfourthrowrptNew">  <b>PAN</b></th>
+                <th class="l fixfourthrowrptNew"> <b>Name</b> </th>
+                <th class="l fixfourthrowrptNew"><b>PAN</b></th>
+
+
+
+             <th class="l fixfourthrowrptNew"><b>Relationship of the counterparty with the listed entity or its subsidiary</b></th>
+                <th class="l fixfourthrowrpt"><b>Opening balance</b></th>
+                <th class="l fixfourthrowrpt"><b>Closing balance</b></th>
+
+               <th  class="l fixfourthrowrpt">           <b> Nature of indebtedness (loan/ issuance of debt/ any other etc.)</b></th>
+                <th  class="l fixfourthrowrpt" >   <b>Details of other indebtedness</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Cost</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Tenure</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Nature (loan/ advance/ intercorporate deposit/ investment )</b></th>
+
+               <th  class="l fixfourthrowrpt">  <b>Interest Rate (%)</b></th>
+                <th  class="l fixfourthrowrpt">  <b>Tenure</b></th>
+                <th  class="l fixfourthrowrpt">  <b>Secured/ unsecured</b> </th>
+                <th  class="l fixfourthrowrpt">  <b>Purpose for which the funds will be utilised by the ultimate recipient of funds (endusage)</b></th>
+
+            </tr>
+                                    <tr>
+              <td class="l firstColumn">1 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>6,641.03 </td>
+                <td>(45.67)</td>
+                <td>(107.62)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(1)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">2 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(1,973.44) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(2)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">3 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Rent rates and taxes</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>156.87 </td>
+                <td>9.23</td>
+                <td>5.17</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(3)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">4 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Information technology cost</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2.64 </td>
+                <td>1.27</td>
+                <td>0.47</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(4)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">5 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Employees' remuneration and welfare benefits</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>7.00 </td>
+                <td>2.95</td>
+                <td>4.13</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(5)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">6 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Information technology cost</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(177.15) </td>
+                <td>(91.10)</td>
+                <td>(114.58)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(6)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">7 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Employees' remuneration and welfare benefits</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(10.64) </td>
+                <td>(3.39)</td>
+                <td>(2.95)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(7)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">8 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>- Legal and Professional Charges</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(77.85) </td>
+                <td>0.00</td>
+                <td>90.73</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(8)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">9 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Commission Expenses</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(13,633.15) </td>
+                <td>(1,070.60)</td>
+                <td>(728.06)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(9)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">10 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Bank Charges</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(128.37) </td>
+                <td>(27.54)</td>
+                <td>(41.31)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(10)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">11 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Trademark Usage Fees</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(806.15) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(11)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">12 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>15,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>(57,338.84) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">13 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>15,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>2,757.13 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">14 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Security Deposit</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>(153.79)</td>
+                <td>(153.79)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(12)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">15 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Bank Limited</td>
+
+                                <td></td>
+                              <td>Holding Company</td>
+                <td>Any other transaction</td>
+                <td>Cash and Bank Balances</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>76,874.52</td>
+                <td>(4,432.31)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(13)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">16 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Rent rates and taxes</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>12.58 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(14)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">17 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Commission Expenses</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(526.75) </td>
+                <td>(111.24)</td>
+                <td>(60.19)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(15)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">18 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Brokerage</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(142.64) </td>
+                <td>(1.92)</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(16)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">19 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Venture Funds Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(1.58) </td>
+                <td>(0.57)</td>
+                <td>(2.70)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(17)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">20 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Venture Funds Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Employees' remuneration and welfare benefits</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>0.53</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(18)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">21 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Home Finance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>238.36 </td>
+                <td>(327.46)</td>
+                <td>(21.11)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(19)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">22 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Home Finance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Commission Expenses</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(367.78) </td>
+                <td>(71.06)</td>
+                <td>(103.52)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(20)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">23 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Primary Dealership Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>9.19 </td>
+                <td>(2.38)</td>
+                <td>(1.89)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(21)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">24 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Primary Dealership Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>15,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>(1,06,843.61) </td>
+                <td>(14,043.90)</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">25 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Securities Primary Dealership Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>15,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>39,693.94 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">26 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Investment Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>(0.66)</td>
+                <td>(12.39)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(22)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">27 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>308.33 </td>
+                <td>(24.24)</td>
+                <td>(55.15)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(23)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">28 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(204.36) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(24)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">29 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Employees' remuneration and welfare benefits</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.90 </td>
+                <td>0.00</td>
+                <td>0.53</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(25)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">30 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>534.39</td>
+                <td>884.99</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(26)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">31 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Dividend received</td>
+                <td></td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2.41 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(27)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">32 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Trust Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.12 </td>
+                <td>(0.13)</td>
+                <td>(0.13)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(28)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">33 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>India Infradebt Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.94 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(29)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">34 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>India Infradebt Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Interest Income on Investement</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>1,711.54 </td>
+                <td>1,079.97</td>
+                <td>1,076.80</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(30)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">35 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>India Infradebt Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>10,000.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(31)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">36 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>India Infradebt Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>34,977.50</td>
+                <td>44,961.24</td>
+
+                <td>Issuance of debt</td>
+                <td></td>
+                <td>200000200200</td>
+                <td>1991 days</td>
+                <td>Investment</td>
+                <td>7.9200</td>
+                <td>1991 days</td>
+                <td>Secured</td>
+                <td>The proceeds shall be utilized by the recipient towards financing or takeout financing of Infrastructure projects and for such other purposes, including towards other financing and general business purposes of the issuer including towards investments for liquidity and statutory requirements and retire / replace existing liabilities.</td>
+
+                                <td>Textual Information(32)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">37 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Prudential Technology and Services India Private Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>3.40 </td>
+                <td>(5.31)</td>
+                <td>(33.68)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(33)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">38 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>702.90 </td>
+                <td>(40.08)</td>
+                <td>(45.85)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(34)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">39 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(610.83) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(35)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">40 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Rent rates and taxes</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>186.69 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(36)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">41 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Expenses</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(1,660.25) </td>
+                <td>891.79</td>
+                <td>1,161.03</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(37)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">42 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Security Deposit</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>(186.69)</td>
+                <td>(186.69)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(38)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">43 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>5,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>(7,527.08) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">44 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td>5,00,000.00</td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>2,363.15 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">45 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Investment</td>
+                <td></td>
+
+                <td></td>
+                <td>extended limit approved by Shareholders</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>2,515.45</td>
+                <td>10,659.17</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(39)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">46 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Lombard General Insurance Company Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Dividend received</td>
+                <td></td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>13.74 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(40)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">47 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Pension Fund Management Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>13.12 </td>
+                <td>(1.77)</td>
+                <td>(1.88)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(41)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">48 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Pension Fund Management Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(1.11) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(42)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">49 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Pension Fund Management Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Rent rates and taxes</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>38.54 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(43)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">50 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Pension Fund Management Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Information technology cost</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>83.71 </td>
+                <td>70.37</td>
+                <td>36.10</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(44)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">51 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Pension Fund Management Limited</td>
+
+                                <td></td>
+                              <td>Fellow subsidiary</td>
+                <td>Any other transaction</td>
+                <td>- Employees' remuneration and welfare benefits</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>40.93 </td>
+                <td>38.07</td>
+                <td>23.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(45)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">52 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Employees' Group Gratuity Cum Life Insurance Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2,524.20 </td>
+                <td>(52.08)</td>
+                <td>(20.90)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(46)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">53 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Employees' Group Gratuity Cum Life Insurance Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(1,585.92) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(47)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">54 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Employees' Group Gratuity Cum Life Insurance Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Contribution to trust</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(2,344.21) </td>
+                <td>(1,069.74)</td>
+                <td>(928.57)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(48)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">55 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Superannuation Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>47.17 </td>
+                <td>(8.00)</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(49)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">56 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Superannuation Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(54.47) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(50)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">57 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Superannuation Scheme</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Contribution to trust</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(46.77) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(51)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">58 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Company Limited Employees' Provident Fund</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Contribution to trust</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(2,083.73) </td>
+                <td>(685.83)</td>
+                <td>(1,138.94)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(52)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">59 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Advisor Benefit Trust</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>187.69 </td>
+                <td>(1.56)</td>
+                <td>(5.67)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(53)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">60 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Prudential Life Insurance Advisor Benefit Trust</td>
+
+                                <td></td>
+                              <td>Entities over which control is exercised</td>
+                <td>Any other transaction</td>
+                <td>Contribution to trust</td>
+
+                <td></td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(225.59) </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(54)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">61 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>ICICI Foundation for Inclusive Growth</td>
+
+                                <td></td>
+                              <td>Entities controlled by holding company</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>(0.72) </td>
+                <td>(4.78)</td>
+                <td>(5.63)</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(55)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">62 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Autobotz Labs Private Limited (Peppermint)</td>
+
+                                <td></td>
+                              <td>Related entity of relative of Vibha Paul Rishi</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>3,23,012.70</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.25 </td>
+                <td>0.00</td>
+                <td>0.64</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td>Textual Information(56)</td>
+                                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">63 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Suresh Vaswani</td>
+
+                                <td></td>
+                              <td>Non-Executive Director, Independent Director</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.24 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">64 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Arun Bagchi</td>
+
+                                <td></td>
+                              <td>Relative of Anup Bagchi</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2.50 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">65 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Shishir Bagchi</td>
+
+                                <td></td>
+                              <td>Relative of Anup Bagchi</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2.90 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">66 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Sandeep Bakhshi</td>
+
+                                <td></td>
+                              <td>Managing Director and CEO of ICICI Bank Limited</td>
+                <td>Any other transaction</td>
+                <td>Benefits paid</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>2.71 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">67 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Rakesh Jha</td>
+
+                                <td></td>
+                              <td>Executive Director of ICICI Bank Limited</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.71 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">68 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Ajay Gupta</td>
+
+                                <td></td>
+                              <td>Executive Director of ICICI Bank Limited</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>3.10 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">69 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Aparna Gupta</td>
+
+                                <td></td>
+                              <td>Relative of Ajay Gupta</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>50.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">70 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Dhiren Salian</td>
+
+                                <td></td>
+                              <td>Chief Financial Officer</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>8.58 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">71 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Akshatha D Salian</td>
+
+                                <td></td>
+                              <td>Relative of Dhiren Salian</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.62 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">72 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Sachin Salian</td>
+
+                                <td></td>
+                              <td>Relative of Dhiren Salian</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>0.29 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">73 </td>
+                <td>ICICI Life Insurance Limited</td>
+
+                                <td></td>
+              
+                <td>Souvik Jash</td>
+
+                                <td></td>
+                              <td>Appointed Actuary</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>Within Omnibus Limit</td>
+                <td></td>
+                <td></td>
+                <td>12.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+                <td style='background-color: lightgrey;' colspan="12">
+                    Total value of transaction during the reporting period</td>
+                <td style='background-color: lightgrey; ' colspan="1">
+                    (1,30,540.87)
+                    </td>
+                <td style='background-color: lightgrey; ' colspan="2">
+                </td>
+                 <th style='background-color: lightgrey;' colspan="11">  </th>
+            </tr>
+        </table>
+       </div>
+        <br />
+        <br />
+
+                <div  class='table-container'  >
+        <h3 align=' center'>Text Block</h3>
+        <table cellspacing='5' cellpadding='5' style='table-layout: initial;' class="textblocktable">
+
+                                                <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(1)</td>
+                <td style="font-weight: normal;">
+                    A) Approvals taken from Audit Committee for actual amount. Value of related party transaction approved by the audit committee denotes omnibus limit. B) Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(2)</td>
+                <td style="font-weight: normal;">
+                    A) Approvals taken from Audit Committee for actual amount. Value of related party transaction approved by the audit committee denotes omnibus limit. B) Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(3)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(4)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(5)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(6)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(7)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(8)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(9)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(10)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(11)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(12)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(13)</td>
+                <td style="font-weight: normal;">
+                    A) Approvals taken from Audit Committee for actual amount. Value of related party transaction approved by the audit committee denotes omnibus limit. B) Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(14)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(15)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(16)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(17)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(18)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(19)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(20)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(21)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(22)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(23)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(24)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(25)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(26)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(27)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(28)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(29)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(30)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(31)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(32)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(33)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(34)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(35)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(36)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(37)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(38)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(39)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(40)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(41)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(42)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(43)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(44)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(45)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(46)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(47)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(48)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(49)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(50)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(51)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(52)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(53)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(54)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(55)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                            <tr>
+                <td class='l' style="font-weight: normal;">Textual Information(56)</td>
+                <td style="font-weight: normal;">
+                    Omnibus approval limit taken is applicable at entitiy level.
+                </td>
+            </tr>
+                                                                                                                                                                                                                                                                                                                    </table>
+           </div>
+        <br /><br />
+
+              </div>
+
+        <br /><br />
+<script type="text/javascript"  src="/DltoBgkrYR4BphTHHBv56tei2bk/EJirXzVNSGQLtwtu/UQF7/aitzWWp/ZRhI"></script></body>
+
+</html>

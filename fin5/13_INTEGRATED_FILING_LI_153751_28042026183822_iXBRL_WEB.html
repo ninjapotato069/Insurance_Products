@@ -1,0 +1,4283 @@
+<html>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+ <title>LI Details</title>
+<style type="text/css" media="screen">
+
+table {
+    border: 1px solid #d6d6d6;
+    border-collapse: collapse;
+    page-break-after: always;
+    overflow-wrap: break-word;
+    align: center;
+    width: 1075px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-white{
+background: white;
+}
+
+td:has(b) {
+background-color: #e5e5e5;
+}
+
+
+
+table:not(.no-style) tr:has(td b) th,
+table:not(.no-style) tr:has(td b) td,
+table:not(.no-style) tr:has(th b) th,
+table:not(.no-style) tr:has(th b) td {
+    background-color: #e5e5e5;
+}
+
+
+
+.textalingright{
+   text-align: right;
+}
+/* table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)tbody tr td:nth-last-child(1),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)tbody tr td:nth-last-child(2),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)thead tr th:nth-last-child(1),
+table:not(.textblocktable):not(.signatoryDetails):not(.signatureDetailsTable):not(.remarksTable):not(.auditqualificationtable):not(.tdAlingLeft)thead tr th:nth-last-child(2){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+} */
+
+.stockExchnageTableLastColwidth tbody tr td:nth-child(3),
+.stockExchnageTableLastColwidth tbody tr td:nth-child(3){
+    width: 15% !important;
+}
+.stockExchnageTableLastColwidth tbody tr td:nth-child(4),
+.stockExchnageTableLastColwidth tbody tr td:nth-child(4){
+    width: 15% !important;
+}
+.customTablewidth3Col tbody tr td:first-child,
+.customTablewidth3Col thead tr th:first-child{
+    width: 5% !important;
+    max-width: 5% !important;
+    word-wrap: break-word;
+}
+
+.customTablewidth3Col tbody tr td:nth-child(2),
+.customTablewidth3Col thead tr th:nth-child(2){
+    width: 60% !important;
+    max-width: 60% !important;
+    word-wrap: break-word;
+}
+.customTablewidth3Col tbody tr td:nth-child(3),
+.customTablewidth3Col thead tr th:nth-child(3){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+}
+.customTablewidth3Col tbody tr td:nth-child(4),
+.customTablewidth3Col thead tr th:nth-child(4){
+    width: 15% !important;
+    max-width: 15% !important;
+    word-wrap: break-word;
+}
+
+th {
+
+    border-right: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+    text-align: left;
+    font-weight: normal;
+    background: white;
+    word-break: initial;
+}
+
+td {
+    border-right: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+    font-size: 15px;
+    text-align: right;
+    word-break: initial;
+
+}
+body {
+   margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* First column: left-aligned */
+table td:first-child {
+text-align: left;
+}
+
+.no-align-left{
+ text-align:right !important;
+}
+
+/* Second column: left-aligned */
+table td:nth-child(2):not(.no-align-left) {
+text-align: left !important;
+}
+
+/* All other columns: right-aligned */
+/* table td:nth-child(n+3) {
+text-align: right;
+} */
+
+h1 {
+    margin: 8px;
+    text-align: center;
+}
+
+.l{
+  background: white;
+}
+
+
+
+h3 {
+    margin: 8px;
+    font-size: 18px;
+    height: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.table-container-1{
+  width: 1075px;
+   overflow-x: auto;
+   border: 1px solid #d6d6d6;
+   margin:auto;
+}
+.table-container{
+width: 1073px;
+overflow-x: auto;
+overflow-y: auto;
+height: 400px;
+border: 1px solid #d6d6d6;
+margin:auto;
+}
+
+
+.table-container-anx{
+width: 1073px;
+overflow-x: auto;
+overflow-y: auto;
+height: 700px;
+border: 1px solid #d6d6d6;
+margin:auto;
+}
+
+.tablescroll {
+    border-collapse: collapse;
+    width: 2500px;
+}
+ .firstColumn {
+    border-right: 1px solid #d6d6d6;
+    position: sticky;
+    left: 0;
+    z-index: 1;
+}
+
+  .secColumn {
+   top: 45px;
+    border-right: 1px solid #d6d6d6;
+    left: -1;
+    z-index: 100;
+}
+
+
+  .fix4row{
+  position: sticky;
+  top:0px;
+}
+.fixTableHead{
+  position: sticky;
+  top: 64px;
+}
+  .fixTableHeadMain{
+    position: sticky;
+    top: 165px;
+
+}
+
+.txtAlign{
+  text-align: left;
+
+}
+ .fixTableHeadrpt{
+  position: sticky;
+  top: 0;
+  border:1px solid black;
+}
+ .fixthirdrowrpt{
+  position: sticky;
+  top: 61px;
+  border:1px solid black;
+}
+
+.fixfourthrowrpt {
+  position: sticky;
+  top: 121px;
+}
+.fixfourthrowrptNew{
+  position: sticky;
+  top: 123px;
+   border:1px solid black;
+}
+.subtitle_bg{
+    background-color: #e5e5e5;
+}
+
+.gITable td {
+text-align: right;
+}
+
+.remarksTable
+    th{
+        width: 20%;
+        text-align:left;
+    }
+
+    .textblocktable td,
+    .auditqualificationtable td,
+    .signatureDetailsTable td
+    .tdAlingLeft td,
+    .signatoryDetails td{
+        text-align: left;
+    }
+.textblocktable th{
+    width: 20% !important;
+    text-align: left;
+}
+.auditqualificationtable
+    th{
+        text-align:left;
+}
+.signatureDetailsTable{
+        width: 20% !important;
+        text-align:left;
+    }
+.tdAlingLeft th{
+        width: 20% !important;
+        text-align:left;
+    }
+
+.signatoryDetails th{
+        min-width: 20% !important;
+        text-align:left;
+    }
+
+.full-width-table{
+  width: 100vh;
+  margin-left: calc(-47vw + 500px);
+  position: relative;
+}
+
+.wrapper-container{max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.d-flex-table-head{
+    display: flex;
+    width: 1075px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+}
+
+</style>
+
+<body>
+
+
+
+ 
+
+
+
+
+
+ 
+    <br>
+    <h1> INTEGRATED FILING &mdash; LI </h1>
+    <br>
+    <br>
+
+    <div align='center'>
+     <h3  style="font-weight: bold;text-align: center;"> General information about company </h3>
+        <table class="gridtable gITable" cellspacing="5" cellpadding="5">
+            <tr>
+                <th style="width:85%">Scrip code</th>
+                <td style="width:15%">544583</td>
+            </tr>
+            <tr>
+                <th>NSE Symbol</th>
+                <td>CANHLIFE</td>
+            </tr>
+            <tr>
+                <th>MSEI Symbol</th>
+                <td>NOTLISTED</td>
+            </tr>
+            <tr>
+                <th>ISIN</th>
+                <td>INE01TY01017</td>
+            </tr>
+            <tr>
+                <th>Name of Company</th>
+                <td>CANARA HSBC LIFE INSURANCE COMPANY LIMITED</td>
+            </tr>
+              <tr>
+                <th>Type of company</th>
+                <td>Main Board</td>
+            </tr>
+            <tr>
+                <th>Class of security</th>
+                <td>Equity</td>
+            </tr>
+              <tr>
+                <th>Type Of Insurance</th>
+                <td>Non-Linked Policy And Linked Policy</td>
+            </tr>
+            <tr>
+                <th>Date of start of financial year</th>
+                <td>01-04-2025</td>
+            </tr>
+            <tr>
+                <th>Date of end of financial year</th>
+                <td>31-03-2026</td>
+            </tr>
+            <tr>
+                <th>Date of board meeting when results were approved</th>
+                <td>28-04-2026</td>
+            </tr>
+            <tr>
+                <th>Date on which prior intimation of the meeting for considering financial results was
+                    informed to the exchange</th>
+                <td>22-04-2026</td>
+            </tr>
+            <tr>
+                           <th>Description of presentation currency</th>
+                           <td>INR</td>
+                       </tr>
+                      <tr>
+                           <th>Level of rounding used in financial results</th>
+                           <td>Lakhs</td>
+                       </tr>
+            <tr>
+                <th>Reporting Type</th>
+                <td>Quarterly</td>
+            </tr>
+            <tr>
+                <th>Reporting Quarter</th>
+                <td>Fourth quarter</td>
+            </tr>
+            <tr>
+                <th>Nature of report standalone or consolidated</th>
+                <td>Standalone</td>
+            </tr>
+            <tr>
+                <th>Whether results are audited or unaudited for the quarter ended</th>
+                <td>Audited</td>
+            </tr>
+            <tr>
+                <th>Whether results are audited or unaudited for the Year to date for current period ended/year ended</th>
+                <td>Audited</td>
+            </tr>
+
+          
+
+            <tr>
+                <th>Start date and time of board meeting</th>
+                <td>28-04-2026 &nbsp;
+                    15:45:00</td>
+            </tr>
+                        <tr>
+                <th>End date and time of board meeting</th>
+                <td>28-04-2026 &nbsp; 16:40:00
+                </td>
+            </tr>
+            <tr>
+                <th>Whether cash flow statement is applicable on company</th>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <th>Type of cash flow statement</th>
+                <td>Cash Flow Direct</td>
+            </tr>
+            <tr>
+                <th>Declaration of unmodified opinion or statement on impact of audit qualification</th>
+                <td> Not applicable</td>
+            </tr>
+
+
+    
+             <tr>
+                <th>Whether the company has any related party?</th>
+                <td> Yes</td>
+            </tr>
+            <tr>
+                <th class="l">Whether the company has entered into any Related Party transaction during the selected
+                    half year for which it wants to submit disclosure?</th>
+                <td >Yes</td>
+            </tr>
+            <tr>
+                <th class="l">(I) We declare that the acceptance of fixed deposits by the bans/Non-Banking Finance
+                    Company are at the terms uniformly applicable/offered to all shareholders/public</th>
+                <td>NA</td>
+            </tr>
+            <tr>
+                <th class="l">(II) We declare that the scheduled commercial bank, as per RBI circular RBI/DBR/2015-16/19
+                    dated March 03, 2016, has allowed additional interest of one per cent per annum, over and above the
+                    rate of interest mentioned in the schedule of interest rates on savings or a term deposits of banks
+                    staff and their exclusive associations as well as on deposits of Chairman, Chairman &amp; Managing
+                    Director, Executive Director or such other Executives appointed for a fixed tenure.</th>
+                <td >NA</td>
+            </tr>
+            <tr>
+                <th class="l">(III) Whether the company is a high value debt listed entity according to regulation 15 (1A)?</th>
+                <td >No</td>
+            </tr>
+            <tr>
+                <th class="l">(a) If answer to above question is Yes, whether complying with proviso to regulation 23
+                    (9), i.e., submitting RPT disclosures on the day of results publication?</th>
+                <td ></td>
+            </tr>
+          <tr>
+                <th class="l">(b) If answer to above question is No, please explain the reason for not complying.</th>
+                <td ></td>
+            </tr>
+            <tr>
+                <th class="l">Whether the updated Related Party Transactions (RPT) Policy (in compliance with Reg. 23 of
+                    SEBI LODR) has been uploaded on the website of the Company?</th>
+                <td >Yes</td>
+            </tr>
+            <tr>
+                <th class="l">Latest Date on which RPT policy is updated</th>
+                <td >09-02-2026</td>
+            </tr>
+            <tr>
+                <th class="l">Indicate Company website link for updated RPT policy of the Company</th>
+                <td >https://www.canarahsbclife.com/investor-relations/policies-and-code-of-conduct</td>
+            </tr>
+                        <tr>
+                <th class="l">Whether statement on deviation or variation for proceeds of public issue, rights issue,
+                    preferential issue, qualified institutions placement etc. is applicable to the company for the
+                    current quarter?</th>
+                <td >No</td>
+            </tr>
+            <tr>
+                <th class="l">No. of times funds raised during the quarter</th>
+                <td ></td>
+            </tr>
+            <tr>
+                <th class="l">Whether the disclosure for the Default on Loans and Debt Securities is applicable to the
+                    entity?</th>
+                   <td>No</td>
+            </tr>
+             <tr>
+                   <td colspan='2'>During the Financial 2025-26, the Company has issued unsecured, rated, listed, subordinated, redeemable, fully-paid, non-cumulative, non-convertible debentures (NCDs) in the nature of Subordinated Debt in accordance with the IRDAI (Registration, Capital Structure, Transfer of Shares and Amalgamation of Insurers) Regulations, 2024 aggregating to Rs 25,000 lakhs at a coupon rate of 8.15% per annum. The said NCDs were allotted on March 13, 2026, and are redeemable at the end of 10 years from the date of allotment with a call option with the Company to redeem the NCD post the completion of 5 years from the date of allotment and every year thereafter. These NCDs have been rated CRISIL AA+/Stable by CRISIL and CARE AA+/Stable by CARE.</td>
+            </tr>
+
+
+        </table>
+    </div>
+    <br><br>
+
+
+
+
+
+
+         
+
+
+
+
+   
+       
+             
+
+
+
+
+
+    <br /><br /><br />
+
+
+
+
+
+        <div class="d-flex-table-head">
+         <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+         <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+
+        <tr>
+            <th colspan='2' class="subtitle_bg"><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+            <th>Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of start of reporting period</th>
+            <td class="no-align-left">01-01-2026</td>
+            <td class="no-align-left">01-04-2025</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of end of reporting period</th>
+            <td class="no-align-left">31-03-2026</td>
+            <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Whether results are audited or unaudited</th>
+            <td class="no-align-left">Audited</td>
+            <td class="no-align-left">Audited</td>
+        </tr>
+
+       <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'><b>Policyholders&apos; Accounts</b></th>
+            <th colspan='2'></th>
+        </tr>
+        <tr>
+            <th><b>1</b></th>
+            <th><b>Income</b></th>
+            <th colspan='2'></th>
+        </tr>
+        <tr>
+            <th><b>(i)</b></th>
+            <th><b>Gross premium income </b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>First Year Premium</th>
+            <td>67,387.00</td>
+            <td>2,58,480.00</td>
+        </tr>
+        <tr>
+            <th  style="width:5%;"  >(b)</th>
+            <th  style="width:65%;">Renewal Premium</th>
+            <td  style="width:15%;">2,12,679.00</td>
+            <td  style="width:15%;">6,12,870.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Single Premium</th>
+            <td>31,358.00</td>
+            <td>1,33,209.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign" ><b>Gross premium income</b></th>
+            <td>3,11,424.00</td>
+            <td>10,04,559.00</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th >Net premium income</th>
+            <td>3,06,066.00</td>
+            <td>9,84,098.00</td>
+        </tr>
+        <tr>
+            <th>(iii)</th>
+            <th>Income from investments (Net) </th>
+            <td>(1,71,585.00)</td>
+            <td>1,60,088.00</td>
+        </tr>
+        <tr>
+            <th><b>(iv)</b></th>
+            <th><b>Other income</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+                        <tr>
+            <th>1</th>
+            <td>Other Income</td>
+            <td>629.00</td>
+
+
+
+                                <td>2,259.00</td>
+                            </tr>
+                
+
+        <tr>
+            <th></th>
+            <th class="txtAlign"> <b>Total other income</b></th>
+            <td>629.00</td>
+            <td>2,259.00</td>
+        </tr>
+        <tr>
+            <th>(v)</th>
+            <th>Transfer Of Funds From Shareholders Account</th>
+            <td>(8,356.00)</td>
+            <td>5,040.00</td>
+        </tr>
+        <tr>
+            <th>(vi)</th>
+            <th  class="txtAlign" ><b>Total Income</b></th>
+            <td>1,26,754.00</td>
+            <td>11,51,485.00</td>
+        </tr>
+        <tr>
+            <th><b>2</b></th>
+            <th><b>Expenses</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th><b>(i)</b></th>
+            <th><b>Commission on</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>First Year Premium </th>
+            <td>12,255.00</td>
+            <td>39,667.00</td>
+        </tr>
+        <tr>
+            <th>(b)</th>
+            <th>Renewal Premium</th>
+            <td>5,122.00</td>
+            <td>15,207.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Single Premium</th>
+            <td>2,235.00</td>
+            <td>7,471.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Commission</b></th>
+            <td>19,612.00</td>
+            <td>62,345.00</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th>Net Commission</th>
+            <td>19,612.00</td>
+            <td>62,345.00</td>
+        </tr>
+        <tr>
+            <th><b>(iii)</b></th>
+            <th><b>Operating Expenses related to insurance business</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th> (a) </th>
+            <th>Employees remuneration and welfare expenses </th>
+            <td>23,430.00</td>
+            <td>75,844.00</td>
+        </tr>
+        <tr>
+            <th> (b) </th>
+            <th>Administration expenses</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th> (c) </th>
+            <th>Advertisement and publicity</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b>(b)</b></th>
+            <th><b> Other operating expenses</b></th>
+            <td colspan='2'></td>
+        </tr>
+
+
+                        <tr>
+            <th>1</th>
+            <td>Other operating expenses</td>
+            <td>14,990.00</td>
+                              <td> 49,511.00 </td>
+                           </tr>
+                
+
+        <tr>
+            <th></th>
+            <th  class="txtAlign"	><b>Total other operating expenses</b></th>
+            <td>14,990.00</td>
+            <td>49,511.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th  class="txtAlign"><b>Total operating expenses related to insurance business</b></th>
+            <td>38,420.00</td>
+            <td>1,25,355.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Expenses of Management</b></th>
+            <td>58,032.00</td>
+            <td>1,87,700.00</td>
+        </tr>
+        <tr>
+            <th>(iv)</th>
+            <th>Provisions for doubtful debts (including bad debts written off)</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th>(v)</th>
+            <th>Provisions for diminution in value of investments </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th>(vi)</th>
+            <th>Goods & Service tax charge on linked charges</th>
+            <td>(15.00)</td>
+            <td>4,095.00</td>
+        </tr>
+        <tr>
+            <th><b>(vii)</b></th>
+            <th><b>Provision for taxes</b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Current Tax</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Deffered Tax</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign">Total provision of taxes</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th>(viii)</th>
+            <th>Benefits Paid (Net)</th>
+            <td>1,25,599.00</td>
+            <td>4,61,089.00</td>
+        </tr>
+        <tr>
+            <th>(ix)</th>
+            <th>Change in actuarial liability</th>
+            <td>(47,171.00)</td>
+            <td>4,86,682.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th class="txtAlign"><b>Total Expenses</b></th>
+            <td>1,36,445.00</td>
+            <td>11,39,566.00</td>
+        </tr>
+        <tr>
+            <th>3</th>
+            <th  class="txtAlign"><b>Net Surplus(Deficit)</b></th>
+            <td>(9,691.00)</td>
+            <td>11,919.00</td>
+        </tr>
+    </table>
+    <br />
+    <br />
+    <br />
+
+
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+        <tr>
+            <th><b>4</b></th>
+            <th colspan='3' ><b>Appropriations </b></th>
+
+        </tr>
+        <tr>
+            <th>(a)</th>
+            <th>Transferred to Shareholders A/c</th>
+            <td>(7,078.00)</td>
+            <td>8,761.00</td>
+        </tr>
+        <tr>
+            <th style="width:5%;"  >(b)</th>
+            <th  style="width:65%;">Funds for Future Appropriation</th>
+            <td  style="width:15%;">(2,613.00)</td>
+            <td  style="width:15%;">3,158.00</td>
+        </tr>
+        <tr>
+            <th><b>5</b></th>
+            <th><b>Details of Surplus / Deficit </b></th>
+            <td colspan='2'></td>
+        </tr>
+        <tr>
+            <th>(a)</th>
+            <th>Interim bonus paid</th>
+            <td>749.00</td>
+            <td>2,930.00</td>
+        </tr>
+        <tr>
+            <th>(b)</th>
+            <th>Allocation of bonus to policyholders</th>
+            <td>11,831.00</td>
+            <td>11,831.00</td>
+        </tr>
+        <tr>
+            <th>(c) </th>
+            <th>Surplus shown in the Revenue Account</th>
+            <td>(9,691.00)</td>
+            <td>11,919.00</td>
+        </tr>
+        <tr>
+            <th>(d) </th>
+            <th>Terminal bonus paid</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th >Total Surplus (Deficit )</th>
+            <td>2,889.00</td>
+            <td>26,680.00</td>
+        </tr>
+    </table><br /> <br />
+    <br />
+
+
+
+    
+
+
+        <div class="d-flex-table-head">
+            <h3 style="font-weight: bold;text-align: center;">SHAREHOLDERS &apos; Account</h3>
+            <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+        <table cellspacing="5" cellpadding="5"  >
+
+
+        <tr>
+            <th ><b>1</b></th>
+            <th ><b>Income</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th style="width:0%">(i)</th>
+            <th style="width:65%">Transfer from Poliycholders' Account</th>
+            <td style="width:15%">(7,078.00)</td>
+            <td style="width:15%">8,761.00</td>
+        </tr>
+        <tr>
+            <th ><b>(ii)</b></th>
+            <th ><b>Income under Shareholders&apos; Account</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Investment Income</th>
+            <td>2,932.00</td>
+            <td>11,407.00</td>
+        </tr>
+        <tr>
+            <th ><b>(b)</b></th>
+            <th ><b>Other income</b></th>
+            <th colspan='2' ></th>
+        </tr>
+
+        <!-- not found row json -->
+                             <tr>
+            <th >1</th>
+            <td >Other income</td>
+            <td >0.00</td>
+                             <td>0.00</td>
+                           </tr>
+                         
+
+        <!-- not found row json -->
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign"  >Total Other income</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total income under shareholders account</th>
+            <td>2,932.00</td>
+            <td>11,407.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total Income</th>
+            <td>(4,146.00)</td>
+            <td>20,168.00</td>
+        </tr>
+        <tr>
+            <th ><b>2</b></th>
+            <th ><b>Expenses</b></th>
+            <th colspan="2"></th>
+
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Expenses other than those related to insurance business</th>
+            <td>367.00</td>
+            <td>1,011.00</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Transfer of funds to policyholders account</th>
+            <td>(8,356.00)</td>
+            <td>5,040.00</td>
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Provisions for doubtful debts (including write off)</th>
+            <td>(18.00)</td>
+            <td>39.00</td>
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Provisions for diminution in value of investments </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign" >Total Expenses</th>
+            <td>(8,007.00)</td>
+            <td>6,090.00</td>
+        </tr>
+        <tr>
+            <th >3</th>
+            <th class="txtAlign" >Profit/ (loss) before tax</th>
+            <td>3,861.00</td>
+            <td>14,078.00</td>
+        </tr>
+        <!-- findd rpoper key -->
+        <tr>
+            <th >4</th>
+            <th class="txtAlign" >Provisions for tax</th>
+            <td>388.00</td>
+            <td>1,417.00</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Current tax</th>
+            <td>388.00</td>
+            <td>1,417.00</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Deffered tax</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >5</th>
+            <th >Profit / (loss) after tax and before Extraordinary Items</th>
+            <td>3,473.00</td>
+            <td>12,661.00</td>
+        </tr>
+        <tr>
+            <th >6</th>
+            <th >Extraordinary Items (Net of tax expenses) </th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >7</th>
+            <th >Profit/ (loss) after tax and Extraordinary Items</th>
+            <td>3,473.00</td>
+            <td>12,661.00</td>
+        </tr>
+        <tr>
+            <th ><b>8</b></th>
+            <th ><b>Dividend per share</b></th>
+
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Interim Dividend</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Final Dividend</th>
+            <td>0.40</td>
+            <td>0.40</td>
+        </tr>
+        <tr>
+            <td ><b></b></td>
+            <td ><b></b></td>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >9</th>
+            <th >Profit/(Loss) carried to Balance Sheet</th>
+            <td>53,047.00</td>
+            <td>53,047.00</td>
+        </tr>
+        <tr>
+            <th >10</th>
+            <th >Paid up equity share capital</th>
+            <td>95,000.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >11</th>
+            <th >Reserve & Surplus (excluding Revaluation Reserve)</th>
+            <td>65,547.00</td>
+            <td>65,547.00</td>
+        </tr>
+        <tr>
+            <th >12</th>
+            <th >Fair Value Change Account and Revaluation Reserve (Shareholders)</th>
+            <td>0.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ><b>13</b></th>
+            <th ><b>Assets</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th ><b>(i)</b></th>
+            <th ><b>Investments:</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Shareholders</th>
+            <td>1,90,101.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Policyholders Fund excluding Linked Assets</th>
+            <td>26,44,972.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(c) </th>
+            <th >Assets held to cover Linked Liabilities</th>
+            <td>17,76,742.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th  class="txtAlign" >Total Investments</th>
+            <td>46,11,815.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Other Assets (Net of current liabilities and provisions)</th>
+            <td>70,629.00</td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th class="txtAlign" ><b>Total Assets</b></th>
+            <td>46,82,444.00</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th ><b>14</b></th>
+            <th ><b>Analytical Ratios</b></th>
+            <th colspan='2' ></th>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Solvency Ratio</th>
+            <td>189.8900</td>
+            <td>189.8900</td>
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Expenses of Management Ratio</th>
+            <td>18.6300</td>
+            <td>18.6800</td>
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Policyholder &apos;s liabilities to shareholders&apos; fund </th>
+            <td>2,800.98</td>
+            <td>2,800.98</td>
+        </tr>
+        <tr>
+            <th ><b>(iv)</b></th>
+            <th ><b>Earnings per share (Rs.):</b></th>
+            <th colspan="2"></th>
+
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Basic and diluted EPS before extraordinary items (net of tax expense) for
+                the
+                period (not to be annualized)</th>
+            <td>0.37</td>
+            <td>1.33</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >Basic and diluted EPS after extraordinary items (net of tax expense) for
+                the
+                period (not to be annualized)</th>
+            <td>0.37</td>
+            <td>1.33</td>
+        </tr>
+        <tr>
+            <th ><b>(v)</b></th>
+            <th ><b>NPA ratios: (for policyholders' fund)</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b>(a)</b></th>
+            <th ><b>Gross NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>3,237.00</td>
+            <td>3,237.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Net NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>% of Gross NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0.0700</td>
+            <td>0.0700</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>% of Net NPAs</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+           <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td >0</td>
+            <td >0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td ><b></b></td>
+            <td ><b></b></td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <th ><b>(vi)</b></th>
+            <th ><b>Yield on Investments (on policyholders' fund)</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b>(a)</b></th>
+            <th ><b> Without unrealised gains</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+
+            <th ></th>
+            <th >Par</th>
+            <td>1.7200</td>
+            <td>7.9300</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>1.8700</td>
+            <td>7.6800</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <th colspan="2"></th>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>1.5400</td>
+            <td>5.8300</td>
+        </tr>
+        <tr>
+            <th ><b>(b)</b></th>
+            <th ><b> With unrealised gains</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Non Linked</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0.0500</td>
+            <td>6.3100</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>1.6600</td>
+            <td>7.4200</td>
+        </tr>
+        <tr>
+            <th ><b></b></th>
+            <th ><b>Linked</b></th>
+            <td ></td>
+            <td ></td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Par</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Non Par</th>
+            <td>-11.2800</td>
+            <td>-2.7700</td>
+        </tr>
+        <tr>
+            <th ><b>(vii)</b></th>
+            <th ><b>NPA ratios: (for shareholders' fund)</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Gross NPAs</th>
+            <td>8,610.00</td>
+            <td>8,610.00</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th >Net NPAs</th>
+            <td>0.00</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th > Percentage of Gross NPAs</th>
+            <td>4.4500</td>
+            <td>4.4500</td>
+        </tr>
+        <tr>
+            <th ></th>
+            <th > Percentage of Net NPAs</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th ><b>(viii)</b></th>
+            <th ><b>Yield on Investments (on shareholders' fund)</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(a)</th>
+            <th >Without unrealised gains</th>
+            <td>1.76</td>
+            <td>7.51</td>
+        </tr>
+        <tr>
+            <th >(b)</th>
+            <th >With unrealised gains</th>
+            <td>1.76</td>
+            <td>7.51</td>
+        </tr>
+        <tr>
+            <th ><b>(ix)</b></th>
+            <th ><b>Persistency Ratio</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >1</th>
+            <th >13th Month</th>
+            <td>82.1300</td>
+            <td>86.3500</td>
+        </tr>
+        <tr>
+            <th >2</th>
+            <th >25th Month</th>
+            <td>70.0600</td>
+            <td>73.6500</td>
+        </tr>
+        <tr>
+            <th >3</th>
+            <th >37th Month</th>
+            <td>62.8200</td>
+            <td>65.3300</td>
+        </tr>
+        <tr>
+            <th >4</th>
+            <th >49th Month</th>
+            <td>58.8900</td>
+            <td>60.7200</td>
+        </tr>
+        <tr>
+            <th >5</th>
+            <th >61st Month</th>
+            <td >51.100</td>
+            <td >55.3700</td>
+        </tr>
+        <tr>
+            <th ><b>(ix)</b></th>
+            <th ><b>Other Rations</b></th>
+            <td colspan='2' ></td>
+        </tr>
+        <tr>
+            <th >(x)</th>
+            <th >Conservation Ratio </th>
+            <td>84.5900</td>
+            <td>86.5700</td>
+        </tr>
+        <tr>
+            <th >(xi)</th>
+            <th >Percentage of shares held by Government of India (in case of public sector
+                insurance companies)</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+    </table> <br /> <br />
+
+
+    
+
+
+        <table cellspacing="5" cellpadding="5"  >
+
+        <tr class="main-row">
+            <th colspan="4" style="font-weight: bold;text-align: center;">
+                <b>Investor Compliants</b></th>
+        </tr>
+        <tr>
+            <th style="width:5%">(i)</th>
+            <th  style="width:65%">No of investor complaints pending at the beginning of the period</th>
+            <td style="width:15%">0</td>
+            <td style="width:15%">0</td>
+        </tr>
+        <tr>
+            <th>(ii)</th>
+            <th>No of investor complaints during the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>(iii)</th>
+            <th>No of investor complaints disposed off during the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>(iv)</th>
+            <th>No of investor complaints remaining unresolved at the end of the period</th>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+    </table><br /> <br /> <br />
+
+
+
+    <div>
+        <table  cellspacing="5" cellpadding="5" >
+
+                <tr>
+                    <th  class="l">(c)</th>
+                    <th align="Left" class="l">Notes Format for financial results by life insurance companies filed with
+                        stock exchanges</th>  </tr>
+                                  <tr>
+                    <td colspan="2">
+                        1. Net Premium Income is Net of Reinsurance   2. Income from Investments (Net) - Policyholders' is Net of Amortization and losses (including capital gains). For the quarter ended 31 March 2026 and the year ended 31 March 2026, income is lower compared to the quarter ended 31 December 2025, the quarter ended 31 March 2025, and the year ended 31 March 2025, respectively. This decrease is attributable to the Mark to Market (MTM) impact on investments in equity markets within Unit Linked Funds   3. Transfer of funds from Shareholders' A/c and Transfer of funds to Policyholders' A/c Includes contribution of funds from shareholders accounts towards excess EOM and remuneration of MD/CEOs/WTD/Other KMPs   4. Benefits Paid (Net) is Inclusive of interim and other bonuses and net of reinsurance   5. Expenses other than those related to insurance business is Inclusive of Corporate Social Responsibility expenditure, Interest on Subordinate debt and Penalties (if any)   6. Dividend per share is Interim and Final dividend recommended for respective financial year   7. Advertisement and publicity expenses have been included in other operating expenses for the the current period.   8. Interim Bonus includes Terminal Bonus.   9. Profit carried to Balance Sheet Represents Accumulated Profit   10. Analytical ratios have been calculated as per definition given in IRDAI Analytical ratios disclosure   11. Company has provided 100% provision on CPs and NCDs of IL&FS and IL&FS financial services Ltd, due to default in repayment obligations due to downgrade of rating to Default (D) category. Hence, Net NPA amount would become zero.   12. NPA: Profit/Loss on Derivative amount (TRAD  & AnnuityR Fund) is being considered as Unrealised Gain/Loss and is included while computing the Yield with Unrealised Gain and realised   13. Persistency ratio (Regular Premium/ Limited Premium Payment under Individual Category):   13.1 Persistency ratios are calculated in accordance with IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024 and the Master circular issued thereafter. As a result of a change in methodology adopted in the current period, previous year/quarter figures have been changed to ensure consistency and comparability. Persistency ratios include individual business only, Group business policies have been excluded from the persistency calculation.   13.2 Persistency ratios for the quarter ended March 31, 2026 have been calculated on March 31, 2026 for the policies issued in December to February period of the relevant years. For example, the 13th month persistency for the quarter ended March 31, 2026 is calculated for policies issued from December 1, 2024 to February 28, 2025.   13.3 Persistency ratios for the year ended March 31, 2026 have been calculated on March 31, 2026 for the policies issued in March to February period of the relevant years. For example, the 13th month persistency for year ended  March 31, 2026 is calculated for policies issued from March 1, 2024 to February 28, 2025.
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    <br /> <br /> <br />
+
+
+
+
+
+
+
+
+         <div class="d-flex-table-head">
+          <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+          <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+         </div>
+        <table cellspacing="5" cellpadding="5" class="stockExchnageTableLastColwidth">
+
+
+        <tr>
+            <th colspan='2' ><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+            <th>Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-01-2026</td>
+            <td class="no-align-left">01-04-2025</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">31-03-2026</td>
+            <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Audited</td>
+            <td class="no-align-left">Audited</td>
+        </tr>
+         <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th colspan='2' ><b>Segment Income</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+            
+
+        
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>1 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Non Participating - Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >87,838.00</td>
+        <td >3,86,263.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(2,16,847.00)</td>
+                        <td >(23,473.00)</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >(5,648.00)</td>
+                          <td >4,492.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >65.00</td>
+                       <td>357.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>2 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Non Participating - Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >2,254.00</td>
+        <td >4,613.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >(1,462.00)</td>
+                        <td >499.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >107.00</td>
+                          <td >107.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >1.00</td>
+                       <td>4.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>3 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Non Participating - Health</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>4 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Linked Non Participating - Others</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>5 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Participating - Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >48,042.00</td>
+        <td >1,21,821.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >14,287.00</td>
+                        <td >60,274.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >60.00</td>
+                          <td >121.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >262.00</td>
+                       <td>914.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>6 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Participating - Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>7 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Participating - Health</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>8 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Participating - Others</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>9 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Non Participating - Life</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >1,30,969.00</td>
+        <td >3,80,880.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >27,429.00</td>
+                        <td >1,03,632.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >140.00</td>
+                          <td >264.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >281.00</td>
+                       <td>879.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>10 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Non Participating - Pension</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >36,929.00</td>
+        <td >90,361.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >4,999.00</td>
+                        <td >19,120.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >(3,016.00)</td>
+                          <td >55.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >20.00</td>
+                       <td>105.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>11 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Non Participating - Health</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >34.00</td>
+        <td >160.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >9.00</td>
+                        <td >36.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >1.00</td>
+                          <td >1.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                    
+		
+		 	<tr   style="font-weight: bold;">
+            <th ><b>12 </b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" > Non Linked Non Participating - Others</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+        <td >0.00</td>
+                </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+                    </tr>
+
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                       <td>0.00</td>
+             
+
+        </tr>
+	                                    <tr style="font-weight: bold;" >
+            <th ><b>13</b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" >Shareholders</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+
+
+
+                         <td >   0.00</td>
+            
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >2,932.00</td>
+                        <td >11,407.00</td>
+            
+        </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+            
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+                        <td >0.00</td>
+            
+
+        </tr>
+                <tr  style="font-weight: bold;">
+            <th ><b>14</b></th>
+            <th >Name of segment</th>
+            <td colspan='2' style="text-align:center;" >Unallocated</td>
+        </tr>
+        <tr>
+            <th >(i)</th>
+            <th >Net premium</th>
+            <td >0.00</td>
+                          <td >0.00</td>
+            
+
+
+        </tr>
+        <tr>
+            <th >(ii)</th>
+            <th >Income form investments</th>
+            <td >0.00</td>
+
+
+                       <td >0.00</td>
+                    </tr>
+        <tr>
+            <th >(iii)</th>
+            <th >Transfer of funds from shareholders' account</th>
+            <td >0.00</td>
+
+                             <td >0.00</td>
+               
+
+
+        </tr>
+        <tr>
+            <th >(iv)</th>
+            <th >Other income</th>
+            <td >0.00</td>
+
+                                <td >0.00</td>
+               
+        </tr>
+    </table><br /> <br> <br>
+
+      
+
+
+
+
+
+
+        <div class="d-flex-table-head">
+        <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+        <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+        </div>
+
+        <table cellspacing="5" cellpadding="5"  >
+
+
+        <tr>
+            <th colspan='2' style="width:65%"><b>Partiuclars</b></th>
+            <th class="textalingright" style="width:15%">Current Quarter</th>
+            <th style="width:15%">Year to Date Figures</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-01-2026</td>
+            <td class="no-align-left">01-04-2025</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">31-03-2026</td>
+            <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Audited</td>
+            <td class="no-align-left">Audited</td>
+        </tr>
+          <tr>
+            <th colspan='2'>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'>
+            <b>Segment Surplus/(Deficit) (net of transfer from shareholders'  A/c) </b></th>
+            <th colspan='2'></th>
+        </tr>
+                        <tr>
+            <th>1</th>
+            <td>Linked Non Participating - Life</td>
+            <td>5,702.00</td>
+                        <td>(4,302.00)  </td>
+                            </tr>
+                        <tr>
+            <th>2</th>
+            <td>Linked Non Participating - Pension</td>
+            <td>(170.00)</td>
+                        <td>(106.00)  </td>
+                            </tr>
+                        <tr>
+            <th>3</th>
+            <td>Linked Non Participating - Health</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                        <tr>
+            <th>4</th>
+            <td>Linked Non Participating - Others</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                        <tr>
+            <th>5</th>
+            <td>Non Linked Participating - Life</td>
+            <td>1,564.00</td>
+                        <td>1,640.00  </td>
+                            </tr>
+                        <tr>
+            <th>6</th>
+            <td>Non Linked Participating - Pension</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                        <tr>
+            <th>7</th>
+            <td>Non Linked Participating - Health</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                        <tr>
+            <th>8</th>
+            <td>Non Linked Participating - Others</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                        <tr>
+            <th>9</th>
+            <td>Non Linked Non Participating - Life</td>
+            <td>(8,643.00)</td>
+                        <td>7,032.00  </td>
+                            </tr>
+                        <tr>
+            <th>10</th>
+            <td>Non Linked Non Participating - Pension</td>
+            <td>3,097.00</td>
+                        <td>57.00  </td>
+                            </tr>
+                        <tr>
+            <th>11</th>
+            <td>Non Linked Non Participating - Health</td>
+            <td>8.00</td>
+                        <td>32.00  </td>
+                            </tr>
+                        <tr>
+            <th>12</th>
+            <td>Non Linked Non Participating - Others</td>
+            <td>0.00</td>
+                        <td>0.00  </td>
+                            </tr>
+                
+
+        <tr>
+            <th>13</th>
+            <th>Shareholders</th>
+            <td>2,303.00</td>
+
+                        <td>9,725.00  </td>
+                            </tr>
+                <tr>
+            <th>14</th>
+            <th>Unallocated</th>
+            <td>0.00</td>
+                        <td>0.00         </td>
+                            </tr>
+    </table><br /><br><br>
+
+     <div class="d-flex-table-head">
+ <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+ <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+</div>
+
+    <table cellspacing="5" cellpadding="5">
+
+        <tr>
+            <th colspan='2' style="width:85%"><b>Partiuclars</b></th>
+            <th class="textalingright">Current Quarter</th>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of start of reporting period</th>
+            <td class="no-align-left">01-01-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Date of end of reporting period</th>
+            <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2' >Whether results are audited or unaudited</th>
+            <td class="no-align-left">Audited</td>
+        </tr>
+
+         <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+        <tr>
+            <th colspan='2'><b>Segment Assets</b></th>
+            <td></td>
+        </tr>
+
+
+                        <tr>
+            <th >1 </th>
+            <td >Linked Non Participating - Life</td>
+            <td>17,62,008.00</td>
+        </tr>
+                        <tr>
+            <th >2 </th>
+            <td >Linked Non Participating - Pension</td>
+            <td>28,564.00</td>
+        </tr>
+                        <tr>
+            <th >3 </th>
+            <td >Linked Non Participating - Health</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th >4 </th>
+            <td >Linked Non Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th >5 </th>
+            <td >Non Linked Participating - Life</td>
+            <td>8,63,836.00</td>
+        </tr>
+                        <tr>
+            <th >6 </th>
+            <td >Non Linked Participating - Pension</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th >7 </th>
+            <td >Non Linked Participating - Health</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th >8 </th>
+            <td >Non Linked Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th >9 </th>
+            <td >Non Linked Non Participating - Life</td>
+            <td>15,41,863.00</td>
+        </tr>
+                        <tr>
+            <th >10 </th>
+            <td >Non Linked Non Participating - Pension</td>
+            <td>3,00,030.00</td>
+        </tr>
+                        <tr>
+            <th >11 </th>
+            <td >Non Linked Non Participating - Health</td>
+            <td>596.00</td>
+        </tr>
+                        <tr>
+            <th >12 </th>
+            <td >Non Linked Non Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                
+        <tr>
+            <td colspan='3'></td>
+        </tr>
+        <tr>
+            <th> 13 </th>
+            <th>Shareholders</th>
+            <td> 1,85,547.00</td>
+        </tr>
+                <tr>
+            <th> 14 </th>
+            <th>Unallocated</th>
+            <td> 0.00</td>
+        </tr>
+    </table>
+    <br><br>
+     
+
+
+    <div class="d-flex-table-head">
+    <h3 style="font-weight: bold;text-align: center;">Format for financial results by life insurance companies filed with stock exchanges</h3>
+    <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+    </div>
+
+    <table  cellspacing="5" cellpadding="5" >
+
+        <tr>
+            <th colspan='2' style="width:85%"><b>Partiuclars</b></th>
+            <td class="textalingright">Current Quarter</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of start of reporting period</th>
+              <td class="no-align-left">01-01-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Date of end of reporting period</th>
+           <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Whether results are audited or unaudited</th>
+              <td class="no-align-left">Audited</td>
+        </tr>
+        <tr>
+            <th colspan='2'>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th colspan='2'><b>Segment Liabilities</b></th>
+            <th colspan='2'></th>
+        </tr>
+
+                        <tr>
+            <th>1</th>
+            <td>Linked Non Participating - Life</td>
+            <td>17,62,008.00</td>
+        </tr>
+                        <tr>
+            <th>2</th>
+            <td>Linked Non Participating - Pension</td>
+            <td>28,564.00</td>
+        </tr>
+                        <tr>
+            <th>3</th>
+            <td>Linked Non Participating - Health</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th>4</th>
+            <td>Linked Non Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th>5</th>
+            <td>Non Linked Participating - Life</td>
+            <td>8,63,836.00</td>
+        </tr>
+                        <tr>
+            <th>6</th>
+            <td>Non Linked Participating - Pension</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th>7</th>
+            <td>Non Linked Participating - Health</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th>8</th>
+            <td>Non Linked Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                        <tr>
+            <th>9</th>
+            <td>Non Linked Non Participating - Life</td>
+            <td>15,41,863.00</td>
+        </tr>
+                        <tr>
+            <th>10</th>
+            <td>Non Linked Non Participating - Pension</td>
+            <td>3,00,030.00</td>
+        </tr>
+                        <tr>
+            <th>11</th>
+            <td>Non Linked Non Participating - Health</td>
+            <td>596.00</td>
+        </tr>
+                        <tr>
+            <th>12</th>
+            <td>Non Linked Non Participating - Others</td>
+            <td>0.00</td>
+        </tr>
+                
+
+
+        <tr>
+            <td colspan='3'></td>
+        </tr>
+        <tr>
+            <th>13</th>
+            <th >Shareholders</th>
+            <td>1,85,547.00</td>
+        </tr>
+                <tr>
+            <th>14</th>
+            <th >Unallocated</th>
+            <td>0.00</td>
+        </tr>
+    </table><br /><br />
+
+
+            <table  cellspacing="5" cellpadding="5" class="textblocktable">
+        <tr>
+            <th colspan='4' style="font-weight: bold;text-align: center;">
+                <b>Notes to Segment Liabilities</b>
+            </th>
+        </tr>
+
+        <tr>
+            <th class="l">Textual Information</th>
+            <td>1. Segment Policy Liabilities include funds for future appropriations.</td>
+        </tr>
+    </table>
+    <br /><br />
+    
+
+
+             <div class="d-flex-table-head">
+     <h3 style="font-weight: bold;text-align: center;">Cash flow statement, direct</h3>
+     <h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+     </div>
+    <table  cellspacing="5" cellpadding="5" >
+        <tr>
+            <th colspan="2">Particulars</th>
+            <th>Year ended (dd-mm-yyyy)</th>
+        </tr>
+        <tr>
+            <th style="width:5%;">A</th>
+            <th style="width:65%;">Date of start of reporting period</th>
+            <td class="no-align-left" style="width:13%;">01-04-2025</td>
+        </tr>
+        <tr>
+            <th>B</th>
+            <th>Date of end of reporting period</th>
+            <td class="no-align-left">31-03-2026</td>
+        </tr>
+        <tr>
+            <th>C</th>
+            <th>Whether results are audited or unaudited</th>
+            <td class="no-align-left">Audited</td>
+        </tr>
+        <tr>
+            <th>D</th>
+            <th>Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+
+        <tr>
+            <th><b></b></th>
+            <th><b>Statement of cash flows</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in operating activities</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Classes of cash receipts from operating activities</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from sales of goods and rendering of services</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from royalties fees, commissions and other revenue</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from contracts held for dealing or trading purpose</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from premiums and claims annuities and other policy benefits
+            </th>
+            <td>10,01,954.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Receipts from rents and subsequent sales of assets held for rental to
+                others and subsequently held for sale</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from operating activities</th>
+            <td>1,183.00</td>
+        </tr>
+
+        <tr>
+            <th><b></b></th>
+            <th><b>Classes of cash payments from operating activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to suppliers for goods and services</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments from contracts held for dealing or trading purpose</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to and on behalf of employees</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments for premiums and claims, annuities and other policy benefits
+            </th>
+            <td>4,69,417.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to manufacture or acquire assets held for rental to others and
+                subsequently held for sale</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments from operating activities</th>
+            <td>1,78,908.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) operations</b></th>
+            <td>3,54,812.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends received</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest paid</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest received</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>1,462.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) operating activities</b></th>
+            <td>3,53,350.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in investing activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash flows from losing control of subsidiaries or other businesses</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash flows used in obtaining control of subsidiaries or other businesses
+            </th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from sales of equity or debt instruments of other
+                entities</th>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments to acquire equity or debt instruments of other
+                entities</th>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash receipts from sales of interests in joint ventures</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other cash payments to acquire interests in joint ventures</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of property, plant and equipment</th>
+            <td>34.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of property, plant and equipment</th>
+            <td>1,037.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of investment property</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of investment property</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of goodwill</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of goodwill</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of intangible assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of intangible assets</th>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Proceeds from biological assets other than bearer plants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of biological assets other than bearer plants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from sales of other long-term assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Purchase of other long-term assets</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash advances and loans made to other parties</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash receipts from repayment of advances and loans made to other parties
+                </td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash payments for future contracts, forward contracts, option contracts
+                and swap contracts</td>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash receipts from future contracts, forward contracts, option contracts
+                and swap contracts</td>
+            <td>0.00
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends received</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest received</th>
+            <td>2,06,671.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>(5,72,259.00)</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from government grants</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) investing activities</b></th>
+            <td style="text-align:right">(3,66,591.00)</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Cash flows from used in financing activities</b></th>
+            <td></td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from changes in ownership interests in subsidiaries that do not
+                result in loss of control</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments from changes in ownership interests in subsidiaries that do not
+                result in loss of control</td>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing shares</th>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing other equity instruments</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments to acquire or redeem entity's shares</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Payments of other equity instruments</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from exercise of stock options</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from issuing debentures notes bonds etc</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Proceeds from borrowings</th>
+            <td>25,000.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Repayments of borrowings</th>
+            <td>0.00</td>
+        </tr>
+
+         <!--    <tr>
+            <th></th>
+            <th>Payments of finance lease liabilities</th>
+            <td></td>
+        </tr> -->
+     <tr>
+            <th></th>
+            <th>Payments of lease liabilities</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Dividends paid</th>
+            <td>3,800.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Interest paid</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Income taxes paid (refund)</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Other inflows (outflows) of cash</th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th  class="txtAlign"><b>Net cash flows from (used in) financing activities</b></th>
+            <td>21,200.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"><b>Net increase (decrease) in cash and cash equivalents before effect of
+                    exchange rate changes</b></th>
+            <td>7,959.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th><b>Effect of exchange rate changes on cash and cash equivalents</b></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th></th>
+            <th> Effect of exchange rate changes on cash and cash equivalents /th>
+            <td>0.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"> <b>Net increase (decrease) in cash and cash equivalents</b> </th>
+            <td>7,959.00</td>
+        </tr>
+        <tr>
+            <th></th>
+            <th>Cash and cash equivalents cash flow statement at beginning of period</th>
+            <td>1,87,154.00</td>
+        </tr>
+        <tr>
+            <th><b></b></th>
+            <th class="txtAlign"><b>Cash and cash equivalents cash flow statement at end of period</b>
+            </th>
+            <td>1,95,113.00</td>
+        </tr>
+        </tbody>
+    </table>
+
+
+
+  <br><br>
+
+
+
+
+<div class="d-flex-table-head">
+<h3 style="font-weight: bold;text-align: center;"> Format for financial results by life insurance companies filed with stock exchanges</h3>
+<h3 style="color:red;text-align:right">Amount in (Lakhs)</h3>
+</div>
+        <table   cellspacing="5" cellpadding="5" >
+            <tr>
+                <th colspan='2'  ><b>Partiuclars</b></th>
+                <td>Year ended (dd-mm-yyyy)</td>
+            </tr>
+             <tr>
+                <th colspan='2'>Date of start of reporting period	</th>
+                <td class="no-align-left"> 01-04-2025</td>
+            </tr>
+            <tr>
+                <th colspan='2'  >Date of end of reporting period</th>
+                <td class="no-align-left">31-03-2026</td>
+            </tr>
+            <tr>
+                <th colspan='2'  >Whether results are audited or unaudited</th>
+                <td class="no-align-left">Audited</td>
+            </tr>
+       <tr>
+            <th colspan='2' >Nature of report standalone or consolidated</th>
+            <td class="no-align-left">Standalone</td>
+        </tr>
+            <tr>
+                <th colspan='2'  ><b>Sources of Funds</b></th>
+                <th colspan='2' ></th>
+            </tr>
+            <tr>
+                <th style="width:5%;"  >1</th>
+                <th   style="width:65%;" >Share capital </th>
+                <td   style="width:13%;">95,000.00 </td>
+            </tr>
+            <tr>
+                <th  >2</th>
+                <th  >Reserves and surplus</th>
+                 <td >65,547.00 </td>
+            </tr>
+            <tr>
+                <th  >3</th>
+                <th  >Share application money received pending allotment of shares</th>
+                 <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  >4</th>
+                <th  >Credit (Debit) Fair value change account</th>
+                 <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub total</b></th>
+                <td >1,60,547.00 </td>
+            </tr>
+            <tr>
+                <th  >5</th>
+                <th  >Borrowings</th>
+                  <td >25,000.00 </td>
+            </tr>
+            <tr>
+                <th  >6</th>
+                <th  >Policyholders' funds</th>
+                <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Credit (Debit) Fair value change account</th>
+                  <td >(13,258.00) </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Policy Liabilities</th>
+              <td >26,61,445.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Insurance Reserve</th>
+            <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Revaluation reserve - Investment property</th>
+               <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  ><b>Linked Liabilities</b></th>
+                 <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Provision for Linked Liabilities</th>
+                  <td >14,89,296.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Change in fairvalue account</th>
+                <td >1,69,579.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  ><b>Funds for Discontinued Policies</b></th>
+                <th  ></th>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(i) Discontinued on account of non-payment of premium</th>
+               <td >1,15,075.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(ii) Credit (Debit) Fair value change account</th>
+           <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >(iii) Others discontinuance</th>
+                  <td >2,792.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total Linked Liabilities</b></th>
+               <td >17,76,742.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub total</b></th>
+                <td >44,24,929.00 </td>
+            </tr>
+            <tr>
+                <th  >7</th>
+                <th  >Funds for Future Appropriations</th>
+                 <td >71,968.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total Sources of Funds</b></th>
+                 <td >46,82,444.00 </td>
+            </tr>
+            <tr>
+                <th colspan='2'  ><b>APPLICATION OF FUNDS</b></th>
+                <th></th>
+            </tr>
+
+            <tr>
+                <th>1</th>
+                <th>Investments shareholders</th>
+               <td>1,90,101.00 </td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <th>Investments policyholders</th>
+               <td>26,44,972.00 </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><b></b></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th  >3</th>
+                <th  >Assets Held to cover link Liabilities</th>
+                <td >17,76,742.00 </td>
+            </tr>
+            <tr>
+                <th  >4</th>
+                <th  >Loans</th>
+              <td >22,044.00 </td>
+            </tr>
+            <tr>
+                <th  >5</th>
+                <th  >Fixed assets</th>
+                <td >3,728.00 </td>
+            </tr>
+            <tr>
+                <th  >6</th>
+                <th  >Deferred Tax Asset</th>
+               <td >0.00 </td>
+            </tr>
+            <tr>
+                <th  >7</th>
+                <th  >Current assets</th>
+                 <td > </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Cash and bank balances</th>
+              <td >61,333.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th  >Advances and other assets</th>
+               <td >1,06,747.00 </td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub-total (a)</b></th>
+                <td  >1,68,080.00</td>
+            </tr>
+            <tr>
+                <th  >8</th>
+                <th  >Current liabilities</th>
+                <td  >1,19,652.00</td>
+            </tr>
+            <tr>
+                <th  >9</th>
+                <th  >Provisions</th>
+             <td  >3,571.00</td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Sub-total (b)</b></th>
+              <td  >1,23,223.00</td>
+            </tr>
+            <tr>
+                <th  >10</th>
+                <th  ><b>Net current assets (c) = (a&mdash;b)</b></th>
+                 <td  >44,857.00</td>
+            </tr>
+            <tr>
+                <th  >11</th>
+                <th  >Miscellaneous expenditure (to the extent not written off or adjusted)</th>
+             <td  >0.00</td>
+            </tr>
+            <tr>
+                <th  >12</th>
+                <th  >Debit balance in profit & loss account (shareholders  account)</th>
+             <td  >0.00</td>
+            </tr>
+            <tr>
+                <th  ></th>
+                <th class="txtAlign" ><b>Total</b></th>
+             <td  >46,82,444.00</td>
+            </tr>
+            <tr>
+                <th  >14</th>
+                <th  ><b>Contigent Liabilities</b></th>
+                <td  >34,295.00</td>
+            </tr>
+        </table><br /><br />
+       
+
+
+               <div>
+        <table  cellspacing="5" cellpadding="5" >
+
+                <tr>
+                    <th  class="l">15</th>
+                    <th align="Left" class="l">Notes to the Balance Sheet</th>  </tr>
+                  <tr>
+                    <td colspan="2">
+                        1. The Company does not have any subsidiaries/ associates/ joint venture companies, therefore, consolidated financial statements are not applicable to the Company.      2. The above financial results have been prepared in accordance with the relevant provision prescribed by IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024, requirements of Regulation 33 and Regulation 52 read with Regulation 63(2) of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended from time to time, to the extent applicable and IRDAI circular IRDA/F&I/REG/CIR/208/10/2016 dated October 25, 2016 on publication of financial results for life insurance companies.      3. The financial results of the Company for the quarter and year ended March 31, 2026 were reviewed by the Audit Committee and subsequently approved by the Board of Directors at its meeting held on April 28, 2026.      4. The above financial results have been Audited by the joint Statutory Auditors of the Company, Raj Har Gopal & Co. (Firm Registration No. 002074N) and Brahmayya & Co. (Firm Registration No. 000513S).      5. The figures for the quarter ended March 31, 2026 and the corresponding quarter ended in the previous year as reported in these financial results are the balancing figures between Audited figures in respect of full financial year and published year-to-date figures upto the end of the third quarter of the relevant financial year.      6. In view of seasonality of industry, the results of interim period are not necessarily indicative of the results that may be expected of any other interim periods or for the full year.      7. As on 31st March 2026, the Company has 950,000,000 Issued, subscribed and paid-up equity shares (face value of Rs 10 each).      Pursuant to listing of the Companys equity shares on stock exchanges in India (NSE and BSE) on October 17, 2025, the existing shareholders sold 237,500,000 equity shares through an offer for sales in its initial public offering (IPO). In this offering, Canara Bank sold 137,750,000 shares and as a result the Company ceases to be a subsidiary of Canara Bank. HSBC Insurance (Asia-Pacific) Holdings Limited and Punjab National Bank also sold 4,750,000 and 95,000,000 shares, respectively. As a result of this transaction, there is no impact on financial position of the Company on the date of adoption of financial statements except as stated above.      8. Pursuant to the notification issued by the Ministry of Labour and Employment, the Code on Wages, 2019, the Code on Social Security, 2020, the Industrial Relations Code, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020 (collectively referred to as the New Labour Codes) became effective from November 21, 2025. Accordingly, the Company has recognized incremental estimated obligation on account of the employees past services and based on actuarial valuation, in accordance with Accounting Standard 15 Employee Benefits (AS 15), the incremental estimates amount to Rs 1,195 lakhs. This additional amount is charged to the Policyholders Revenue Account for the year ended March 31, 2026.       The Company continues to monitor developments relating to the implementation of the New Labour Codes and will review its estimates and assumptions on an ongoing basis.      9. The Company has instituted an Employee Stock Option Plan namely Canara HSBC Life Insurance Company Limited - Employee Stock Option Plan 2025 (the ESOP Scheme) pursuant to approvals of the Board of Directors and shareholders. The ESOP scheme is administered through a Trust constituted solely for the purpose of implementation and administration of the ESOP Scheme. Under the ESOP scheme, eligible employees are granted stock options that vest over specified periods subject to vesting conditions and are exercisable at a predetermined exercise price within the prescribed exercise period. The scheme is equity-settled in nature. The ESOP Trust has been funded by the Company through interest-free loan for the purpose of acquiring equity shares of the Company from the secondary market. The Trust has not subscribed to or been allotted any fresh equity shares by the Company.       The Company accounts for the ESOP Scheme in accordance with the Guidance Note on Accounting for Share-based Payments issued by the Institute of Chartered Accountants of India and has adopted the intrinsic value method for measurement of stock options. As at the reporting date, no options have vested and the intrinsic value of options granted is nil; accordingly, no employee compensation expense has been recognized in the Revenue Account or Profit and loss account for the period. The amount advanced by the Company to the ESOP Trust is presented in the balance sheet as Loan to ESOP Trust and represents loans/advances recoverable from the Trust, primarily out of the exercise price received from employees upon exercise of vested options, and includes inter alia, the cost of equity shares acquired from the secondary market (including transaction costs), margins placed with brokers, unutilized bank balances and other incidental costs attributable to the administration of the ESOP Scheme.      10. During the Financial 2025-26, the Company has issued unsecured, rated, listed, subordinated, redeemable, fully-paid, non-cumulative, non-convertible debentures (NCDs) in the nature of Subordinated Debt in accordance with the IRDAI (Registration, Capital Structure, Transfer of Shares and Amalgamation of Insurers) Regulations, 2024 aggregating to Rs 25,000 lakhs at a coupon rate of 8.15% per annum. The said NCDs were allotted on March 13, 2026, and are redeemable at the end of 10 years from the date of allotment with a call option with the Company to redeem the NCD post the completion of 5 years from the date of allotment and every year thereafter. These NCDs have been rated CRISIL AA+/Stable by CRISIL and CARE AA+/Stable by CARE.      11. The Board of Directors have recommended a final dividend of Rs 0.40 per equity share of face value of Rs 10 each in its meeting held on April 28, 2026, subject to Shareholders approval in their Annual General Meeting.      12. In accordance with the requirements of IRDAI circular on 'Public Disclosures by Insurers' dated September 30, 2021, the Company will publish the financials on the Company's website not later than May 27, 2026.      13. Figures of the previous period have been re-grouped wherever necessary, to conform to the current year presentation.         Cash Flow Notes:   1. Payments for premiums and claims, annuities and other policy benefits includes Payments to the re-insurers, net of commissions and claims, Payments to co-insurers, net of claims recovery and Payments of claims.   2. Other cash payments from operating activities includes Payments of commission and brokerage, Payments of other operating expenses (Includes amount paid towards Corporate Social Responsibility expenditure), Preliminary and pre-operative expenses, Deposits, advances and staff loans and Goods and Service Tax (GST) paid.   3. Other inflows (outflows) of cash in Cash flows from used in investing activities includes Purchase of Investments, Loans against policies,  Loan Disbursed (Loan to ESOP Trust), Sale of Investments and Investments in money market instruments and in liquid mutual funds (Net) (includes movement in net current assets).   4. Interest received includes Interests and Dividends received.         Related Party Transaction Notes:   1. Post merger of Karnataka Vikas Grameena Bank and Karnataka Gramin Bank w.e.f. from 1st May 2025, the merged entity has been renamed as Karnataka Grameena Bank. Hence, we have disclosed all the transactions during the period under Karnataka Grameena Bank.      2. The Company has entered into Forward Rate Agreement (Fixed Income Derivative instruments) with The Hongkong and Shanghai Banking Corporation Limited towards which the outstanding notional principal as on 31st March 2026 is Rs 11,157 Lakhs (As on 31st March 2025  Rs. NIL) and Margin Receivable on the same as on 31st March 2026 is Rs 1,119 Lakhs (As on 31st March 2025  Rs. NIL). The Company has also earned an interest income of Rs 21 Lakhs on these margins half year ended 31st March 2026 ( PY  NIL).      3. During the Financial year 2025-26, the Companys Equity Shares were listed on NSE and BSE, pursuant to an Initial Public Offer (IPO) comprising of 237,500,000 Equity shares of face value of ` 10 each at a price of ` 106 per equity share, offered through an Offer of Sale by its shareholders, as mentioned below:        137,750,000 Equity shares of face value of Rs. 10 each aggregating to Rs. 145,860 Lakhs (with 15,50,000 equity shares offered to eligible employees at Rs. 96.00) by Canara bank,    4,750,000 Equity shares of face value of Rs. 10 each aggregating to Rs. 5,035 Lakhs by HSBC Insurance (Asia-Pacific) Holdings Limited and     95,000,000 Equity Shares of face value of Rs.10 each aggregating to Rs. 100,700 Lakhs by Punjab National Bank.       The Company received total proceeds of Rs. 251,595 Lakhs, from the offer for sale on behalf of the selling shareholders, out of which:        an amount of Rs. 6,782 Lakhs was retained towards recovery of estimated IPO related expenses,    Securities Transaction tax (STT) was paid amounting to Rs. 503 Lakhs,    Withholding Tax was paid amounting to Rs. 204 Lakhs and     balance amount of Rs. 244,106 Lakhs was remitted to the selling shareholders and hence, the said amount have not been disclosed as a related party transaction under the related party disclosures.       Out of the Rs. 6,782 Lakhs retained, the Company has recovered Rs. 6,025 Lakhs, towards IPO related expenses incurred by it, from the selling shareholders, which has been disclosed as related party transactions under the related party disclosures.    The remaining balance of Rs. 757 Lakhs in the IPO bank account as at 31st March 2026, is to be utilized towards settlement of remaining IPO related expenses and the balance amount, if any, shall be remitted to the Shareholders. Hence, the same has not been disclosed as a related party transaction under the related party disclosures.   Since these expense are borne by shareholders therefore omnibus approval was not taken.         * The Company may also from time to time receive interest from investments issued by these related parties, in line with the terms of investments so made.
+                    </td>
+                </tr>
+
+        </table>
+    </div>
+    <br /> <br />
+        
+                    
+
+ 
+
+
+
+            
+    
+
+
+                 
+
+
+  
+  <h3 style="color: red; text-align: right;width: 1075px;text-align: right;margin-left: auto;margin-right: auto;">Amount in (Lakhs)</h3>
+<table cellspacing='5' cellpadding='5' style= 'margin-left: auto; margin-right: auto;' >
+            <tr  style="  ">
+                <td >
+                    <h3 align='center'>Format for Disclosure of Related Party Transactions (applicable only for half-yearly filings i.e., 2nd and 4th quarter)</h3>
+                </td>
+            </tr>
+</table>
+   
+
+        <div class=" table-container" style='border-top: none;'>
+          <table cellspacing='5' cellpadding='5' style='border-top: none;' class="tablescroll">
+            <tr >
+                <td rowspan='3' class="l secColumn fixTableHeadrpt"   > <b>Sr No. </b></td>
+                <td colspan='15' class="l fixTableHeadrpt" ></td>
+                <td colspan='10' class="fixTableHeadrpt"   style='background-color: lightgrey;'>Additional disclosure of related
+                    party transactions - applicable only in case the related party transaction relates to loans,
+                    inter-corporate deposits, advances or investments made or given by the listed entity/subsidiary.
+                    These details need to be disclosed only once, during the reporting period when such transaction was
+                    undertaken.</td>
+            </tr>
+            <tr>
+                             <td colspan='2' class="l fixthirdrowrpt" style='background-color: lightgrey;' > <b>Details of the party (listed entity
+                    /subsidiary) entering into the transaction </b></td>
+                <td colspan='3'  class="l fixthirdrowrpt"  style='background-color: lightgrey;' ><b>Details of the counterparty</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Type of related party transaction</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Details of other related party transaction</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of the related party transaction as approved by the audit committee</b> </td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Remarks on approval by audit committee</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of the related party transaction ratified by the audit committee</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Date of Audit Committee Meeting where the ratification was approved</b></td>
+                <td rowspan='2' class="l fixthirdrowrpt"><b>Value of transaction during the reporting period</b></td>
+                <td colspan='2'  class="l fixthirdrowrpt" style='background-color: lightgrey;' ><b>In case monies are due to either  party as a result of the transaction</b></td>
+                <td colspan='4' class="l fixthirdrowrpt" style='background-color: lightgrey;' ><b>In case any financial indebtedness
+                    is incurred to make or give loans, inter-corporate deposits, advances or investments</b></td>
+                <td colspan='5' class="l fixthirdrowrpt" style='background-color: lightgrey;' > <b>Details of the loans,
+                    inter-corporate deposits, advances or investments </b></td>
+                <th  rowspan='2' class="l fixthirdrowrpt">  <b>Notes</b></th>
+            </tr>
+            <tr >
+                <th class="l fixfourthrowrptNew"> <b>Name</b> </th>
+                <th class="l fixfourthrowrptNew">  <b>PAN</b></th>
+                <th class="l fixfourthrowrptNew"> <b>Name</b> </th>
+                <th class="l fixfourthrowrptNew"><b>PAN</b></th>
+
+
+
+             <th class="l fixfourthrowrptNew"><b>Relationship of the counterparty with the listed entity or its subsidiary</b></th>
+                <th class="l fixfourthrowrpt"><b>Opening balance</b></th>
+                <th class="l fixfourthrowrpt"><b>Closing balance</b></th>
+
+               <th  class="l fixfourthrowrpt">           <b> Nature of indebtedness (loan/ issuance of debt/ any other etc.)</b></th>
+                <th  class="l fixfourthrowrpt" >   <b>Details of other indebtedness</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Cost</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Tenure</b></th>
+                <th  class="l fixfourthrowrpt">   <b>Nature (loan/ advance/ intercorporate deposit/ investment )</b></th>
+
+               <th  class="l fixfourthrowrpt">  <b>Interest Rate (%)</b></th>
+                <th  class="l fixfourthrowrpt">  <b>Tenure</b></th>
+                <th  class="l fixfourthrowrpt">  <b>Secured/ unsecured</b> </th>
+                <th  class="l fixfourthrowrpt">  <b>Purpose for which the funds will be utilised by the ultimate recipient of funds (endusage)</b></th>
+
+            </tr>
+                                    <tr>
+              <td class="l firstColumn">1 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>1,35,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>32,489.19 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">2 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Benefits Paid</td>
+
+                <td>50,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>1,545.78 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">3 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>60,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>28,641.50 </td>
+                <td>589.56</td>
+                <td>1,661.34</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">4 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Rent</td>
+
+                <td>500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>115.45 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">5 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Reimbursement of expenses- Electricity Charges and Property Tax</td>
+
+                <td>200.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2.81 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">6 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Recovery of IPO related expenses (Note 3)</td>
+
+                <td></td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>3,493.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">7 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Bank Charges</td>
+
+                <td>300.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>29.85 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">8 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>20,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>857.56 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">9 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>7,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2,824.45 </td>
+                <td>485.27</td>
+                <td>709.77</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">10 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Bank Charges</td>
+
+                <td>100.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>12.11 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">11 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Purchase of Investment - Deposits, Debt & Money market instruments*</td>
+
+                <td>20,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>5,711.62 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">12 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Margin Receivable (Note 2)</td>
+
+                <td>1,00,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>776.00</td>
+                <td>1,119.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">13 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Interest and Investment Income (Note 2)</td>
+
+                <td>1,00,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>21.11 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">14 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>The Hongkong and Shanghai Banking Corporation Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Guarantees and Collaterals</td>
+
+                <td>2,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>0.00 </td>
+                <td>50.00</td>
+                <td>50.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">15 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>HSBC Insurance (Asia-Pacific) Holdings Limited</td>
+
+                                <td></td>
+                              <td>Promoter</td>
+                <td>Any other transaction</td>
+                <td>Recovery of IPO related expenses (Note 3)</td>
+
+                <td></td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>120.58 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">16 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Punjab National Bank</td>
+
+                                <td></td>
+                              <td>Having more than 10 % shareholding as per LODR</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>1,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>974.07 </td>
+                <td>97.57</td>
+                <td>218.60</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">17 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Punjab National Bank</td>
+
+                                <td></td>
+                              <td>Having more than 10 % shareholding as per LODR</td>
+                <td>Any other transaction</td>
+                <td>Bank Charges</td>
+
+                <td>50.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2.84 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">18 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Punjab National bank</td>
+
+                                <td></td>
+                              <td>Having more than 10 % shareholding as per LODR</td>
+                <td>Any other transaction</td>
+                <td>Recovery of IPO related expenses (Note 3)</td>
+
+                <td></td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2,411.52 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">19 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Bank Securities Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Brokerage</td>
+
+                <td>200.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>64.12 </td>
+                <td>1.14</td>
+                <td>1.43</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">20 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara Robeco Asset Management Company Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Sale / Maturity of Investment - Deposits, Debt & Money market instruments*</td>
+
+                <td>10,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2,076.78 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">21 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Karnataka Grameena Bank (Note 1)</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>12,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>826.93 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">22 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Karnataka Grameena Bank (Note 1)</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>5,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>2,107.53 </td>
+                <td>241.53</td>
+                <td>727.12</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">23 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Kerala Grameena Bank</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>2,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>63.19 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">24 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Kerala Grameena Bank</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>1,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>170.61 </td>
+                <td>27.77</td>
+                <td>87.44</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">25 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Can Fin Homes Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>10,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>5,553.33 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">26 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Can Fin Homes Limited</td>
+
+                                <td></td>
+                              <td>Promoter Group</td>
+                <td>Any other transaction</td>
+                <td>Commission</td>
+
+                <td>1,000.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>281.35 </td>
+                <td>33.62</td>
+                <td>79.47</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">27 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara HSBC Life Insurance Company Limited Group Gratuity Trust</td>
+
+                                <td></td>
+                              <td>Gratuity Trust</td>
+                <td>Any other transaction</td>
+                <td>Premium Income</td>
+
+                <td>2,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>691.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">28 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara HSBC Life Insurance Company Limited Group Gratuity Trust</td>
+
+                                <td></td>
+                              <td>Gratuity Trust</td>
+                <td>Any other transaction</td>
+                <td>Benefits Paid</td>
+
+                <td>2,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>452.02 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+              <td class="l firstColumn">29 </td>
+                <td>Canara HSBC Life Insurance Company Limited</td>
+
+                                <td></td>
+              
+                <td>Canara HSBC Life Insurance Company Limited Group Gratuity Trust</td>
+
+                                <td></td>
+                              <td>Gratuity Trust</td>
+                <td>Any other transaction</td>
+                <td>Contribution towards Gratuity Plan</td>
+
+                <td>2,500.00</td>
+                <td>-</td>
+                <td></td>
+                <td></td>
+                <td>691.00 </td>
+                <td>0.00</td>
+                <td>0.00</td>
+
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+
+                                <td></td>
+                            </tr>
+
+             
+                          <tr>
+                <td style='background-color: lightgrey;' colspan="12">
+                    Total value of transaction during the reporting period</td>
+                <td style='background-color: lightgrey; ' colspan="1">
+                    92,231.30
+                    </td>
+                <td style='background-color: lightgrey; ' colspan="2">
+                </td>
+                 <th style='background-color: lightgrey;' colspan="11">  </th>
+            </tr>
+        </table>
+       </div>
+        <br />
+        <br />
+
+        <br /><br />
+
+              </div>
+
+        <br /><br />
+<script type="text/javascript"  src="/DltoBgkrYR4BphTHHBv56tei2bk/EJirXzVNSGQLtwtu/UQF7/aitzWWp/ZRhI"></script><noscript><img src="https://nsearchives.nseindia.com/akam/13/pixel_3da40d11?a=dD1iNWQ3MDAzN2U3YTg3ZjY2MWVjZjE4MzA4ZDAxNjg1MzE0NjkwYTU2JmpzPW9mZg==" style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript></body>
+
+</html>
