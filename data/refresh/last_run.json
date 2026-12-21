@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14T23:24+05:30",
+ "run_at": "2026-12-21T15:00+05:30",
  "source": "github-actions",
  "product_pages": {
   "ok": 32,
@@ -40,11 +40,6 @@
     "error": "HTTP 202"
    },
    {
-    "company_id": "canarahsbc",
-    "url": "https://www.canarahsbclife.com/product-list",
-    "error": "HTTP 403"
-   },
-   {
     "company_id": "generalicentral",
     "url": "https://life2.futuregenerali.in/insurance-plans/guaranteed-plans",
     "error": "HTTP 404"
@@ -77,6 +72,11 @@
    {
     "company_id": "godigit",
     "url": "https://www.godigit.com/life/withdrawn-products",
+    "error": "HTTP 403"
+   },
+   {
+    "company_id": "acko",
+    "url": "https://www.acko.com/life/product-disclosures/",
     "error": "HTTP 403"
    },
    {
@@ -143,14 +143,119 @@
     "url": "https://www.policybazaar.com/insurance-companies/sahara-life-insurance"
    }
   ],
-  "flags_added": 10,
-  "unmatched": []
+  "flags_added": 4,
+  "unmatched": [
+   {
+    "company_id": "canarahsbc",
+    "uin": "136A016V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136A018V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136B017V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136G046V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136L085V05",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136L088V03",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136L092V03",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136L094V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136L095V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N014V03",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N022V03",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N024V07",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N077V02",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N078V04",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N081V08",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N082V02",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N084V05",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N086V04",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N087V03",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N091V01",
+    "url": "https://www.canarahsbclife.com/product-list"
+   },
+   {
+    "company_id": "canarahsbc",
+    "uin": "136N098V06",
+    "url": "https://www.canarahsbclife.com/product-list"
+   }
+  ]
  },
  "apps_discovered": [],
  "ratings": {
   "android_ok": 18,
   "ios_ok": 18,
   "failed": []
- },
- "ratings_run_at": "2026-12-21T11:52+05:30"
+ }
 }
