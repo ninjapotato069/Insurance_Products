@@ -974,10 +974,11 @@
   "company_id": "axismax",
   "type": "new_version",
   "uin": "104N122V28",
-  "title": "104N122V28 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Axis Max Life Smart Guaranteed Pension Plan revised (V28)",
+  "details": "104N122V28 replaces V27; immediate annuity, entry 30-85, four single/joint life options with or without return of premium.",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-axismax-missing_uin-104N122V27",
@@ -988,7 +989,8 @@
   "title": "Axis Max Life Smart Guaranteed Pension Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-bajaj-new_version-116N169V19",
@@ -996,21 +998,23 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116N169V19",
-  "title": "116N169V19 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life Saral Pension revised (V19)",
+  "details": "116N169V19 replaces V18 on the on-sale list.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-bajaj-missing_uin-116L218V01",
   "date": "2026-12-14",
   "company_id": "bajaj",
-  "type": "missing_uin",
+  "type": "withdrawal",
   "uin": "116L218V01",
-  "title": "Bajaj Life Smart Wealth Goal VII is no longer on the product list",
-  "details": "Possible withdrawal or new version; needs confirmation.",
+  "title": "Bajaj Life Smart Wealth Goal VII withdrawn",
+  "details": "Off the on-sale list; replaced by Smart Wealth Goal VIII (116L220V01, Dec 2026) at the same product page.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-bajaj-missing_uin-116N169V18",
@@ -1021,7 +1025,8 @@
   "title": "Bajaj Life Saral Pension is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-tataaia-new_version-110N150V09",
@@ -1029,10 +1034,11 @@
   "company_id": "tataaia",
   "type": "new_version",
   "uin": "110N150V09",
-  "title": "110N150V09 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Tata AIA Smart Annuity Plan revised (V09)",
+  "details": "110N150V09 active from 18 Dec 2026; V08 closed 17 Dec 2026.",
   "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-tataaia-new_version-110N161V14",
@@ -1040,10 +1046,11 @@
   "company_id": "tataaia",
   "type": "new_version",
   "uin": "110N161V14",
-  "title": "110N161V14 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Tata AIA Fortune Guarantee Pension revised (V14)",
+  "details": "110N161V14 active from 8 Dec 2026; V13 closed 7 Dec 2026.",
   "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-tataaia-new_version-110N163V16",
@@ -1051,10 +1058,11 @@
   "company_id": "tataaia",
   "type": "new_version",
   "uin": "110N163V16",
-  "title": "110N163V16 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Tata AIA Fortune Guarantee Supreme revised (V16)",
+  "details": "110N163V16 active from 11 Dec 2026; V15 closed 10 Dec 2026.",
   "source": "https://www.tataaia.com/active-and-withdrawn-product-status.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-pnbmetlife-new_version-117N095V11",
@@ -1062,10 +1070,11 @@
   "company_id": "pnbmetlife",
   "type": "new_version",
   "uin": "117N095V11",
-  "title": "117N095V11 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "PNB MetLife Immediate Annuity Plan revised (V11)",
+  "details": "117N095V11 replaces V10 on the active plans list.",
   "source": "https://www.pnbmetlife.com/active-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-14-pnbmetlife-missing_uin-117N095V10",
@@ -1076,7 +1085,8 @@
   "title": "PNB MetLife Immediate Annuity Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.pnbmetlife.com/active-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-21"
  },
  {
   "id": "2026-12-16-bajaj-rating-android",
@@ -1094,6 +1104,50 @@
   "type": "rating_change",
   "title": "Android app rating 4.56 → 4.43",
   "source": "https://play.google.com/store/apps/details?id=com.bajaj.life",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-15-aviva-launch-122N183V01",
+  "date": "2026-12-15",
+  "company_id": "aviva",
+  "type": "launch",
+  "uin": "122N183V01",
+  "title": "Aviva Smart Retirement Plus launched",
+  "details": "Non-linked non-par deferred annuity; deferment up to 15 years, four annuity options.",
+  "source": "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-15-aviva-launch-122L163V01",
+  "date": "2026-12-15",
+  "company_id": "aviva",
+  "type": "launch",
+  "uin": "122L163V01",
+  "title": "Aviva Signature Child Shield launched",
+  "details": "Unit-linked child plan; nil allocation charge, premium waiver on death, return of admin and mortality charges.",
+  "source": "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-15-aviva-launch-122N162V01",
+  "date": "2026-12-15",
+  "company_id": "aviva",
+  "type": "launch",
+  "uin": "122N162V01",
+  "title": "Aviva Smart Select Term Plan launched",
+  "details": "Pure term in Signature (Rs 25 lakh-1.75 crore) and Elite (Rs 2 crore+) bands; with new Smart Vitals Non-Linked Rider (122B042V01, 49 CIs).",
+  "source": "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches",
+  "status": "done"
+ },
+ {
+  "id": "2026-11-23-icici-launch-105N226V02",
+  "date": "2026-11-23",
+  "company_id": "icici",
+  "type": "launch",
+  "uin": "105N226V02",
+  "title": "ICICI Life Guaranteed Indexed Pension launched",
+  "details": "Annuity with 60-100% guaranteed income and the rest linked to NIFTY 50 TRI; return of purchase price, joint life.",
+  "source": "https://www.uniindia.com/prnewswire/icici-life-guaranteed-indexed-pension-plan-launched-combining-lifelong-guaranteed-income-with-index/254585",
   "status": "done"
  }
 ]

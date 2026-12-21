@@ -12,18 +12,20 @@
  },
  "products": [
   {
-   "uin": null,
+   "uin": "105N226V02",
    "name": "ICICI Pru Guaranteed Indexed Pension",
    "segment": "Individual",
    "category": "Pension & Annuity",
-   "plan_structure": null,
+   "plan_structure": "Immediate Annuity",
    "sub_category": null,
    "linkage": null,
    "participation": null,
-   "need_tags": [],
+   "need_tags": [
+    "Retirement"
+   ],
    "standard_product": null,
    "status": "Active",
-   "launch_date": null,
+   "launch_date": "2026-11-23",
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
@@ -43,10 +45,10 @@
     "notes": null
    },
    "benefits": {
-    "death": null,
+    "death": "Return of purchase price to the nominee on the annuitant's death.",
     "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "survival_income": "Lifelong annuity; 60-100% guaranteed, the rest linked to the NIFTY 50 Total Return Index.",
+    "guaranteed": true,
     "return_of_premium": null,
     "loan": null,
     "partial_withdrawal": null,
@@ -56,25 +58,33 @@
     "term": null,
     "ulip": null,
     "savings": null,
-    "annuity": null,
+    "annuity": {
+     "joint_life": true,
+     "return_of_purchase_price": true
+    },
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Choose 60-100% guaranteed annuity, balance tracks NIFTY 50 TRI",
+    "Single or joint life (spouse, child, parent or sibling)",
+    "Return of purchase price on death",
+    "Annuity Advance: lump sum of up to five years of guaranteed annuity",
+    "Monthly to yearly payouts"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Annuity plan mixing guaranteed lifelong income with an index-linked portion, for retirees.",
    "urls": {
     "product_page": "https://www.icicilife.com/retirement-pension-plans/icici-life-guaranteed-indexed-pension.html",
     "brochure": null
    },
    "sources": [
-    "https://www.icicilife.com/icici-pru-active-and-withdrawn-products-list.html",
-    "https://www.icicilife.com/insurance-plans/view-all-insurance-plans.html"
+    "https://www.uniindia.com/prnewswire/icici-life-guaranteed-indexed-pension-plan-launched-combining-lifelong-guaranteed-income-with-index/254585"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "partial",
+   "last_verified": "2026-12-21",
    "alt_code": "ICICI Life Guaranteed Indexed Pension"
   },
   {

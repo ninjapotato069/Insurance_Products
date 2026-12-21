@@ -1515,7 +1515,7 @@
     "Retirement"
    ],
    "standard_product": null,
-   "status": "Active",
+   "status": "Withdrawn",
    "launch_date": null,
    "withdrawn_date": null,
    "variants": [
@@ -1596,7 +1596,7 @@
     "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/kmp/Product-performance-report.pdf"
    ],
    "completeness": "full",
-   "last_verified": "2026-10-28"
+   "last_verified": "2026-12-21"
   },
   {
    "uin": "117N134V09",
@@ -4687,6 +4687,103 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-12-07"
+  },
+  {
+   "uin": "117N095V11",
+   "name": "PNB MetLife Immediate Annuity Plan",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Immediate Annuity",
+   "sub_category": "Single-premium immediate annuity with single, joint-life and NPS options",
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Single life options",
+     "summary": "Nine options paying for life, with or without return of purchase price or balance, guaranteed periods of 5 to 20 years, or income rising 3% a year"
+    },
+    {
+     "name": "Joint life options",
+     "summary": "Four last-survivor options, some with return of purchase price or 50% income to the survivor"
+    },
+    {
+     "name": "NPS family income options",
+     "summary": "Two options for NPS subscribers: life or joint-life annuity with return of purchase price"
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 0,
+    "entry_age_max_years": 90,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": 300000,
+    "max_premium_text": "Payout depends on entry age and purchase price",
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Standalone purchase: single life entry 30-75, joint life both lives 40+ with age gap up to 20 years, QROPS 55+. Tied (vesting from a deferred pension plan): single life 0-90, joint life 18+. Min purchase price Rs 5,00,000 for increasing-annuity options and Rs 3,00,000 for others; payouts monthly, quarterly, half-yearly or yearly. Ages are last birthday."
+   },
+   "benefits": {
+    "death": "Depends on option: return-of-purchase-price or balance options pass capital to the nominee; suicide within 12 months pays higher of 80% of premiums or surrender value.",
+    "maturity": null,
+    "survival_income": "Lifetime annuity paid monthly to yearly; one option rises 3% a year.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": "Joint-life options continue income to the spouse; NPS family-pension options for subscribers."
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": {
+     "annuity_options_count": 15,
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true,
+     "return_of_purchase_price": true,
+     "min_purchase_price_inr": 300000
+    },
+    "health": null
+   },
+   "key_features": [
+    "One-time premium buys income for life",
+    "Joint-life options keep paying the spouse",
+    "Return of purchase price or balance leaves a legacy",
+    "Increasing-income option to track rising costs",
+    "Fifteen annuity options including NPS exit choices"
+   ],
+   "riders_available": [],
+   "online_purchase": true,
+   "channels": [],
+   "tax_benefits": "As per Income Tax Act, 1961 as amended",
+   "description": "A single-premium immediate annuity giving guaranteed lifetime income, with joint-life, capital-return and NPS-exit options for retirees.",
+   "urls": {
+    "product_page": "https://www.pnbmetlife.com/insurance-plans/retirement/immediate-annuity-plan.html",
+    "brochure": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/product/Download_Brochure/PMLI-Annuity-Plan_Brochure.pdf"
+   },
+   "sources": [
+    "https://www.pnbmetlife.com/active-plans.html",
+    "https://www.pnbmetlife.com/insurance-plans/retirement/immediate-annuity-plan.html",
+    "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/kmp/Product-performance-report.pdf"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-21"
   }
  ],
  "notes": ""

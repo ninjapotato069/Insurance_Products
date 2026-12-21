@@ -2933,6 +2933,313 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-11-09"
+  },
+  {
+   "uin": "122N183V01",
+   "name": "Aviva Smart Retirement Plus",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Deferred Annuity",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-12",
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": {
+     "immediate_or_deferred": "Deferred",
+     "annuity_options_count": 4,
+     "max_deferment_years": 15
+    },
+    "health": null
+   },
+   "key_features": [
+    "Deferred annuity with deferment of up to 15 years",
+    "Four annuity options",
+    "Annuity paid monthly, quarterly, half-yearly or yearly"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Non-linked deferred annuity plan for people building a guaranteed retirement income.",
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "uin": "122L163V01",
+   "name": "Aviva Signature Child Shield",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Child",
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-12",
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "premium_allocation_charge": "Nil",
+     "return_of_mortality_charges": true
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Unit-linked child plan with a choice of funds",
+    "No premium allocation charge",
+    "Future premiums waived if the parent dies",
+    "Education boosters added during the term",
+    "Up to 100% of admin and mortality charges returned at maturity"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Unit-linked child plan for parents saving for education, with premium waiver on death.",
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "uin": "122N162V01",
+   "name": "Aviva Smart Select Term Plan",
+   "segment": "Individual",
+   "category": "Term",
+   "plan_structure": "Pure Term",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-12",
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Signature",
+     "summary": "Cover Rs 25 lakh to Rs 1.75 crore"
+    },
+    {
+     "name": "Elite",
+     "summary": "Cover from Rs 2 crore"
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Regular",
+     "Limited"
+    ],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": 2500000,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Two cover bands: Signature and Elite",
+    "Premium holiday up to 12 months after five policy years",
+    "Smart Exit option",
+    "Up to 25% first-year and up to 3% lifetime premium discounts",
+    "Pairs with Aviva Smart Vitals Non-Linked Rider for 49 critical illnesses"
+   ],
+   "riders_available": [
+    "Aviva Smart Vitals Non-Linked Rider"
+   ],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Pure term plan with two cover bands, premium holiday and exit options.",
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "uin": "122B042V01",
+   "name": "Aviva Smart Vitals Non-Linked Rider",
+   "segment": "Rider",
+   "category": "Critical Illness",
+   "plan_structure": "Rider",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Health"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": "2026-12",
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": {
+     "conditions_covered": 49
+    }
+   },
+   "key_features": [
+    "Gold option covers 49 critical illnesses",
+    "Wellness-linked additions up to 2x the rider sum assured"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Critical illness rider sold with Aviva Smart Select Term Plan.",
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.outlookbusiness.com/spotlight/pr-wire/aviva-life-insurance-strengthens-retirement-savings-and-protection-portfolio-with-three-new-product-launches"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
   }
  ],
  "notes": "Inventory built from homepage menu, /life-insurance-plans and /group-insurance-plans (listings show no UINs). WebFetch refused (URL_NOT_ON_ALLOWLIST) /product-downloads, /riders-aviva-life-insurance, /public-disclosures-aviva-life-insurance, /important-policies, /information-disclosures: the weekly job should read these for group/rider UINs, brochures and any withdrawn-product list (none found; one search tried). Group products (12) have no UIN; riders: only 3 named from product pages, no UIN. No micro products identified (Bharat Parivar Vikas Yojana is a par individual plan per its page). Spec gaps: Signature Investment Plan 122L144V02 lacks min premium/SA; Signature Investment Plan Limited Pay 122L150V03 and Signature Increasing Income Plan 122N158V01 had empty eligibility tables on the page (use brochure/policy document); Secure Nest Annuity min purchase price not stated; no ULIP charge fields (FMC, allocation, admin) captured. Signature Guaranteed Income Plan 122N146V03: participation not stated on page, classified Non-Par from its guaranteed/loyalty additions - verify from brochure. 'Aviva Critical Illness Insurance' is a generic landing page with no plan name or UIN (likely not a distinct product; the CI plan is Aviva Smart Vitals). SEO pages (1 Crore, 2 Crore, 25 Lakh, 50 Lakh, 10-year term, Family Life) are not products. Seen in search but unverified: LifeShield Advantage key-features PDF and Term Plus Rider PDF (possibly older/withdrawn). | 2026-11-09: 122N102V02 reported by the Action on life/riders/group pages but not visible in page text (likely hidden markup); product not identified."

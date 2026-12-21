@@ -720,61 +720,84 @@
    "linkage": "Non-Linked",
    "participation": "Non-Par",
    "need_tags": [
-    "Savings"
+    "Savings",
+    "Protection"
    ],
    "standard_product": null,
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Option I",
+     "summary": "Death cover higher of 1.25x tabular premium or SA; terms 10-25 years"
+    },
+    {
+     "name": "Option II",
+     "summary": "Death cover 10x tabular premium; entry to 35, terms 10/15 years"
+    }
+   ],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 25,
+    "whole_life": false,
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 300000,
+    "max_sum_assured_text": "No limit, subject to underwriting",
+    "notes": "Option II: entry 18-35, maturity age max 50, terms 10 or 15"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Sum assured on first death, cover continues for survivor; on second death SA plus guaranteed additions.",
+    "maturity": "Basic sum assured plus guaranteed additions of Rs 70 per 1,000 SA a year.",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
+    "guaranteed": true,
+    "return_of_premium": false,
+    "loan": true,
+    "partial_withdrawal": false,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "None"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Joint cover for a married couple under one single-premium policy",
+    "Guaranteed additions of Rs 70 per Rs 1,000 SA each year",
+    "Two death benefit options",
+    "Optional settlement of benefits in 5/10/15-year instalments",
+    "2% rebate for online purchase"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": "Single-premium version of LIC's non-par joint-life endowment for married couples.",
+   "description": "Single-premium guaranteed endowment covering husband and wife in one LIC policy.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-new-jeevan-sathi-single-premium-",
-    "brochure": null
+    "brochure": "https://www.licindia.in/documents/20121/1794834/LIC_New+Jeevan+Sathi+Single+Premium_Sales+Brochure_4+inch+x+9+inch_Eng+%285%29.pdf/7e61e3bd-b05f-37a5-c15a-5de289499d8e?t=1779466525418"
    },
    "sources": [
-    "https://licindia.in/web/guest/lic-s-new-jeevan-sathi-limited-premium-"
+    "https://www.licindia.in/documents/20121/1794834/LIC_New+Jeevan+Sathi+Single+Premium_Sales+Brochure_4+inch+x+9+inch_Eng+%285%29.pdf/7e61e3bd-b05f-37a5-c15a-5de289499d8e?t=1779466525418"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-11-16",
+   "completeness": "full",
+   "last_verified": "2026-12-21",
    "alt_code": "Plan 888"
   },
   {
@@ -1815,8 +1838,8 @@
    "name": "LIC's Digi Credit Life",
    "segment": "Individual",
    "category": "Term",
-   "plan_structure": null,
-   "sub_category": null,
+   "plan_structure": "Pure Term",
+   "sub_category": "Decreasing cover (loan protection)",
    "linkage": "Non-Linked",
    "participation": "Non-Par",
    "need_tags": [
@@ -1828,53 +1851,68 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 45,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 30,
+    "whole_life": false,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 10",
+     "Limited 15"
+    ],
     "premium_modes": [],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
+    "min_sum_assured_inr": 5000000,
+    "max_sum_assured_text": "Rs 5 crore; higher case by case",
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Decreasing cover per a risk schedule tied to a chosen loan rate (6-12%); limited pay: at least 105% of premiums paid.",
+    "maturity": "None",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
+    "guaranteed": true,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": false,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "women_or_nonsmoker_discount": "Women rates",
+     "increasing_cover_option": false
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Online-only decreasing cover for loan protection",
+    "Schedule tied to a chosen 6-12% loan rate",
+    "Single or 5/10/15-year limited pay",
+    "No surrender, paid-up or loan value"
+   ],
    "riders_available": [],
-   "online_purchase": null,
-   "channels": [],
+   "online_purchase": true,
+   "channels": [
+    "Direct/Online"
+   ],
    "tax_benefits": null,
-   "description": null,
+   "description": "Online decreasing-cover term plan that protects an outstanding home loan.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-digi-credit-life-878-512n358v01",
     "brochure": null
    },
    "sources": [
-    "https://licindia.in/web/guest/term-assurance-plans"
+    "https://www.basunivesh.com/lic-digi-credit-life-plan-878-online-term-plan-to-cover-loans/"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-21",
    "alt_code": "Plan 878"
   },
   {
@@ -1882,8 +1920,8 @@
    "name": "LIC's Yuva Credit Life",
    "segment": "Individual",
    "category": "Term",
-   "plan_structure": null,
-   "sub_category": null,
+   "plan_structure": "Pure Term",
+   "sub_category": "Decreasing cover (loan protection)",
    "linkage": "Non-Linked",
    "participation": "Non-Par",
    "need_tags": [
@@ -1895,53 +1933,74 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
-    "min_single_premium_inr": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 45,
+    "maturity_age_max_years": 75,
+    "policy_term_min_years": 5,
+    "policy_term_max_years": 30,
+    "whole_life": false,
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 10",
+     "Limited 15"
+    ],
+    "premium_modes": [
+     "Single",
+     "Annual",
+     "Half-yearly"
+    ],
+    "min_annual_premium_inr": 3000,
+    "min_single_premium_inr": 13000,
     "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "min_sum_assured_inr": 5000000,
+    "max_sum_assured_text": "Rs 5 crore; higher case by case",
+    "notes": "Min SA Rs 20 lakh for ages 21-45 with an approved loan"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Decreasing cover per a risk schedule tied to a chosen loan rate (6-12%); limited pay: at least 105% of premiums paid.",
+    "maturity": "None",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
+    "guaranteed": true,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": false,
     "other": null
    },
    "category_details": {
-    "term": null,
+    "term": {
+     "women_or_nonsmoker_discount": "Women and non-smoker rates",
+     "increasing_cover_option": false
+    },
     "ulip": null,
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Decreasing cover to protect a loan, schedule set by a chosen 6-12% rate",
+    "Single or 5/10/15-year limited pay",
+    "Special rates for women and non-smokers",
+    "High sum assured rebate"
+   ],
    "riders_available": [],
-   "online_purchase": null,
-   "channels": [],
+   "online_purchase": false,
+   "channels": [
+    "Agency",
+    "Corporate Agent",
+    "Broker"
+   ],
    "tax_benefits": null,
-   "description": null,
+   "description": "Offline decreasing-cover term plan for young borrowers protecting a home or other loan.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-yuva-credit-life-877-512n357v01",
-    "brochure": null
+    "brochure": "https://liafi.s3.amazonaws.com/wp-content/uploads/2025/08/21060113/877-LICs-Yuva-Credit-Life.pdf"
    },
    "sources": [
-    "https://licindia.in/web/guest/term-assurance-plans"
+    "https://liafi.s3.amazonaws.com/wp-content/uploads/2025/08/21060113/877-LICs-Yuva-Credit-Life.pdf"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-21",
    "alt_code": "Plan 877"
   },
   {
@@ -3135,7 +3194,8 @@
    "linkage": "Linked",
    "participation": "Non-Par",
    "need_tags": [
-    "Wealth"
+    "Wealth",
+    "Protection"
    ],
    "standard_product": null,
    "status": "Active",
@@ -3143,53 +3203,74 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
+    "maturity_age_max_years": 90,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 25,
+    "whole_life": false,
+    "ppt_options": [
+     "Limited 5",
+     "Limited 7",
+     "Limited 10",
+     "Limited 15"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 36000,
     "min_single_premium_inr": null,
     "max_premium_text": null,
     "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "max_sum_assured_text": "7x-40x annualised premium, subject to underwriting",
+    "notes": "Max entry 50 for 5-pay; min annual premium Rs 60,000 for 5/7/10-pay, Rs 36,000 for 15-pay; SA 7x (5x if entry 50+)"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Highest of sum assured (less recent withdrawals), fund value or 105% of premiums paid.",
+    "maturity": "Fund value plus refund of mortality charges.",
     "survival_income": null,
-    "guaranteed": null,
-    "return_of_premium": null,
-    "loan": null,
-    "partial_withdrawal": null,
+    "guaranteed": false,
+    "return_of_premium": false,
+    "loan": false,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 6,
+     "fmc_max_pct": 1.35,
+     "return_of_mortality_charges": true,
+     "premium_allocation_charge": "Offline 8% yr1, 5.5% yrs 2-5, 3% after; online 3/2/1%"
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Limited-pay ULIP with high cover (up to 40x annual premium)",
+    "Six funds, FMC capped at 1.35%",
+    "Mortality charges refunded at maturity",
+    "Partial withdrawals from year 6",
+    "Death benefit can be taken in instalments over up to 5 years"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "LIC unit-linked plan for limited-pay savers who want higher life cover with market-linked growth.",
    "urls": {
     "product_page": "https://licindia.in/web/guest/lic-s-protection-plus",
-    "brochure": null
+    "brochure": "https://www.licindia.in/documents/20121/1319704/LIC+Protection+plus+Sales+brochure+English_05122025.pdf/f69f076b-87fe-7362-54cc-1cebc7fd2511?t=1764919517315"
    },
    "sources": [
-    "https://licindia.in/web/guest/unit-linked-plans"
+    "https://www.licindia.in/documents/20121/1319704/LIC+Protection+plus+Sales+brochure+English_05122025.pdf/f69f076b-87fe-7362-54cc-1cebc7fd2511?t=1764919517315"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28",
+   "completeness": "full",
+   "last_verified": "2026-12-21",
    "alt_code": "Plan 886"
   },
   {
