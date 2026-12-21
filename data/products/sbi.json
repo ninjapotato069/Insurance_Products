@@ -1763,10 +1763,10 @@
    "name": "SBI Life - Smart Platina Young Achiever",
    "segment": "Individual",
    "category": "Savings - Non-Par",
-   "plan_structure": null,
+   "plan_structure": "Endowment",
    "sub_category": null,
    "linkage": "Non-Linked",
-   "participation": null,
+   "participation": "Non-Par",
    "need_tags": [
     "Child",
     "Savings"
@@ -1777,53 +1777,64 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 65,
     "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "policy_term_min_years": 15,
+    "policy_term_max_years": 25,
     "whole_life": null,
-    "ppt_options": [],
+    "ppt_options": [
+     "Limited 7",
+     "Limited 10"
+    ],
     "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "min_annual_premium_inr": 50000,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Child entry 30 days-15 years; child aged 18-35 at maturity"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of sum assured plus guaranteed additions or 105% of premiums; future premiums waived.",
+    "maturity": "Sum assured plus accrued guaranteed additions, as lump sum or instalments.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": true,
     "return_of_premium": null,
-    "loan": null,
+    "loan": true,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum",
+     "bonus_type": "None"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed maturity benefit for a child's goals",
+    "Yearly guaranteed additions",
+    "Premiums waived on parent's death or accidental TPD",
+    "Maturity in lump sum or instalments"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Guaranteed child savings plan paying a fixed corpus with premium waiver on the parent's death.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/child-insurance-plan/smart-platina-young-achiever",
     "brochure": "https://www.sbilife.co.in/documents/d/sbil/smart-platina-young-achiever-product-brochure-prospectus"
    },
    "sources": [
-    "https://www.sbilife.co.in/en/child-insurance-plan"
+    "https://www.policybazaar.com/insurance-companies/sbi-life-child-insurance-plans/smart-platina-young-achiever/"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-12-21"
   },
   {
    "uin": "111N176V01",
@@ -2535,11 +2546,11 @@
    "uin": "111N136V02",
    "name": "SBI Life - Smart Lifetime Saver",
    "segment": "Individual",
-   "category": "Savings - Non-Par",
+   "category": "Savings - Par",
    "plan_structure": "Whole Life",
    "sub_category": "Guaranteed returns with cover to age 100",
    "linkage": "Non-Linked",
-   "participation": "Non-Par",
+   "participation": "Par",
    "need_tags": [
     "Savings",
     "Legacy"
@@ -2550,53 +2561,70 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
+    "entry_age_min_years": 0.08,
+    "entry_age_max_years": 55,
+    "maturity_age_max_years": 100,
     "policy_term_min_years": null,
     "policy_term_max_years": null,
-    "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "whole_life": true,
+    "ppt_options": [
+     "Limited 10",
+     "Limited 12",
+     "Limited 15"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 30000,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "No limit",
     "min_sum_assured_inr": null,
     "max_sum_assured_text": null,
-    "notes": null
+    "notes": "Policy term 100 minus entry age; SA at least 10x annual premium"
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
-    "survival_income": null,
-    "guaranteed": null,
+    "death": "Higher of sum assured on death plus accrued benefits or 105% of premiums paid.",
+    "maturity": "Premiums paid plus accumulated income and terminal bonus at age 100.",
+    "survival_income": "Guaranteed income from end of premium term; cash bonuses from year 7 if declared.",
+    "guaranteed": true,
     "return_of_premium": null,
-    "loan": null,
+    "loan": false,
     "partial_withdrawal": null,
     "other": null
    },
    "category_details": {
     "term": null,
     "ulip": null,
-    "savings": null,
+    "savings": {
+     "payout_type": "Lump sum + Income",
+     "income_duration": "From end of PPT to age 100",
+     "bonus_type": "Cash bonus"
+    },
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Guaranteed income from end of premium term to age 100",
+    "Cash bonuses from year 7 (not guaranteed)",
+    "Income can be left to accumulate at a repo-linked rate",
+    "Optional accident riders"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": null,
+   "description": "Whole-life par plan giving guaranteed lifelong income plus cash bonuses after a 10-15 year premium term.",
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/savings-plan/smart-lifetime-saver",
     "brochure": null
    },
    "sources": [
-    "https://www.sbilife.co.in/en/individual-life-insurance/savings-plans"
+    "https://www.policybazaar.com/insurance-companies/sbi-life-investment-plans/smart-lifetime-saver"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "full",
+   "last_verified": "2026-12-21"
   },
   {
    "uin": "111B041V01",

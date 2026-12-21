@@ -629,7 +629,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "143L067V01",
    "name": "IndiaFirst Life Radiance Smart Invest Plan",
    "segment": "Individual",
    "category": "ULIP",
@@ -644,7 +644,20 @@
    "status": "Active",
    "launch_date": null,
    "withdrawn_date": null,
-   "variants": [],
+   "variants": [
+    {
+     "name": "Life",
+     "summary": "Higher of SA or fund value"
+    },
+    {
+     "name": "Extra Shield",
+     "summary": "Adds accidental death cover up to Rs 1 crore"
+    },
+    {
+     "name": "Family Care",
+     "summary": "Insurer funds future premiums on death"
+    }
+   ],
    "eligibility": {
     "entry_age_min_years": null,
     "entry_age_max_years": null,
@@ -652,8 +665,20 @@
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 7",
+     "Limited 10",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
@@ -662,38 +687,48 @@
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of SA or fund value, minimum 105% of premiums; Family Care option funds future premiums.",
+    "maturity": "Fund value plus returned mortality charges and a maturity addition.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 11,
+     "fmc_max_pct": 1.35,
+     "premium_allocation_charge": "Nil",
+     "return_of_mortality_charges": true
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "No premium allocation charge",
+    "Mortality charges returned at maturity",
+    "Three cover options incl. premium-funding on death",
+    "Six portfolio strategies"
+   ],
    "riders_available": [],
    "online_purchase": true,
    "channels": [],
    "tax_benefits": null,
-   "description": "Unit-linked investment plan sold online; specs not yet retrieved.",
+   "description": "ULIP with nil allocation charge and return of mortality charges for long-term investors.",
    "urls": {
     "product_page": "https://buyonline.indiafirstlife.com/ulip-plans/indiafirst-life-radiance-smart-invest-plan",
-    "brochure": null
+    "brochure": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-radiance-smart-investment-plan-policy-document-individual.pdf.coredownload.inline.pdf"
    },
    "sources": [
-    "https://www.indiafirstlife.com/download-forms/brochures",
-    "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-radiance-smart-investment-plan-policy-document-individual.pdf.coredownload.inline.pdf"
+    "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-radiance-smart-investment-plan-policy-document-individual.pdf.coredownload.inline.pdf",
+    "https://www.unionbankofindia.bank.in/en/listing/india-first-life-insurance-company-limited-"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
   },
   {
    "uin": null,
@@ -899,7 +934,7 @@
    "last_verified": "2026-10-28"
   },
   {
-   "uin": null,
+   "uin": "143L029V05",
    "name": "IndiaFirst Life Wealth Maximizer Plan",
    "segment": "Individual",
    "category": "ULIP",
@@ -922,8 +957,22 @@
     "policy_term_min_years": null,
     "policy_term_max_years": null,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
+    "ppt_options": [
+     "Single",
+     "Limited 5",
+     "Limited 10",
+     "Limited 15",
+     "Limited 20",
+     "Limited 25",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly",
+     "Single"
+    ],
     "min_annual_premium_inr": null,
     "min_single_premium_inr": null,
     "max_premium_text": null,
@@ -932,38 +981,46 @@
     "notes": null
    },
    "benefits": {
-    "death": null,
-    "maturity": null,
+    "death": "Higher of SA or fund value, minimum 105% of premiums.",
+    "maturity": "Fund value.",
     "survival_income": null,
-    "guaranteed": null,
+    "guaranteed": false,
     "return_of_premium": null,
     "loan": null,
-    "partial_withdrawal": null,
+    "partial_withdrawal": true,
     "other": null
    },
    "category_details": {
     "term": null,
-    "ulip": null,
+    "ulip": {
+     "funds_count": 8,
+     "loyalty_additions": "Loyalty benefit from year 6 plus 1% profit booster every 5th year from year 10"
+    },
     "savings": null,
     "annuity": null,
     "health": null
    },
-   "key_features": [],
+   "key_features": [
+    "Eight funds, unlimited free switches",
+    "Loyalty additions from year 6",
+    "Three automated portfolio strategies",
+    "Optional ADB and TPD riders"
+   ],
    "riders_available": [],
    "online_purchase": null,
    "channels": [],
    "tax_benefits": null,
-   "description": "Unit-linked wealth plan; specs not yet retrieved.",
+   "description": "ULIP with loyalty additions and automated portfolio strategies for wealth building.",
    "urls": {
     "product_page": null,
-    "brochure": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/all-product-related-documents/brochures/individual/indiafirst-life-wealth-maximizer-plan/wealth-maximiser-brochure-v05.pdf.coredownload.inline.pdf"
+    "brochure": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/wealth-maximizer-document-policy.pdf.coredownload.inline.pdf"
    },
    "sources": [
-    "https://www.indiafirstlife.com/download-forms/brochures",
-    "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/wealth-maximizer-document-policy.pdf.coredownload.inline.pdf"
+    "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/wealth-maximizer-document-policy.pdf.coredownload.inline.pdf",
+    "https://www.unionbankofindia.bank.in/en/listing/india-first-life-insurance-company-limited-"
    ],
-   "completeness": "list-only",
-   "last_verified": "2026-10-28"
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
   },
   {
    "uin": "143N054V05",
@@ -3563,7 +3620,170 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-10-28"
+  },
+  {
+   "uin": "143N054V06",
+   "name": "IndiaFirst Life Long Guaranteed Income Plan",
+   "segment": "Individual",
+   "category": "Savings - Non-Par",
+   "plan_structure": "Guaranteed Income",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Savings"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Definite Income",
+     "summary": "Guaranteed income for 20 or 30 years"
+    },
+    {
+     "name": "Whole of Life Income",
+     "summary": "Guaranteed income to age 99"
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 8,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 15,
+    "whole_life": null,
+    "ppt_options": [
+     "Limited 5",
+     "Limited 6",
+     "Limited 7",
+     "Limited 8",
+     "Limited 10",
+     "Limited 12"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "PPT/term combos 5/10 to 12/15"
+   },
+   "benefits": {
+    "death": "Higher of sum assured (age-based multiple of annual premium) or 105% of premiums paid; income continues.",
+    "maturity": "Return of 100-115% of premiums at end of income period.",
+    "survival_income": "Guaranteed income as % of annual premium for 20/30 years or to age 99.",
+    "guaranteed": true,
+    "return_of_premium": true,
+    "loan": true,
+    "partial_withdrawal": false,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": {
+     "payout_type": "Income",
+     "income_duration": "20 or 30 years, or to age 99",
+     "bonus_type": "None"
+    },
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Choice of fixed-period or lifelong guaranteed income",
+    "Premiums returned (100-115%) at the end",
+    "Income can be commuted to a lump sum",
+    "Loans up to 90% of surrender value",
+    "Four optional riders"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Non-par guaranteed income plan for long-horizon or lifelong income needs.",
+   "urls": {
+    "product_page": null,
+    "brochure": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-long-guaranteed-income-plan-policy-document.pdf.coredownload.inline.pdf"
+   },
+   "sources": [
+    "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-long-guaranteed-income-plan-policy-document.pdf.coredownload.inline.pdf"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "uin": "143N055V02",
+   "name": "IndiaFirst Group Loan Protect Plan",
+   "segment": "Group",
+   "category": "Credit Life",
+   "plan_structure": "Group Scheme",
+   "sub_category": null,
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Protection"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": null
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Group credit life cover for lenders' borrowers.",
+   "urls": {
+    "product_page": null,
+    "brochure": null
+   },
+   "sources": [
+    "https://www.unionbankofindia.bank.in/en/listing/india-first-life-insurance-company-limited-"
+   ],
+   "completeness": "list-only",
+   "last_verified": "2026-12-21"
   }
  ],
- "notes": "Inventory from insurer brochures page (36 current items; page shows NO UINs), FY2023-24 product-performance disclosure (UINs for 8 products), Bank of Baroda partner listing, policy documents, press coverage; InsuranceDekho (old list) only for legacy names. Status rule: on current brochures page = Active; only in withdrawn-products folder or only in old aggregator list = Withdrawn (inferred, verify). Withdrawn listing page URL not found; withdrawn PDFs sit under /content/dam/ifliwebsite/in/en/download-center/all-product-related-documents/withdrawn-products/. Many UINs missing because listing pages omit them: refresh should read UINs from brochures/policy documents. Unverified status: Life Plan 143N007V03 (a copy also sits in withdrawn folder), Protect Shield Plan 143N074V01 (not on brochures page), Guaranteed Benefit / Cash Back / Smart Pay / Fortune Plus / Saral Bachat Bima (partner-bank or FY24 disclosure only), ADB rider (non-linked) brochure sits in withdrawn folder. PMJJBY participation not verified."
+ "notes": "Inventory from insurer brochures page (36 current items; page shows NO UINs), FY2023-24 product-performance disclosure (UINs for 8 products), Bank of Baroda partner listing, policy documents, press coverage; InsuranceDekho (old list) only for legacy names. Status rule: on current brochures page = Active; only in withdrawn-products folder or only in old aggregator list = Withdrawn (inferred, verify). Withdrawn listing page URL not found; withdrawn PDFs sit under /content/dam/ifliwebsite/in/en/download-center/all-product-related-documents/withdrawn-products/. Many UINs missing because listing pages omit them: refresh should read UINs from brochures/policy documents. Unverified status: Life Plan 143N007V03 (a copy also sits in withdrawn folder), Protect Shield Plan 143N074V01 (not on brochures page), Guaranteed Benefit / Cash Back / Smart Pay / Fortune Plus / Saral Bachat Bima (partner-bank or FY24 disclosure only), ADB rider (non-linked) brochure sits in withdrawn folder. PMJJBY participation not verified. | 2026-12-21 deep check: no official UIN list found; Union Bank distributor page (undated) shows newer versions 143N056V07 (Guaranteed Benefit), 143N024V05 (Cash Back), 143N051V04 (Smart Pay), 143N065V03 (Fortune Plus) — confirm on official documents."
 }

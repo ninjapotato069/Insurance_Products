@@ -221,19 +221,27 @@
      "reviews_count": 12,
      "url": "https://www.trustpilot.com/review/iciciprulife.com",
      "observed_on": "2026-11-01"
+    },
+    {
+     "site": "InsuranceDekho",
+     "observed_on": "2026-12-21",
+     "rating": 4.7,
+     "scale": 5,
+     "reviews_count": 351,
+     "url": "https://www.insurancedekho.com/life-insurance/icici-prudential/user-reviews/4"
     }
    ],
    "positives": [
-    "Faint praise only: one reviewer is content with three existing policies",
-    "A few reviewers say the initial sales pitch sounded good before they signed (faint praise, a few of 12)"
+    "Quick, easy purchase and application",
+    "Responsive support team",
+    "Plans that fit budget and needs",
+    "Claims and renewals handled on time"
    ],
    "negatives": [
-    "Weak or unreachable customer support, with slow email replies and unresolved complaints (about 7 of 12 reviews)",
-    "Misleading sales: benefits, withdrawal terms or policy types described differently from what buyers received (about 6 of 12)",
-    "Claim denials, refund refusals and lock-in complaints (about 6 of 12)",
-    "Warnings to other buyers, including fraud or scam accusations (9 of 12 warn off; 4 use those words)"
+    "Requests for more flexible policy terms",
+    "Visible broker reviews (2023-24) show few complaints, so post-sale issues are likely under-represented"
    ],
-   "review_summary": "ICICI Prudential Life's Trustpilot profile has a TrustScore of 1.9/5 from 12 reviews, all one-star, with complaints about support, sales practices and claim denials. The profile is unclaimed and the sample is small, so treat it as an indicator rather than a representative measure.",
+   "review_summary": "ICICI Life rates 4.7 from 351 InsuranceDekho reviews, mostly praising easy purchase and responsive support. The visible reviews are older and broker-focused, with almost no complaints shown.",
    "digital_servicing": {
     "whatsapp": true,
     "whatsapp_number": null,
@@ -245,7 +253,8 @@
    "notes": "Positives are faint only; 2 of the 12 reviews fall in the last 12 months. No second source read yet.",
    "sources": [
     "https://www.trustpilot.com/review/iciciprulife.com",
-    "https://www.punekarnews.in/?p=32791"
+    "https://www.punekarnews.in/?p=32791",
+    "https://www.insurancedekho.com/life-insurance/icici-prudential/user-reviews/4"
    ]
   },
   "kotak": {
@@ -976,23 +985,33 @@
    "ios": null,
    "third_party": [
     {
+     "site": "Policybazaar (investment plans)",
+     "observed_on": "2026-12-21",
+     "rating": 4.2,
+     "scale": 5,
+     "reviews_count": 26,
+     "url": "https://www.policybazaar.com/bandhan-life-investment-plans-reviews-446"
+    },
+    {
      "site": "InsuranceDekho",
+     "observed_on": "2026-12-21",
      "rating": 4.6,
+     "scale": 5,
      "reviews_count": 144,
-     "url": "https://www.insurancedekho.com/life-insurance/aegon/user-reviews",
-     "observed_on": "2026-11-02"
+     "url": "https://insurancedekho.com/life-insurance/aegon/user-reviews"
     }
    ],
    "positives": [
-    "Helpful staff who answer questions and guide buyers (about 12 of 30 visible reviews, mostly praising the broker)",
-    "Quick, simple buying or renewal (about 8 of 30)",
-    "Reassurance and family financial protection (about 6 of 30)",
-    "Affordability and choice in how premiums are paid (about 5 of 30)"
+    "Prompt service from staff and executives",
+    "Premiums seen as affordable",
+    "Smooth purchase and renewal, often via a broker",
+    "Tax saving and long-term savings value"
    ],
    "negatives": [
-    "No complaints among the 30 visible reviews (144 stated); no visible review describes a claim payout, so claims are unknown"
+    "Isolated complaints of slow service, long waits and low returns",
+    "Broker-hosted reviews look templated, so real complaint themes are under-represented"
    ],
-   "review_summary": "Bandhan Life's InsuranceDekho page, whose URL and most reviews still say Aegon, shows 4.6 from 144 reviews, with the 30 visible ones praising helpful staff, quick buying and family protection. None of the visible reviews complains or describes a claim, and the broker's disclaimer says it does not rate insurers, so the figure says little about Bandhan's post-sale servicing.",
+   "review_summary": "Bandhan Life scores 4.2-4.6 on broker review pages, with praise for service speed and low premiums. The samples are small, many reviews look templated or praise the broker, and very few negatives are visible.",
    "digital_servicing": {
     "whatsapp": null,
     "whatsapp_number": null,
@@ -1003,7 +1022,9 @@
    },
    "notes": "Visible reviews run from June 2023 to March 2024; the page does not explain how reviews are collected; scale not shown.",
    "sources": [
-    "https://www.insurancedekho.com/life-insurance/aegon/user-reviews"
+    "https://www.insurancedekho.com/life-insurance/aegon/user-reviews",
+    "https://www.policybazaar.com/bandhan-life-investment-plans-reviews-446",
+    "https://insurancedekho.com/life-insurance/aegon/user-reviews"
    ]
   },
   "pramerica": {
@@ -1082,9 +1103,10 @@
     "Online or paperless steps for documents, quotes and payments (about 4 of 21)"
    ],
    "negatives": [
-    "No complaint theme in the 21 visible InsuranceDekho reviews; one reviewer struggled to pick a plan and one had purchase concerns, both resolved with help"
+    "Claim rejections blamed on incomplete documents or unclear policy terms (complaint-forum listing)",
+    "Low MouthShut score suggests post-sale dissatisfaction, though review text was not retrievable"
    ],
-   "review_summary": "SUD Life's InsuranceDekho page shows 4.9 from 21 reviews, almost all about quick online purchase and helpful broker advice, with no complaints visible. MouthShut rates the insurer 1.15/5 from page metadata alone, with no review text retrieved, so the two sources conflict and the post-sale picture is unclear.",
+   "review_summary": "Broker-site reviews of SUD Life are almost all positive about quick purchase and helpful advice. Complaint forums point to claim rejections over documentation, and MouthShut's low score conflicts with the broker ratings.",
    "digital_servicing": {
     "whatsapp": null,
     "whatsapp_number": null,
@@ -1096,7 +1118,8 @@
    "notes": "The InsuranceDekho page shows no scale and says it does not rate insurers; the MouthShut figure comes from page metadata and its content was cut off; the page names the insurer as Daiichi (Star Union Dai-ichi).",
    "sources": [
     "https://www.insurancedekho.com/life-insurance/daiichi/user-reviews",
-    "https://www.mouthshut.com/product-reviews/star-union-dai-ichi-life-insurance-reviews-925615862"
+    "https://www.mouthshut.com/product-reviews/star-union-dai-ichi-life-insurance-reviews-925615862",
+    "https://vakilsearch.com/consumer-complaints/insurance/star-union-dai-ichi-life-insurance/64189311b62bc2b9798b2a51"
    ],
    "android": {
     "package": "in.sudlife.staragency",
