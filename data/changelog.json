@@ -1160,5 +1160,14 @@
   "details": "Official policy document now carries 143N054V06; replaces V05.",
   "source": "https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/download-center/others/indiafirst-life-long-guaranteed-income-plan-policy-document.pdf.coredownload.inline.pdf",
   "status": "done"
+ },
+ {
+  "id": "2026-12-21-aviva-rating-ios",
+  "date": "2026-12-21",
+  "company_id": "aviva",
+  "type": "rating_change",
+  "title": "iOS app rating 4.97 → 4.84",
+  "source": "https://apps.apple.com/in/app/aviva-wellness360/id6753971268?uo=4",
+  "status": "done"
  }
 ]
