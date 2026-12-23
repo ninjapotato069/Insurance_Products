@@ -6,10 +6,10 @@
     "package": "com.lic.liccustomer",
     "app_name": "LIC Digital",
     "rating": 4.18,
-    "ratings_count": 365482,
+    "ratings_count": 365483,
     "installs": "10,000,000+",
     "last_updated": "2026-11-30",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.lic.liccustomer"
    },
    "ios": {
@@ -17,7 +17,7 @@
     "app_name": "LIC Digital",
     "rating": 4.7,
     "ratings_count": 130981,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/lic-digital/id1324159013?uo=4"
    },
    "third_party": [
@@ -81,15 +81,15 @@
     "ratings_count": 72,
     "installs": "10,000+",
     "last_updated": "2026-11-25",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.hdfc.lifereward.hdfc_lifereward"
    },
    "ios": {
     "app_id": "900441427",
     "app_name": "HDFC Life Insurance App",
-    "rating": 4.3,
-    "ratings_count": 7297,
-    "observed_on": "2026-12-22",
+    "rating": 4.29,
+    "ratings_count": 7359,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/hdfc-life-insurance-app/id900441427?uo=4"
    },
    "third_party": [
@@ -138,18 +138,18 @@
     "package": "com.maxlifeinsurance.www.twa",
     "app_name": "Axis Max life Insurance",
     "rating": 4.72,
-    "ratings_count": 12639,
+    "ratings_count": 12677,
     "installs": "1,000,000+",
     "last_updated": "2026-12-15",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.maxlifeinsurance.www.twa"
    },
    "ios": {
     "app_id": "6447048056",
     "app_name": "Axis Max Life Insurance",
     "rating": 4.78,
-    "ratings_count": 9420,
-    "observed_on": "2026-12-22",
+    "ratings_count": 9433,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/axis-max-life-insurance/id6447048056?uo=4"
    },
    "third_party": [
@@ -199,18 +199,18 @@
     "package": "com.ipru.iciciprulife.customer.release",
     "app_name": "ICICI Life Insurance App",
     "rating": 4.62,
-    "ratings_count": 109097,
+    "ratings_count": 109170,
     "installs": "1,000,000+",
-    "last_updated": "2026-12-21",
-    "observed_on": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.ipru.iciciprulife.customer.release"
    },
    "ios": {
     "app_id": "1495618064",
     "app_name": "ICICI Life Insurance App",
     "rating": 4.71,
-    "ratings_count": 30297,
-    "observed_on": "2026-12-22",
+    "ratings_count": 30334,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/icici-life-insurance-app/id1495618064?uo=4"
    },
    "third_party": [
@@ -261,11 +261,11 @@
    "android": {
     "package": "com.wyh.happyyou",
     "app_name": "HappyYou by Kotak Life",
-    "rating": 4.5,
-    "ratings_count": 4730,
+    "rating": 4.49,
+    "ratings_count": 4752,
     "installs": "1,000,000+",
     "last_updated": "2026-11-25",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.wyh.happyyou"
    },
    "third_party": [
@@ -301,9 +301,9 @@
    "ios": {
     "app_id": "1501295010",
     "app_name": "KLI Boost 360",
-    "rating": 4.64,
+    "rating": 4.63,
     "ratings_count": 1367,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/kli-boost-360/id1501295010?uo=4"
    }
   },
@@ -315,7 +315,7 @@
     "ratings_count": 358,
     "installs": "100,000+",
     "last_updated": "2026-09-16",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.bsli.servicebuddy"
    },
    "ios": null,
@@ -365,8 +365,8 @@
     "app_id": "1634923478",
     "app_name": "Tata AIA Life Insurance",
     "rating": 4.68,
-    "ratings_count": 31796,
-    "observed_on": "2026-12-22",
+    "ratings_count": 31835,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/tata-aia-life-insurance/id1634923478?uo=4"
    },
    "third_party": [
@@ -428,7 +428,7 @@
     "app_name": "SBI Life Smart Care",
     "rating": 3.55,
     "ratings_count": 740,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/sbi-life-smart-care/id1627221447?uo=4"
    },
    "third_party": [
@@ -484,19 +484,19 @@
    "android": {
     "package": "com.bajaj.life",
     "app_name": "Bajaj Life Insurance",
-    "rating": 4.28,
-    "ratings_count": 2012,
-    "installs": "500,000+",
+    "rating": 4.33,
+    "ratings_count": 2027,
+    "installs": "1,000,000+",
     "last_updated": "2026-12-06",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.bajaj.life"
    },
    "ios": {
     "app_id": "6749006543",
     "app_name": "Bajaj Life Insurance",
-    "rating": 3.68,
-    "ratings_count": 321,
-    "observed_on": "2026-12-22",
+    "rating": 3.69,
+    "ratings_count": 323,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/bajaj-life-insurance/id6749006543?uo=4"
    },
    "third_party": [
@@ -540,15 +540,15 @@
     "ratings_count": 460,
     "installs": "50,000+",
     "last_updated": "2026-10-09",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.pmli.crmnext"
    },
    "ios": {
     "app_id": "1483018010",
     "app_name": "khUshi",
     "rating": 4.63,
-    "ratings_count": 3201,
-    "observed_on": "2026-12-22",
+    "ratings_count": 3208,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/khushi/id1483018010?uo=4"
    },
    "third_party": [
@@ -586,11 +586,11 @@
    "android": {
     "package": "com.rnlicustomer.app",
     "app_name": "INLIC Customer Connect App",
-    "rating": 4.11,
-    "ratings_count": 961,
+    "rating": 4.14,
+    "ratings_count": 963,
     "installs": "100,000+",
     "last_updated": "2026-12-10",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.rnlicustomer.app"
    },
    "ios": {
@@ -598,7 +598,7 @@
     "app_name": "INLIC Customer Connect App",
     "rating": 3.42,
     "ratings_count": 138,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/inlic-customer-connect-app/id6499210554?uo=4"
    },
    "third_party": [
@@ -640,7 +640,7 @@
     "app_name": "Aviva Wellness360",
     "rating": 4.84,
     "ratings_count": 32,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/aviva-wellness360/id6753971268?uo=4"
    },
    "third_party": [
@@ -719,7 +719,7 @@
     "app_name": "Shrimithra",
     "rating": 2.4,
     "ratings_count": 30,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/shrimithra/id6751533161?uo=4"
    },
    "third_party": [
@@ -757,10 +757,10 @@
     "package": "com.svs.slic",
     "app_name": "SHRIMITHRA",
     "rating": 3.2,
-    "ratings_count": 4453,
+    "ratings_count": 4454,
     "installs": "500,000+",
     "last_updated": "2026-12-04",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.svs.slic"
    }
   },
@@ -771,7 +771,7 @@
     "app_name": "Bharti AXA Life",
     "rating": 3.06,
     "ratings_count": 52,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/bharti-axa-life/id6448939346?uo=4"
    },
    "third_party": [
@@ -819,11 +819,11 @@
    "android": {
     "package": "com.fgli",
     "app_name": "GC Life",
-    "rating": 2.86,
-    "ratings_count": 1027,
+    "rating": 2.82,
+    "ratings_count": 1028,
     "installs": "100,000+",
     "last_updated": "2026-12-08",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.fgli"
    },
    "ios": {
@@ -831,7 +831,7 @@
     "app_name": "GC Life",
     "rating": 2,
     "ratings_count": 24,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/gc-life/id1524802982?uo=4"
    },
    "third_party": [
@@ -875,7 +875,7 @@
     "ratings_count": 51,
     "installs": "5,000+",
     "last_updated": "2026-12-21",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.afli.ace"
    },
    "ios": {
@@ -883,7 +883,7 @@
     "app_name": "Ageas Federal Life Insurance",
     "rating": 4,
     "ratings_count": 8,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/ageas-federal-life-insurance/id6756178483?uo=4"
    },
    "third_party": [
@@ -926,15 +926,15 @@
     "ratings_count": null,
     "installs": "500+",
     "last_updated": null,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.canarahsbclife.quickbi"
    },
    "ios": {
     "app_id": "1637840399",
     "app_name": "Canara HSBC Life",
     "rating": 4.54,
-    "ratings_count": 3630,
-    "observed_on": "2026-12-22",
+    "ratings_count": 3634,
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/canara-hsbc-life/id1637840399?uo=4"
    },
    "third_party": [
@@ -1035,7 +1035,7 @@
     "ratings_count": 10,
     "installs": "1,000+",
     "last_updated": "2026-12-07",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.pramericasuperapp"
    },
    "ios": null,
@@ -1077,7 +1077,7 @@
     "app_name": "You Matter - By SUD Life",
     "rating": 4.16,
     "ratings_count": 25,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/you-matter-by-sud-life/id1636868769?uo=4"
    },
    "third_party": [
@@ -1128,7 +1128,7 @@
     "ratings_count": null,
     "installs": "1,000+",
     "last_updated": null,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=in.sudlife.staragency"
    }
   },
@@ -1140,7 +1140,7 @@
     "ratings_count": 107,
     "installs": "50,000+",
     "last_updated": "2026-09-10",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=com.ifl.gclplusbob"
    },
    "ios": {
@@ -1148,7 +1148,7 @@
     "app_name": "IndiaFirst Life - BOB",
     "rating": 5,
     "ratings_count": 3,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://apps.apple.com/in/app/indiafirst-life-bob/id6503947273?uo=4"
    },
    "third_party": [
@@ -1199,7 +1199,7 @@
     "ratings_count": 6,
     "installs": "5,000+",
     "last_updated": null,
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=in.geogo.kriyam.fs.two"
    },
    "ios": null,
@@ -1311,11 +1311,11 @@
    "android": {
     "package": "src.com.dop",
     "app_name": "India Post Mobile Banking",
-    "rating": 3.25,
-    "ratings_count": 15205,
+    "rating": 3.26,
+    "ratings_count": 15213,
     "installs": "10,000,000+",
     "last_updated": "2026-11-04",
-    "observed_on": "2026-12-22",
+    "observed_on": "2026-12-23",
     "source": "https://play.google.com/store/apps/details?id=src.com.dop"
    },
    "ios": null,

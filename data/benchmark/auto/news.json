@@ -3,18 +3,18 @@
   "bajaj": {
    "items": [
     {
-     "title": "Bajaj Life Insurance Launches Focused Midcap Growth Fund",
-     "outlet": "Cafemutual",
-     "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYW16a193RUpNWW1WWHkyUFdFSUptWUlNVTFhdnZZVElzeTF5S1BPblNuaUM0cldhS2wweERzNkpMWlE4czQtQlh5TnFyNGc0YzJwb1gtWWtYM1cteHZITWlkbWR3M2FjUC15VG9QMlZfczZNcjJJRGVhTTA0RGhCYlNpdW03WjN6bDh2VXdWRjFPbHpRRXJKeUhRVGFNX3NNekE?oc=5",
-     "theme": "Launch"
-    },
-    {
      "title": "Bajaj Allianz Life looks at new bank tie-ups to foster growth",
      "outlet": "Elets BFSI",
      "date": "2026-12-18",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVEtwZG52N2RiZWI5TFlwaGl4NFd1S2hTUlNOTU5nVmZUbEZiUkNKXzJxNTVsQWF4by16Uk9MczVCRHZycmQ1cnR0aFo4cTZSQ2xOU19VSmRQMTc4c0hOMW54ajd4QmZwcmRlREhWVnZEZGNuQWVOVXNTTVI2NHRRWTFvYUN0UWpmaEVpbXItZzhpcjF3N0E?oc=5",
      "theme": "Partnership"
+    },
+    {
+     "title": "Bajaj Life Insurance Launches Focused Midcap Growth Fund",
+     "outlet": "Cafemutual",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYW16a193RUpNWW1WWHkyUFdFSUptWUlNVTFhdnZZVElzeTF5S1BPblNuaUM0cldhS2wweERzNkpMWlE4czQtQlh5TnFyNGc0YzJwb1gtWWtYM1cteHZITWlkbWR3M2FjUC15VG9QMlZfczZNcjJJRGVhTTA0RGhCYlNpdW03WjN6bDh2VXdWRjFPbHpRRXJKeUhRVGFNX3NNekE?oc=5",
+     "theme": "Launch"
     },
     {
      "title": "Bajaj Life Insurance launches focused midcap growth fund through ULIPs; NFO opens December 17",
@@ -514,7 +514,7 @@
      "theme": "Digital"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 33,
    "themes_30d": {
     "Launch": 14,
@@ -525,25 +525,32 @@
     "Results": 1,
     "Digital": 1
    },
-   "share_of_voice_pct": 2.85,
+   "share_of_voice_pct": 2.77,
    "status": "ok"
   },
   "lic": {
    "status": "ok",
    "items": [
     {
+     "title": "LICI Share Price Falls 2.16% in Latest Trade",
+     "outlet": "Univest",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVFJclZjT2swVURxT2VUSWFrTVg2bk1TT1lEa2M4TU5VSjFzWkhzYzUxWGZiZElGZlEzT1Q4aWhIdDJLX1Z1bHJoQl9mdFZKMHJiOTVRU2NWS192T0c0dGY5dWZ1WnU1Y0I3YkNMNDJIWjNTODJIaEE0dllIMWZxQjBPOW9GSHI2X3F4a0ZUZjI1SkNrZlc4?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "LIC employees stage dharna",
+     "outlet": "The Hans India",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDV6dGdSeC0wY2dLNVZ0X3dVdnh5blpyeGtleVJPWk9vMXlvTjdDWmkzZjJaNGhaVlpheTVEc1hBLVhIWTZrV2JjNkVEVFVvNEt6cFc1d25tNFh4bVNYbjV4azJ0VU5jdnRBb241NVIwMVBRQ20tRnBnMGQ0ZDZkRVg4ZE4tMHNXM0hZaVFoRkrSAZYBQVVfeXFMUFhlbFlVenJLM1dsUlk5Z2R0Vy1Qa2lZRWMzZlNTN1RvMGZIZWg0SUQ5SExPM0F0bnd5WXZrTWlfc0Rha3JWT2NJbUVENHdtYW9iS0huZ2ZIQlZlR05KRDVNNjVhUllkdUp2RVZoTmtXWnRwVFhqdWpjSVhGUXBsUFpCLUFjd05iaXd2N2Q2b1NGQ1pPaWt3?oc=5",
+     "theme": "Other"
+    },
+    {
      "title": "LIC Share Sale Drives Disinvestment to ₹60,262 Crore, Highest Since 2018–19",
      "outlet": "Industry Odisha",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMm96c3hyS19UUmZhV3haNnVhalVZZkt6cmVGRXd6WHRpWnlSM0xNZEg5OGt4VElURFM4X0ZWbnRLQVlsWENVeW5BZ0x6d3FBVFNDeTRrQmY4Y1BQLUxBcV80clJHRHFRVVNobndHa1g4TXNUbUFHQk45ZGZzOXN0YXExRjR2T2FwV0ZvMTBJSWVSdkRVSG5idnVVM2JWb2dRV2drRnJydkRWT0FseGRPbHdJZw?oc=5",
      "theme": "Deal & capital"
-    },
-    {
-     "title": "LIC Approves 1:1 Bonus Share Issue and Director Appointments",
-     "outlet": "scanx.trade",
-     "date": "2026-12-19",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWhHR3h1R1JhTUFEM21CbENMN25kdGVQaENiNFJkTnpXR2YtaUZBbzdwSFoyUHl5SHh6LV9XdWdtTS05UkFLLVFvc1g0XzIxeDdudHZSMXA4d040eUVjU3o4SVp6UHBteEpad2I3WUVnaGNLOWJUMmtoMnE3bEY2Q3cySC1fZXJxMUd6RFVUQi1KTnBxSXEtazM2NHZEdHdpVGJhWUFRNmlYZlAwM1JZNUlfTjExb2JjX3hBRl9ZVGZqX2ZBa1BNeldobGVhb1pFQUtUOUVXYzdSUQ?oc=5",
-     "theme": "People"
     },
     {
      "title": "LIC Q1 Results: Net VNB surges 61% YoY to ₹3,136 crore",
@@ -558,6 +565,13 @@
      "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxMDdTQnctaTlFLW5BejRiZmdFNHc1RlVDTjZxdUZFMDBnSUxKMWg3eEV0Y3BnQnM0Z1Q2b0VHa0k2ZDJjOEVXSENKTzczV2ZGLWF2TVVhYVRHZHhFUW1QM0I2NHNMRVg4R09STUp5UUozdw?oc=5",
      "theme": "Launch"
+    },
+    {
+     "title": "LIC Approves 1:1 Bonus Share Issue and Director Appointments",
+     "outlet": "scanx.trade",
+     "date": "2026-12-19",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWhHR3h1R1JhTUFEM21CbENMN25kdGVQaENiNFJkTnpXR2YtaUZBbzdwSFoyUHl5SHh6LV9XdWdtTS05UkFLLVFvc1g0XzIxeDdudHZSMXA4d040eUVjU3o4SVp6UHBteEpad2I3WUVnaGNLOWJUMmtoMnE3bEY2Q3cySC1fZXJxMUd6RFVUQi1KTnBxSXEtazM2NHZEdHdpVGJhWUFRNmlYZlAwM1JZNUlfTjExb2JjX3hBRl9ZVGZqX2ZBa1BNeldobGVhb1pFQUtUOUVXYzdSUQ?oc=5",
+     "theme": "People"
     },
     {
      "title": "LIC launches New Bima Jyoti savings plan for domestic market",
@@ -602,18 +616,18 @@
      "theme": "Other"
     },
     {
+     "title": "Sabarimala Devotees to Get ₹2 Lakh Life Insurance Cover for the First Time: LIC Introduces New Scheme",
+     "outlet": "LiveChennai",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WV0hHdmswYnMwUHNsb0w5NjBRclBIQnhBckVXaS1TUUU3WUxLM2tLV2hWbVNxc3Q3MTVlNjR3bTBRN204ZDZxbUpjRG5QbXFaR2U3ekJIeFl2X3JLY3FOdE1CNEQ4WkxINkhKU21wcUNVdw?oc=5",
+     "theme": "Launch"
+    },
+    {
      "title": "Top 10 Best Insurance Companies In India In 2027",
      "outlet": "Inventiva",
      "date": "2026-12-16",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFlrSE1odVJ3M3dWajZhUHAwbzYtSjBFLVU0WlpkTlJWc2lSbVJpY3pYenVzNjlTWFprWU1PeXZsOFhRbDhtQmk2UlVtZTM0eDlPZk1pRXFVS0Utc0oyWUIwSk1PY3oxR0JnR2w4ajN5aWN1QTgtSDE4c2NvVm8zVnVYaTZjQ0t6cWZmMw?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "Sabarimala Devotees to Get ₹2 Lakh Life Insurance Cover for the First Time: LIC Introduces New Scheme",
-     "outlet": "LiveChennai",
-     "date": "2026-12-16",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BU3FFUmlHa1N5OUExdlI1bGREV1c3d3FjVnRUWUROSVhPeF9BY1lOZllGSnFkdkJ3Zm41cUtRa01uMlR4SElZd3RySlFZc2wzZG0yaGJ4dWJ1UzZNQTZaTFEyNzNyYXl6ME12Ym9jQ2xJQQ?oc=5",
-     "theme": "Launch"
     },
     {
      "title": "LIC loses over 27,000 individual agents as exits outpace additions while life insurers add 7.48 lakh individ..",
@@ -623,18 +637,18 @@
      "theme": "Other"
     },
     {
-     "title": "Failure To Meet Performance Standards During Covid-19 Pandemic: Tripura High Court Quashes LIC Officer's...",
-     "outlet": "Live Law",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTUc0eFpScC1oSjBnTVM2djM0SDZfRHJjOWNLY1dXbTFrR3YybF95TWlGcmR4RUIwakF3Snhfc1FaeDBiNU1DTU8zM0VWQ250ZFh0VkIyS3ZWWDBETFV6amVCVnFJYTlUbG5GWUxrc1Y0ZlJPNlRYcW5aNGpaWDdaZ19tdzFZaGNfVS1mRnk3RUVlM0wtcndpQmhLeVZQbmZSbzFyQWh1ajc3VDJfRFJQOFRwQ3RzZFFFb2V3dmN2LVNkVU5LeE9scUhEN3EwcmY1TklmUHAxYm1JVDR0eHllOWl1Q2Y2bzJpRlp4dEpEWUVPUDlpdkc4WGdqM1ZoZ1VkUmpISdIBigJBVV95cUxQMkE5S2pWMXh2bGsxd3RBYWZ4cDJzN2R5LXRVZkRreGx0OEtldmVWLWR3NUlGUlR2LWthd2VCWGdRTUp0d3RNVkVmVkxpc0FIS3JGQ1JUTE1QbmJoUHEzczBad0VTNzgxRWdoOGY2MDU5YjUwODVjX1RfN0JYVUN6U0owTjI4b2ZEU0lsOUN5Zjc3VFpEb2VMZjNaeE9fOXpSMEVMWlh0U0REa1h3dFBGXzRFaEJ0V2pjbWxFa01NSXVKS0NhVnJaRnhldy1Nd0x1TjJiVGl2c1ZhTktkOUhEMm9udTZxdHF5eldWNHVNWk9BTkdKbFBTbElCcFgzaElraFpQUUtMajdvQQ?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "High Court of Karnataka Dismisses LIC Appeal Against Appointment Direction in Service Matter — No Interference with Single Judge Order for Appointment Against Permanent Vacancy",
      "outlet": "Lawtext",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LazhnWWkyem1kUFdIQWhBZ0lzZ0drUmtwQ2h4dTJYTEgxVjV6dngzc2psbjd0Q2VLdXgtc0N4eV9qLXVJVndRbW80dHFKOXlrQktQVDJFdTNiS19SMnZ6UlNIazhwdw?oc=5",
      "theme": "People"
+    },
+    {
+     "title": "Failure To Meet Performance Standards During Covid-19 Pandemic: Tripura High Court Quashes LIC Officer's...",
+     "outlet": "Live Law",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTUc0eFpScC1oSjBnTVM2djM0SDZfRHJjOWNLY1dXbTFrR3YybF95TWlGcmR4RUIwakF3Snhfc1FaeDBiNU1DTU8zM0VWQ250ZFh0VkIyS3ZWWDBETFV6amVCVnFJYTlUbG5GWUxrc1Y0ZlJPNlRYcW5aNGpaWDdaZ19tdzFZaGNfVS1mRnk3RUVlM0wtcndpQmhLeVZQbmZSbzFyQWh1ajc3VDJfRFJQOFRwQ3RzZFFFb2V3dmN2LVNkVU5LeE9scUhEN3EwcmY1TklmUHAxYm1JVDR0eHllOWl1Q2Y2bzJpRlp4dEpEWUVPUDlpdkc4WGdqM1ZoZ1VkUmpISdIBigJBVV95cUxQMkE5S2pWMXh2bGsxd3RBYWZ4cDJzN2R5LXRVZkRreGx0OEtldmVWLWR3NUlGUlR2LWthd2VCWGdRTUp0d3RNVkVmVkxpc0FIS3JGQ1JUTE1QbmJoUHEzczBad0VTNzgxRWdoOGY2MDU5YjUwODVjX1RfN0JYVUN6U0owTjI4b2ZEU0lsOUN5Zjc3VFpEb2VMZjNaeE9fOXpSMEVMWlh0U0REa1h3dFBGXzRFaEJ0V2pjbWxFa01NSXVKS0NhVnJaRnhldy1Nd0x1TjJiVGl2c1ZhTktkOUhEMm9udTZxdHF5eldWNHVNWk9BTkdKbFBTbElCcFgzaElraFpQUUtMajdvQQ?oc=5",
+     "theme": "Other"
     },
     {
      "title": "LIC Shares In Focus As Nirmal Bang Initiates Coverage, Sees Up To 35% Upside; Check Target Price",
@@ -735,20 +749,6 @@
      "theme": "Deal & capital"
     },
     {
-     "title": "S'pore's GIC, LIC Step in as Anchors",
-     "outlet": "TradingView",
-     "date": "2026-12-11",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1hOYndZU1NpTFFzVWEzdThZVVhFUm5QRm1wb2lhcGl6VTlEXzlkNGw5RkdDVWRFcjVBeVNONll2NkFOSHAxaUhPWF9SM2FUanF5QkdENW5seWZNRElJTWRiYXZwUWhnRXUwUGZuWjFrWUZFbDJ0TGZWRUdReG5sYXNxcVBqUGpzWVJoTGt6N3ljUFhnejZ3?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year",
-     "outlet": "CNBC TV18",
-     "date": "2026-12-11",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTNiMHl1STU5cnhSdlYtOE1PUjN4YkZDcUVBdGpGaHNUaUU2WjB6dmY5RnpUQ0VUT0JBUG5qNEZOakZVSHpFdTNsOGVQM0dDeExHOU50MGpYNkVSV18wa0FJdFU2dXBXM2g1cm1VMi1tWHNCVjV5eHB6RUkzSjVTN0Q0Q0dESlgxLTd6V3E0dDZnZG1XdUphUU1lVzJCY1N0Szk2T2NZcC1GN1M5YzBhQVU3QTJTbjdtZFJhcDgwdDh0WHZmamfSAcsBQVVfeXFMT21tSVAyMk1KQkV6VWljcFIyaU1ULTRZTjU5ZDhNRE1UQjFrYnZnNllIa1Q4UXgwbjhnSUl6XzkxdWFLbE1RSFRUNW41T2VmMjNydVBpTUk3QnFvOUxMcGVZSm42TTczaVBuU1RyRkpOTXZFbEFBNTJoMUttcVZYTUZMZWpHYlNqQXkxRkFfTnNGS19JTGVuanVrTGJST1dqTE5IdksxUkNBbmpTbk03VUNCWGluZVZEbjh3UkktOU5WenoxTGY4VTlkM3M?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
      "title": "LIC Increases Stake in Tata Power to 7% via Open Market",
      "outlet": "Rediff Money",
      "date": "2026-12-11",
@@ -760,6 +760,13 @@
      "outlet": "Hindusthan Samachar English",
      "date": "2026-12-11",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbTFWc05nSGd3Z2hxWjgyaGJ5MmVPaEVsS1ZXVm9tRUladmkySFdfN1B2Y0liMUEtbnZwTTM2NkI1RWdVSG9WV1NacFlMN2FoSUdXRmhkNHUyT2VORC0wZVM2cXdTWVQzS1d5NEZMd0JSUW5rTlBGeDRUT18wcy1IVzM3RUJxWU45dkFNekN6YUhnREk?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year",
+     "outlet": "CNBC TV18",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTNiMHl1STU5cnhSdlYtOE1PUjN4YkZDcUVBdGpGaHNUaUU2WjB6dmY5RnpUQ0VUT0JBUG5qNEZOakZVSHpFdTNsOGVQM0dDeExHOU50MGpYNkVSV18wa0FJdFU2dXBXM2g1cm1VMi1tWHNCVjV5eHB6RUkzSjVTN0Q0Q0dESlgxLTd6V3E0dDZnZG1XdUphUU1lVzJCY1N0Szk2T2NZcC1GN1M5YzBhQVU3QTJTbjdtZFJhcDgwdDh0WHZmamfSAcsBQVVfeXFMT21tSVAyMk1KQkV6VWljcFIyaU1ULTRZTjU5ZDhNRE1UQjFrYnZnNllIa1Q4UXgwbjhnSUl6XzkxdWFLbE1RSFRUNW41T2VmMjNydVBpTUk3QnFvOUxMcGVZSm42TTczaVBuU1RyRkpOTXZFbEFBNTJoMUttcVZYTUZMZWpHYlNqQXkxRkFfTnNGS19JTGVuanVrTGJST1dqTE5IdksxUkNBbmpTbk03VUNCWGluZVZEbjh3UkktOU5WenoxTGY4VTlkM3M?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -775,6 +782,13 @@
      "date": "2026-12-11",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRzlkRDRaV2pzeXg0Tk1lYk5aYXViNk8tRHJ6ZDN6MFdNLTY1amI4Zk9CNkNoX0FNRV9QSjVVYnhRRXhVUThUY1UzVFc0cUxWcWx0SE1GV2hDNlJQbVd6RkZUNi01Smppdjg2NHdya19ISkhiOC1IdWtkQTJFSFJwSWxGcEVDMXZBRS1feFN2OUxfZFJBSE5FMU44bVBqamxrRDJhMXZKOXpZWmx6MWRDb2FZeHUxeXVnYXFFanFlaHRSQmRoZE9kTGJwakPSAcwBQVVfeXFMUEc5ZEQ0Wldqc3l4NE5NZWJOWmF1YjZPLURyemQzejBXTS02NWpiOGZPQjZDaF9BTUVfUEo1VWJ4UUV4VVE4VGNVM1RXNHFMVnFsdEhNRldoQzZSUG1XekZGVDYtNUpqaXY4NjR3cmtfSEpIYjgtSHVrZEEyRUhScElsRnBFQzF2QUUtX3hTdjlMX2RSQUhORTFOOG1Qampsa0QyYTF2Sjl6WVpsejFkQ29hWXh1MXl1Z2FxRWpxZWh0UkJkaGRPZExicGpD?oc=5",
      "theme": "Deal & capital"
+    },
+    {
+     "title": "S'pore's GIC, LIC Step in as Anchors",
+     "outlet": "TradingView",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1hOYndZU1NpTFFzVWEzdThZVVhFUm5QRm1wb2lhcGl6VTlEXzlkNGw5RkdDVWRFcjVBeVNONll2NkFOSHAxaUhPWF9SM2FUanF5QkdENW5seWZNRElJTWRiYXZwUWhnRXUwUGZuWjFrWUZFbDJ0TGZWRUdReG5sYXNxcVBqUGpzWVJoTGt6N3ljUFhnejZ3?oc=5",
+     "theme": "Other"
     },
     {
      "title": "LIC buys over 2% stake in Tata Power in last 1 year, raises stake to 7%",
@@ -819,6 +833,13 @@
      "theme": "Deal & capital"
     },
     {
+     "title": "Year-Ender 2026: CEO exits, regulatory appointments and succession plans mark a churn-heavy year for insurer..",
+     "outlet": "bfsi.economictimes.indiatimes.com",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdUd3VjFjeTQ2TkplVjVVSWJYaFNqZGltbVN2QVF3MlZKekJoTGl1VmdJSjRYeUd3S1k2M0pDT3VhR2otczAwZXNETl9CZ1JJX1dvSTZwZG8zUFNXQUV0YXBKRnJHWmhPaU5RVlpydEtPaWhGTDNVcFA4VDlPcFljbFNIUDdiX00wUGVxbF9GNHlDWHRJaVo1dEpQRnhXVFI1MVZ5QVdhdXZITXJad2I0U00wSTJNUXQzeHNxQUhRUk0yemowMmRmSlZkWmdMam1oN3ktYndlSXlINlo3OU0yQjlSMzh0VnNlUFZFdmNQQzZ4SHhBLVdjM0RYZHVZVEJxdHQ40gGCAkFVX3lxTE1uSFdIaXhFLTFkbGI4TVFxTWJLNkpuMFBneG5SM1FtTmMwMkVqT3FkdEhSWXdaMGREUC1Ib0Foc3JVNWdFWlpvU2lwQmxPOXdmSkFyM1IyVXVJQ3A5bm5ZSzJBVnJXdExKb2VIWHdHTDNWVG80dXVKa3hOQXYzWXNIUHlCdUpVWXV3NmtXZEEwanVwLTVsejBBM0N0dGtVeWR6dFpKNGNra2lOZnBXQzk5TkJPcnJTT0dRVTFDYWhnd0xRLWFFc00wRm5WbnRPV3E4WVhEV0NjQmsxUGRIVTV5X04yZXp1Mi1YNXlDN2s5VHhnUzB0VEVQVW1RV3o1QU1kZw?oc=5",
+     "theme": "Regulatory"
+    },
+    {
      "title": "LIC rejects Telangana man's death claim alleging he hid stage 5 kidney disease and dialysis history, but",
      "outlet": "The Times of India",
      "date": "2026-12-10",
@@ -852,13 +873,6 @@
      "date": "2026-12-10",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRzFrUWxJTEtKdS03elhOOU94SUJYdENhZFJJU202Z3paMFNFdVpYS2had1dsTmdPZjA1aGw1YkU4eC1raHlZbWN5cEdIQl9VYWVObGoxRXp5eWxmMmhZTFAtS1N3aDJ6ZVRjei1wVWk4a1pQTlQ0eUFhVXB1blIwX1pYMmhWTk5VeGdzcUcwS1F1NlVpOVM5SHdIQ3lhc2tTU0ZDa2lYT0J2Njd5NG82dU9xLS1TVzljRlRfT2t6cXZ1ZGpqemFpcTdENDB1cF9yX0FXWFVXQTJCcDhuUlRqdVJZUmNYYVNHSldz?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "Year-Ender 2026: CEO exits, regulatory appointments and succession plans mark a churn-heavy year for insurer..",
-     "outlet": "bfsi.economictimes.indiatimes.com",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdUd3VjFjeTQ2TkplVjVVSWJYaFNqZGltbVN2QVF3MlZKekJoTGl1VmdJSjRYeUd3S1k2M0pDT3VhR2otczAwZXNETl9CZ1JJX1dvSTZwZG8zUFNXQUV0YXBKRnJHWmhPaU5RVlpydEtPaWhGTDNVcFA4VDlPcFljbFNIUDdiX00wUGVxbF9GNHlDWHRJaVo1dEpQRnhXVFI1MVZ5QVdhdXZITXJad2I0U00wSTJNUXQzeHNxQUhRUk0yemowMmRmSlZkWmdMam1oN3ktYndlSXlINlo3OU0yQjlSMzh0VnNlUFZFdmNQQzZ4SHhBLVdjM0RYZHVZVEJxdHQ40gGCAkFVX3lxTE1uSFdIaXhFLTFkbGI4TVFxTWJLNkpuMFBneG5SM1FtTmMwMkVqT3FkdEhSWXdaMGREUC1Ib0Foc3JVNWdFWlpvU2lwQmxPOXdmSkFyM1IyVXVJQ3A5bm5ZSzJBVnJXdExKb2VIWHdHTDNWVG80dXVKa3hOQXYzWXNIUHlCdUpVWXV3NmtXZEEwanVwLTVsejBBM0N0dGtVeWR6dFpKNGNra2lOZnBXQzk5TkJPcnJTT0dRVTFDYWhnd0xRLWFFc00wRm5WbnRPV3E4WVhEV0NjQmsxUGRIVTV5X04yZXp1Mi1YNXlDN2s5VHhnUzB0VEVQVW1RV3o1QU1kZw?oc=5",
-     "theme": "Regulatory"
     },
     {
      "title": "OYO parent PRISM raises Rs 1 507 cr from Singapore's GIC Malaysia's Khazanah LIC in anchor round",
@@ -952,17 +966,17 @@
      "theme": "Partnership"
     },
     {
-     "title": "Life Insurance Corporation (NSE:LICI) Investor Meet Insights from December 2026 Disclosures",
-     "outlet": "Kalkine Media",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjVTeGp1V3VvWTF5S0dIYUlNcVhXZWppYlAwdkdablJtTms0clpFS3FWNGJzc0M3T0dab0dmM3pkUzAtekFUTUFhZFdXd3VOZ0JrOWZ1b1R1b1BnTmh3LW5rZlFKNDdVQ3dUc2w5M1VFbVkyM0hXbXFWUTVjNk80aTM2NDRJcmVzSjNZejZXaDE2QVBqRF9SMThlLTN3M3lhcGwwdGJEY0xRZC1zd0dmdjVrcEdRM282ZDRabHE4NEVTZ2F6cy12dlB0ZmRmSGh2?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
      "title": "LIC (NSE:LICI) Investor Meet December 2026 Update",
      "outlet": "Kalkine India",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1RjcnRXN0x1QXlJWGpmVHJ2Sl9TcWJtazNORjQ1TEJob18tTFdfNEhtQnQwVVp1Q1ktNlhQUVBDVEZfbGJ1R1IyUUxjWVJncDZVX0NkX2pVeFFVWjhfTXA3MlBkVTlxaEdhR0E1cjQ2LVlhRGppUFhRTi1lLXBmVTVhUG5fVjFPU0Y1VEVEN1JNaWxuVTN2U1ZpTFBMUEdodzdVaWJ5WlI5VVZ1Wm9ENFpjck5GTnE0MmlGNVpWbkk3WmhvU2JqSkJ2UFBNa2NCYkE?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Life Insurance Corporation (NSE:LICI) Investor Meet Insights from December 2026 Disclosures",
+     "outlet": "Kalkine Media",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjVTeGp1V3VvWTF5S0dIYUlNcVhXZWppYlAwdkdablJtTms0clpFS3FWNGJzc0M3T0dab0dmM3pkUzAtekFUTUFhZFdXd3VOZ0JrOWZ1b1R1b1BnTmh3LW5rZlFKNDdVQ3dUc2w5M1VFbVkyM0hXbXFWUTVjNk80aTM2NDRJcmVzSjNZejZXaDE2QVBqRF9SMThlLTN3M3lhcGwwdGJEY0xRZC1zd0dmdjVrcEdRM282ZDRabHE4NEVTZ2F6cy12dlB0ZmRmSGh2?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -1029,7 +1043,7 @@
      "theme": "Partnership"
     },
     {
-     "title": "LIC and Digital India BHASHINI sign MoU",
+     "title": "LIC and Digital India BHASHINI sign MoU to advance integration of AI-powered multilingual language technologies across insurance sector",
      "outlet": "Asia Insurance Post",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qcmhTcFRWU3M2MlFsRjlXYUtyUm5zeVpyc2xwSUFQNHJaWmh2UnFSZlplUDZMTkxMODhaSEx2alRITzB4cFcxZEFudlJyWDIyNmhmbjc5VQ?oc=5",
@@ -1083,6 +1097,13 @@
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEIxUGljcWlWN21zbG5rcC1NTENua0FxYUhmRW5vQXhsazZNSnVZelYtdlBlRm5XOVQ1Z0RKWDFxT1hnWEJmVjhhVWdBTXBnaXowMDlLVGNtOWNpeHNGRm5zZ2xCYlJNY0FraVluRHYta1VpaFpmYVRYelhtbC1kLXRyUjc3QmpOLW1uU2U2dnR6QjRYUmI0cElUTkF1ZnpnLWl4Z3BnaVBRYTVuYnNwdGVTUFJXQzctamZYOGswcnNMcXln?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "LIC and Digital India BHASHINI sign MoU",
+     "outlet": "Asia Insurance Post",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qcmhTcFRWU3M2MlFsRjlXYUtyUm5zeVpyc2xwSUFQNHJaWmh2UnFSZlplUDZMTkxMODhaSEx2alRITzB4cFcxZEFudlJyWDIyNmhmbjc5VQ?oc=5",
+     "theme": "Partnership"
     },
     {
      "title": "LIC partners BHASHINI for multilingual AI services",
@@ -1316,18 +1337,18 @@
      "theme": "Other"
     },
     {
-     "title": "LIC Opens MD Position To Private Sector Talent In Major Leadership Move",
-     "outlet": "Times Now",
-     "date": "2026-11-30",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeU5fWU9wTFNGeFNRM2Z4eGVnSDZTNTJiSGxSRmVwRjE0YkdRTHp2T1F5RXN6X3BQYkhjX2FOUGZ3MG9fNGZiUV9tT3BXd05jWVFDWFNPOFpnQVdiN09YWGlSay1fWnM5cjl2Z0hKalJUOHJWTGhGVzZseWxibGpLMlNDWGNoUE5YTW1LdHM4MWs5dnpHM2FPOHlBQlRYOHdlYy14TllTU0d5T2h2NXFwdm9JZ244NTY5X0l0TzB5UHZwNVJYVGIwcUR6RW1PaDd2ZVZ4UWNqdXJ3ZzQ4c1HSAeMBQVVfeXFMTWpNcEc4QlNsM2I0cEdOWWl5eno1Nl9HUURoR29ZM2NKdWRQSDZ3SG84aDBmREtkLVYzVXlPWFNDQzFhcURyeDRrUlBzYmFqemlhbHhuTXo3czVndnU0NEptaF9tV0wtT0QtaTgxRFRJc0ZqNlZEdmQtaGN6N1lXX3g5QXFKSmVQakN0RGc5cW1LdzU1OG1YdDlNQUxsN0lCakFOTDJVV1BScmRpVGNFSmdBMnFtcFhxbXAzTWlfbENkcDR6Nlk2TW9wRzM0YkNZSkFGMzFwYzVuUEtZeXZqOV82b0k?oc=5",
-     "theme": "People"
-    },
-    {
      "title": "Meesho, Coforge, LIC, Adani Green Energy shares in focus as MSCI November rejig takes effect",
      "outlet": "BusinessLine",
      "date": "2026-11-30",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOGI4bExhOTdieEJ4VW5IUWxXa2p2VjNVY1Jpb2VyQkQ0d3ZnMGlKN3gtblV5dTVJSjkyX2RIMEQxZ2ZOZktaS1VjamN1S2ZLckpQdVprQXFUa0U3eU1UZTlSY19ZTTZ1Qzk5TXMzcloyYkJLWlZlcFJEYTdlWWNKNWM5TGJ1OGYwQ19aQzJxcDNPc1ZZUjF4OFBabS1LMWoyNmxiZDhrd1IwZ1VyLVhUQzBhaXQteTgxM2l3dnJiRFV0VGp6VkM5N2VicnZEZmM4R056RUkyQlhxSGxLVmdiTUNvMF9salNnanfSAfABQVVfeXFMT3BJSWtBRnVRZm81eGw1UTBydWFydEdQQ0J1eFN0MW15MnE3eEozaWZONFlySmowNFBXTzFTamdoYktZa3Jxa2plem5KUUVxSTY2TU5FMjIwYko3Y1pVV2FSUnZ4MW83M1F0dG9IRUpfSEFmU2tnc0hmVVR5U01uQVdZMTlIUWxQSngzNXIwQUNGeGVFR1BKbDF1VUlrXy1hSEhzN1lRNi1sbEctSGt0TEtzSmVkZUQ3WWtTdEFWalNXWW9pUUQ3NXNNSjY0MEszeUlTNVEwNThyUy1OaVJ1NEZIVHBpUUpwa3VkdXFCVFlE?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "LIC Opens MD Position To Private Sector Talent In Major Leadership Move",
+     "outlet": "Times Now",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeU5fWU9wTFNGeFNRM2Z4eGVnSDZTNTJiSGxSRmVwRjE0YkdRTHp2T1F5RXN6X3BQYkhjX2FOUGZ3MG9fNGZiUV9tT3BXd05jWVFDWFNPOFpnQVdiN09YWGlSay1fWnM5cjl2Z0hKalJUOHJWTGhGVzZseWxibGpLMlNDWGNoUE5YTW1LdHM4MWs5dnpHM2FPOHlBQlRYOHdlYy14TllTU0d5T2h2NXFwdm9JZ244NTY5X0l0TzB5UHZwNVJYVGIwcUR6RW1PaDd2ZVZ4UWNqdXJ3ZzQ4c1HSAeMBQVVfeXFMTWpNcEc4QlNsM2I0cEdOWWl5eno1Nl9HUURoR29ZM2NKdWRQSDZ3SG84aDBmREtkLVYzVXlPWFNDQzFhcURyeDRrUlBzYmFqemlhbHhuTXo3czVndnU0NEptaF9tV0wtT0QtaTgxRFRJc0ZqNlZEdmQtaGN6N1lXX3g5QXFKSmVQakN0RGc5cW1LdzU1OG1YdDlNQUxsN0lCakFOTDJVV1BScmRpVGNFSmdBMnFtcFhxbXAzTWlfbENkcDR6Nlk2TW9wRzM0YkNZSkFGMzFwYzVuUEtZeXZqOV82b0k?oc=5",
+     "theme": "People"
     },
     {
      "title": "LIC director Vinod Kumar superannuates on November 30, 2026",
@@ -1559,53 +1580,95 @@
      "date": "2026-11-21",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBubzBPVEF5TDZrSGxNcWxZS3NlbXlPZms4d1NuSlJTLTBIaFdSb0REQTF4aXZxb0VmdE5OaHBiNTNpZjJKXzhScVZjeFRyTExJMTBVeUt2eU9hYzZOLTkxUkFFSjhvQQ?oc=5",
      "theme": "Deal & capital"
-    },
-    {
-     "title": "Madras High Court Dismisses Writ Petitions Challenging LIC Amendment Rules 2016, Holds No Infringement of Promotional Rights. Court Rules That Development Officers Retain Promotion to Assistant Branch Manager, Equivalent to Assistant Administrative",
-     "outlet": "Lawtext",
-     "date": "2026-11-21",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MNUpzZFJ5SXBUcC1nWThwbzNmTE9FZE5nOHA2ekNFYjBEcGZIc1dPNWFuTjFjUHY2YThJblRsUW1VOEhMcnBLU01jX1pfcDY2cnZQOA?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "When does a life insurance policy lapse over unpaid premiums? Gauhati HC clarifies",
-     "outlet": "The Times of India",
-     "date": "2026-11-20",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeVoxbm4tVnppZ0x6M0xHazBXSE91YWhvZy1wUG5tNS1DVmJ1cWtyZ1pyMWNKejk4eVZlSFRwcFBUXzIxa1lLbDNpUXlQX0FzcnZVWVgwWV9hS3ZhdHFRQngwV0d3b0NLX0VyS2hCWnJPTi1ZdExQV1EtcXJjYUhOaGFhQk05akZ6S1J3dWZhZHdYbFZJTlZGdkFRY1F1WkRRMDZwMlZmaTJ4LWVpSlluUGlza0Fic05oeUp4V1dzWEJLUHFpMmxIU0RGekZJX2xqeG9ldVNlUjBLM1dtQXVfZVR6VVNGa0lFR0HSAe8BQVVfeXFMTWwtMGwwU1RMMnBFd2pGZzNfeTZXdXcwYUwyaTdWcHNQVlBIWFNYMUlxRTFFcVB2UE5DclJsSmFtTG16bDF1WVhOX0tJSFB3dGxOc2dhNzMwWFQwcmhUZFNNOXlBd19weDNjUEtyZmZoSTB6YlVkeEUtdWtVWWVxUWFCcDhNZ2dMQ3VxN1BNX0k1NUJ1NWdFVGczSFg5UG5kVlo0cTJwWl9aNGxuVEtzXzNKR3AweVJBY0t0VUFETTF0SC1LcENydjVISzFrNE1UWTJEcndOZWJKUTdYaXR5bS1FX1d3dUluLUNoZHd5eW8?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "Son dies weeks after insurance policy revival, LIC to pay Rs 9 lakh to father after 3 years",
-     "outlet": "The Indian Express",
-     "date": "2026-11-20",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1RkQjFKS256cjV2VXJ1eUhUX3VMbUF3Zl9JNlZBdVZYazNhT1ZZNkZhbUxEbEtsRGhRbmtyNHVweXdSdmM2cGFxaG9DTjg0VXRKdGotNjdVT0Q2WnhXR3cyNXIxLWs3X1BiR09EOTZmclZZeFpLaFB1V0YycEtZdDZaMnpUc1U2Z2MyZlp2RkIzaTBpc3A1M2xFZlhnTUFNVmdYRXVtZS1JZGc1eTY2dGpfR25QdGhaZDJwVkJB0gHEAUFVX3lxTE5IV3dqOC1zVXhjeWdHN0NTcXRuWk5CWjJVNVhPUXA0aWtkcjl5a29vY3c1REFiOFRaaGluQ2lXamE0T0pfMDVrUU1qcktEUlR5YXJKams2LTU1Q2FLMWpJQ2NfRldDWXFpVkJQWEMwVnZUUmFZZjRzNVhGUzI3T0pJRjVfWlE5VTlzVDVpcHNUaU9LaExneG5NN0lfYzdXd3RyV01PVnNkdlJMVGhobmdyREpsWnBoWlpEVUdnRlFQYnZZNi0?oc=5",
-     "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 146,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 147,
    "themes_30d": {
-    "Other": 64,
+    "Other": 66,
     "People": 22,
     "Deal & capital": 20,
-    "Results": 14,
-    "Partnership": 11,
+    "Results": 13,
+    "Partnership": 12,
     "Launch": 6,
-    "Claims & service": 3,
     "Regulatory": 3,
+    "Claims & service": 2,
     "Digital": 2,
     "Award": 1
    },
-   "share_of_voice_pct": 12.62
+   "share_of_voice_pct": 12.32
   },
   "sbi": {
    "status": "ok",
    "items": [
     {
+     "title": "Buy L&T, Bharat Forge; sell SBI Life, Avenue Supermarts, says Mitessh Thakkar",
+     "outlet": "CNBC TV18",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYVJrX1FjNDRVakxhRVFtRkI4NUFILWJNaDJVckFmNnhPWi1Sa0NXRV84UzZJdzdybENhTTNMdlQxZ2hLUm9BbEhlQTNpdHdBdUVCc0pWaDZ4dzNDNkJtdVhDNjZ3QkV6enFMTkYwWHd0R1F0azJCeTFXaC0yakFTbjJHZU1nLVRlQ0J0OHJfUFdUckF2Z3ZrUmt5XzZmZEtfOElGa3Jjb2Z5RlRITHhqaVRMamFoZ0xMMGVmYkFaa1BSY19zOTQwSDd3aThEd9IB0wFBVV95cUxNa2I2Qmh3WGZVSWpQalJ0RUw3SGpOMEhRa0hkSExPQ203Nk1Oall3bWJNZEh3akpzNGk4NlpFbWdGVDM5LWVEenlwZWg2MFZVVWZEN0wxeFFoTE1ZNUZlc0cza3Zlblp1T1RWSXlhTmFLRzZOd2N1emJLTEpudFdJNTB0NFVkaEZzbXJmX0tUMmVTT2ZPUjVHYzJZQ1A0NHJjOHdoX3FCVVhLUGctUzB3Qmg3NW8tdUsxUlJhZWJQbmY5RGpyYzY2VC0wLWVPWHBOZTdV?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Sensex and Nifty Close Lower on December 22; Asian Paints and SBI Life Lead Losses",
+     "outlet": "Dailyhunt",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObnR4ZFpXOUFtZ3VDZGx5VjRRVEVCa3V3d01pZTRDYi1EX2U4RURUbHJ1alYtUDVIM0VMOEdiRWpxdVhDUGVzbG1aZlV4OG92TDQ0ZEExU1JLUHItbHZLeTlJTWFwSXdFd2FjZmp4WUN1TzA2V3hiMXB2YjF6a05pT0NxRkVEeGtTbXF2NUNubUZvTW5ZNUtxakdyMUZCSC1hdmRwTDJ5amtDZlRoVER4alhsMEtmSEN6US12b1ROUXdrLUpoY0xjMUJjdHdiMXhhZlNDZ2tVQ1BrZnZSeDJnOVpIYXN6U1RVSlF4Tko4WmRTd3NZQkdPZjJRSDhzTlNfTDY0QWt3?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Titan Company, JSW Steel, Asian Paints, SBI Life top gainers and losers on Nifty and Sensex on Tuesday",
+     "outlet": "The Economic Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYjU1NzR5NTVnZ1J0eW1tMVNhZ3hFc3Z3cUE5alNkeWRyOHBNN1BsRU92VWF6N29Gc2ttSkFzc29WWDlxZ3ZHS2RMNmt0RUFWa0V3S3h0R2x2U1FuX21yc0pZQkdER1VhZUhUMk9mTE5Nbk5ZUHBRVWZtcFRSZWhLQnZmdjFaZV9ZdFpyODFDWTl3UHVqZDJjVERpUUdTbTRlZ1RNbkFxRDhKSXdNNzUzc2poa29vUXdDT0xCSTlfMDV0ejJLSlozSm9VV2RteFRXR0ZUdEdoRXMxdmE2UjA0TWRzMHpKcXRyTmlaVmJkMm10eDEyRTh1bnk3bElzdmxBOHZZ0gGIAkFVX3lxTFBYLXVuN1o1YUZWbndpUUJyR2phaGpsQ2p3MFlzSU1JQS1QNW9JNEVMakV4QVJjNWZkeVJmNXd6Rk5ydEJRRklFWDI0Q0FPV2FzT0psQUdtbkdsZjIwRXd0YnRhV0RIMkNTc1N0aElacHFkMkxIR2VXY2s4b3l5NVNQVXNCUUJqVThOZTF5eFM0MWlWS1NoOWFiUE0wOE5lbmJLckdkMmRmUWtiS1NPTHRDTmpXNWJiNDdMbGNVRExvdi1PLXJSTzlJc0dEOVZ5ZGRxd3VwUU4zWEpfdkpkckpRcXoyMFZaazJTaG5VM1hYZ21MOXdfUVAzRlpHTFJic1MwT2p5UUtHMA?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Insurance and Muthoot MCred Limited join hands to strengthen insurance accessibility for customers across India. All details here",
+     "outlet": "Indiablooms",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWHkxWjk0dThXNzN4LTJEUWtIRGJJQ05lbUUyM1hvTndESFhOR01Qc1hua2tfVV9UTlhsYW9mYnpyNkF6NmlNbU56Y002bjVKMVRMb2NnMHl6U1lzVk9qQ0tYVHl3V1RSa0RpTkZ2MDRMV1cxRXlsUm5Bd1ZhXzJ2WFE5U0EtdHdTaXdyUkxuLTdzRHhrRHFnQnVPclFFR3MwRjR5NHRON3NCbHU4dnVXSmoyQzM1TFBnak9LY1Q4Q1czSDd0SHJRUjBwcDd1Y0ZPbm9HcVg1QkxrMnRBZkx4clQ5cVNueHhBNWwtejFuNndUd2F3QmpnYkNjTUg4dnJWSGpDd3l4MTdFZ255QkE?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Q2FY27 Results: Net profit up 11% YoY to ₹549 crore, misses estimates",
+     "outlet": "scanx.trade",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak5UV3g5aTczT2RWNGZpbDQ0dWE1cjVtWF9faVozNldwTDlyZmlzZ1VVdmIyQUhKcnRsa0o1dkl4N3A0ekJ5TDgzWjFlX25hbDRwOW5SWDBjOGpsVUNIajlqYmRNM0dQM0ZKRl9zZnlSZ2pQY0hINzlzQXl2cE9ESW9ReGFSYzlwLXcycUxaaU5EaEFzSEY3U09YdFRnRFIxTFNtWjZxMGtQVzhEaUQzaw?oc=5",
+     "theme": "Results"
+    },
+    {
      "title": "Sensex falls over 520 points, Nifty slips below 25,450; SBI Life Insurance, Max Healthcare shares drag",
      "outlet": "Fortune India",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzI5T1VVMF9rc2hJN2V2M1pzd3Z5a2tOb2NjOE5TWFpiQVIyWGNwSFRmSXM3cDZIajJKLTlpcjFyRG1TOTI1UGw3aXU3V1libk1KdnMxUjFvQ2xjT0U5Tll4Wkk0Z3YyZEI2cE5TMGlOdWxQOGJMdlZXeDdOaU82dTMwdktYSGRnbkJZRzM1SHFIMVR2bUd0emZKRjdQUWNGVWM5RU5mWEFERldmSFpmdU1VNHFUYUo0c2NOeUNwUjU5QzhFRFY5MWt4TERJdUtoU29LNnE1UWQ3VUdweUh6WVNR0gHvAUFVX3lxTE9OM0lhVktNVkI3anRYWHNPUHRYRE1HREZQUWhuS21RYWZCVUI0amptQl82ZTV0U0loT29tQWY3cFpBbEU3NDBQSU8zaXBJQkNya0pzT2JNLXZZem9rVWF3SGJGRjhSRWRKbHQwTFNBbjJMbVFvcVhldVlMODFjRDduSlJwWkRVTE4tRUJQZHdfMnQwNTVaNDBTMFJvcXBTNHNqVll5NEI5dXNXdUFJSFE0c3M3eGU3S1ZrSjZ5U1NGMVFVbHRRZlRHV2NjdS1VTG5BN2NnRWFzYkF1UUtDbHRlTWVLSjNkZDdNY1lZZVBz?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Insurance Company - ​Negative Breakout: These 4 stocks closed below their 200-DMAs",
+     "outlet": "The Economic Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlNNOWtBRHpDQXhaRWNraGxUQUdnZktQNm84WFEzTHhfcnVkcWVLVUVoMl9XRXliRGQ5RmVNT2JDazVuYVE3cEZsMGJwY09XSGVvNTc3ZFVzOERMaThfM2t0Y2tfbUozRGVFcEEwcjQwN0FBZnhiWXJhWlVKd2VaMmQzMWdGeWVheFpuVXNxam9Nell0Y1ZZczRKOEVSenBaZ0ZrMnRUellndWFPdmVnYjl3Rm1QVXFpeXlRX3licGJMMklOallPbGFvU2V1SEVpaGM4d1FkNWxqZlpGcmh1dFBQaVowQ2RfTG9VLXJTc0s?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Insurance Sees Sharp Open Interest Surge Amidst Weak Price Action",
+     "outlet": "MarketsMojo",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeW5FWVp6RXhBX0NjQ1ZxenZBRkhGVVplQlJhMTFNeWsxczFpYk9qeXpqVFNYU0tGQk9ycW9fcE9ScnkzUjB0M05DTndOcGxYTFFibGFrUHFNZWZvQno3OHp4ZVZxalV5QUlJbXNPckYtbVZTY3dQNTRjUWwybFh2N2hoeEZyU1hYZTVZMmFPTlhKSkdiNm00RmpqSlJkWlZKNmNzNDJUbEFtNHhpM2Y5dEZHai1PM05CQnFTNVlySWdDMGQxN0xGLUdIUTg?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Trader Analysis | StockIQ",
+     "outlet": "The Economic Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ3FpMTRaNXVmLWk3dEFNaDJvYldWRGRQWG0tRVBGaXN6bXBvR2lSZEtnU180TUYyVmN5R0NMcWJkYzRXdlJBbldXQ1NoUF9KbVd2OUpKYVhQYjZoTjlsdGJmeGNoNHFlQUF4amY5SVotbWNwa200RDhIM05aWGg3VWd6VVFCZGlCdXFCR1pfV1JqejVUNUhXTjF1dw?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Top gainers and losers, Dec 22: Asian Paints, SBI Life shares fall over 2%; Titan, JSW Steel gain 1%",
+     "outlet": "Dailyhunt",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVUU5cG93YVM1TTNoeUhXMmFfQmxUY0ZJamFGY0tuY3RFNzE5Z251N1pPdEwxMU0zTXlmclFQV0NTbXdWZnNYVWE0eUNjZnhud1BRWFlmM01DUzNqU3A2YWxhcXJhWXJ6dW9NU001SVJrQWE0X2cyS0pWVndMWFBxaHZKRGNCT1NwZ1pUV01zY3hXazNVdlBYOFNkelBnZzVvTjRhTmN5Y1RUM2dFaHNTdTBlYVRMb0VXbDRVMlNGTl83bVhDQ1F1cHI1WVRpT2Vvbm1ydk84Nll2Y3lkbEp4UGJUTjdMblUyNm1oZjE2dGstS09EcWRUYzlCb3JkMlo4MUZOeg?oc=5",
      "theme": "Other"
     },
     {
@@ -1616,18 +1679,18 @@
      "theme": "Partnership"
     },
     {
-     "title": "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
-     "outlet": "Livemint",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEVjQ2pTVnFwX1JfZ3JMOXRfZjFGT2pqWm9jWGU0ZGNMeGRZV1A3aGstOTMwVWNOcFI0cG9EN1NPbGNXYU9RVmxBeHIzVkttNGNmZ2xGNEV5amFTMTVGb0k0UTBic19Eb1VzOU5BeDRPcFFUU1YzSUNVWVVWN3ZqcmNMTXRROVdFRFNyR0NWTDFXUHQ5bHNmX3VkWVV5T2U0Tk9LcEtkUE1jdUhyRHE5V2NONHNkbnByVlRyR1l0MkEtMU9fSUE5dkgyX1RPM1EwdWFmaUU5eUZONzNoWk03M2kwMld4RjhY0gHuAUFVX3lxTE05V3FWWERRWVVXR3lpTFRfM09tWUtwb1BiaUQ1cGdka3NCOUczbmFLM2JEdng5ZnNfcU5YeGZnNVZkdlg0V1dsQ053U2lWNUN4YXNIN2dWZGhndjNUYVJuRGI3RnJlTkQwekM3WnhZV0VuWGd5QW1TajdDSWs2X2JWeVpVMnljamEwN0IxMGhuZTFodlp0b21aT2lXZzRVVlpWSkFmYmlvOGRIeWk1YXRmS25vdHo4cFhOWjNzTERoNFduWFdjdWJMUmF3c2h5UmtBSU1jeEk2bzdLbDVsWVlDcHAyRC10eW1IcG5SY3c?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "SBI Life, Muthoot MCred Partner To Expand Insurance Reach",
      "outlet": "TradingView",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRkxjaHltR01tMkRpM1JxcUhjeVNjdmM4QnhXMGxweXVNMVpNVFJMZUIxdGJDQmIyT0owQmh2eU1jSlJQSGdaeTRDTTN6T1BKMWl3dkM3YXF3ZEU1VFIyVkx2cmlqakVoZlBNeC1nVzJIUlFmTDd6b2VwMlVEMzdoeDJXQ25CdlY5M3J2d192aXZmLXhfUHNMaU5nSHJBTlVDQldNQjdiYWJ6MHlBc19aTk5EMA?oc=5",
      "theme": "Partnership"
+    },
+    {
+     "title": "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
+     "outlet": "Livemint",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEVjQ2pTVnFwX1JfZ3JMOXRfZjFGT2pqWm9jWGU0ZGNMeGRZV1A3aGstOTMwVWNOcFI0cG9EN1NPbGNXYU9RVmxBeHIzVkttNGNmZ2xGNEV5amFTMTVGb0k0UTBic19Eb1VzOU5BeDRPcFFUU1YzSUNVWVVWN3ZqcmNMTXRROVdFRFNyR0NWTDFXUHQ5bHNmX3VkWVV5T2U0Tk9LcEtkUE1jdUhyRHE5V2NONHNkbnByVlRyR1l0MkEtMU9fSUE5dkgyX1RPM1EwdWFmaUU5eUZONzNoWk03M2kwMld4RjhY0gHuAUFVX3lxTE05V3FWWERRWVVXR3lpTFRfM09tWUtwb1BiaUQ1cGdka3NCOUczbmFLM2JEdng5ZnNfcU5YeGZnNVZkdlg0V1dsQ053U2lWNUN4YXNIN2dWZGhndjNUYVJuRGI3RnJlTkQwekM3WnhZV0VuWGd5QW1TajdDSWs2X2JWeVpVMnljamEwN0IxMGhuZTFodlp0b21aT2lXZzRVVlpWSkFmYmlvOGRIeWk1YXRmS25vdHo4cFhOWjNzTERoNFduWFdjdWJMUmF3c2h5UmtBSU1jeEk2bzdLbDVsWVlDcHAyRC10eW1IcG5SY3c?oc=5",
+     "theme": "Other"
     },
     {
      "title": "Which life insurers has the best claim settlement ratio?",
@@ -1637,17 +1700,17 @@
      "theme": "Claims & service"
     },
     {
-     "title": "63% upside potential! Goldman Sachs has a 'buy' call on THIS SBI Group stock",
-     "outlet": "Zee Business",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2cwRlJ4TkNieUhkRDM1dkZmNXVWOV9HMHBQZUI4d0ZEam9ZR3lwR2EzamItS3ZHb3JVaG9SOW5peXdnelo3Wk92ZHZvVnlaODNPUUMxR294TXkzdjdfVjJhVi1CeklHcHU2ektkeDc4ME9QMkR5NkVPTVJhNmZRYU9QcXVpUVFWRS1MWDZGbS1GRGVRcGN1RGU5N0xabFZ1aWx1ekZ3VFR6Tkx4Qzl0STRqSQ?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "Stocks to buy, sell, or hold today, December 21: HAL, SBI Life, Dr Reddy's Lab, others",
      "outlet": "ET Now",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMnh5RGhUSUt5ZnpIc19iSXFJUXlyc0NqZEphZ1BMTWNONWdyWDdicHd2SW9kTHZ4RE5DR04zQTlhaG1VVWNNaUZ1eC1qdEdYS1hkNXZTd01wUXJubEh6U0tRVjUwUUgwbklZdzFYcUhfRHlBY214RDBFRGd6Nmc4bzNTUmFJNDM5SzBXeUk0dFplUk1vNDdmUVV5Y3l3TmprR2d6Z05weDNoZnBwa0pqZGV5OV8tRHd3TGhINF9OemFFeEJFR1I5bUhn0gHPAUFVX3lxTE9RTmlYci1tbDkyMk9vSWV0dEQxcENGNXBBcWFMSFd4czZTOWwyd0lHRW9xcnlPdHN0WURpWlNteFAwZk5KZmNGSU56cjlxYW9oS2FyaFVwOUxJTExydDJsU0ZzVjYxVk5rOEU5WXc2UjVWX01HOGpIa2wyWjNyZ3AzTnNiNnRGOXVTS0NtNHZ0OGFtTmpuOW9sRE82WXEweUV1eHF6a3doOE1UU2pySW1ZRE1Uemd1RVRUeDdrWVVOWXk4TlBac2F5SXNNcllfdw?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "63% upside potential! Goldman Sachs has a 'buy' call on THIS SBI Group stock",
+     "outlet": "Zee Business",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2cwRlJ4TkNieUhkRDM1dkZmNXVWOV9HMHBQZUI4d0ZEam9ZR3lwR2EzamItS3ZHb3JVaG9SOW5peXdnelo3Wk92ZHZvVnlaODNPUUMxR294TXkzdjdfVjJhVi1CeklHcHU2ektkeDc4ME9QMkR5NkVPTVJhNmZRYU9QcXVpUVFWRS1MWDZGbS1GRGVRcGN1RGU5N0xabFZ1aWx1ekZ3VFR6Tkx4Qzl0STRqSQ?oc=5",
      "theme": "Other"
     },
     {
@@ -1679,10 +1742,10 @@
      "theme": "Other"
     },
     {
-     "title": "Ghaziabad retired BEL employee fights 10-year legal battle over Rs 63 monthly pension shortfall; consumer commission orders BEL and SBI Life to pay arrears with 6% annual interest",
+     "title": "Ghaziabad retired BEL employee fights 10-year legal battle over Rs 63 monthly pension shortfall; consumer",
      "outlet": "The Times of India",
      "date": "2026-12-20",
-     "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNVXBhNFlHN1I3RUdxYlVzeEg4MEVyX3NueGNWVlBmMmdKQlliV3ZjQ0VwZi1PQVJUaDU1dk12bEpRczNpYktoTFJ4TzE4T3dCbzYtZGE4NVdyUHZnekd4VmQ4enJVNTh2bmJPTFZ4eWd5VjZicVdRYjAyMmhuZlUtU0F2LWU1YXpWUDc2LVZraDZUd1dIS2pvbkJodk41Q0lNVWp0bTdaYnI5cHBuUkhOQVdYWHZZUEJlVkNTOF9admpqaEdjV2h0d21UbzVva2J3ZEU3YlJKdXNCZzk4QlZpTDBzNGppWFdTQ2NyelhfekR6YzdsWm52TkNrUDMyVFBrVHR5UGJBcHdiWFFLME0zaThCU25YMGxQT3FjSURBZ0lmZm9RT1QzaVBtNHZ5dHUtNUNhOUlnSmtpVE10d3o2WEJGZ2FhYjRZVFJqUHYwZWd3SjQ0UWRrTTJGTk40NFpHTnhrekFaX0dnTjBFdlhXZHFsczFyLTQzOEFJZWkwcDliLXdORzRyOFlKdXlLQ2RsalZvMUdYR0tJSlprSHRqclZ0TVNhaW9FOXNyWS1LVmVmVlZkelpwUGx5UWkyXzg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMkxDWjFfTTFuS1ZrYjB2c3V1NEZhX1BpQkZvSktUc3ZxUTZpVzFpYlpGS1N4d0NkdENPcEszZ01uM3RPelZLdEpkNENjTHhNbHVia3hjaUxmTWpZOHBnWDR0ZmJETl9faHNwdXk3Q3BkUE5FMEp4RlJ2WW1SSjIybWxBVDI1TG9mUTdxYXY4b2c3bWppMDRjRm1Da2VYWTdBUkdzMlhBdVIwYmFkS3lXM1VIZDVRbjUxT3h0UmNfYzZGWFFZbzFlWWdIdngzc3oxOFRESXp6MVZ0Q1dNbDVVa19Bb1NuZmdJVXVoeFd5dzdfU19QUXpTdjlpUlNvWHlkc0VXOHlxY0Vsc182RTZMUnJWU3JUYUVNeXp3MEVoOVFuNmFuWFpxYnZ0SXdlNElyRXQwZFdpSnVLbVJTT1piZUd0SDJTR2ZteTdGamJ1N2g5X3RrSnU0Q0x3X0tDV0RJSF9sS2VGTWFIeW4yeFZF0gH0AkFVX3lxTE9JSDduckNvRW1ISFNCTHVId1FFOVlNcFhFU2JyQUp6YmFXUWNjcktvVXlIa2dpakx1LWlEVXpTZmRnMFJRaGNIUENJYWFfQ1FGUWNZcU94WDN4Qm5EMWxfSkFYbHp1RnlJa3NzRURieVFwdXZEckxwbkVHZmhNRG9BRkNVYTk4U2dQZFdjU3VjUzlseWw1djl5Q1Bfa2dHRXZTT2ROYkFZVnpfNzlTN3VQSE5qLTM4NmVIVGtkRHpjc0p0OVI0SlBnZUhXc0J2Z05Uc0ctTGJLWlMxYV9xd3hZX1YyWUhJVVBPVzRWR3RjV0VyRWo3eTJhUjBuWDVUYnpWQ09TWWpVdGlHZDBDS0ZhZDlXT0pQMVlYbGxxYTdvRlRWcF9OSW5XVzNnZU5VS0puR1lQQ3VpY1p3eDZlUV95bkVLcGtEb3JPUjREdFdXRFhyd0h6NjVkYm5saVJjQXluUXBHRThZX2NRZzk2eUp4RnM0bQ?oc=5",
      "theme": "Other"
     },
     {
@@ -1704,6 +1767,13 @@
      "outlet": "CNBC TV18",
      "date": "2026-12-18",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUkxR0l5SG5HdXJpQnVNcFV0dkZQTWVkUDMxX3gtT0ExclpERXMwYm9NdG1UZDM2MFNPbzZWeHhEXzZCbTdubDlHazZDYnZkYkNFeU9oUElfb1NBX1p6OW4zTDRxWXFEelZ4TkwzSUtaTDdQSzhlb3poTUpyandLeXhQTE16cUZwVmZ0eXJDejh3QQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBILIFE Outlook for the Week",
+     "outlet": "Equitypandit",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzWEVPY2lCdmhLZllMSFdyOWZNOXZZeVg2Y1U5ZWJ1d3NheWdaR0FzUklIakNRQWlHS1BIVnEtNnpZNDczd0dhS2tQWm5ya0czdmFwS0pxclprV2t1b2l0NTJpYVdHREJzeFE?oc=5",
      "theme": "Other"
     },
     {
@@ -1742,17 +1812,17 @@
      "theme": "Other"
     },
     {
+     "title": "SBI Life-Growth (0P0000NRFG.BO) interactive stock chart",
+     "outlet": "Yahoo Finance Australia",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qSElsUEVNZnNUUFhXVXd1Rnh4cEJXdGxzS25ZV0RabjNKRjBHTG1aUTBna2Vsa3NuZzN6Mk9jSWlkbFRIcmVMWHlUNER4RExHejlXNGlzOHh1dHJSS2dpaVhtQU9FQQ?oc=5",
+     "theme": "Other"
+    },
+    {
      "title": "SBI Life Insurance Company - Negative Breakout: These 6 stocks closed below their 200-DMAs",
      "outlet": "The Economic Times",
      "date": "2026-12-17",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmpPRG8tLUVsX3lrWUV1QXRWa2J2dUE3d0lyeExtT2VpSG14ZjNFcW9ULV8yZGdKcTBxbG0tcG45dVpwTTRfZHAwM3pNSGMtcWlmVExVUU9zakVyT0I4Z1FIb2JQRkRpdXdfU0NGd1BOaWV0NUhLYzVacVZyWDQtekVQNkIyYi12cG84RjdCWWRBb3NlQTdyQnRiYW9tV3owMnQwVUtLVjFPWDNLb19kSFV6QmNmbjZVckt1cFMxRW1ybjlGWGZiOEcxSlZqdG44dFFmTEtvNzFFc0VWeENsaGVNdHFRb0IxN0w1RVUtLTA?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "SBI Life Trader Analysis | StockIQ",
-     "outlet": "The Economic Times",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ3FpMTRaNXVmLWk3dEFNaDJvYldWRGRQWG0tRVBGaXN6bXBvR2lSZEtnU180TUYyVmN5R0NMcWJkYzRXdlJBbldXQ1NoUF9KbVd2OUpKYVhQYjZoTjlsdGJmeGNoNHFlQUF4amY5SVotbWNwa200RDhIM05aWGg3VWd6VVFCZGlCdXFCR1pfV1JqejVUNUhXTjF1dw?oc=5",
      "theme": "Other"
     },
     {
@@ -1781,6 +1851,13 @@
      "outlet": "NDTV Profit",
      "date": "2026-12-16",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEJBaU5JcjZGZy1NY1RjWFFfR3FCOFJkZ3F5U3djTXUwT01HU3JZNjZ4OVdyRkdnRUd0SmNqTENwQll2aVY0WkV3SFJDdExPbFgzVVR2bDdoWXFYdEV6bkthdHQ1d3hhcWZZZUtzS0trRjdoeGJPQVJnSU8zN3Z0aHA2NTdWeDZTSDBhdUZoZWtLQUFqenMtaFVqQU9LaDNwN1RhdGdZWmFjQUtjQXprcDFIbmk5STVsOG1EMG1qbFDSAcgBQVVfeXFMUFM0aFRiaWJHSnQ1SFFJZnlPSXN5NE0xbmVIYjFSbFY1UTZKTFdXbmNrYm8tb0pJQnJ2blRuVDYtQzlnY1drMno2N0RMUW1oXzR2NWpTQmxMSlQtLVlWR21FbUR1TTNud1N2ckRFMWNlb1l5SzVwVW04UktNa2U4dHVFNG1aTUFuRGlVUmFFakl0d2E0ZlRkeXVaLUpxMlB0aENYWHd3WW4teENLV0JBMjV6LTBNYzVFQUxWX1NjZFZZTURral92Y08?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "P/E at 68.7 vs Industry's 20.54: What the Data Shows for SBI Life Insurance Company Ltd",
+     "outlet": "MarketsMojo",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaGFKRXh0dTFqdGpma1BKczczR09IWDVpRC1CcEZacXdiMkZ1UUY1WXNSNWNldGplVUZBS2pqbHpWQ05JVmluNnEzY0tJZnRudERuSFlDXzI5N2pMdlJlakdOTEdmempDQnR3U0xlRVJUTHVXLWxiUzdoMlBTLXphcXFreklXVTRrOHFoN04zaHRJQlVJelZIUzJoWDVSZHBYek8wQ1NYcXNPUGwxS2Y0Nk5oM3hpLUtkZmhkeDRCTFZHcXlnWWJWejNRSlNoMDlmVFdrV2dyYkFqOVk?oc=5",
      "theme": "Other"
     },
     {
@@ -1826,13 +1903,6 @@
      "theme": "Regulatory"
     },
     {
-     "title": "SBI Life Insurance and Muthoot MCred Limited join hands to strengthen insurance accessibility for customers across India",
-     "outlet": "Yahoo Finance",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeS1QOVVLUWM1cUM3VXZIRTRwUkpabHRZTHZ0dTZEMmJya2c2aGRJRkJmYWh2em16MHRKOTB4Sk9GdE9QeklBOWNNbVlXNDFicThNTnVaRmpCLWt1cjBoNUltamo5UmIwUE9xeElDOXp1NzVYem5GbmRTVGRxYk9fbTBIUmRwaEVLNkprN2ExaUVsX0ZvRU5Ybw?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "SBI Life, Sun Pharma, Power Grid, Infosys top gainers and losers on Nifty and Sensex on Tuesday",
      "outlet": "The Economic Times",
      "date": "2026-12-15",
@@ -1844,13 +1914,6 @@
      "outlet": "scanx.trade",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjBsOG5SZnQtd1d2M0NtS19FdkNXN1UzQ1RoYndFMHctMEZETjZoXzBCTGJHbkhySGI0T0tucnN5dFFhZnE5TDE4dnhmTV9zODV2WFF2TjNhMnQ5LWJoZUwtSFpwNXFBTm9BdEZmcFZiLU1zM0dhb2Uzc1VGTTFJeGp5YzVVWGxERElaX2F6cTVlb2paUFFYV1VORi1KdDdwOFFwdEdGMXRBR0taX3BjSzdn?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "NIFTY50 near 26,000, SENSEX up 50 points after India-US interim trade pact; TechM, SBI Life lead gainers",
-     "outlet": "Upstox",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUUxuQWJlZnpWOGQzdjF4UjVQZE01b3lYTXUyb2ZpN181aXBreEdacExrWXlRd05wd0hkQmV2N3JsMVFiblU3MmFQNXdWMGNjRWROUXFtblJMNjRPT0JDYThXRm82N3NMdUNFUF9mcXZRWmlVT08yWGVvQnM2M1gydkI2T2laZEtrVF9tZE1wZkVBMHRwV2NuUDJoVElyWjJoZ0RLQUU4b3BWbmpqOXkxUTVDVUZVR1diNWRNXzFyZ1JacjJMWG9WMnlhdTFnT080NHBQMzl5T2dmdlRJTHdNeExFRFJrYW5Rc250Mlp0MW5OZzA1?oc=5",
      "theme": "Other"
     },
     {
@@ -1868,18 +1931,25 @@
      "theme": "Other"
     },
     {
-     "title": "Stock Picks Today: Infosys, UltraTech Cement, Axis Bank, HDFC Life And More On Brokerages' Radar",
-     "outlet": "NDTV Profit",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRVEtaEROSDFGZGZ0eGVTQm02VG9uYU03S0xqdm82VEVBak02eHo2XzFSNF9XWWdKcFQxZnhFSEZRT1VHRFFnenJqY3hTdHBVOFBaV21rLXNtRzVqQ2s4R1FaVllmUmRsY2pDczRtRWFzMnR2NmdnbWVoNWI3OUtIbEdCckVocGo0a3JWWUxFSndWbkhGVDdfRTFHVjV3RnRsUmJtOTRMSVdLVjJHdVFxZkRVM3lRZERTUVhJLXNYZzRmMmRpNldrYm40RWtRQkxDR2M1Vm9MSnZDRjZQR25PSFlCTGFnOW01VjZuejAxSWYwTURZd2V6ZE92XzFucDdWWkw2MmpNcmtRR0t1ZEVfell0XzJRem43ZzdsYzNaa9IBpwJBVV95cUxOaDdUcWJjYU1ha3ZRNjVLWVplRXlsN3N0bGE3TWlCLV8xNVRKUkJOLUJLUFpCOVA2ZE54bmZ1YVRMczBhMktMVklGaDY4ZFpsRWdsQUpVRnJ0ejdOYld0Q0xxMXhBRVVCYkdCZC1VV3p0Y2lCd0VKY0g3UVpRcjBVRnR3MGdDVG1OaTRZa1BpN3hmemNHWUVZYzludUlIOFFoV0Jiam4ybU1HLXpiNEswWWhXUWtLYm03bmNTdUxCb2FTbGdUQXROdGRaWVVFN1lFaFpVUnRWdnZzS0txVW5fTkFRRHpsV2phQWk0dlI3MGdfa0huelh1Ml9aRHhvV0xreXVXSUlPREZEd3p6a1RwdkxVWk52VEtPZXVIa1l3NVkwMXlGN24w?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "SBI Life Insurance GST Demand Order FY23 | NSE:SBILIFE",
      "outlet": "Kalkine India",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS05hcFFyQlF1QUgtNXp3Z05VZmw0WWNoeXlBeldVN1g2RkF0RmFzMnRLeFVNVWRuMXpILU1jVVY5OUJmb09Rc2hGdWpWbVphcTdXbmNlZmd3Q0g1VnA4VDFtSGpNSmhqdTQ3c3luTUF4QnE4SUZfc2VTRzU1b1MxeVBVSkhXU0ROSzlNaTcxMk52MXppSDdjZ2pFRFE4aGFLYy1ud2lTTGc5WlN4Y2NFall5NkFxYmMyang4UllIU191eVVs?oc=5",
      "theme": "Results"
+    },
+    {
+     "title": "NIFTY50 near 26,000, SENSEX up 50 points after India-US interim trade pact; TechM, SBI Life lead gainers",
+     "outlet": "Upstox",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUUxuQWJlZnpWOGQzdjF4UjVQZE01b3lYTXUyb2ZpN181aXBreEdacExrWXlRd05wd0hkQmV2N3JsMVFiblU3MmFQNXdWMGNjRWROUXFtblJMNjRPT0JDYThXRm82N3NMdUNFUF9mcXZRWmlVT08yWGVvQnM2M1gydkI2T2laZEtrVF9tZE1wZkVBMHRwV2NuUDJoVElyWjJoZ0RLQUU4b3BWbmpqOXkxUTVDVUZVR1diNWRNXzFyZ1JacjJMWG9WMnlhdTFnT080NHBQMzl5T2dmdlRJTHdNeExFRFJrYW5Rc250Mlp0MW5OZzA1?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Stock Picks Today: Infosys, UltraTech Cement, Axis Bank, HDFC Life And More On Brokerages' Radar",
+     "outlet": "NDTV Profit",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRVEtaEROSDFGZGZ0eGVTQm02VG9uYU03S0xqdm82VEVBak02eHo2XzFSNF9XWWdKcFQxZnhFSEZRT1VHRFFnenJqY3hTdHBVOFBaV21rLXNtRzVqQ2s4R1FaVllmUmRsY2pDczRtRWFzMnR2NmdnbWVoNWI3OUtIbEdCckVocGo0a3JWWUxFSndWbkhGVDdfRTFHVjV3RnRsUmJtOTRMSVdLVjJHdVFxZkRVM3lRZERTUVhJLXNYZzRmMmRpNldrYm40RWtRQkxDR2M1Vm9MSnZDRjZQR25PSFlCTGFnOW01VjZuejAxSWYwTURZd2V6ZE92XzFucDdWWkw2MmpNcmtRR0t1ZEVfell0XzJRem43ZzdsYzNaa9IBpwJBVV95cUxOaDdUcWJjYU1ha3ZRNjVLWVplRXlsN3N0bGE3TWlCLV8xNVRKUkJOLUJLUFpCOVA2ZE54bmZ1YVRMczBhMktMVklGaDY4ZFpsRWdsQUpVRnJ0ejdOYld0Q0xxMXhBRVVCYkdCZC1VV3p0Y2lCd0VKY0g3UVpRcjBVRnR3MGdDVG1OaTRZa1BpN3hmemNHWUVZYzludUlIOFFoV0Jiam4ybU1HLXpiNEswWWhXUWtLYm03bmNTdUxCb2FTbGdUQXROdGRaWVVFN1lFaFpVUnRWdnZzS0txVW5fTkFRRHpsV2phQWk0dlI3MGdfa0huelh1Ml9aRHhvV0xreXVXSUlPREZEd3p6a1RwdkxVWk52VEtPZXVIa1l3NVkwMXlGN24w?oc=5",
+     "theme": "Other"
     },
     {
      "title": "Top Gainers & Losers Today, December 15, 2026 at 3:30 PM IST",
@@ -1908,13 +1978,6 @@
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqV2E0NkdWalpNRlJvT245MjdaVmtlR05sQUp1VzFSUFFBUmZiZTZUSllhcjJTNDZaazB5ME5YY1RSQVRGZ3BTbmhrUHVMOFNTbkpIZ2VxTWNmZ1hkdFE2MU13Q2E4eVZFNWNSdkk5OWNkZw?oc=5",
      "theme": "Partnership"
-    },
-    {
-     "title": "SBI Life Q2FY27 Results: Net profit up 11% YoY to ₹549 crore, misses estimates",
-     "outlet": "scanx.trade",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak5UV3g5aTczT2RWNGZpbDQ0dWE1cjVtWF9faVozNldwTDlyZmlzZ1VVdmIyQUhKcnRsa0o1dkl4N3A0ekJ5TDgzWjFlX25hbDRwOW5SWDBjOGpsVUNIajlqYmRNM0dQM0ZKRl9zZnlSZ2pQY0hINzlzQXl2cE9ESW9ReGFSYzlwLXcycUxaaU5EaEFzSEY3U09YdFRnRFIxTFNtWjZxMGtQVzhEaUQzaw?oc=5",
-     "theme": "Results"
     },
     {
      "title": "SBI Life Insurance (NSE:SBILIFE): Why Did It Receive a GST Demand of Rs 33.84 Crore?",
@@ -2043,6 +2106,13 @@
      "theme": "Other"
     },
     {
+     "title": "Chhattisgarh Consumer Commission Upholds SBI Life’s Rejection Of Rs 80 Lakh Claim",
+     "outlet": "Outlook Money",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHNtODJkSkxhN0xKSS1kZ09KLWh3OTZuTWJzUWRsVE9aSWRKazJ5dTB2dkJDQ05DVVdfUkJNdFZ1UllTLTMycEFIUmd0RUFndXBybjVUOVhScE1CbHpmS01YTHhLdmQzRXFmbkhoVkJ2b080dmtxeGVCRFYwMjhyTEVsUEZRbzhGX1dqenM3ekYxWFEwczM4TVUyOWlCNEwyTUt5c0Q3aUY1UG1GQkJNVk1pcjlCN25rTC1CQVRraWRORlpN0gHSAUFVX3lxTE1VRXhzY2k4Y1RWNFlucTlEQlRNd0ZYTmxNazJPaHBfZlIwVjBiQVk5LU8taG9xSS1tSkpIbERaeHdHLS11bDVPcTdzTDVUY0NUNDdyODlPakRfTTJpODU2dUZ5TmZzM1RpaGQtQ1QtbEtvamtDSU5USW1Ub1IzRTBwNmZKYzdlU2pSSGRneUlYeFVRNkNPeHVyak5meEtRbUtzanBhVnNzUHh4WjFlc0drWEdydXFCNzJCMjVuLVpGLXowMlJ6UmFIR00zc053VVVaUQ?oc=5",
+     "theme": "Claims & service"
+    },
+    {
      "title": "MP man enrols in Rs 330 PMJJBY life cover, dies within 2 months, SBI Life says premium was never deducted",
      "outlet": "The Times of India",
      "date": "2026-12-10",
@@ -2054,6 +2124,13 @@
      "outlet": "NDTV Profit",
      "date": "2026-12-10",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlhWLWhSNFR3ZWtpbkFvZER6RlV6LVNPR3JoRzlPS25KdW15YXZZbnJpN1RISXQxVnVhX2haVC1GelZ1T3Rvai1Jb0JHM1d1MkxCN2JiTEVQWmF3MHVib3RuY1RkR1VlaUxZaGNGOGpzWFp5OURMN2JSTUUxeExQQjV0RUpfQmEyemZWOXFHMWI5dHJVLTFLTGItNVVQZWdEUmQ0ZGs2Rm9yNlY1WjVhVDVySGgwWjFRaUdV0gHDAUFVX3lxTE1EbGJXTVNoUU4wMzVMVGJxVG9xdElQeE1jZ3FSbEk3WlFVSEhfUERPUlVRUVNYMkdXT2duaG5PQWdqNnpPUFl4OWo0T2g5VVhOajdzdUpFTnN2MVpOWUVJWGMweU44dGJKTzFkRl9iZzc4ZWtOSXBnMlFBTk5zc3E5RXpydzVicHZfSXAzSXZKdmdKeUxYcGljU25GUnZTR0MtOXNWOVAyZWJOOXVLOGxPQUJZWjJSaXRFSS1HOUExVE5ORQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "SBI Life Insurance Share Price Declines Amid Sector Context",
+     "outlet": "Univest",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjZNamFRcDlkVnZHRlFQdFdWcjI0X3dqd3UzV05BTlZEUE44T0kxX2hPSlFVeU1FeExycUJaQTVKTE50T05tM1V3Rm1RbnNfenhpVlV5N09NSWUwWnBlS2pwZ1JTckpfTXIwbEZEZWNkdHZyakFmYVlPT2tGb1hNOFRhNHBzb0tzUUln?oc=5",
      "theme": "Other"
     },
     {
@@ -2078,13 +2155,6 @@
      "theme": "Results"
     },
     {
-     "title": "Chhattisgarh Consumer Commission Upholds SBI Life’s Rejection Of Rs 80 Lakh Claim",
-     "outlet": "Outlook Money",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUV4c2NpOGNUVjRZbnE5REJUTXdGWE5sTWsyT2hwX2ZSMFYwYkFZOS1PLWhvcUktbUpKSGxEWnh3Ry0tdWw1T3E3c0w1VGNDVDQ3cjg5T2pEX00yaTg1NnVGeU5mczNUaWhkLUNULWxLb2prQ0lOVEltVG9SM0UwcDZmSmM3ZVNqUkhkZ3lJWHhVUTZDT3h1cmpOZnhLUW1Lc2pwYVZzc1B4eFoxZXNHa1hHcnVxQjcyQjI1bi1aRi16MDJSelJhSEdNM3NOd1VVWlHSAdIBQVVfeXFMTVVFeHNjaThjVFY0WW5xOURCVE13RlhObE1rMk9ocF9mUjBWMGJBWTktTy1ob3FJLW1KSkhsRFp4d0ctLXVsNU9xN3NMNVRjQ1Q0N3I4OU9qRF9NMmk4NTZ1RnlOZnMzVGloZC1DVC1sS29qa0NJTlRJbVRvUjNFMHA2ZkpjN2VTalJIZGd5SVh4VVE2Q094dXJqTmZ4S1FtS3NqcGFWc3NQeHhaMWVzR2tYR3J1cUI3MkIyNW4tWkYtejAyUnpSYUhHTTNzTndVVVpR?oc=5",
-     "theme": "Claims & service"
-    },
-    {
      "title": "Kotak Cuts HDFC Bank Weight, Adds Adani Ports and Groww",
      "outlet": "News Karnataka",
      "date": "2026-12-10",
@@ -2096,13 +2166,6 @@
      "outlet": "The Economic Times",
      "date": "2026-12-10",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXNOQ2NsS1ByYmtvY19raUxsSkhDOTVHM2xkeTdsbWxmeVJVcFRiM3VzNWFDWUtHTm9kVFNfX1g5UDVSMVNRVURNMk1KZFR5d1FIa1E2WXM4dEgwSjZ3c1VQV1pXZHFPSUFiWF9CX2p2N2N6eWRDTk9UTEZuczQ3eTQzSlJyaUdHa2FUVHE4THdsQkc4UXVwLUlvQi1jM24zeHRzZEpWa2hSZnBOejRRU04wNlhINld5c1JPbEJZNVBDdEhVX1kxWVVuWUdKZXNxLTB6UHF0bk5aZnFTUWk5cjNMNlcyYXM1Q1F3Z05R0gHzAUFVX3lxTE5KZzZyX3ZUVGM1RzNHZG4wN2JlVk9tdlJzZVlqdzJBMURlRWRlQ3B2MzRaRUZsUWVBRnJ0aWh0d3hlLUhCNUl4cDNVLUJLTWxSSFN1ZlVvUTBUaEpQa2djczdySks1QmNDdVlvM0NtV0hSN0x6VGNycWdiUWczX3c2azFNYll3LWJodUl4YzdWMlRleGVjZXZiNURTaFp1ZHZXb1BpcmZmSnFQTzI3MWFqWmFsWl9RZURiS1h3N3ppanRWVVh6QVk2YkZOemswWVJudnR6eGNDYmxwcTNxVjR5bnB3aXBRUFNkRkEwbUhGOXNTdw?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "HDFC MF, ADIA, SBI Life buy 1.47% stake in Shilpa Medicare from promoters",
-     "outlet": "Moneycontrol.com",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2pINE85XzgzanQxR2RHNTRaZ050N0JVdUN0VVdqeEg2amg0Q3YydTBHU2VrZHoySnRwUzZ5RDVleTZ0QTU4X2EtYTRxUTlIV05aU2tWMW1HaXNpV3pwOXFuVVM5YmJBWERxSEZkSG9iMmpnVUZVTk5iS2c3eVlxa0d3MFRsUHU5VU9VWHNyVmw5eUhVOGFoMnlWdlJCV3RMQnUyR2hTbDgtcmY4NEZDLTktcDJhV2M2dlBwQnoxYk5oOXpiaHZES0QxZVBxZ2lD0gHWAUFVX3lxTE8zeDdfNGtQb2tOYms3X1d3cHpzaHM2NGJoYVpGTEhhUTAxOTdkREtwVmhHUzdLbzVzLV9MMURCajcxcFk4cjlxWlM5aHZFNkJaOUZOQVlqanZYd1FZNzRpd2ZMdEk0NjFMdUNyODE1MERUNlJYcWJUTXlRREVJWEpzajFBSGEyMHl1aC1UUEtqbEFMdHdoZ0dHUklzNjFFdy02X291QzZEZmsxdkthT0pWRlRWRmdtcTlyYXNvRVVMbk5tTGZMVnFtckFiOTBNVjR0T2RGdFE?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -2118,6 +2181,13 @@
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkZkZ25UTExXT2p1VTM3YUpSLUVMZ0FHUnFLNXk1UUxGU0wzcWQyVTZoU2h2ckFaWmxkcWtuRjQ0bzNTeXVCQVc4aWFUMTdxSjMxSzNSTncxdmJzQVFYMk83SVFpSnNPNG5xR2lISHgxVVRqcGtJeDFGRTN5dC1iaFlRa2JrcVJmZDdTRVpLdzU4VmpEaDNhdmZ1aURWZ1ZRQU5FMGR4dUFhOGtwcG11dHVB0gG4AUFVX3lxTE5HWVdHdXU3azgySTdqTS1TeDlXWjc3eE0tLTNKTm5Qa1dJd2pZdk1VU0FockRmVlhQTzBwMUp3VE8ycV9JN3dmT3pZYVQ1VENBRm5qczlTUE9VZzhKenExSFhuVEtvU2Rma1RreUFLZDlkRnItWTFIOW1qNExpVTlfOS0ySmFFcXJ1ZG9QZWd4ZmFSTmpuREdnY2NmZTJ3RnVYVk1FR2U4UDJNNFU2el9aVVVodWhMdm8?oc=5",
      "theme": "Award"
+    },
+    {
+     "title": "HDFC MF, ADIA, SBI Life buy 1.47% stake in Shilpa Medicare from promoters",
+     "outlet": "Moneycontrol.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2pINE85XzgzanQxR2RHNTRaZ050N0JVdUN0VVdqeEg2amg0Q3YydTBHU2VrZHoySnRwUzZ5RDVleTZ0QTU4X2EtYTRxUTlIV05aU2tWMW1HaXNpV3pwOXFuVVM5YmJBWERxSEZkSG9iMmpnVUZVTk5iS2c3eVlxa0d3MFRsUHU5VU9VWHNyVmw5eUhVOGFoMnlWdlJCV3RMQnUyR2hTbDgtcmY4NEZDLTktcDJhV2M2dlBwQnoxYk5oOXpiaHZES0QxZVBxZ2lD0gHWAUFVX3lxTE8zeDdfNGtQb2tOYms3X1d3cHpzaHM2NGJoYVpGTEhhUTAxOTdkREtwVmhHUzdLbzVzLV9MMURCajcxcFk4cjlxWlM5aHZFNkJaOUZOQVlqanZYd1FZNzRpd2ZMdEk0NjFMdUNyODE1MERUNlJYcWJUTXlRREVJWEpzajFBSGEyMHl1aC1UUEtqbEFMdHdoZ0dHUklzNjFFdy02X291QzZEZmsxdkthT0pWRlRWRmdtcTlyYXNvRVVMbk5tTGZMVnFtckFiOTBNVjR0T2RGdFE?oc=5",
+     "theme": "Deal & capital"
     },
     {
      "title": "LIC, SBI Life, HDFC Life to Niva Bupa: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
@@ -2351,13 +2421,6 @@
      "theme": "Other"
     },
     {
-     "title": "Campus Placement at SBI Life Insurance | Yashashwini G, MBA Batch 2024-26 | IIBS Bengaluru",
-     "outlet": "YouTube",
-     "date": "2026-12-04",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBXdGJmTjh4RkxqU1czem1Qc0RieV9PbXRkXzZtS2JieTYzLVU2UzZWWDlMaS1NMnk4ay1XZTNYVEtUZw?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "SBI Life Insurance - 6% - Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
      "outlet": "The Economic Times",
      "date": "2026-12-04",
@@ -2365,10 +2428,10 @@
      "theme": "Other"
     },
     {
-     "title": "SBILIFE Outlook for the Week",
-     "outlet": "Equitypandit",
+     "title": "Campus Placement at SBI Life Insurance | Yashashwini G, MBA Batch 2024-26 | IIBS Bengaluru",
+     "outlet": "YouTube",
      "date": "2026-12-04",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzWEVPY2lCdmhLZllMSFdyOWZNOXZZeVg2Y1U5ZWJ1d3NheWdaR0FzUklIakNRQWlHS1BIVnEtNnpZNDczd0dhS2tQWm5ya0czdmFwS0pxclprV2t1b2l0NTJpYVdHREJzeFE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBXdGJmTjh4RkxqU1czem1Qc0RieV9PbXRkXzZtS2JieTYzLVU2UzZWWDlMaS1NMnk4ay1XZTNYVEtUZw?oc=5",
      "theme": "Other"
     },
     {
@@ -2512,18 +2575,18 @@
      "theme": "Other"
     },
     {
-     "title": "Shriram Life H1 FY27 Results: Premium Up 14%, Loss ₹69 Cr",
-     "outlet": "UnlistedZone",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTZ2lZYVE3dnVLdnhnR0F3Q2dORGF0TENOUVp5Q1NFZWRLd3FNS1djQTlwc0VfbFBFSHBVbm5Bbm5fdkxqeWt0ZnJMak82VEMtejJCS1lnWWpWSzJEUlM2c1dOdw?oc=5",
-     "theme": "Results"
-    },
-    {
      "title": "Life insurers shift from ULIPs towards higher-margin protection, non-par products",
      "outlet": "bfsi.economictimes.indiatimes.com",
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbExaMXA2M3FUZkdwMjlzRzlab1hobHdmNFpQLWhvdE05UWRrU3ZNTWJrTHV1dndkZDBFLVFxYVJhWDFIRzhKbHZXVTktR0NqUXBUeWZqdVREWjJCMHRVeS1oNWZfV25UQU9NbC10TjVWVDVSajhvdWFMek9CS2JmSXplOU1wTHM2Q21LeG9iMWtERFB6Um1uLUJOcU5qbEtKd0gtWEpVcjI2YnZVdUZSV3FScnItZHBvaHJlVHVscmVXNTdfN0RZaUFWY1VFTHNWUlA1bDYybGfSAd4BQVVfeXFMTTNpeXdOWGE1SFpTR19uX0ZQalowLWJKTG5uWTh0T2FKc1pHQWwzUVZiM0lwbnBjWUp1OXo1bVFyUzdHRVlENWVXdGZmNVBvbFVCU2pLSk50Z2tuYWQweFZPOXZwVTRFcEZFZ2lESzNSVGhjUlRuczdhSlA1eDRRdUx6MjhMMG1JR3VWVUxzRWM0OFRJdjhtSW56OFpraFNXT3l0UzhvMktMUWsya2Y5bTAtRE5wYWZCbEdneGQ2LUxEMGdjMmVyeEZfNGN4bWwxeE4wSzZMWFg1WEM3MDhn?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "Shriram Life H1 FY27 Results: Premium Up 14%, Loss ₹69 Cr",
+     "outlet": "UnlistedZone",
+     "date": "2026-11-25",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTZ2lZYVE3dnVLdnhnR0F3Q2dORGF0TENOUVp5Q1NFZWRLd3FNS1djQTlwc0VfbFBFSHBVbm5Bbm5fdkxqeWt0ZnJMak82VEMtejJCS1lnWWpWSzJEUlM2c1dOdw?oc=5",
+     "theme": "Results"
     },
     {
      "title": "SBI Life Insurance Sees Notable Surge in Derivatives Open Interest Amid Mixed Market Signals",
@@ -2587,95 +2650,53 @@
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnlLc2FLODQxWmFsWVFTWk1OSTRoc0stYm5LNjFhTnBQdEJkTGhmeXVwc2ZnZFN1ckhUU294Ym0xRDBjdTZDcnhERUVhV1JFWXhVWHpsZ25qdy1BdHlYRVNRWDZuYmkyZTM2VmEzSWRCX0VPS0F2b0RvMkxyYjZBU2pPcDBlMXJLSWhEOWtFbUJYWmFzLTdoeG9Gd3dVZXNRbENQWjlEdjM0bWpJTmZz0gG0AUFVX3lxTE0xMklrQ29NZzJLSW5nbm5HOGxmU1p1clpFWXRVVTNqa1FydXFxQVZjcUp2ZzJ0cFdnVng1WlpXaFFoY2JxLVVZTTQtdW10WkhlYlFWQV96T2ZuRllCZkdFUGluWjZ1QkxQaTlQaEE5eU80Skk2M2MzYzFyeFZzYlYxc1Z3eFg1eWx2Z0tPTncxdEdkejVnNlZJcDFvd2pzb0pkMF9HcTFvUnJGRmhDRDhTVlp0Qg?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "Life insurance claim settlement ratio: How reliable is your insurer when it comes to paying death claims?",
-     "outlet": "The Economic Times",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOV3Z3dFVobUJFa1hZYkJYVVlGVFQ4bGxPQ0c4bHMtcFBwOVo2S2tHNEpYS1B3TFdWcXpMTXFOdWtYQUpNdmV2SXZIc00tZWxaSzB2OGN1WkF5dVhjUlBBQ3hfdTRwd19fb2otNjVJUVVnR1Q2S1dUZzFZeW4wdDdTQ0hOU1pYRGs0QXJlYkxvdWU0MW5jMTJ4OE9Ya3VTc1YySkEydS1ZZGJ1dWlHZHRfeTAxaGpqa0R3cEp0V0J2NVIxNnVWVW02REoybzRWazV3VWd5VnJucF9Db0d5c3Z6QXZfVUtYNmp1cUNvUjdvcEdkX0FQcWVKSE5UR21tZG5k0gGGAkFVX3lxTE1pUEUyM3phY1cwYTVFeVBRVzZTeUZSbnNTcU40ejVsMklSR0tCTlFZZVVQM01HQjduWHJQaXhFX2R1WDFUUXpYSF9HX1RFTTBPS1g4QVluVkhaaExDVnlsT3NrbHVpcUJEQmI0QUt2M2R6c3VPUkozZTVSN3ZRR25EcFJmbUVFNnY2VktKMGdOUDVVcUdESHBscmgtMDhzMTNLMDI3YVNKN1FyYlRqSERDUXBNRUkza05iczNNbDM1MXBZU1MyekN5QUhUMnd5QjM0bjJXWk1fY3BHNkFCSzRRNXFTTXRwUmZ3V1JaNGJiMDRJRDBRNWVFXzJ1c1Z1NTA2U2NRM1E?oc=5",
-     "theme": "Claims & service"
-    },
-    {
-     "title": "Oberoi Realty, SBI Life, Exide among top stocks to buy for short-term gains; check targets",
-     "outlet": "Business Today",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3FRQkFjTDFBdDhpT2dQX2dLSlphVFdTNHg3TWFCOE9yZVpNTzdYdVMwNV9aaWZzRWZuM3F3cjZzb2dXWGVfejIyeWl6aVdCTWgxai0zTG13NXFwc2lLRXBYeE9hYXlkVlZZa3hFUkFzTkZyOHBTcVBBaGJqendqZEFkekFKbkY0eXZ2QXdzVEZPc0dBQnFVZTJyVGJjOFVrVk0yam90akM1QTZNLWNtQU50OUVqYVRNX045SERFTzFCWlZFYnQ4X3VPdUNmV09rRVNqUE1vejY0V2lUN2VGY09ORkRHV3ZoTHhRZUV2ZDB1YjVUOG5r0gH8AUFVX3lxTE1Ub1NOelJ6OU9uUlV3ek1sR0l2ZEQ5MUtqZ1ZaenRQZW5UdTZGWENkblBCcUpEUU5tOUZKdk80Z1FvS0pkNjRMVjJVMVFKc2FnaUNDT1lSMU5ZZkMzXzdvZkZ2UzNRQnczb0lKWnJHV3RYa0FudElqWjhpUm9UcUQzZ3Blb001d2VDTG0yVENMZVRTeDV0ekl5cm5TNVZ3MkUtV3NCQV9nYXIxWHpZQ3lIR0JqNFRxUGdZeEZnRkhGYVBSUVhBM3ZkTmp5cU4zMWlibEFTcmtuM254MDhUMnBpTjR6QkV4UG5UM2thd2s0ZUV4ZF95dTI5T1pxaQ?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "IRDAI forms expert panel headed by Indu Bhusan to review distribution reforms",
-     "outlet": "Asia Insurance Post",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ndUVSZUVRcW5KRGFMTHAzQnJLRFpHRkpmS045akpwMTFmZWRGZkZvRFBfdExyY2NGMW8yRFJVX084TUNueGZxbjRMQ3IySkJraDN0Q29nbw?oc=5",
-     "theme": "Regulatory"
-    },
-    {
-     "title": "Irdai sets up expert panel to review insurance distribution reforms",
-     "outlet": "Business Standard",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeG96REJjenpBcmpCdE5pbDB0RGRMdTBmTTQ3ZmJOTzFrVmpUdFQtcUl3TWlGeEZTME90dmdDN3A2UnNocmx0VkQydFlFVktXNUMwQUgyMVItZ2ZDeFc1dngxYURnczNvWnA0UmgxV1RZcWRYUWwtZS1jYUxYTjdCS1BfNEUwUXUwNUkwaXVyTlMySkFCV3QzbXB6SW5yOHVpbmdlQUFXdFFJeG0zWDZoaWNxSHZoRFdJZG1BaDBKRm1kWXBpNk9hQUZLUXl0dm1DUTVzUzdFWGlvSmRSMHpn0gHkAUFVX3lxTE1TSmVOYUJoNUVpWTc2dTZMZ2llUHd0N3pqN3pZMWl4cHpRWmh6NXY1MGxuVGtMZERxWUxqQ25nekN5d2N3Qks4Qy1rM1VpaFdqS1Jrcl9LZmtyNlFYMWU0VzFXbGdyM3M1czlhWExnSHlST1VCc2pfc090SWpmVXNaVkJNVnh6SHdMLWhuX0pkUk5vQV9UM0VyTzE1bTBJYWU0dXNMUnE2TldTaTYyYzd2TVFRQzhSSUUtaTJVekN2UDJQSFowSGtBZU5jVTlEOXVQcWxTeEotVFlsZFlxUUxrVmZObA?oc=5",
-     "theme": "Regulatory"
-    },
-    {
-     "title": "Max Financial Share Price: 13.8% CAGR vs HDFC Life, SBI Life",
-     "outlet": "Univest",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXNBZmFGTWRZVjdJdEJWWWh6YkhVcHFET2NoTkc0T0F5N0pCQ1ZPT1VHWVNkSU81b090bjVsSkN1dm1KSjlUQUlCMWkxeE54MGFBRkRSVjBsbWh1ZmNrMEdSbnRZQjgySkhlN1p6cm0yU1M4WWF3eWExcG9lNXlqN1JPbU1rZ2dvazNrOVhNZHgtbThjdEkycGxWel9NcTlINlZQQzNxZkZBOWZiSmRiSQ?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "SBI Life and Canara HSBC seen as best placed to gain from new insurance distribution rules",
-     "outlet": "Elets BFSI",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkZLdy0zajNYZGhVaGNWNEhOMHlTZHYwYk1sS1hWZ1NGLTZfR25TUHdNYThSQXJpZ1JKMmxNS0dyekl5d0F3THpHX3pDelNzV0dqRExUd1gxdkl1aWUyN1E0eFBTVFdFN3FvR0dnQndWVDU5RTMybkpIbWhoNE0zbTZNZUcxZGRHT2M2TldIanY2amNXY3c?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "A rule-based approach to make informed investment choices! Explore how Factor Investing uses predefined parameters such as Value, Quality, Momentum and Low Volatility to identify investment opportunities and add another layer of diversification to your po",
-     "outlet": "Facebook",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcXJONjdNSi16VHh5RjZuVmVuSWdxNHB6b1NGNUx5MnZ1Q0l4aUxwNnZ4WFpITGFEc2JuNGFteml6TmFjd0FyTUhQYVJiUy1rV1Q0TGZTUFpoLWhUbFZUVnUxNXBHOUlSUDVGSmtuWUtRUU9ldzFYMnZ5d0tvNTZqYWFiamJmN25nZDN0SVBLSUtHUnhmU3RPUUJzUWUtVlJfVHR1aERqV2NiSG82VGc0VXphblh1dkdYZEFjQi1xRktSZGp0bWZCRllMcEZRY1V1aFQ5QlBOb2o3bUxGSDJJVUZxbw?oc=5",
-     "theme": "Regulatory"
-    },
-    {
-     "title": "PTC Industries (NSE:PTCIL) Announces Investor Meeting with Franklin Templeton and SBI Life on November 27, 2026",
-     "outlet": "Kalkine Media",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTFN4UkxLTFM5R2ExcjRITmJWeGNTUTRKRUIwbEVBbG1peHpBM3U0ZVRCVlBQaFRnal9FM1ZlcTFWNmZxTTZ0OVBzOVFjODcwbmNWR0ViZEFFcmx0ZXQtdTJhanpDay10VW1aa093WEZkZFJhN1VZaVNnQ3BjSWNUY21fd3g3bklvUDlTd2JFcm01Q3lWNVdRVXhKYU5vUDEtNXNYZE5BQUQ2RjhQd05jR2FQNjhGeU9neW0tcnUwYXQwaGNDbFg0aElJUTBLZ3FGMWttblNHM1lSM0NXRkk2WEViQ2piUmFicUE?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "PTC Industries to meet Franklin Templeton, SBI Life on Nov 27",
-     "outlet": "scanx.trade",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjA5a0VBZklIdnlqQzhnTklnUEphWFBHdWphUXhxOF9xQ0tNX0JIOHR3MDM3dFNBT21Ycm9MeUlMaGNqVU5WWnFENFZpN3NsVXVhbkRYV3lTemdFcm5SSEZSVzZubjJtY2JJWnpwQkNiaXRjWkNCdU9UNEoxeGwzQUlFcFVjX2hhSVZPZnpqd0tiSXFGMkhBV0s2WjdOLXFYdkV4ZEtiaTVYODJoNk5YUA?oc=5",
-     "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 150,
    "themes_30d": {
-    "Other": 105,
+    "Other": 110,
     "Results": 10,
-    "Deal & capital": 10,
-    "Regulatory": 7,
+    "Deal & capital": 9,
     "Partnership": 6,
-    "Claims & service": 6,
+    "Claims & service": 5,
+    "Regulatory": 4,
     "Launch": 3,
     "Award": 2,
     "People": 1
    },
-   "share_of_voice_pct": 12.96
+   "share_of_voice_pct": 12.57
   },
   "hdfc": {
    "status": "ok",
    "items": [
+    {
+     "title": "HDFC Life has the lowest average claim-related complaints in the life insurance industry over a five-year period",
+     "outlet": "TheWire.in",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMGhjcXdMZW9RMzRKUjZXRnVUMUhFYlpnTmtaMWl4ZkxsdTVPZEdlWmN3QVN6UUo5XzR2WFZzcTdFenl4czV2OVRndTN0NDhtcVdlNjVIS05XZU52cm5kWGlvTkdpTmVMWHBpeTFUV1Bxdy1XUEpXNTNTMmRVbkY0Xy1aZ2F1TTFGNFI3UUd4QW4wblZEaHdJLU1vQUlNdjh5U1Q1TUxEM0laOGRtdUdDWG1tZHN4N0dYYnE3bEYxU294Qi1aN05SWTVSWUdPVGIteHlYYzIzVklWN3hEaTZlZzNLNy1qQdIB6wFBVV95cUxOT3gxci0wM2tmMTZLT1Y5WVNJNUlBQVppMVIzY0N4UEY0MHI5a3VYNTIweDIwUnVDVG9MTHF0clNHM2ZSTFVNT21qYVY4bE5xdnZFOUo1UkxNQ3RBRDZWazJDZE9pYUREaDVIdzlyc3lhRjZPZlJhRERNMGpxYkNTNjZMOVVyN0V3a3lrMHVRVzU4VlFmZDdVc1FrUXIxSDRQMzNHbkpWTUNKdnRKQ01ncVJSaFJFaHYzdXBtcThoYzJpQkMyWHl6NTNZMmRJWlZnMzZkSERoTmVnbnFEWFJlZVNwM1JjMF9kcWNF?oc=5",
+     "theme": "Claims & service"
+    },
     {
      "title": "India's retirement opportunity emerges as HDFC Life's next big growth engine: CEO Vibha Padalkar",
      "outlet": "Fortune India",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOW5vNlpPMG1Id1hxdzNNV0t1X0g3Z3N0Z19uNDA3RmcyTnlvN09qdGJHT1dQWV95aWNQYUprLVZ0SWVsaHpsOUdDeVZtQ3M4V2RCYnM2Wk1IWUJEcFdtR2pJbFExOHJ1TUFpQUYzM0RKSVFxb1R4UnNUbVJhZDRFalRrYjh4YTJzazRDS1lhQ2gyVXM4RmkxZ19UZkowdzdJNVo3dzNPaTZpZC1CckwzVWhlaDNNTm8wemRlal9GbWt4S094YXphVlZHQTFDWGF2Ri1WdUI2SDQ2SU5pRHEw0gHsAUFVX3lxTFA0Y1ptelUzYS1nRlBGUGIwVERQd0kxNHZLb1FyNGlmNkJ5UlZNSmNMUUhvajF1N3pwR0p0cHZJWDB6M1d6ZzM5UTNhQ25uTnZ3ZTBuWjdwRjVzU1h3WDlPS3diRHpoRC16MHpSYVlsS0lWT2RDd3MwbmlHUzZucS1ZcGpjZ2lZaU9Cb3lIR080TmhYQlExQ2o0ckR0Tk0xTVBMaHN4bDRhNmlvQlZPWW96bm5GRzBTbXRvYmVUSlF0dk9VbnlxQnZCT3dCV3hRTXB5NHE5V2QycG93MTRsUHJZUVRHcUZnSVBGaVZt?oc=5",
      "theme": "People"
+    },
+    {
+     "title": "HDFC Life Insurance Co. Ltd. Market Cap – NSE:HDFCLIFE",
+     "outlet": "TradingView",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTXBWOW5KUUJUUm9DREZlaGNFTjBLYk03ejhRZlM3ME1iTmUtMFFheVhjdE9YSUg4WFVMUHdwd3g4T1dyX1RRLVJBTTlyMmRobE9GbEdzR3F0a0IzeFE0OVFQVDdMaHJUeUNFZE5pbFMtZjh2d1RKNFgxbw?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Sagar Defence raises Rs 1,508 crore via anchor book; Goldman Sachs, Nippon Life India among subscribers",
+     "outlet": "The Economic Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY25HZnBtZC1YU0Y3OGliS0xUemxVN1EycUVYX1RZS3FqXzdTTDN6TS1yTkVNWXJqWktTTmlfanZUM3BHdXdpa1l0YWwxNlZBOV9wU3p4UDdNWFhpNnRQeHdtNFlXRW1nSWJ5X0xYc1RKd1hweFpqR3FxMTBqMHkyWVFVNmRDSTlqOGdXc3dPbGhIRVFrbzlfWW1COGNXMjlnMWQtNGpKZkZzeTdXWjU1Yi1tRG1zWmlwNVZJczAtOVlMMkRFRnk1WnNUTE4yajg5OWVNZjcwenl2bU9SRzBUTnhJbHM1Tm0ya1dDZC00X3J0TldIRGVUaHM4MGZ3WTd6REHSAYcCQVVfeXFMUGtTOXVWQ21jbFI3U1BBbHYwcFBKV0RlcVhwQ2RjZzZJMWs1ajNwdlNXRTdkYlJ3UVBkNE90Mi15OGFWNnd3cWdCY1ZUakx0SGpDeDRnNzRxaUI2b0cxQXAtbjJjVjFLYmJ2bUlIdHJUdzNTMWppZUFxSUJxdkdDLTFYcnctTWZFbzlnM2dSRFlhU21IT284Zkhpd1dadjlQRlBMWDNGRXRxY2NFX3laNGZHS3R3eEFhMmVDZ3RpZEVPczNlU1hPTlZDal9uY2RVZVVqdWk3aFBFOUZnQ0ZfUlZzOTZNTGxlU2VqZTVHMk0zSGtsRzBldGsxV0EwVFdGcTBndFdUYkU?oc=5",
+     "theme": "Other"
     },
     {
      "title": "Which life insurers has the best claim settlement ratio?",
@@ -2811,6 +2832,13 @@
      "theme": "Deal & capital"
     },
     {
+     "title": "Insurance Regulator Sees Foreign Reinsurers Opening Branches Only in 2017-18",
+     "outlet": "NDTV Profit",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQVBRZTB5LXZnSHo4S3NmSWM0X3VqZ214UzF1bGZhMDk2Vmc3ZlkyRFFRNzJnMVdLY09NLWNRcWJUTFc4ZU9laXVtYms5QzJCalVPOFYwT2hpcmloRVdoRWhRVzJ2Y1ZUUW01NGJ3R0JablJjTnV1bFlJWXVORUJSVm5vdDd3ZDMyRndQc1c4UmwzVDFGb2t4QVR5aUpyRk9Fd0puT0Nab0s3N3JzcTA1VUpKRnoyOXFmYlAzd1Fn?oc=5",
+     "theme": "Regulatory"
+    },
+    {
      "title": "HDFC Life Insurance Joins Goldman Sachs Virtual Corporate Day On December 16, 2026",
      "outlet": "Sahi",
      "date": "2026-12-16",
@@ -2832,13 +2860,6 @@
      "theme": "Other"
     },
     {
-     "title": "Stock Picks Today: Infosys, UltraTech Cement, Axis Bank, HDFC Life And More On Brokerages' Radar",
-     "outlet": "NDTV Profit",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRVEtaEROSDFGZGZ0eGVTQm02VG9uYU03S0xqdm82VEVBak02eHo2XzFSNF9XWWdKcFQxZnhFSEZRT1VHRFFnenJqY3hTdHBVOFBaV21rLXNtRzVqQ2s4R1FaVllmUmRsY2pDczRtRWFzMnR2NmdnbWVoNWI3OUtIbEdCckVocGo0a3JWWUxFSndWbkhGVDdfRTFHVjV3RnRsUmJtOTRMSVdLVjJHdVFxZkRVM3lRZERTUVhJLXNYZzRmMmRpNldrYm40RWtRQkxDR2M1Vm9MSnZDRjZQR25PSFlCTGFnOW01VjZuejAxSWYwTURZd2V6ZE92XzFucDdWWkw2MmpNcmtRR0t1ZEVfell0XzJRem43ZzdsYzNaa9IBpwJBVV95cUxOaDdUcWJjYU1ha3ZRNjVLWVplRXlsN3N0bGE3TWlCLV8xNVRKUkJOLUJLUFpCOVA2ZE54bmZ1YVRMczBhMktMVklGaDY4ZFpsRWdsQUpVRnJ0ejdOYld0Q0xxMXhBRVVCYkdCZC1VV3p0Y2lCd0VKY0g3UVpRcjBVRnR3MGdDVG1OaTRZa1BpN3hmemNHWUVZYzludUlIOFFoV0Jiam4ybU1HLXpiNEswWWhXUWtLYm03bmNTdUxCb2FTbGdUQXROdGRaWVVFN1lFaFpVUnRWdnZzS0txVW5fTkFRRHpsV2phQWk0dlI3MGdfa0huelh1Ml9aRHhvV0xreXVXSUlPREZEd3p6a1RwdkxVWk52VEtPZXVIa1l3NVkwMXlGN24w?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "Goldman Sachs is bullish on these four private life insurers, sees up to 66.6% upside potential",
      "outlet": "CNBC TV18",
      "date": "2026-12-15",
@@ -2850,6 +2871,13 @@
      "outlet": "Univest",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm11Vi1PUmV4VWdZVnQxeE9iSmZSc2wtYVRoNGZKbjRZRndGMnpVeUpOa1N1S3VRSlNXMFMzcHFmdzNiY1FzSzFYRDY5cGF6OWllcDI0R21zSndKZk9BRGdYQmFiVWhaRnVRNUZsR1ZkeW03anlQcmx5SXNCcVpUV2Z1cXZxVk9WV1JpNExQNHNBbTZHYmtUd0t3?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Stock Picks Today: Infosys, UltraTech Cement, Axis Bank, HDFC Life And More On Brokerages' Radar",
+     "outlet": "NDTV Profit",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRVEtaEROSDFGZGZ0eGVTQm02VG9uYU03S0xqdm82VEVBak02eHo2XzFSNF9XWWdKcFQxZnhFSEZRT1VHRFFnenJqY3hTdHBVOFBaV21rLXNtRzVqQ2s4R1FaVllmUmRsY2pDczRtRWFzMnR2NmdnbWVoNWI3OUtIbEdCckVocGo0a3JWWUxFSndWbkhGVDdfRTFHVjV3RnRsUmJtOTRMSVdLVjJHdVFxZkRVM3lRZERTUVhJLXNYZzRmMmRpNldrYm40RWtRQkxDR2M1Vm9MSnZDRjZQR25PSFlCTGFnOW01VjZuejAxSWYwTURZd2V6ZE92XzFucDdWWkw2MmpNcmtRR0t1ZEVfell0XzJRem43ZzdsYzNaa9IBpwJBVV95cUxOaDdUcWJjYU1ha3ZRNjVLWVplRXlsN3N0bGE3TWlCLV8xNVRKUkJOLUJLUFpCOVA2ZE54bmZ1YVRMczBhMktMVklGaDY4ZFpsRWdsQUpVRnJ0ejdOYld0Q0xxMXhBRVVCYkdCZC1VV3p0Y2lCd0VKY0g3UVpRcjBVRnR3MGdDVG1OaTRZa1BpN3hmemNHWUVZYzludUlIOFFoV0Jiam4ybU1HLXpiNEswWWhXUWtLYm03bmNTdUxCb2FTbGdUQXROdGRaWVVFN1lFaFpVUnRWdnZzS0txVW5fTkFRRHpsV2phQWk0dlI3MGdfa0huelh1Ml9aRHhvV0xreXVXSUlPREZEd3p6a1RwdkxVWk52VEtPZXVIa1l3NVkwMXlGN24w?oc=5",
      "theme": "Other"
     },
     {
@@ -2979,10 +3007,10 @@
      "theme": "Other"
     },
     {
-     "title": "HDFC Life IRDAI Approval ICICI Prudential MF Stake 2026",
-     "outlet": "Kalkine India",
+     "title": "ICICI Prudential Mutual Fund receives IRDAI approval for acquiring upto 9.95% in HDFC Life Insurance Company Ltd",
+     "outlet": "EquityBulls",
      "date": "2026-12-12",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVJoa0tPbjRrR3dZWlVTSVBNbTlBWHQ0ZHpya3c5aE44ZzlnMWNyRzBYZzcxR3BoelJOSnBEaWFUZHVKYmFSQ1FNMWcxYTdDQjl0SXFfWllleXJhbWxVMFVGMlNfYVc1c2xZWGFmNFozSnhibzdfQ0NiM0d2SC1WNnlwRFdvN1RtdnNPemFJSFRJYmxkRXhpSER0VVMzNF9DLUJSSTNWcG9UWXVYVDNTaUFNR3JfWWZoZkJsZTllbUl3Zw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSU1vQk9lV21KeDg1Z0xOdVFnVnBlcjZmRmlVbHlSWkJncWdkVkV4VnduS09sTFhNWFRxTUh2aTFlY2xmbFc0bWJodDJnaVpNeXZpZXp4Z3VBNDNfVlo1OXhhdkgwVzRaUnU4cm9pTTFrLXpqdG1WcHIybGpCUTBhb2pwVmxqYzBVMEpSNDdOY005WGpEUm9B?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -2990,6 +3018,13 @@
      "outlet": "Sahi",
      "date": "2026-12-12",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUzNrU3VjVVdVTUFCUmFGcUVhbHlnQzU4U2FrOGNmS3lJaXlub1JBNXFEb2Iwb2xVSVRwcmxhU3ZWcXo4enRTYmhraFVMU2ROQjFGZ1hQOHJKTVJFYU1DT1RnUEZqSS0tdExzcDJDSUc1OGtKWTNENzFVWWRvRExEVEs1cDN4LTBfQ0tCaGV5VzF6WlY1TW1KNVJKYzFkdFVQc0Q2VjlHOUttemRVbk1NRXVRZGlsYUk?oc=5",
+     "theme": "Regulatory"
+    },
+    {
+     "title": "HDFC Life IRDAI Approval ICICI Prudential MF Stake 2026",
+     "outlet": "Kalkine India",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVJoa0tPbjRrR3dZWlVTSVBNbTlBWHQ0ZHpya3c5aE44ZzlnMWNyRzBYZzcxR3BoelJOSnBEaWFUZHVKYmFSQ1FNMWcxYTdDQjl0SXFfWllleXJhbWxVMFVGMlNfYVc1c2xZWGFmNFozSnhibzdfQ0NiM0d2SC1WNnlwRFdvN1RtdnNPemFJSFRJYmxkRXhpSER0VVMzNF9DLUJSSTNWcG9UWXVYVDNTaUFNR3JfWWZoZkJsZTllbUl3Zw?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -3018,13 +3053,6 @@
      "outlet": "PSU Connect",
      "date": "2026-12-12",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUE9OWEd6aVZ5bUt2bXdCU1ZiSEZwaTJlMG9pVklpUHFXRndVeThvV1BsMnd5OUE0Snh6Z043X1pCSzFST1NVdl8wclBxM2hLR21TY1hyNm1nTWw5Q0t6MGpFdTdqV0pxRm1oZWJ6U0wycXdOYjdZUDNTcnBiV0lqd1Z3R3U4ei0tbktwM1JLWWRWdmMxS0E?oc=5",
-     "theme": "Regulatory"
-    },
-    {
-     "title": "ICICI Prudential Mutual Fund receives IRDAI approval for acquiring upto 9.95% in HDFC Life Insurance Company Ltd",
-     "outlet": "Howl.Link",
-     "date": "2026-12-12",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4RGduUWRiT0Zha05RQkRBYkFoRkVzU1RCb1c0Mjdha1RCSW81bDNQb3czQlFWZmJLTUdF?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -3455,18 +3483,18 @@
      "theme": "Other"
     },
     {
-     "title": "HDFC Life launches Lift Your Protection; a digital microdrama series to drive relevance of life insurance among younger audiences",
-     "outlet": "TheWire.in",
-     "date": "2026-11-26",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNGJyZXNQWkZZLWphVFJ1eF9waWRMRnNZeERLSDNDTWp5LWdscE4tZmJjaDN1NEQyeTZQeEFBUzhsazYtRnAyOE92QnlIdXU2UUlsSWQyV3lZY3VMR3Zic2JmSUhDZnlrNGVNYlc3SnlYTGx3SUhuUWI1Q0hMNnlranFwOW9lSUN2Z0ZpTVUtdVpVTDNNdTByVHgzVG5XLXg3a2ItMHJvWXMxQVV0SHZuemRCeklaU3RodWZWNUhrUzZ6NTZ3RXVsVURZUlVWSXRHeU5SSlI4MVVqWGJQcklkbXpmcFItWFdHaTRpei1mVzhST1gwaXA3eXlKTdIBgAJBVV95cUxPS1h3Z2hROGo4UDFZdEtya1FtbjU4SkVndU5ZNWhQY3ZYM2Z2V0hhQjQ0SE16ZlRzQ0Y3akwycDk3OHdLZzdFT3ZPdzRvWDQwd3R2R3QyQzg1elhzZkJJM3c3RGpGQjFZT013eVpLVkh1MmY5RE5tS2hfOGtmTWVCRlZ5MjZEbXM1enhRRENCclBMYWtKMl9MdjN1eWVuajBXelRIV2diTC0xcVI2VmlDLThWaHlOb3pGSlEwT2RPeGU3MnpiUUl4djVPamZTNDZxcTg0TmFqY3dZLW1hb0VKaGhSRjBBTmQxNWEzZDczc2k1ZUUzUFo1eHF1eVVoa2c2?oc=5",
-     "theme": "Launch"
-    },
-    {
      "title": "HDFC Life is AMSEC's top insurance pick with ₹720 target; regulatory risks largely priced in",
      "outlet": "CNBC TV18",
      "date": "2026-11-26",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2F1WlU3NV9XOU1wODVNTkJBQ19HMUJFQmFIZ1ZGMVdhTTljbDFOS3NGXzRWNndORG5UQUcwZ1BmdnBEQ1VkSXJwQm0wZnJ5SU5UVDRNTGxSTVpzWThkaEgyR0FlcWlpaXZPUFp1cTZZRnh6SmhENm4xTFp6N2c1Q0xPYWFYZ2pfbzVjXzhVQXVuNHowR0lkTkdzc0FCSTh0U3ZPTkJrcmtTRGdJZGJoeFExOGdzRmlNeWhRQTd1SkpSaE5sYWFKbzZJZEzSAdIBQVVfeXFMUG5HVjNja0lWNUtyWmVGZnNmMnp1X0F2TjhpdWczSGZRVEJabEhzaDBnWTJGeVdDYVJObmgxd3lKODhyYnJtdUdiZW1WWU01aXZCUVFLVkhDREp0ZW5aN0lZY1RhUV9EWWM4RzllTV9IODF0dHh0ZDNjc0NsSGlBT2MtZ1hsZHptOEZSVVRxMzZMOWpHOXBoYXhRSGF1TlBsZFhtUWJLelMwV2dWdjA4MG1YUjIydlczV2Z6SmtjUUtBT1NCYjlJN0tOajZaemt3OWdB?oc=5",
      "theme": "Regulatory"
+    },
+    {
+     "title": "HDFC Life launches Lift Your Protection; a digital microdrama series to drive relevance of life insurance among younger audiences",
+     "outlet": "TheWire.in",
+     "date": "2026-11-26",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNGJyZXNQWkZZLWphVFJ1eF9waWRMRnNZeERLSDNDTWp5LWdscE4tZmJjaDN1NEQyeTZQeEFBUzhsazYtRnAyOE92QnlIdXU2UUlsSWQyV3lZY3VMR3Zic2JmSUhDZnlrNGVNYlc3SnlYTGx3SUhuUWI1Q0hMNnlranFwOW9lSUN2Z0ZpTVUtdVpVTDNNdTByVHgzVG5XLXg3a2ItMHJvWXMxQVV0SHZuemRCeklaU3RodWZWNUhrUzZ6NTZ3RXVsVURZUlVWSXRHeU5SSlI4MVVqWGJQcklkbXpmcFItWFdHaTRpei1mVzhST1gwaXA3eXlKTdIBgAJBVV95cUxPS1h3Z2hROGo4UDFZdEtya1FtbjU4SkVndU5ZNWhQY3ZYM2Z2V0hhQjQ0SE16ZlRzQ0Y3akwycDk3OHdLZzdFT3ZPdzRvWDQwd3R2R3QyQzg1elhzZkJJM3c3RGpGQjFZT013eVpLVkh1MmY5RE5tS2hfOGtmTWVCRlZ5MjZEbXM1enhRRENCclBMYWtKMl9MdjN1eWVuajBXelRIV2diTC0xcVI2VmlDLThWaHlOb3pGSlEwT2RPeGU3MnpiUUl4djVPamZTNDZxcTg0TmFqY3dZLW1hb0VKaGhSRjBBTmQxNWEzZDczc2k1ZUUzUFo1eHF1eVVoa2c2?oc=5",
+     "theme": "Launch"
     },
     {
      "title": "Pankaj Pandey's stock picks: Why HUL, LG Electronics and HDFC Life are on his radar",
@@ -3560,13 +3588,6 @@
      "theme": "Results"
     },
     {
-     "title": "Top Gainers & Losers Today, November 25, 2026 at 12:00 PM",
-     "outlet": "HDFC Sky",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Bdmdzak9BTExUR2F1Qkh3UURuMVUzRFJXajF4R29fSlBuOEtJeFl4MWZpMWh6eUc3S1h2TGp0WUVmRzdlcDhCZXZZcS15NDQ1azhLX25QS3JNeEg5WGNLbng4YzBVSnV3UlM4a0ZNZVZZb0V4Y2dxMw?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "Life insurers shift from ULIPs towards higher-margin protection, non-par products",
      "outlet": "bfsi.economictimes.indiatimes.com",
      "date": "2026-11-25",
@@ -3586,6 +3607,13 @@
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2hsZk1OWjFWZnYxY0c5VERCLWFucEJzalBhNldHTnZMZlFxS1gySWdBTzZkUFBGbk9rQlBKU2RxSmRYUzU1eHJKU2dGUjBPSTQyMkZLOExMV3k1cDdOSXpvdG8zU0o5ejM5Mm5JcDJsa0V3WmFjNmtSZzlaZlBlbjFSRzh2eUhzbFpoZ19ucWttbTRQLXh5MndTZnpmLVdr?oc=5",
      "theme": "Regulatory"
+    },
+    {
+     "title": "Top Gainers & Losers Today, November 25, 2026 at 12:00 PM",
+     "outlet": "HDFC Sky",
+     "date": "2026-11-25",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Bdmdzak9BTExUR2F1Qkh3UURuMVUzRFJXajF4R29fSlBuOEtJeFl4MWZpMWh6eUc3S1h2TGp0WUVmRzdlcDhCZXZZcS15NDQ1azhLX25QS3JNeEg5WGNLbng4YzBVSnV3UlM4a0ZNZVZZb0V4Y2dxMw?oc=5",
+     "theme": "Other"
     },
     {
      "title": "Top Gainers & Losers Today, November 25, 2026 at 3:30 PM IST",
@@ -3691,59 +3719,59 @@
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VEY0tYRUppLUdjREFOcXd4QXN2d2ZlYWN1NEkwakp1d2xUczM2LVVheDNCdmxpWDBXU3M1ZlM0bF9KaS1RZlhqYWR1SWVDTUJhUC1VSTV2ZXhxVG11alMzYXBkeUo0UjJxUkV1bEEyVUdBYkVaMDZydEp6bjlUVXZWZTFQTFF6VUZFQVBTR2dRd1FoZjd1MXQzRzhFVERSd0ZoUjBkS19qYUhXdVA3MVdnLTlkYmgzbXdiSEg5dkg1SkdXRDhsVldIX2pmdVJjd0E?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "India new issue-HDFC Life to issue subordinated bonds, bankers say",
-     "outlet": "marketscreener.com",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTEJiYXhKUlZpcXRVQkR3d3ByR21BVE9BNnljY01sZnNDM2ZIYXVyb0ExM3dTOU9xeVFza2hsMWxCRkhZOW9uTG5TU0hhal9FdzdJTlV2b0d1SnRXempPWmZkS1NXOVBnY1RlVGlpQWZCSWdJUGJEWWx6YV9kazQyaVZHaVNxaHRoamhmOXVlbDBkTmFaZC1mWkJ2c2NBclYtRjlTRlFQSTF6VEZLUXo3SzlVQ0lzQlNTaFE?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "PB Fintech, HDFC Life and Other Insurance Stocks Rally Up to 8% Today; Here's What's Driving the Surge",
-     "outlet": "Trade Brains",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0liTEVxMlNNQXViOFJNVHpyTkVBN1VPNE94em1tZDdsYWRRdkFVZTZMZktwOXIxOWNuVG5TLUtzR3BVZ241cTFLN2VSR05SaF9keEtWR2F1WGVsUVpCOUlXVzA5NXF5SFZydHgwX1VmUWp2Q0dCTlkyd1NVbjYzMG9OYVlPRFhUS1dXRnlheC1scjRrSXZfSHlVcS1GMXgwUnEzS282T1ZhNktENXdlOUM1aHpTY01vSG9CNGMyZUNhRFEyUTBHRzhEMFotTHk2VmhCM0pFbUxzSWlY?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "TRUST Mutual Fund appoints Anup Seth as Chief Executive Officer",
-     "outlet": "Adgully",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNneEZMS29HVVVLOG1vcjZPU0NFX01WQ0RmQ2xQQlNtV0lUM0tTSlNWM09YS0wxOXVseEw5b2JGZVlOTzdSV1ZJeVdwWUZLNkowSVBBVFZLVThHamRhUW5XRmxSVEZkYlNFckgtZkJBa1F5dGxfQkhRaHRnaVpBUGtLUE5VN0xHOGhTOUs4bmZmNTVVcFVWb2FqUHFvTTA?oc=5",
-     "theme": "People"
-    },
-    {
-     "title": "ONGC, Jio Financial to SBI Life: Kotak sees 10–59% upside in 21 Nifty stocks",
-     "outlet": "The Financial Express",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2U3UDlQSE9hZGxhSXpmOXV5VjdEdTdMN2NEaFN0ZkxrS3pLc3Z0ZWhUSU9WbGhQaUwtd0duMEpMaFVlV3RZcE00TGNuT3NveHNRUGVHSkNGOFFMWG1oNjRUSWR5ay1pTHJsNVZkUTRrdUNSd2tMd0M4ZDdqQXp0RUV0emxIYkFEd1lKU3h4Q284R0FlS0MyM3l4aXV5TFVPWWJWeHdqaVlsV3FKMTNrUzVpb2FFOWtESlNCMVNB0gHEAUFVX3lxTFBGYmxPaXZtUTdIaWJJd0xTRW9EZURnOVh4XzlHUXFFNmVGbmlDSEE5QTh3RkgzN3VMZ0pSQnJwbTJhMXRfdktnMDdYdEN2bjI3RTRnX2tvdDlnYUp6US1RODFnNnlNWkM1YjVUUVhRT2NXSHlHRDh6QzBCZ1prRlRBQzduMjNCSmRUYlNGWTNkTnJpWVlka2JnRjdSUFVFMVhCN1E2LTQtaGtTM0tiYUZ2NTY5MlZ4bjRiS2pBckZCaU9MTTI?oc=5",
-     "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 150,
    "themes_30d": {
-    "Other": 93,
-    "Regulatory": 26,
+    "Other": 92,
+    "Regulatory": 27,
     "Deal & capital": 9,
     "Results": 8,
-    "People": 5,
+    "Claims & service": 4,
+    "People": 4,
     "Launch": 4,
-    "Claims & service": 3,
     "Partnership": 2
    },
-   "share_of_voice_pct": 12.96
+   "share_of_voice_pct": 12.57
   },
   "icici": {
    "status": "ok",
    "items": [
     {
      "title": "ICICI Life Insurance leads with Claim Settlement Ratio of 99.31% in H1-FY2027",
-     "outlet": "PR Newswire",
+     "outlet": "bfsi.economictimes.indiatimes.com",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVBmWnhUTno5a0NtRkoya1J0VXRianR0aDVLbTNianhuVEpZY0VtSnZCdXprdFZnX19hRWxWLVZMdk9aMFVNeWxPbXBXUE5xOVlXSVJaYkdvTVUzajVySlhTckkyeFdjajVyNUU1M050aUhQX2RsQk5aTmxVaWhNM3E1UGdfUWVtSFFQU3NhY2dvZlVscW8yUHJVNmgtUENlNjNKUjdSZEpDY0x3SzdmZGlCZE1XVU9xUGZMRDBxXzNkWGdKdnNNWkVKSkl3NkhZb3c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORC1OVjRMWmh2d1dySDBpZ2FJUld4T3MzekQwdERYVDZpQVVKcy0wMGZ1M2Q0NDlKZTZyUm9HUENGN2xlSkpvdkZlb2xUTEZLTGE2MVhVempPNnFISmtieGtSbUdLTlNXUjh3UG96R2huV1Z2Y3ZtMUZkaEJ0Nk44a3hVYXB0SW04NTEtYWo5WGJlMHhDTDBpUV9abW5sQ0xyb2NWS0ZmbWhKMVhBQ2p1NVA4bVJpWjdvX3FrMXdTVllSLVIxejR3U3g2aXB6YWprbl9F0gHYAUFVX3lxTE9jeC1mNUo1bjctX2lqU1QtVThwY0xfT2p2UzFRY3ZQa015eXdZeVBXX1FrVGl6RVdXb2pPZkVSV1V5UXlMYmxHNlhaaENrRHZnR1V5SUp1WVBpNjlmRXB1SXF4S0ZhTy02RlVQRHBJcHJIRGZ0NlJXT3NCNU8xNjVKZVFfLWEwOUNjMGVjY0NmOWx1ODQ5QnF0V25YQUlvNUpJV0NoQnNrdkc5ZXNEMUZwcXBsbWpSM2UxWE5fYzRiOE9MaFdwbUR4MjY5OVBfZjdGR00yWlpBRA?oc=5",
      "theme": "Results"
+    },
+    {
+     "title": "ICICI Life Term plans surge 54%",
+     "outlet": "The Hans India",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVl4cjF4VjVXb21lTklfY19yWGZyZl9pZHl0YU5EQnBHZmJjWUktUUY5bzI3OUIyTTBUR0ZuUHJGZll4RjAtMkc4Sngzc2gzZHp1ZHczTndoTmVrdTE1dHYxcE9UYmNlRnNiVlNxSjFkaEcyeDM3UHRhYUowMWlFVkx30gGHAUFVX3lxTE9vZlBwWVFESEpMMkJWcW5SY3B6ZDNxLV9IbVp6UU9UaXRzZ1lNUThWZ3R3XzREZUdVRnBUQWx4ODdzVnh2RGdiYjdxaFBFY29SRm5UVDRfTXhuV292S0w3RDJHMjdlZWk5c05XY3ZuUk1Fa1hObXR6Znh1dFlFZkVxT0FjWUx5UQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "icici life insurance claim settlement ratio",
+     "outlet": "bfsi.economictimes.indiatimes.com",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3d3M0NURGxROVNQT1RBcWlMZnFmcjQ4cUlzeGp3TmhCLW81YTBZVWx6ZTZ5RE1DWDI0NWhfWHRFaGRMZHRNYW9sVjBvVUdJTnFiRi13Qm13dE5PMm94UUhzbUw0ZmpOSlN2WHRxRVlWZl9kZnBFZ3RBMlQwWkRia1pjN290MFRaYjF6RlA3U2Y0am8?oc=5",
+     "theme": "Claims & service"
+    },
+    {
+     "title": "ICICI Life Postal Ballot: Special Resolution Bar Cut to 75%",
+     "outlet": "PSU Connect",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWRtNXFSUFVhS0xSOHBIeUVuVHJ4UTJfWUJidTdEVjBnRVFFeGlzVUJrVXdlNHlEQXRXeDQ2Q2JJUDlPOFZNcVBkanFHNXhvNmptdm9FcEFFWHk5WXJ3UnhPblpBOXhOWWswck9BZWR2YVVMRE53WFJpX1Fnb2oxSjQyZVVGOHNFdU5URGRmdmhNN2xWUTkwMHZZOVhmMml0Z0h6Q25vbE1rWVFpX19vdDR5ejVldw?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "ICICI Life stock faces Prudential stake reduction after IRDAI approval",
+     "outlet": "AD HOC NEWS",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2VvRjJySmNMZnIzNlMyZzhxQkVUbnFEY2dneXpBQnFRdmE3bkZ1NTZsdlRqTjZEcnRMVXh3Mmh4TDd4d3BJTEh0aC1VY1VTS29iY1Z0VURHalhpdEtPV0ZTdDRXb0NIdFIxQjY0bWV6TzctWUdtS05jRzRqVEVIOGFPckkwbFR1akcwb0xmRHpmejdINkJGdmJ3OGVtd1hFcUlUcXp6MlgtNmZ3U2hkQmZicWJxeXV4Tlc0OURqNlZFemxRUmh4MA?oc=5",
+     "theme": "Regulatory"
     },
     {
      "title": "ICICI Life Insurance registers impressive growth in Andhra Pradesh",
@@ -3767,6 +3795,13 @@
      "theme": "Results"
     },
     {
+     "title": "ICICI Life Insurance Announces Postal Ballot for Proposed Resolutions",
+     "outlet": "TipRanks",
+     "date": "2026-12-19",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0l6WXluOXlad200cW5IWEFmeTd6Z05jRDM4Z0pRYWI5eEtPaE1aTTRNbWRRYWlzUFJWaGcxd21DV1BmRUl3YXRCZGttVUxKeFBpNVpnU3hvZnZjd0FhaWV3R1UtMzdnUFpmeXFxWk5ET2FqMjJ1YkYwWkZkWVVrMlFEaFFPaWZCQmtRdEVkTDVobVlqdHhlS3FSbUI3Rkh2enFqSmUzY3Rwb01wQ2lQaVNxV1I1YmxqazhiSy1B?oc=5",
+     "theme": "Other"
+    },
+    {
      "title": "ICICI Life Insurance Board Approves Postal Ballot for Key Changes",
      "outlet": "PSU Connect",
      "date": "2026-12-19",
@@ -3785,13 +3820,6 @@
      "outlet": "Business Upturn",
      "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnZZV3hxeTFWUVJUYU1nQmdkVjBiZ09qR1EzaHYzeklLeXpEcmV6Y1RVY2Z3WU5fblBrbW5pUXJRN24xNFJMMExmMjRQQW85QndoVFJyY3kzd3A4emY3WEFBX3R1V29lQTQ4NFNzN2FxTHVzcnNIVk4tNnFNWmlNS3AzYzVnTTMxMWMxX092ZU1qNUdQcDVHUEJacDE3TzAyeW5XWkdzSDcxX1dKSWZUMFJRTkQ0dw?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "ICICI Life Insurance Announces Postal Ballot for Proposed Resolutions",
-     "outlet": "TipRanks",
-     "date": "2026-12-19",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0l6WXluOXlad200cW5IWEFmeTd6Z05jRDM4Z0pRYWI5eEtPaE1aTTRNbWRRYWlzUFJWaGcxd21DV1BmRUl3YXRCZGttVUxKeFBpNVpnU3hvZnZjd0FhaWV3R1UtMzdnUFpmeXFxWk5ET2FqMjJ1YkYwWkZkWVVrMlFEaFFPaWZCQmtRdEVkTDVobVlqdHhlS3FSbUI3Rkh2enFqSmUzY3Rwb01wQ2lQaVNxV1I1YmxqazhiSy1B?oc=5",
      "theme": "Other"
     },
     {
@@ -3858,31 +3886,17 @@
      "theme": "Regulatory"
     },
     {
-     "title": "IRDAI Reclassifies Prudential in ICICI Life: What This Means for ICICI Bank Investors",
-     "outlet": "Kalkine Media",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHRnbWp6VEE3Uy1QY3JCMVVfYVZqNndTdnBCVWpISGh4Tk5pRS1ucHl1TlFodUlGdmUtYnJDZHYxTzQ2Ql90bkN3NVFVTzcwS3NyQzVLRkxMMl9zNUVYSEtsSUhiVk0xbXlRX1c2SThZejRVYVVMcXpoNVp5UWIwRDJ6QW5vdHhUZmNkNGtJb0EyQkluRVE4aDJvQTNKOEo4eWoyUGVabnNjUHUxVFZaRjZxSE50U3VWWi0tajBXczlsaURqdVl2S0htbw?oc=5",
-     "theme": "Regulatory"
-    },
-    {
-     "title": "ICICI Prudential Customers To Get 'ClickPay' For Making Insurance Premium Payments",
-     "outlet": "NDTV Profit",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQnkyWUo0ZkM4OEdEVzByci1neVB4bk1WTThCanBuZUJic2JmSjJhR2VhaHQyMlZwVmNzLXhBQUFXVVVMZUQ4YVEtTGtwTnYxcU9HeVFJdHhDSDM2RTJ6LU5UcE5xcEw0Slh5MGtOMUE0ekdVeWxXdzUtSXI0R1pvTVp6Qy10azBQRXlNNFBJeGxYdGlObi1sVWFteUFQa1lXamthWVdXYjRXc1JXRHh6cS1wa09pWUs4Yk9tdVE2V3pDVmIwdHY2VURQc1NZNVI2Ml9ia0RfWHNuMm9zWFRWX2Y4T2c3ZDljM1FWODdGVHlKX3pkeThxY2d6WFcxbC1SSWdzNUZxYUhrQQ?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "IRDAI drops Prudential's promoter tag at ICICI Life | Hindustan Times Mumbai - newspaper",
-     "outlet": "Magzter",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1p2OFNVZ0tySVJkNm9Vdm9GclpXTU1SdEQ1OThxTVB6UVc2eF9kYmxWR2JjdnN5bkdpSTA0WDFLMW44eEFoQkFLU0xHTUUzRk9KWUhLQVA3blJEb21DM0xjZTRTRUNpTGd3amJZYnV0YkVERFlVRm56TTk2U3BXZDNCSWEwY09BZWtxVmJ1MjVpNWJ6TTFtanBaXzhlYlV5bDVZSEFpSDgzaFNpSjMyN1JqMF9mQQ?oc=5",
-     "theme": "Regulatory"
-    },
-    {
      "title": "ICICI Bank (NSE:ICICIBANK): IRDAI Approves Prudential's Reclassification Impacting ICICI Life Insurance",
      "outlet": "Kalkine Media",
      "date": "2026-12-17",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUUNvdnhLWEpCUFdhd2d1S1BIU1hUdzBxTDRYbmpSTU1EbDhaNGlLYmxwc1ZSWjVsVXNlRHZpcW8zLTBOMFNRd1cxTDVobHc5d090akFhZEpGMDllLTNUWm1EN0otb3haZDNsaVowQTVKQ0lPOEktY3VPVWdyQk5BNTdieWg1MmpHWFoxVlVIWHpzdngwdUNPLVZyNXp3YWU5eGVWVUY0SGdFNEVxakZJMldZOWZzaXp2VDUyVTRjNVQyUXZKNjY2WFF0TWpTN1RWYjVhREV3MDFhSGdLRlE?oc=5",
+     "theme": "Regulatory"
+    },
+    {
+     "title": "IRDAI Reclassifies Prudential in ICICI Life: What This Means for ICICI Bank Investors",
+     "outlet": "Kalkine Media",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHRnbWp6VEE3Uy1QY3JCMVVfYVZqNndTdnBCVWpISGh4Tk5pRS1ucHl1TlFodUlGdmUtYnJDZHYxTzQ2Ql90bkN3NVFVTzcwS3NyQzVLRkxMMl9zNUVYSEtsSUhiVk0xbXlRX1c2SThZejRVYVVMcXpoNVp5UWIwRDJ6QW5vdHhUZmNkNGtJb0EyQkluRVE4aDJvQTNKOEo4eWoyUGVabnNjUHUxVFZaRjZxSE50U3VWWi0tajBXczlsaURqdVl2S0htbw?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -3907,10 +3921,17 @@
      "theme": "Regulatory"
     },
     {
-     "title": "ICICI Life shares in focus as IRDAI grants approval to reclassify Prudential Corp from ‘promoter’ to ‘investor’",
-     "outlet": "Upstox",
-     "date": "2026-12-16",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUGZnbUJncWdJYWRZTWNFRURrZ3ltLXZSYXBLNTluSEhuYUJJbGt3WkhkbldzbHFvNm92a0ROb0kwOGpKMmllV3FjVkc1U3N3RWlBb0tMMG43cXE5N2NXZmE0ams3czE2LXo0MkRVLWpCT0x3cTYtUjh3cGFtNmpGTFVXVmNzZ19kOGUzVFkxZXpEU3hkNFhHSUVQTWZzTFI3RklvZkhpTUE4U280OWEzazdiT0tBRnM2a0ZpOFdtN25lamlyUVEwY3RHMksyNTk3djVCd0JyQXN2RkVjTDk5VVdXRWlNUFdUeU5XamgzTngxbE0?oc=5",
+     "title": "ICICI Prudential Customers To Get 'ClickPay' For Making Insurance Premium Payments",
+     "outlet": "NDTV Profit",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQnkyWUo0ZkM4OEdEVzByci1neVB4bk1WTThCanBuZUJic2JmSjJhR2VhaHQyMlZwVmNzLXhBQUFXVVVMZUQ4YVEtTGtwTnYxcU9HeVFJdHhDSDM2RTJ6LU5UcE5xcEw0Slh5MGtOMUE0ekdVeWxXdzUtSXI0R1pvTVp6Qy10azBQRXlNNFBJeGxYdGlObi1sVWFteUFQa1lXamthWVdXYjRXc1JXRHh6cS1wa09pWUs4Yk9tdVE2V3pDVmIwdHY2VURQc1NZNVI2Ml9ia0RfWHNuMm9zWFRWX2Y4T2c3ZDljM1FWODdGVHlKX3pkeThxY2d6WFcxbC1SSWdzNUZxYUhrQQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "IRDAI drops Prudential's promoter tag at ICICI Life | Hindustan Times Mumbai - newspaper",
+     "outlet": "Magzter",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1p2OFNVZ0tySVJkNm9Vdm9GclpXTU1SdEQ1OThxTVB6UVc2eF9kYmxWR2JjdnN5bkdpSTA0WDFLMW44eEFoQkFLU0xHTUUzRk9KWUhLQVA3blJEb21DM0xjZTRTRUNpTGd3amJZYnV0YkVERFlVRm56TTk2U3BXZDNCSWEwY09BZWtxVmJ1MjVpNWJ6TTFtanBaXzhlYlV5bDVZSEFpSDgzaFNpSjMyN1JqMF9mQQ?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -3935,6 +3956,13 @@
      "theme": "Regulatory"
     },
     {
+     "title": "IRDAI Clears Prudential’s Investor Reclassification in ICICI Life, Sets Stake-Reduction Deadlines",
+     "outlet": "Dalal Street Investment Journal",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0Q1OWk3RDYzamNQS1lUdEpnRUJBeWpVTnkta1plTHFuMlF4Y25kSUlyZTdZSGl0RmdKVWhGUUhRRkxZaEJ4Tjd0OG44Z0g2dU1aaTUyMnNBaXVIbkVtMTU2dk5XUThsVTAybzd5MGcwb3NVRXRDZDlwMzZNdXR4T1BXSjY5VzNSRHRzUE84dHlKVFg3MVJTcDJGSmdzVEZITXkwYmdfVHUwZmFhR0lQNFR2NlJRdTRIOURsa2VJSTh4VFhLMEZ4NUpBejJ1OFlPSTRDTw?oc=5",
+     "theme": "Regulatory"
+    },
+    {
      "title": "IRDAI labels Prudential as investor, gives 18 months for ICICI Life stake cut",
      "outlet": "FlipItMoney",
      "date": "2026-12-16",
@@ -3942,10 +3970,10 @@
      "theme": "Regulatory"
     },
     {
-     "title": "IRDAI Clears Prudential’s Investor Reclassification in ICICI Life, Sets Stake-Reduction Deadlines",
-     "outlet": "Dalal Street Investment Journal",
+     "title": "ICICI Life shares in focus as IRDAI grants approval to reclassify Prudential Corp from 'promoter' to 'investor'",
+     "outlet": "Dailyhunt",
      "date": "2026-12-16",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0Q1OWk3RDYzamNQS1lUdEpnRUJBeWpVTnkta1plTHFuMlF4Y25kSUlyZTdZSGl0RmdKVWhGUUhRRkxZaEJ4Tjd0OG44Z0g2dU1aaTUyMnNBaXVIbkVtMTU2dk5XUThsVTAybzd5MGcwb3NVRXRDZDlwMzZNdXR4T1BXSjY5VzNSRHRzUE84dHlKVFg3MVJTcDJGSmdzVEZITXkwYmdfVHUwZmFhR0lQNFR2NlJRdTRIOURsa2VJSTh4VFhLMEZ4NUpBejJ1OFlPSTRDTw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNV1lwZ3FDQXJ6cXlocVZYX25NU1dnTDVXMkVJcXdUMlpmak9aOElueFFHZncyUXBkblNaWlJnXzJ1NmNmcnQxT1pPMjctQlZaSGdQZjZWNl9FZUVTZHZGT2ozeUdqUUVGMWxNS3RzQVNZZG1DRV9yVy1WZjhGQU42YW9vM0k0cjlFU2lOcEVmQktGYWpJNWdlcTU4cmVsUWk1eE42Znp4aG9qNG8yYlJvZ0ExR28tMjg1STJ2TElCaVRlNUFia3drQTN1U3ZKYmdUOERMWlpKUndwcjVyblEwWWtQY2gyVldYM0V4aFp1NzNQSXBGRm1hRGVaQVdEM3lndm1IREh1b2NIdWlmWjJ2Z2ZfcXZSbHM?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -4082,13 +4110,6 @@
      "theme": "Other"
     },
     {
-     "title": "Zee Business. . Stock In News\n\nSwiggy, ICICI Life, PAYTM समेत आज किन शेयरों पर फोकस? \n\nखबरों वाले किन स्टॉक्स के दम पर बाजार में रहेगा तगड़ा एक्शन? \n\nजानिए #StockInNews में...\n\n#Swiggy #Paytm #ICICILife #StockMarket #ShareMarket #TradingStocks #StockMarket",
-     "outlet": "Facebook",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOd3pGWS1ZeV9mbkU1TlhjLTAtbGV2SEphYWxRM0tGSTlKZl82ZGY3cUFDb2gxbENYN1NzeEhnZTktWFh2OC1QQ29BWGR1Y2h5dm04U1h1S0c0dnN3eWlpc3ViVXBDa0pwQktxSnRxNzlfVk1fX1RfcDhuLUtxYTQ4NHo4alkwanFKbkplcG5LVEVuUTJfa2NuTG9nNk9QNjFpWDlSbFFpWEt3VGRRYlIyenJYZi1xcV9vb3VYQmhlOGpmU1I3NVFjcmtxZTRxbUYzZTVfQk1qZlNVWTI1WFZnc2ptaGt4R0hsTzhuaTZKS1B1dzFoRDFETzdaaWJEX2g1OWJRa1BNMjl4UVJQdGZWejA1cW8zNFFGUjFmal9NMGQ0NVlKU04zVkJWMG1HVE02ZGU1Nkxzb3JJR28xYjBBMU9qTGtnaFZOWXJOMjk0STU1SzZVUW1WdlNFVXROa2JOUVFxMmJyZk5xcXNjUEY5MFlyd3hHaVVDdzhsYzlORVFDQ0dmTEZ4ZVM1eHJaNHFMWUE2ZmtIVEdwdkUwd1R5bE5IVDBxc0dnenN1dG45TEJpYlF1N24zbEZXWFVPdWFOSk5JYkxURFE0RWMyQm5UVHBqNGhnN09JTXZiOGpCMTRkb0pJRVVscHJSdEZ3OVBybW45RTNFUlJXaU5Rd25la2h2TDRIMEdyWEZzZ3dPaEd3UWtpdDdOcUphS0x6RW5RdFdmQ2txYk02ZFN2WnRXTFl1U3hvNHlfbUk5dXpESC0?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "ICICI Life Insurance Ltd Upgraded to Hold by MarketsMOJO Amid Mixed Financial Signals",
      "outlet": "MarketsMojo",
      "date": "2026-12-09",
@@ -4100,6 +4121,13 @@
      "outlet": "Zee Business",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFqYzRYU3ZBY1lhMk5fYm5QWlFTWU1wZFhIcHAwemYtVUtFOTNUM0dVTW9PZUN5azRyTEVZM2J1MG1LMjZJZmduVFpFWUpqRUFmTzJuYlpXN0lyQWVnMndia000TU80ajN2Q2xhVEozdGgwQVBfcTdWUGhCVzhzUUxJRDc4a25mTW82WHN5X09wcHhMRXIzNE0zTFVnZEZ3NlFuUkI1M3lRYXJ5ZGM1VlJNbVR4MkU?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Zee Business. . Stock In News\n\nSwiggy, ICICI Life, PAYTM समेत आज किन शेयरों पर फोकस? \n\nखबरों वाले किन स्टॉक्स के दम पर बाजार में रहेगा तगड़ा एक्शन? \n\nजानिए #StockInNews में...\n\n#Swiggy #Paytm #ICICILife #StockMarket #ShareMarket #TradingStocks #StockMarket",
+     "outlet": "Facebook",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOd3pGWS1ZeV9mbkU1TlhjLTAtbGV2SEphYWxRM0tGSTlKZl82ZGY3cUFDb2gxbENYN1NzeEhnZTktWFh2OC1QQ29BWGR1Y2h5dm04U1h1S0c0dnN3eWlpc3ViVXBDa0pwQktxSnRxNzlfVk1fX1RfcDhuLUtxYTQ4NHo4alkwanFKbkplcG5LVEVuUTJfa2NuTG9nNk9QNjFpWDlSbFFpWEt3VGRRYlIyenJYZi1xcV9vb3VYQmhlOGpmU1I3NVFjcmtxZTRxbUYzZTVfQk1qZlNVWTI1WFZnc2ptaGt4R0hsTzhuaTZKS1B1dzFoRDFETzdaaWJEX2g1OWJRa1BNMjl4UVJQdGZWejA1cW8zNFFGUjFmal9NMGQ0NVlKU04zVkJWMG1HVE02ZGU1Nkxzb3JJR28xYjBBMU9qTGtnaFZOWXJOMjk0STU1SzZVUW1WdlNFVXROa2JOUVFxMmJyZk5xcXNjUEY5MFlyd3hHaVVDdzhsYzlORVFDQ0dmTEZ4ZVM1eHJaNHFMWUE2ZmtIVEdwdkUwd1R5bE5IVDBxc0dnenN1dG45TEJpYlF1N24zbEZXWFVPdWFOSk5JYkxURFE0RWMyQm5UVHBqNGhnN09JTXZiOGpCMTRkb0pJRVVscHJSdEZ3OVBybW45RTNFUlJXaU5Rd25la2h2TDRIMEdyWEZzZ3dPaEd3UWtpdDdOcUphS0x6RW5RdFdmQ2txYk02ZFN2WnRXTFl1U3hvNHlfbUk5dXpESC0?oc=5",
      "theme": "Other"
     },
     {
@@ -4759,52 +4787,38 @@
      "date": "2026-11-11",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN1RCanozcGdoSGwzREYzTU1IR3NpZXlvSXVpWGRNTkRhOHBMazBMUkNvd3FWWEVJTnE1WGZXSnVsSzFjRDlXQVZETWpOWnNZM0dFN3FQTmdGellGcF9hMXZkaGdfVjJlV3p1OWx4bTRFdHc2aUhoemhOWWRLUXVaT01PSlJUZlN0VTBzWDkyNkZPOU5tS195R0g0MnNvTFBLQVNUSmQwUU9hZUpWanQwRFVmeXFRcUJydFkxUnIyLXFSTkYxdnlHc1VNcHhhSE00SzZHVDItTlVzOGFjQ3lWTlF0SHc?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "News by CNBC TV18 on TradingView, 2026-11-11 — cnbctv:be536d94c094b:0",
-     "outlet": "TradingView",
-     "date": "2026-11-10",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByVUVsaWpMV3ptOG11dnpBWjhvOXdiNDhWS2tzRjRwMHZRSEdGVHNXa29CdWJGMVgtTDRQYXl5bVNQY3pRXzQ3N3YydlJEcllLWl83ZjhnTFRXRTA3TGdnbFV1NTBqaW8?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "ICICI Life Launches BSE 500 Momentum Quality 50 Index Fund for ULIP Customers",
-     "outlet": "Telugu Times",
-     "date": "2026-11-09",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOclhSVU8xMThBdkFkUWxRSG9Sb2JQcVpkZmVuaDZzeVI0cFoxVlJhUnY1a0VLSzNTRmQ4bEtBTUR1QjZMTE45SUQ0UE03d2dxckt1Y1ozcUNwMC04c01hcEJCTl9VWndUWllpZTZlQ29IdkxXLXpvaEFQV2dvQVZpTmpfbDlzS0RqX1FYbEhkaXhjWGZBN0dHN0RPekNTRUFkc0JWRUFaZkJiOUNicWVGaVNYMUNqZVVoY0p0QXBZVVNRQjUy?oc=5",
-     "theme": "Launch"
-    },
-    {
-     "title": "ICICI Life launches a momentum quality ULIP",
-     "outlet": "Cafemutual",
-     "date": "2026-11-08",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMV9ZSTFsYWRqd2pBSENnMGFKUjNqSHlZeVVWMzZtNXR4WU5DRkpjeFVHdDZuMlRMMEFNZXlZTEJQTHVyLU9jaW10bVFJZkRhRjZqdW84eWRXbnJEUlpqNHpMemVuVFJqTTRZY2NyelNXR2JaWHBWVkktZjRCWHZtTjFYVlR5dXVoMFFqTjJ0VG8?oc=5",
-     "theme": "Launch"
-    },
-    {
-     "title": "New Beginnings, Growing Responsibilities: Why Diwali Is a Good Time to Revisit Your Financial Protection",
-     "outlet": "The Indian Express",
-     "date": "2026-11-07",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTlYxT3oxZWp1MVprbXZBWWRwMl9ObXg0dENMWThQZW5hZWVueFNEWnhpMjlhTVR6T0Q4eVh0Y0VJc2Nyci1xSHA3QmFGQTR5ZndPUDhPalhLcjd3WUtQZnI1LS1FeHo3YnhWdFZlU3lKbmdaQVJpUEFnY1UyemFuMDJNdU0wejBUWVdVaEhGd21VdG45UW1ySFlrUGFTYmZSNllPdV9SdlM0WHNFX0ctVHlEN3pJMFhwd2Y3aWI2YkcwTFQtbVYzRExzUmRSLVZ4NUUxb05jSEdzOU9TZTY4cWY0b1hoTU5jbUV4ODNFVkFWT0V5Z0xDcUNJTlpRRFdQNzhBM9IBiwJBVV95cUxQbW9UWUtqQk1HTkZkcXZSWGl4cGtaMlJaLVFza2NHVVN2Qk9pMUxZU2F2T3pDc0FoeTdXOGhkN3RHVkJNWGtEOEJqdFNPd1QwNGwyMkQzclROWmpoU25VZXJWSjQyVUV3SVJyWXZRUUtDSFZ6X0dLNmxvZDFjZ2JEXzNCYWloUHJoMFdHcDB3djl1Tnl5V3pscVBOMDBfcXBHSDlQZDdzb0Y4aDl3d3hGNnF1YlJBQmtGSmNuWHhET3p2VGNZbjZTZTFfVGdibHRWSnlGYV96RzRQMDNBNThKOE03ZTg0Nkk5eUNiTGtDeFhPZkQ4YldCTWFoaDFfNUNFQWhnVHRiUGNwQWc?oc=5",
-     "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 108,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 112,
    "themes_30d": {
-    "Other": 52,
-    "Regulatory": 15,
+    "Other": 54,
+    "Regulatory": 16,
     "Launch": 13,
     "Results": 11,
     "Deal & capital": 9,
-    "Claims & service": 4,
+    "Claims & service": 5,
     "People": 4
    },
-   "share_of_voice_pct": 9.33
+   "share_of_voice_pct": 9.39
   },
   "axismax": {
    "status": "ok",
    "items": [
+    {
+     "title": "India’s journey to Viksit Bharat must begin with a Surakshit Bharat: Sumit Madan",
+     "outlet": "Livemint",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORzlaWHJDdzFpSHFZcWRldHp3U2hxMUc1NnlselFOMVVFYUdpaUFjc1AtenlzZjlkTVNJbXZNeXBhWlZfRVdQM0JuU2NlWENidXJpWHFxTGxZblBLek4zRXZvUkxZZm1HaHRiRGN0TzQ2Z0FSRGppR3pFOUtaVzVqRlNEZ0toc0hqanY4MTMzazdiOVZmR0d3Y3NRT2FTVlM0WnJYcW93VG5IQVlDNWZuUjdMNC1pWVpOWnU2OGxmamxkbk0wTjFVeg?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Axis Max Life Insurance Launches Digital Capability Centre in Noida to Advance AI-Led Innovation and Digital Transformation",
+     "outlet": "Press Trust of India",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMUFMTWVrTDJGVG40ekszMUU2UVpoOW5rVUZ5NDRJZ0FpRWp2clpVX1BHbEFUNEdYLVpGbFB2aTlXT3AyQWhPM0NsTWlEQkpMZWRwX1hhZzZ1S2lDaWdQSW16UHhxZ3VCMzQzdGluZEtLQ2xFdzgzWGNxOGN6ZjBOMUQteUR1SmFFMFdzRUw3QU8ya2kzakF4VFd0TklFTFdwc1ZYSzRUajRrLTExMEpONFRkbDRWRkw0aHJZbHNDT2dYV0gxMXlfR2FfdnlFeWNlaFRTRDZHYjJiQ2F4V3V3eWMwQjQ0YXIxc0hhbkRBblhRWWdZUHhZR2hZeVNKa3M?oc=5",
+     "theme": "Launch"
+    },
     {
      "title": "Axis Max Life’s profitability measure VNB increases 21% YoY; Individual Adjusted First Year Premium grew 12% YoY in H1 FY’27",
      "outlet": "Press Trust of India",
@@ -5121,13 +5135,6 @@
      "theme": "Other"
     },
     {
-     "title": "Axis Max Life Insurance Launches Digital Capability Centre in Noida to Advance AI-Led Innovation and Digital Transformation",
-     "outlet": "TheWire.in",
-     "date": "2026-11-05",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQlhLdUd1V21MQ3QtTFpNamk3R3JMUkJHYXUwekVhUzhSdTlYZUV4MW5KaTRscHB5LWRJaVQ3Ym5zNU5fdW0zVDRDUW90SmxObm1DRHJEZGF0b05rT29FTFBzd0RldWhza3FjV1l3TkNvS3NUNVo2NFgyRUE5TFhweFItVlc0SC1taEZDMEQyOHItLXE3dnZmLXVSMTBpVXFIQ2UtNEtwdGxjYkNKMmtZTFY1bU5rRlY5ejhsZDRGLUx2RFRvX0wtX2lMSzRTNW96WDJ3eDBtWTNfcmVvUHJiTllPeVJMaFA5Z1lLWHZKbnFXd0sy0gH6AUFVX3lxTFBDSUJ4X3JlbzR5ajZZVFpmTDItYTMxWmF1ajE4Y2VLa09HTU9JbGlFUFRFUHFXamp3SnFFNjZXMWgwWnptSGNyQUdjbkJPN01SV0RuWTZpdnlvVlNFd19MVGFJT0FieG9sanBxa3lkcUdWMlZLVjB1anFfbHUtZEZUYkxtdjdUUDJRSFo2OEtHQkpkSTduYkNCOWU0ajdyVXFtWklEa1lwRTc5eUhkQlFFQ3lReFpOMVRZR05GQ3h1QVBaV1pVTkVaYmI4aDhPWUhfSjBQWE5aTGtLVXEtbGRZLTVweUtsNTNXY0lMSEFyXy1OWkx5dk5sU2c?oc=5",
-     "theme": "Launch"
-    },
-    {
      "title": "Axis Max Life says 95% of business is unaffected by proposed rules",
      "outlet": "Multibagg AI",
      "date": "2026-11-04",
@@ -5198,20 +5205,41 @@
      "theme": "Award"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 28,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 29,
    "themes_30d": {
     "Other": 18,
     "Deal & capital": 7,
+    "Launch": 2,
     "Results": 1,
-    "Launch": 1,
     "Digital": 1
    },
-   "share_of_voice_pct": 2.42
+   "share_of_voice_pct": 2.43
   },
   "tataaia": {
    "status": "ok",
    "items": [
+    {
+     "title": "Capri Global shares rebound 13% after 23% plunge in just two trading sessions. What’s happening?",
+     "outlet": "The Economic Times",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZnFUWW5VeDZ0d1A5eGhwUE1ZZVd6LU9EUUx2dVBtMVViZHRzWWV1OXdhdHI4MXlzdFFNVVRyekkxVnZRdTFVNVdfWlotQ0tHLTY3SmxzRHRydVVrMTFUNFZNSm1JdU1sakUzTEd3MlBlb1BrQWhRSDZxQy1LdWZzZ2xhaS1iM1J6ZTRvOEdlQ0hnOVd3dEpPUk1heXFsaTNuaVZlYXJSVUNWd2hUSnJ3dXJrU0o3MFJBNmhiMVA2QV9qbEdyY1hMZUVWWkd6d0JweEdfT1BESm9raW9na1IwTGFoUzR6QTl2VE5hd1N5Y3FPVWRRUHJWZtIB_gFBVV95cUxQcEdoMUdlX0VlVEdwLVJYaDk4SVV1cjN1dy1uNEFiWFpvQjM2UXRCUm5BTndaMEIyUFB0Z3I4ckVUQVBGUGF0bDk4YmhtbTQ3a2NsZVg5cWtfNWxsRjhkaE01YUdTMWpZQkE3LUV0aUlHc19MbU9GbmxJdk1TSVZSRGRLc1c1TGVBazZJb2pRNHp3OTF4OE9jZERJMGRtTy1maTR2eFRWdWE3bnlpa29NMzZUelVTRlR2RWVjbldUeHFYWUtSa2dkRnVQVGdDbGJEOFp5OTBjYTNTRjEzZjFjZFZCRXk5X19NR0pwZG50U2tnSnhwZG83V1R0NnYwQQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "DT Next Campus | Applications open for TATA AIA Paras Scholarship Programme 2026-27; here is how you can apply",
+     "outlet": "DT Next",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGwzcWVKYWxtaVI3XzBjanlpSks1MXJIX2F6TU03ajdzZHlTSmxVdWp6SXlWaHljaGlMVFpTOVYteUxVa2RmZ0RURmlQMi1nMS1sM3JBam93T2FSQ1RBdTl3UWVmUFBFcUFkVldPck13VFhzZnl2c25ENXpTQ2RUS2V2VnBfcG4tQlptaThMMlBwQmJUOVJwbllmcWJjdGFBVVZ4cE9GUVpWTm9LNDQ0UXU1N3Y2ZlU3Rjlsa0pRVWJ1LXN1LWg3YzVidzJIMF9ZMmNZYnJPN3h3UjBW0gHqAUFVX3lxTE43bS1DUWhUa3pUMlVkOTJLQS1tMzQwU25jODJBTm03N05POUFjLV9OMmF6SEJfeFRqUTZYYlFreE4wT0hneU9ZWlJQc2FOVDBBaS03ZE9mazRYWnlHdkNzWWt5R2Nhbl81bGQyaC1xWHVxS0RkMFFKQUhfYS15c0tpalFGWkNWamNvOHFRNkxhWE5QQWpvUU4tZ0lJWFVTRUNJQVVXNEtoWldINjM1UktDTi1lckZDNWxwa3FvWDJXR3phTDZtTUpiTjFTSTh0cWhQNENNN3h0Uk04YnJSdks1TGp1TGlmZEl3dw?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Tata AIA opens new fund opportunity from December 24, targets evolving equity market trends",
+     "outlet": "Business Upturn",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbGFQdTBsc2xtVWd6Q3pGRjN0N2hNcVRxdzJIdzVkTTRsbzNXaXctcDRId3R2OFAyZERkWkZmVE11ZEFocVltSHZ0OFdOMjJQenpvM1JIdlVPQ2puSm12bmVCNnJ5RTFTYmw1N2hGaWtvN1ZDUVQyak5GY0h5UHJYOTFQOWRZS3N4YVZLQlY0cVpSY1d2S2NDa2dQdTlIVTk2NlU5X0ZJZnFMNHZBN2hiU2xNdnVZNi10clpNSDZiVmpUNTNVMlE?oc=5",
+     "theme": "Other"
+    },
     {
      "title": "Tata AIA Life launches Business Cycle Fund",
      "outlet": "BusinessLine",
@@ -5227,18 +5255,18 @@
      "theme": "Launch"
     },
     {
-     "title": "Tata AIA Life Insurance AIA Life Insurance launches Business Cycle Growth Fund",
-     "outlet": "The Covai Mail",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzJUem42ZzMzNDhhSnA1dkRDYzVHbTluLUNzQlRlWklLZG44aVV5cXdud3lWcDZVOGh1VDg1WTVHYkVuYkFhSW5GMW1rRFpuUGhrN2ZpWnFBVDBEUHpkZERvZ21ZWmFqaGt1S0lWcDljWDM1TGlWUjBlMDhBd00zWlVDV3dMcVNmZnFrd3IwblllRDVJMjZQMk9lNjV5WHJadWxz?oc=5",
-     "theme": "Launch"
-    },
-    {
      "title": "Tata AIA's new ULIP fund to invest across sectors and market caps; key details explained",
      "outlet": "CNBC TV18",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2RwTFhwQ21LYzVXMnZJNml5ckVTTzhpNUNXYWZEZ1RUR2t2Y29RdVAzX1Q2RVJ6U2Q0ZWZQb3NRSTRHdmwtN2VwNjIzQWs2UVkyMTFWUG9WN0RXaTBMNDA2LWE3djd3LXItNWNRazRrNFdFbW93S3Y2M1AzUzZJYWJoVkl1MVZhQVlYRVNFb0FENEpsLWRjMXdpYkJ3WGl5WUpiclpvUDczZ1JRa1BYU3hYZG5EeUs4WXVn0gHAAUFVX3lxTE9CTC01SjFrRzlQX01YNEdiM2tZclVwenUxNmZYaEJrODNPMXVRRUJsRzlDcnZSY25rVE9TTkdIY2VLNWZJcHB3cnVJNXdmN3hUYlVXNkcyVTlHeDdvN1lWdy1KVHIyamdQZDhFQUh2MFFYMHphMXRHTENvU2FWMjZEODYwUEZ2RGNJN251N0pDanhhU3NoWXdSbVh5cVZJY3JHeGZPbXpoNEV4QkZKZF9uVDJBVWFhR0VqaUQ0T1lkQQ?oc=5",
      "theme": "Deal & capital"
+    },
+    {
+     "title": "Tata AIA Life Insurance AIA Life Insurance launches Business Cycle Growth Fund",
+     "outlet": "The Covai Mail",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzJUem42ZzMzNDhhSnA1dkRDYzVHbTluLUNzQlRlWklLZG44aVV5cXdud3lWcDZVOGh1VDg1WTVHYkVuYkFhSW5GMW1rRFpuUGhrN2ZpWnFBVDBEUHpkZERvZ21ZWmFqaGt1S0lWcDljWDM1TGlWUjBlMDhBd00zWlVDV3dMcVNmZnFrd3IwblllRDVJMjZQMk9lNjV5WHJadWxz?oc=5",
+     "theme": "Launch"
     },
     {
      "title": "Tata AIA Life Insurance Launches Business Cycle Growth Fund With New Fund Opportunity From 24–31 December 2026",
@@ -5766,18 +5794,18 @@
      "theme": "Other"
     },
     {
-     "title": "CJP Chief Abhijeet Dipke Urges Gen Z To Look Beyond Political Affiliations, Prioritise Jobs & Education In UP",
-     "outlet": "Free Press Journal",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZW9sb0VWNm1XQ3dxNnZpaS1od1YwVmItMWNab2piUHRJVDZsSWVIWjBQdno1NDY3dzdSdUdxUFpvUVE1RWNmUnJzTUlkLTRNRnoxczdVbUUzc1BuenZMTmlhZG1ZSTN1ZjVhS1RoVGIxU182TlBJbkF5RS1MaEhKRldiWnZCZm9qNmhRdHB3aTMzODI0NTFPb3ZZM0stbjM2VG9UZXY3d3l5eEJSaUZRQzZ5UnJWRVVnWkpKbUUyWFdYekN5VVhUSzF4Y3ZZWjNMaTNGbV9RODl3X3VCTk1PNVB4ekHSAeoBQVVfeXFMT1lpRk1XLTlGZTY3ZVlESy1JanFUSDd5OVNaOTQtZjBySTBCcWF2d2F0eTRLQTJZdWpzSmlMWllkTFVFSk85UDdwZk14eTJiWkszMFVlRFJYcEIyU3pyVWJYR0dqdDlzTXZTUGhFcUxJMWtESGZyajBLTnJoMGtQVmZpTmIzb0c1VmxqeThrd3hYS2NvOUpCYjhtaTR2OG9LZnJfbDB3eWNtMzVhNDFLTWwzaDJOTzQtNGR2Y0d3bVR0Ri1rckRGOU5QaEJzRXI3NC1KX1JneWxhQ0JzMHREcUhHQkFMSTJSM2hR?oc=5",
-     "theme": "People"
-    },
-    {
      "title": "Maharashtra Eyes $100 Billion Infrastructure Investment In 5 Years; Fadnavis Unveils Plans For 3rd & 4th",
      "outlet": "Free Press Journal",
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNnphZmxVdjlFMDh3VHFnMU1GS3lkRnk0YjZfdWN3N2dFQ3BzNGtwa1FpOENCR3VDX1hxaHdlZ082ZmZiNXplQUNRNWtoVGZxcUUzQzVnaE9tU010b25aM2V4bjVQMk5CeXNJdDFwaTNrM0s4cGNBdnVUVlJaVHZNdVFGWFRBek9pUFpIMDNERzFoUllkSGROYlVTOHNKWDh3VWcxbFl0LVZ3UkI5Z1VyRk5hRGg1OTk2U1lWbHF4OWYyd29nS0dacjgwZW96bGtQX0hEMkJjM2V6YjB5MFZIeDJRQUU5UC1hR3pGaUo0b9IB9AFBVV95cUxPcVhBZHJOVFpPMnVrRGlyMmJjMDZOUkZNX05TMTJaanBXdXR5Y3NJYjEycGpLS19Nd2lmNFRuckV5X09NMTFPVmVQMVRvMUl6VUdHcGlXT0N5SXYwNDIwbmdMSF80bkZReFBTQUw0YlBYUHFGQi03QmxPUXozNVZ3cjBKWEREWGY0MjdBeVhVTzJPVy15Ykp0MThoTkthQXJPYXFkSm9zaFFNbnpPUGRZN3VnckxBYVRZN0x1ZVg5TGZGRlQyWk5RNDM4ckI3YWtDOGhLSzN1eHVjV1dydUtuUnUwRzFoWXdWUzF5WmItQ2ZCc1l6?oc=5",
      "theme": "Launch"
+    },
+    {
+     "title": "CJP Chief Abhijeet Dipke Urges Gen Z To Look Beyond Political Affiliations, Prioritise Jobs & Education In UP",
+     "outlet": "Free Press Journal",
+     "date": "2026-11-25",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZW9sb0VWNm1XQ3dxNnZpaS1od1YwVmItMWNab2piUHRJVDZsSWVIWjBQdno1NDY3dzdSdUdxUFpvUVE1RWNmUnJzTUlkLTRNRnoxczdVbUUzc1BuenZMTmlhZG1ZSTN1ZjVhS1RoVGIxU182TlBJbkF5RS1MaEhKRldiWnZCZm9qNmhRdHB3aTMzODI0NTFPb3ZZM0stbjM2VG9UZXY3d3l5eEJSaUZRQzZ5UnJWRVVnWkpKbUUyWFdYekN5VVhUSzF4Y3ZZWjNMaTNGbV9RODl3X3VCTk1PNVB4ekHSAeoBQVVfeXFMT1lpRk1XLTlGZTY3ZVlESy1JanFUSDd5OVNaOTQtZjBySTBCcWF2d2F0eTRLQTJZdWpzSmlMWllkTFVFSk85UDdwZk14eTJiWkszMFVlRFJYcEIyU3pyVWJYR0dqdDlzTXZTUGhFcUxJMWtESGZyajBLTnJoMGtQVmZpTmIzb0c1VmxqeThrd3hYS2NvOUpCYjhtaTR2OG9LZnJfbDB3eWNtMzVhNDFLTWwzaDJOTzQtNGR2Y0d3bVR0Ri1rckRGOU5QaEJzRXI3NC1KX1JneWxhQ0JzMHREcUhHQkFMSTJSM2hR?oc=5",
+     "theme": "People"
     },
     {
      "title": "Suppression Of Facts: MEA Explains Show-Cause Notice To Saurav Das After Travel Disruption",
@@ -6081,8 +6109,8 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 99,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 98,
    "themes_30d": {
     "Other": 57,
     "Deal & capital": 9,
@@ -6090,16 +6118,23 @@
     "Claims & service": 6,
     "Results": 6,
     "People": 5,
-    "Digital": 3,
     "Regulatory": 3,
+    "Digital": 2,
     "Award": 2,
     "Partnership": 1
    },
-   "share_of_voice_pct": 8.56
+   "share_of_voice_pct": 8.21
   },
   "kotak": {
    "status": "ok",
    "items": [
+    {
+     "title": "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:4072ef3d6094b:0",
+     "outlet": "TradingView",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45VGFKS0lnQWdOdFNhYUJoOE42STBabW81S3VxSXA1MElKVHJjemZJUno5b1NsRk0tbldEcGJZWUVlOGZhUHlzY3d6TjI4aTlWR3BPS0lBSWVkbTJ5ZmJ6M280cEtRZFE?oc=5",
+     "theme": "Other"
+    },
     {
      "title": "Supreet Chemicals IPO: price band ₹134 to ₹142, lot size 105, anchor investors ₹120 crore, review",
      "outlet": "Business Upturn",
@@ -6298,7 +6333,7 @@
     },
     {
      "title": "Kotak Life rolls out Nifty 50-linked variable index annuity plan",
-     "outlet": "SRP (Structured Retail Products)",
+     "outlet": "Structured Retail Products",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN0kzemllcWlMMld5dUhBQkNNalNDX2lrTVJueUZod0FLRVFHaDVrbWNQQ0E2cDROT0ozcDNITkVCQ0tqN2RFYV9qemhRRThFNmtZX29aTkd0OEI3RnRxNklYTDYzNzNOblVobW5pV1l3QW1zWXRtaVlnbC1yOC1HR0h4Y29abDNDZ3RQRDBUVF9GaVI1TlFldFdXTnU1Mll5NmlDS0ZPMHZrM0paNFFjWkkyLWUwQUpwZWRiNg?oc=5",
      "theme": "Launch"
@@ -6367,7 +6402,7 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 33,
    "themes_30d": {
     "Other": 20,
@@ -6378,7 +6413,7 @@
     "Partnership": 1,
     "Results": 1
    },
-   "share_of_voice_pct": 2.85
+   "share_of_voice_pct": 2.77
   },
   "absli": {
    "status": "ok",
@@ -6409,6 +6444,13 @@
      "outlet": "LinkedIn",
      "date": "2026-12-10",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSVVzYkhXd3FwNXdNQ2d0OUF5WXpVSnpmQ19pcHJXNDVPaGVZLTR2S3NUaW5GbE9VZDMxQW9sdzUyb2szcEpKSGZkc1k0Qm9uVmRTS2tqM2xvZDRZTGc2dWdCelF0Q2lRd0hwUkxCTXQxVVNqVUJYYlVXdm4xR2wwN3AzeVBRY2ttTXZ0UGtkTkc4bTZCQXdweVZkdXpxRzBaaW04Nm5CeTVUMjJJX1M1Q1Z4aVVLREE?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Aditya Birla Capital Subsidiary To Invest Up To ₹250 Crore In DCB Bank",
+     "outlet": "Sahi",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlNSeWczREdwYWhQQ0VNNXljSWVtVDdGaEY3M1EtZHd6enNGb3hXYmExTXlSYmJNbmhhSkQ0RmJlbEpWYTExczhQcHAtck1sa190Z1Qwd18zSU5wb3ppUk9zYXlQamxWUkpkbzkxb3ZTVnZTcHEyMWR5ZjNVRTFqN3RvQTg1V0FyTW1TZWFNbUw0MWFhcXlhN20taw?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -6451,13 +6493,6 @@
      "outlet": "Dailyhunt",
      "date": "2026-12-10",
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVTdXVXNWMl9QYVZOVGJ2eTdMNjBqVTlJTjBrMFVPcE9ZRWJRQjAxd0tsQVF2STVOcmVQb3NLT2FMTHVqNVd6N20yRzZQaERVWjNPWnd6aXc5Y1UtR2k0d2tYVmZ0UnZBMVNoOFJYOFdYVWluR3A1SXVMRzFGOFc3Um9VbXdBX3JRTV80YlZJd1hSa0l0LW1fMmVrVUVKekxwSnVteWF6M3MybjJiUzRCSXYzX2ZqWFZBOXNYNG5kN0oxVEhCbHdkZzU1bDFtX3Bxak9DTENqdjJIQzkxNWVwNUxhVUpKYlpyeVZCR3FkM2pCQnhnODdoOXRYcE5XeDFpbWI5V3NQU21PR05OVWc?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "Aditya Birla Capital Subsidiary To Invest Up To ₹250 Crore In DCB Bank",
-     "outlet": "Sahi",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlNSeWczREdwYWhQQ0VNNXljSWVtVDdGaEY3M1EtZHd6enNGb3hXYmExTXlSYmJNbmhhSkQ0RmJlbEpWYTExczhQcHAtck1sa190Z1Qwd18zSU5wb3ppUk9zYXlQamxWUkpkbzkxb3ZTVnZTcHEyMWR5ZjNVRTFqN3RvQTg1V0FyTW1TZWFNbUw0MWFhcXlhN20taw?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -6615,7 +6650,7 @@
      "theme": "People"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 28,
    "themes_30d": {
     "Other": 13,
@@ -6625,7 +6660,7 @@
     "Digital": 1,
     "Claims & service": 1
    },
-   "share_of_voice_pct": 2.42
+   "share_of_voice_pct": 2.35
   },
   "pnbmetlife": {
    "status": "ok",
@@ -6988,7 +7023,7 @@
      "theme": "People"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 35,
    "themes_30d": {
     "Other": 19,
@@ -6998,17 +7033,31 @@
     "Results": 3,
     "Digital": 2
    },
-   "share_of_voice_pct": 3.03
+   "share_of_voice_pct": 2.93
   },
   "canarahsbc": {
    "status": "ok",
    "items": [
+    {
+     "title": "Canara HSBC Life Insurance Company Limited Market Cap – BSE:CANHLIFE",
+     "outlet": "TradingView",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CX1pQVFRCLXFEYWdWTkV1WEY0ZGIxUno2SkxrZG1UOTd2UFlHeFFBZEMwUURSbFZaenNHNGx0MzFsRlQ1QXZZNlM0aElUSXdfcldvSVhOdU9zUmpHNjFZd3JSOC14VHZzMG1yNFJsaXI4ZjhJaTFqZzdGWQ?oc=5",
+     "theme": "Other"
+    },
     {
      "title": "Canara HSBC Life Insurance Company Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
      "outlet": "Kotak Neo",
      "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHd5Tk1KdGFPUW16b1ltTUgzUlo5bXlGaUNIcGdZcTNLYjJRcWkyaVdRbjRGREQ5MmtlR2dMZUp1bXNZdFNsWVRPTURaa3F6UnNVb2J4N1lMdDhJZ2xrUWFQX3BxemtTX3NDVFR1NTZVZV9XaVRBOWtTYmE5T3pJS1Vodkduc1hh?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "Canara Bank Q4 FY26: Net Profit ₹4,505.57 Cr; Global Business Crosses ₹28,06,000 Crore",
+     "outlet": "scanx.trade",
+     "date": "2026-12-19",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVFlSmxidHEzT0JwVXZCVE1zVkFUdDlvMjg4aEIxM1dZOVdLS01DQklOOEJ6aG1TUG5MUDAzbGNBWjRlZE1HYjNoTXc0b2dZLUdYelRBR2hfT0JGUmR3NHpxYldOWW5Za1hMMy02ZVJXdVlUeGtabHkzWjZBLVh4ZzNhV2JvYXdNR24tSk53RkxRSFdiQ2tIZHNvenVUOFR5RWlhVXVhSzlJT1FoVnBrWDAyQmYwQUhSdlhYY3BiQVBNdVpJQlVHT1ozakdNZHNaSXlpT3RtUnk4RHp6Vmp0MXRodw?oc=5",
+     "theme": "Results"
     },
     {
      "title": "Canara HSBC Life Insurance Allots ₹200 Crore NCDs at 9.30% Interest Rate",
@@ -7022,13 +7071,6 @@
      "outlet": "Upstox",
      "date": "2026-12-18",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZNlE1WmtTMUE3eFN2OGx4SW9jVGx0OXczankxOURUZUROZE02OWhNdkV6S2x1OEZub3JkUERYMGxGQjAyQTBlNzVyMGd0VUZHOXZkNW5ucGJqUzFXZ1ZOb1JxRTFTSEJaZjYtUl9pclQzQQ?oc=5",
-     "theme": "Other"
-    },
-    {
-     "title": "Canara HSBC Life Allots ₹200 Crore NCDs at 9.30% Coupon",
-     "outlet": "Multibagg AI",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHpyU3dBSDZJUG9qaVV4YmhuRGx2WEFtblNaV3pBRlI4QmtqY0YyZlY1RzBuaW14bWhvRTlGV09PZnEzeTVqTVpOVzhwck1TdVhHMTZnd1BVTS1xcEhfYU0xZm01NkUtaXNWaUt0NWtkYXhLdlZBWmFXWmJKdXhCOUxHMA?oc=5",
      "theme": "Other"
     },
     {
@@ -7060,17 +7102,24 @@
      "theme": "Results"
     },
     {
-     "title": "Canara HSBC Life Insurance Allots 20,000 NCDs Worth ₹200 Crore At 9.30% Coupon",
-     "outlet": "Sahi",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUd2OXBjandvUHVzVVZXbmNKLXFwaE9jQXVkblpmV1pUemhUUjFFU0NQMjRNRktZb1pMSlBRcTVLWHVkZ0tYU0p5TEdmSGxhTGkwd1o1UUsyeThXSFhzOVB0cS1kZDRfSG1Fd1k5T3Zpc3BkNk9SeFRZZnQ5aFJKMkNqbjQ5WGlmb2dHRDZRUGU5U24wcmcwaE0xVmlYd2l5Z25QUA?oc=5",
-     "theme": "Other"
-    },
-    {
      "title": "Canara HSBC Life Insurance NCD Allotment Rs 200 Crore December 2026",
      "outlet": "Kalkine India",
      "date": "2026-12-17",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdnJmdW02QnM4SFVycEUyczh4OXNoM0puOGFoZG1fcWRhMkl6ZVg1c29tMHVKb1BQZmd3RHNPZE1uRGVha3JoX2VueWFqb2dwQUVSVHVRWGFSb3o2M1U3cDZCU201bkgxdkQwRXctNnFHV05NME1ELTBwNmtDck5ja3RFMDNpMGpESE5VVjcwTXJUZExyOER4U005UjFlLVR5aDBKckM1YUZTZXR2UFVQZ1RPbFk1YVZ1RjVJbkliYWhSRlZtRGpWcG1hSy0?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Canara HSBC Life Allots ₹200 Crore NCDs at 9.30% Coupon",
+     "outlet": "Multibagg AI",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHpyU3dBSDZJUG9qaVV4YmhuRGx2WEFtblNaV3pBRlI4QmtqY0YyZlY1RzBuaW14bWhvRTlGV09PZnEzeTVqTVpOVzhwck1TdVhHMTZnd1BVTS1xcEhfYU0xZm01NkUtaXNWaUt0NWtkYXhLdlZBWmFXWmJKdXhCOUxHMA?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "Canara HSBC Life Insurance Allots 20,000 NCDs Worth ₹200 Crore At 9.30% Coupon",
+     "outlet": "Sahi",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUd2OXBjandvUHVzVVZXbmNKLXFwaE9jQXVkblpmV1pUemhUUjFFU0NQMjRNRktZb1pMSlBRcTVLWHVkZ0tYU0p5TEdmSGxhTGkwd1o1UUsyeThXSFhzOVB0cS1kZDRfSG1Fd1k5T3Zpc3BkNk9SeFRZZnQ5aFJKMkNqbjQ5WGlmb2dHRDZRUGU5U24wcmcwaE0xVmlYd2l5Z25QUA?oc=5",
      "theme": "Other"
     },
     {
@@ -7312,18 +7361,18 @@
      "theme": "Other"
     },
     {
-     "title": "Life insurance agents earned an average commission of Rs. 42,467 in H1 FY27",
-     "outlet": "Cafemutual",
-     "date": "2026-11-28",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWlmZHlwSzc0VnBLRWxXdGV4NEp1XzN3QUJfcFRXeWZOd29pNzd1R042YUhIWnd2Q3hoVDV2R1JfdkdUczZjYmtzeFJfTE90b05UOWQzUmV4cDN0U3hlaUszQzJIbW1iS1FLc2UwUXRhRHVfU1lqRVlJNGR6LXJta0YyU005Ykt5VmNXYjFfWjRjeWhNaHNvblNLZmRZbENFTlpJSUZhS25YZDVCNjdVSFdxLW1DTUhi?oc=5",
-     "theme": "Results"
-    },
-    {
      "title": "Weekly CFO movements: LIC, Garware Hi-Tech Films announce CFO appointments; Canara HSBC Life Insurance sees ..",
      "outlet": "cfo.economictimes.indiatimes.com",
      "date": "2026-11-28",
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcEs3WFVxQWFkamRwQzE1dzZyYUZpcVZjUjV0a1h1UEZIZ3JBZHBrNkRtVk50a2NQZGd0NkhXWUhwTGl0cTcyZ1FBcVlPNHMwY0ZNZ2lERjhWY2M0UTlsaTl4TFZSZlRWTmN4OXZJQk1ONGRWTHcwRV9wQXNiOXpzX042aDRKam56QkM0bE84RlFMUmNWMUJGa3d2U0xhVEhrbERzV293d3JjU1FveHo2cFR4X1lWV0ZZejUxYmZrWGp4bWptTGhRQUo2U0drZDNIT2p2UlUzeWdEVGhMb3FlSy10MFlnTnctQ3VGT2hkZUE0Rk14T21PQ1l6RHRESmJhN1oxc0pCSdIBjAJBVV95cUxOM2lzdWJTSGxFUkN0MUlyZE1oQlNKZWZYQ1c0SnctMUJqeVZlWS1abGRIQ1FsaG5uaFRUY2tkR3ZzdnUyZzY2ZmNqQl9PcmNOYU5EX2VKaWVQQ25LTzVZb0RZTC1mQjZnOEZPeG9TQTNlaTdGdFoxNFZHVkhTeHduZUhqeU5UejFQQ2NRWWNzRlcybnJkOVBjcEFLX0dyMENCU0lWVzhOLU0xemx0b25TYUIzYzJOazRtX2RlUWQ3VE5wektrLUtZZDY0RnRkRC1vUDhBdmUxbVo3TGN5alRfN2ZDWVlmQllkNTkxak9zelZwNE10NUFFaU9ZX29seGVaWXUyeGxzWGh5T2ZK?oc=5",
      "theme": "People"
+    },
+    {
+     "title": "Life insurance agents earned an average commission of Rs. 42,467 in H1 FY27",
+     "outlet": "Cafemutual",
+     "date": "2026-11-28",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWlmZHlwSzc0VnBLRWxXdGV4NEp1XzN3QUJfcFRXeWZOd29pNzd1R042YUhIWnd2Q3hoVDV2R1JfdkdUczZjYmtzeFJfTE90b05UOWQzUmV4cDN0U3hlaUszQzJIbW1iS1FLc2UwUXRhRHVfU1lqRVlJNGR6LXJta0YyU005Ykt5VmNXYjFfWjRjeWhNaHNvblNLZmRZbENFTlpJSUZhS25YZDVCNjdVSFdxLW1DTUhi?oc=5",
+     "theme": "Results"
     },
     {
      "title": "Canara HSBC Life Insurance Company - Avenue Supermarts among 3 stocks showing RSI trending up",
@@ -7361,13 +7410,6 @@
      "theme": "Other"
     },
     {
-     "title": "Canara HSBC Life CFO Tarun Rustagi Resigns Effective 24 Nov 2026",
-     "outlet": "PSU Connect",
-     "date": "2026-11-25",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NIclpFcDJsTVRpbDNzWjhJblVYX1Q1SkNUZzN6WEYyUFpXb0U5V3FoRVBEZ0tpMWE4WkhXNDNtdkFrMWYzTUtIN3ZZaktpaHdxZ2ZZSnZuZGdHd2poR2lJMHVXZGN5alhWSjZoVUhGUWNheUxmeGVzZFhmNlFaWG81cjZsaE1hMWRFVW5iVC04bkI2ZGthZldiVE1kdkJwVnEtYks1TEo3Zw?oc=5",
-     "theme": "People"
-    },
-    {
      "title": "Canara HSBC Life Insurance CANHLIFE CFO Resignation",
      "outlet": "Kalkine India",
      "date": "2026-11-25",
@@ -7380,6 +7422,13 @@
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbV91OXN3cmZtRnNDeGNzWlZnbVZ1RjF6blBvVVFkdzF0eXB1UnR5UWJSeDJUOHBaUFpjR3psY1pQSkJUd0N6MXFXYjFZcDRPQV92cS1pbTh6eXZlTC1tMEdWWkRYSjVfYjJtSU53ZVBsVjhoR0Y5QWZMeDdJQlE5SzBRbDRQb0RkNU83WWVDa0NWdUdPVm8tcXRfOUdRLWZKSWNyVl9TRlJVT0pkSUplaFJ2WERiT1BjazF4RDFEUDZtOUg0bmZwMmNFSXVqX2pkOElB0gHYAUFVX3lxTE5QT0dWTDRCMmZnQm5RWjFBeURyWFZPYy1lTlhRamJyMk5oZnY2aGtTOTFtbDNZU1NrUEQxeDdKMnNOLVlnWnZyNFpCeHpFZ3hBOHc2bTh2UTNRc3V1T1NJcC1FZGFObGJrRUliaUc3MFJ5TjNXU2ZBSzV3Mzg2aXpOQUV3bkt4anJQY3NKTmtGYUEtMkVoZ1IxVEtUSUFMVW44SS13TFJvejA2aGtnaXc3RTFYWHBkV3FzUFpjZDVlUHkwVDhhOFFJRFVHMk93dTloWDJEdUJ1Yg?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "Canara HSBC Life CFO Tarun Rustagi Resigns Effective 24 Nov 2026",
+     "outlet": "PSU Connect",
+     "date": "2026-11-25",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NIclpFcDJsTVRpbDNzWjhJblVYX1Q1SkNUZzN6WEYyUFpXb0U5V3FoRVBEZ0tpMWE4WkhXNDNtdkFrMWYzTUtIN3ZZaktpaHdxZ2ZZSnZuZGdHd2poR2lJMHVXZGN5alhWSjZoVUhGUWNheUxmeGVzZFhmNlFaWG81cjZsaE1hMWRFVW5iVC04bkI2ZGthZldiVE1kdkJwVnEtYks1TEo3Zw?oc=5",
+     "theme": "People"
     },
     {
      "title": "Canara HSBC Life CFO Tarun Rustagi resigns effective Nov 24",
@@ -7795,12 +7844,12 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 66,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 68,
    "themes_30d": {
-    "Other": 42,
+    "Other": 43,
     "People": 18,
-    "Results": 3,
+    "Results": 4,
     "Deal & capital": 2,
     "Regulatory": 1
    },
@@ -7809,6 +7858,13 @@
   "indiafirst": {
    "status": "ok",
    "items": [
+    {
+     "title": "IRDAI fines IndiaFirst Life Rs.1 crore for backdating policies and delaying refunds",
+     "outlet": "Cafemutual",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODVDdGhZWXJfTk1RZWlrZkt2bno4Y0xRQVlLbjh1U0ZGUWR2eDgtWDl4eGpHTXNhS3FRMGM5eTI2NmtsczctcHJuQmtqN0dEYk5wM0R1cEFYTjNjZXY1OTV5T2YtLUNGUzd5YTE3NnRqdllpN0FoMTdxRHMtT2cyRi1nVkJTbHhnbDBoUHZnMG5acTB0SGVlSHhqWDZEVTdwWWJlM3Q0dHFoUzRiTmZSeVdvellsZnU5QkM1T05mN3I2Z3JW?oc=5",
+     "theme": "Regulatory"
+    },
     {
      "title": "Which life insurers has the best claim settlement ratio?",
      "outlet": "Cafemutual",
@@ -8104,10 +8160,10 @@
      "theme": "Regulatory"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 29,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 30,
    "themes_30d": {
-    "Regulatory": 8,
+    "Regulatory": 9,
     "Deal & capital": 5,
     "Other": 4,
     "Results": 4,
@@ -8124,7 +8180,7 @@
     {
      "title": "Bank of India offloads 18% of its stake in Star Union Dai-ichi life insurance",
      "outlet": "Elets BFSI",
-     "date": "2026-12-18",
+     "date": "2026-12-20",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTm9BRFJET2dFbEJyU3YtX1RWN3lVRG5qQjk3NnpwN1dxWl9xY0JVcWNBMUtBX2NRSUtKbzBpRHZUSnQyZUl1WDFVSlYtUG95QVdJMTdTbm54b1d6SXhjb00tQ2ltYXF6MURmN2hwaEVJMUxZQkNlcmpGcThObExEYlh5QzJHMnBVNzItSlp3cUR4cXRueWkzUk9ua1o4dlFrNGJ4RXhRVFdUdw?oc=5",
      "theme": "Deal & capital"
     },
@@ -8255,14 +8311,14 @@
      "theme": "Deal & capital"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 7,
    "themes_30d": {
     "Other": 3,
     "Deal & capital": 2,
     "Results": 2
    },
-   "share_of_voice_pct": 0.61
+   "share_of_voice_pct": 0.59
   },
   "ageasfederal": {
    "status": "ok",
@@ -8478,7 +8534,7 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 23,
    "themes_30d": {
     "Other": 10,
@@ -8487,7 +8543,7 @@
     "Deal & capital": 3,
     "Results": 3
    },
-   "share_of_voice_pct": 1.99
+   "share_of_voice_pct": 1.93
   },
   "indusindnippon": {
    "status": "ok",
@@ -8640,7 +8696,7 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 12,
    "themes_30d": {
     "Other": 4,
@@ -8648,7 +8704,7 @@
     "People": 3,
     "Results": 2
    },
-   "share_of_voice_pct": 1.04
+   "share_of_voice_pct": 1.01
   },
   "bharti": {
    "status": "ok",
@@ -8850,7 +8906,7 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 19,
    "themes_30d": {
     "Other": 9,
@@ -8861,7 +8917,7 @@
     "Partnership": 1,
     "People": 1
    },
-   "share_of_voice_pct": 1.64
+   "share_of_voice_pct": 1.59
   },
   "generalicentral": {
    "status": "ok",
@@ -9077,7 +9133,7 @@
      "theme": "People"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 15,
    "themes_30d": {
     "Other": 10,
@@ -9085,11 +9141,18 @@
     "People": 1,
     "Partnership": 1
    },
-   "share_of_voice_pct": 1.3
+   "share_of_voice_pct": 1.26
   },
   "edelweiss": {
    "status": "ok",
    "items": [
+    {
+     "title": "IRDAI bars Edelweiss Life, Pramerica Life from opening new offices for six months",
+     "outlet": "BusinessLine",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNnRrQnRDeDlHR09sVjJNYWppaE9WMjliN2xXLXpoX0hXZUFPd2ZRSnNlblY4T25JVnRwTXFKSWRkcS1VbnhXYlpQTklKOGVXS2xJQUNjVGRNV0RRRHkyQVhWbUQtVTg2amdMQm1pVldoSWNlLWQzZ2hGaDZ2bml0c2hRbXpKYklRa3d6NVRVVFNNZXlnbFdtWnV3a0FFSndpSlFwaTNfdVJnMFF2UnpOZDQybjdhUzF3eE9JUmZnV3p5RWFicFRLZ0Znc0tuZk1Fakg2VV9HQll3M0NIVW1kSFhBNFhWMGZLRnM40gHyAUFVX3lxTFBMMzhYMDVfX3gxbzBBYmJ2Uk9zdWNNU09lSXhFQUQ2Vl9CT055aWd0aWZQSjlzUzZXcVlqZHNYWmlfY0dnSEdVUUNlcEo0cXRneFo1U08wdjRHNFBscHpfQTBqNTlRWk9qSjk2elZLMGFpVGprNGVXMEplb3o5UkJRZUdRR3I5ZjFZcE4wQU5KQlZ5U2VMNGM1blNaMWxiQjhVOHdWakVUSnZHODYzd3JFNzhvc0NNeUhOVXRHQzJnUVk4c05iSU9JdXVEUVZZVUNCRjdBRDFvRGtWVVNyUEZNcG5yTmhPeGVObU9SLXR1dzdR?oc=5",
+     "theme": "Regulatory"
+    },
     {
      "title": "From automation to intelligence: How AI is transforming the Customer Experience",
      "outlet": "Elets BFSI",
@@ -9266,21 +9329,28 @@
      "theme": "Deal & capital"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 14,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 15,
    "themes_30d": {
     "People": 7,
+    "Regulatory": 2,
     "Deal & capital": 2,
     "Other": 2,
     "Digital": 1,
-    "Results": 1,
-    "Regulatory": 1
+    "Results": 1
    },
-   "share_of_voice_pct": 1.21
+   "share_of_voice_pct": 1.26
   },
   "pramerica": {
    "status": "ok",
    "items": [
+    {
+     "title": "IRDAI bars Edelweiss Life, Pramerica Life from opening new offices for six months",
+     "outlet": "BusinessLine",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNnRrQnRDeDlHR09sVjJNYWppaE9WMjliN2xXLXpoX0hXZUFPd2ZRSnNlblY4T25JVnRwTXFKSWRkcS1VbnhXYlpQTklKOGVXS2xJQUNjVGRNV0RRRHkyQVhWbUQtVTg2amdMQm1pVldoSWNlLWQzZ2hGaDZ2bml0c2hRbXpKYklRa3d6NVRVVFNNZXlnbFdtWnV3a0FFSndpSlFwaTNfdVJnMFF2UnpOZDQybjdhUzF3eE9JUmZnV3p5RWFicFRLZ0Znc0tuZk1Fakg2VV9HQll3M0NIVW1kSFhBNFhWMGZLRnM40gHyAUFVX3lxTFBMMzhYMDVfX3gxbzBBYmJ2Uk9zdWNNU09lSXhFQUQ2Vl9CT055aWd0aWZQSjlzUzZXcVlqZHNYWmlfY0dnSEdVUUNlcEo0cXRneFo1U08wdjRHNFBscHpfQTBqNTlRWk9qSjk2elZLMGFpVGprNGVXMEplb3o5UkJRZUdRR3I5ZjFZcE4wQU5KQlZ5U2VMNGM1blNaMWxiQjhVOHdWakVUSnZHODYzd3JFNzhvc0NNeUhOVXRHQzJnUVk4c05iSU9JdXVEUVZZVUNCRjdBRDFvRGtWVVNyUEZNcG5yTmhPeGVObU9SLXR1dzdR?oc=5",
+     "theme": "Regulatory"
+    },
     {
      "title": "Which life insurers has the best claim settlement ratio?",
      "outlet": "Cafemutual",
@@ -9310,10 +9380,10 @@
      "theme": "Deal & capital"
     },
     {
-     "title": "Pramerica Life Insurance Celebrates life Beyond the Uniform with Army Veteran Major Khushboo Patani this Vijay Diwas",
-     "outlet": "TheWire.in",
+     "title": "Pramerica Life Insurance Celebrates life Beyond The Uniform With Army Veteran Major Khushboo Patani This Vijay Diwas",
+     "outlet": "Outlook Business",
      "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSDNEWWJVMjNhMFNxS014eU5Jb05KRk92cnhQbnp2Q00xbnQ1WFAtNzVHMDJwNXNud0xtbTdFNUVqV1R6SmhtTmF2T3hsb25jSGpTLXZWemxRYmFxNjAxNXVtVGh5YlZkZmg5YlVpYkxlazFIblhHblFjanMySGpzUXZQemhXZEh6MzZvUFp1cjBwUHNmZ3luS1NORjNpVjNJTnhuZWIyUUpUWU5vT280ZUJKaVhyQWRlMUlfTnMxNWJ6akVqSkZCaFE0dXVIbGVOcms2Q3RoQWl6YjdheldNVm1vYk1sYnJkd0NR0gHwAUFVX3lxTE9LRUJQejVaV3lySmt5WUFGbHcyS1Z0SDB5UGlsdVhUYThQSVpnV0dHdTZCSGQxYUhsQkhsRnlZdW5lWi1qOUVZdDNGNFBLdEhlUExBbUFHOTVLU1pGc1dpdVVHVkFQVTFZQzNBX04yWlVELTgxVFp3bWk1d2o2SVpITWFXY0JGWXg0NEZVMzhESGJqTjg2Z3phNkMyS2VuQ0w3TUxEMzFUNlRmcFY5LVVrWUN3V1YxYzFEY2tjUHRZZlNfR2lhR2R0WERLczJqZndtNXcxeDNSX1pYX1BDenVTazRHcnB2UkNKZDhfOE5yLQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSUpzNlZsWlpQLUlHOUtMcEJVRTlJZDR2LW8yQklUTERxYUlMeDkxcXc0NUhON2c3V2FBSzk1aGlWZmQtbFlHREE0Y1hJSVRIVl94Y0o3aWg1LWVzVE1Gd2NJZ3A0NFc5QWFuWXBxdVVZVExFQTlOM1JQNzFtR3ZoLUMyMDlDUXpFeFdlYm80RTNZZVdMR1g5MW0wUUQ1NlV0eEZITmhVdUdVVEttcWNkY1RlTERndGEzc0pvQkd5VmMwNTVtM3lEa2QwdER1QjY4amVMSTVOR09WTmtMZHllRmNlVG9uWDRadHZBZXFyTXo2aHNqX3B5V2pn0gGHAkFVX3lxTE83TEN0Yld6N1JLWkpHb2xSZDNvTmJta0F3X2ZnbV9RdVQ5MWVnTWVST1lwdnlpNXUtMk1wWThYbUsyT2sxTS1FYk4wUzgyR2xIMTR5N1ZLZmdDTHVuUDUxUDlJM05GQkgxNUU5Q1lSc01qOTdZc0JvSV9xOEVTYVowcnlRcjkwU2dkSzlpNzk2QlJRVDRUUkczTEEyMGtSSEZoRjc3TXNaNFJ0X1h4YXZtbWQyTTQ0UE5xT2QxZ2hXT1RYejFWNmM4cGV3MlU4Vm9EWXh2cHNRZ2x4b2JTRkhnZURwQUxPVVBGWkFfNGZ5cDlMTkNTbU9ickZDU2NfY1hXbjUzMDk0?oc=5",
      "theme": "Other"
     },
     {
@@ -9450,18 +9520,18 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 13,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 14,
    "themes_30d": {
     "Other": 5,
+    "Regulatory": 2,
     "Claims & service": 2,
     "Results": 2,
     "Deal & capital": 1,
     "People": 1,
-    "Digital": 1,
-    "Regulatory": 1
+    "Digital": 1
    },
-   "share_of_voice_pct": 1.12
+   "share_of_voice_pct": 1.17
   },
   "aviva": {
    "status": "ok",
@@ -9516,18 +9586,38 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 3,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 2,
    "themes_30d": {
     "Launch": 1,
-    "People": 1,
-    "Other": 1
+    "People": 1
    },
-   "share_of_voice_pct": 0.26
+   "share_of_voice_pct": 0.17
   },
   "shriram": {
    "status": "ok",
    "items": [
+    {
+     "title": "Telugu states see double-digit growth in insurance business",
+     "outlet": "Hyderabad Mail",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakxzTEhidWs4ZldnRFVwUzZLV181bjk4emRjQlFSd3JxUmp5QUpYUC1CTWZqQ0paMVRjRjNsZHFYaDN4NVNOOV8zTGFvQ3hJb3V2YVlCVksyM1h2ZFBhSERvbnBYT0FFOEhPYUZuU2VQa195MTRfeURtODRKMU8wVjF6S2RFMzVoWTFSbk0zTQ?oc=5",
+     "theme": "Other"
+    },
+    {
+     "title": "India's NDR InvIT Trust raises $80.8M in IPO, lists December 31",
+     "outlet": "Dealroom",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaExveFdIRzV5WElpSnNKbnhhUW1OQlZRbERxTmhDM1FuQTU3eW9IVHJWMVY0cG1HaWRhNXlkNHJ2cGU2VFBnNGJTWUhCUmo5UzN5clJmaVM5NFNyMVh0TmhubUdld3h1Nm56c29TVjFSVE1FRDJ4Zi1qaW9ma3p0d2lzb2E4aWxZajhURUpBdHpPX2FkYS12V1NQQQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "South Africa’s biggest insurer is building an Indian powerhouse",
+     "outlet": "Daily Investor",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3VrUTE1OUxYMlN4UXpXamNaYjhvTEIwWVZxVnFfVVh2dW5Xd0tyU1RzbGlXZFFoOW9KdlJ3ZUlob01udGt2Z2JCTVZhbXpxZnFNUTZKalM2T1ZGLUdncFlUQkw0bGNwSlk1bHdnWGt0T3JRNEdjZE43dHJRaGh5SVFCTnF4SWs4N1dGUzBrN3NlUS05T1hBUmh4Y3VDUl8tODZqTXhlM2Y?oc=5",
+     "theme": "Other"
+    },
     {
      "title": "Shriram Life’s Retail New Business Premium In Andhra Pradesh & Telangana Grows 21% To ₹160.6 Crore In H1 FY27.",
      "outlet": "TRIPURA STAR NEWS",
@@ -9564,18 +9654,18 @@
      "theme": "Deal & capital"
     },
     {
+     "title": "NDR InvIT Trust mobilises over Rs 337 crore from 15 anchor investors ahead of Rs 750-crore IPO opening",
+     "outlet": "Moneycontrol.com",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ25GZV9PbnVVb2h3QXoyTFJKMDJxMS1Cc1dzX0NqNUg0LTU2X2k3UHJhR1RnT0J0aXpFcGgwckpHRDlzbFZkZzBkWVFxZmNhR1FUYWR6MFRRTFdzVTEwQU0zWkk0Z2dUS2NKSDVfREJHVk1Yb29LMUFXdjkyWm5yNXZPcGV0UW1jZlhXQXlEV2szY1ZueTl1U1EwOG42cl9ZaVI0X2hLMld5aENYWklvWTJIMkV5Vmp3d01SYlVEYm1uTGp6dU5OV2hGWFJ3eWJzVHlmWU10OWIyQmdkV0liQlJJdXpDa0tRWTFXc3lyZXY1UzlvbGc?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
      "title": "Utkarsh Micro Finance raises Rs 395 crore, adheres to RBI norm",
      "outlet": "Elets BFSI",
      "date": "2026-12-17",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZkdxaHQ3Sl9lR0ZzNWhmOEFudEVvdUJ6VTR5X19xanZreHQzYUQxVmc2emxSaGRwdTJDX19ZMHF3UkxjQl81SWp4WW5tcU01OEVPRlJqbXdxXzBxcTgyMmVXdUlweHFLZnA0ZHVmTjNUd1RSR2FWYzZjQUZ1OWhtTHlIR2FOUEk3QlhkSXRoWm8zT05uS1E?oc=5",
      "theme": "Other"
-    },
-    {
-     "title": "NDR InvIT Trust mobilises over Rs 337 crore from 15 anchor investors ahead of Rs 750-crore IPO opening",
-     "outlet": "Moneycontrol.com",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ25GZV9PbnVVb2h3QXoyTFJKMDJxMS1Cc1dzX0NqNUg0LTU2X2k3UHJhR1RnT0J0aXpFcGgwckpHRDlzbFZkZzBkWVFxZmNhR1FUYWR6MFRRTFdzVTEwQU0zWkk0Z2dUS2NKSDVfREJHVk1Yb29LMUFXdjkyWm5yNXZPcGV0UW1jZlhXQXlEV2szY1ZueTl1U1EwOG42cl9ZaVI0X2hLMld5aENYWklvWTJIMkV5Vmp3d01SYlVEYm1uTGp6dU5OV2hGWFJ3eWJzVHlmWU10OWIyQmdkV0liQlJJdXpDa0tRWTFXc3lyZXY1UzlvbGfSAfsBQVVfeXFMTkhRMUhCMlpiLUdOZXZMS2NweF9VNEFmQkJ6cEhURUhDQzBpMHJod2xVRXpCTjhnb2Q2Z1F6NWlPcDBaUndUM3lsLV9tS0tCdXQ2Y0NYWktIakdNU0dnaThCT2RrNGRxalNhczFzNTVwUnZrTmdJY05mZDF5WDF1WlZiQjdoZzZ5Z2taX3R1QnZtNG1tanctLTd5MTN5YWZVLVBZa1NXMUphNWdRLW5IOWJ5Wk8xVElQc0N3VTVXYkFvcVBlTnotb1gwZnVzWUlISjliMVVEVHZNdGZLMlVWckc0bEtnb2gySGlJZDVWenQ5SnlTRjFUSXpSZkk?oc=5",
-     "theme": "Deal & capital"
     },
     {
      "title": "ETBFSI Exceller Awards 2026",
@@ -9711,15 +9801,15 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 17,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 20,
    "themes_30d": {
-    "Deal & capital": 6,
-    "Other": 6,
+    "Other": 8,
+    "Deal & capital": 7,
     "Results": 4,
     "Award": 1
    },
-   "share_of_voice_pct": 1.47
+   "share_of_voice_pct": 1.68
   },
   "bandhan": {
    "status": "ok",
@@ -9728,7 +9818,7 @@
      "title": "Bandhan Group Marks 25 Years of Institution-Building, Evolving from a Grassroots Microfinance Initiative into a Diversified Financial Services Group",
      "outlet": "TheWire.in",
      "date": "2026-12-19",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQaGdhTnZFY2liOTZUdmg4SlZQT1QzMkRyY1h1OGdja1YtblFEcWxRcFVwMWpUaEVNdUpHS0xBWkw0WWRXMng2RDdsYU82VU55S1BJaEVjYkhyaG1zWVhTamtxRE4xV255b3MxOWI2ZTl3aEU2WmtiSHZuOGtvaUFvbVQtVEZJZzdUMFpvN0k2SWVRdHRLVGdvOXFvZnpYc0hXaDZKVmhDRm1GcDBibXJJSW85Yi1rbFhKZlR3N29YSU5ZQ2JQYThndWtLbkxSRXppNE1HYnR0amdGWmwwaV9jN3dPc1RSY0JKYjZQaURxYkU4anZOU3lTWnVPQzhNMExGYlFTQlI5UkFMT25mb2NMUzc4QVTSAZoCQVVfeXFMTjFrNEZCbEtYOElLZnBVdkFqZUdKQlFQTG5sWndrRmZNQjBDMEZ6cWJGNF9BYXNPM0hnVEpWRThOZ0JaZHl5eUYtTHN1cTBhU09xa1d3dEJ4TFAtMlVPcXlJZ0NLY283NEtyWTdIRlhsb3J2SngwN2QyV0ZCYjBXRmJiSG9IbklfMklPTF9oM0Y0OGxEUDFvRWlDdEo1eUJtdy00T0RvdWtZVE1lalVoc2picGx1cjBDaERwdkQ0VFhRem5aeXpMRHllbnBFam1acFlmUHlVOXp3c1gzT1dsQVFoRXhDOVNQQklyMlZXNElQazZaaHN1SjRpLU9NQmQyTXA3N2s2ZzlTSzJBYkhwWDhTUmR1ZGpMWUpn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMWs0RkJsS1g4SUtmcFV2QWplR0pCUVBMbmxad2tGZk1CMEMwRnpxYkY0X0Fhc08zSGdUSlZFOE5nQlpkeXl5Ri1Mc3VxMGFTT3FrV3d0QnhMUC0yVU9xeUlnQ0tjbzc0S3JZN0hGWGxvcnZKeDA3ZDJXRkJiMFdGYmJIb0huSV8ySU9MX2gzRjQ4bERQMW9FaUN0SjV5Qm13LTRPRG91a1lUTWVqVWhzamJwbHVyMENoRHB2RDRUWFF6blp5ekxEeWVucEVqbVpwWWZQeVU5endzWDNPV2xBUWhFeEM5U1BCSXIyVlc0SVBrNlpoc3VKNGktT01CZDJNcDc3azZnOVNLMkFiSHBYOFNSZHVkakxZSmfSAZoCQVVfeXFMTjFrNEZCbEtYOElLZnBVdkFqZUdKQlFQTG5sWndrRmZNQjBDMEZ6cWJGNF9BYXNPM0hnVEpWRThOZ0JaZHl5eUYtTHN1cTBhU09xa1d3dEJ4TFAtMlVPcXlJZ0NLY283NEtyWTdIRlhsb3J2SngwN2QyV0ZCYjBXRmJiSG9IbklfMklPTF9oM0Y0OGxEUDFvRWlDdEo1eUJtdy00T0RvdWtZVE1lalVoc2picGx1cjBDaERwdkQ0VFhRem5aeXpMRHllbnBFam1acFlmUHlVOXp3c1gzT1dsQVFoRXhDOVNQQklyMlZXNElQazZaaHN1SjRpLU9NQmQyTXA3N2s2ZzlTSzJBYkhwWDhTUmR1ZGpMWUpn?oc=5",
      "theme": "Other"
     },
     {
@@ -9786,6 +9876,13 @@
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUhkWWVzMUlVYkFpMVctRTQ0R1BObTVZSF9LbFNzd3YwVklWc2RNa1praWZ4N3llck1MdG1JeVFnNjJab0lmY2k4M25EZ2xod0J5eEVkUEtLN0FfUHpYTS05Uldfbkt3RFh2LWlrQ3dzdGJqWGw0UGcwTE1GMGgtQ00wUVplMDR3QWEtbk5KbGNHa0xYUFlzNERKcmFIdjBQaVczdUw0QW5weTVzR0NqVm14UklTV3pMOElBOGY3aUtFdk1rX2pPbGh2T1d1NzRja2pZb3QxONIB3AFBVV95cUxNNDl4UEVERk5Ba25jcGRxSnp6VGR4X2dDeXljeldCdXNZSEREeDRwQzhVeUVpYjRuZGNTOGV2TlVHUWk2MHlROXplbTRSV1ByRm92MGRTdGpJZXdlVDBjTmVCZnBJOHJPMENsWlNmT25HODlkT3FjTG00ZXJGY2FDSnRqcENsZ2ZpRlBRZEVwNjFkYnE0Z1owWl9wYW9uMjJDSjBhRnRCbUFqWmVaaDdvUmtLWExFSF9JVGFJR1BJSWh6UDNodzNkdHQtQUhGbHRjd1g0eEpta21Mdkx0?oc=5",
      "theme": "Launch"
+    },
+    {
+     "title": "Bandhan Life-Group Equ (0P0000SV63.BO) Seasonal returns chart",
+     "outlet": "Yahoo Finance UK",
+     "date": "2026-12-07",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS2pTal9yNTZmNHhsMERiclJ0RGxlQ1hxYnNiOTZYc0R2cjc0bzIxclJlaEVGVnA5M0pBc05OOG5UYjBZVnJDcDNyUXBFX25NRWRrc2lsOHl5dXlHaS1jd1NTelptMVRJMTdiMXVB?oc=5",
+     "theme": "Other"
     },
     {
      "title": "3 out of 4 equity ULIPs have outperformed their benchmark in 5 years",
@@ -9928,15 +10025,15 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 19,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 20,
    "themes_30d": {
-    "Other": 9,
+    "Other": 10,
     "Results": 6,
     "Launch": 3,
     "Deal & capital": 1
    },
-   "share_of_voice_pct": 1.64
+   "share_of_voice_pct": 1.68
   },
   "creditaccess": {
    "status": "ok",
@@ -9949,10 +10046,10 @@
      "theme": "People"
     },
     {
-     "title": "Life insurers' new business premium rises 19.8% to Rs 3.22 lakh crore in April-November; policy count declines 1%",
+     "title": "Life insurers' new business premium rises 19.8% to Rs 3.22 lakh crore in April-November; policy count declin..",
      "outlet": "bfsi.economictimes.indiatimes.com",
      "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOalIwM24zRWdKWjJUVkhHbzZSTDlURlpWdTdobE5PdDVacUctR2FDOUNWYlhpQUp6M3FwQzR1ZTAwS3RGZ3d4OGE5NXJXV3REY2dfS010N1hlXzMza09nYVUzNEprV3JzSXVyUHBuSnZKUUlSVmVQOGhFSHhiYkJZdTZMVXpfYmk0QW9YdWZYTDI1YTNtRHpMRm8zS01sZTFqNWdmdUE4MFNEN0NJUHU4aXdkMEpSbTIyZmtaeXk1WVpLZ2JKY09XVkRwYllQQVhpejFkNTA3R05ZVFd4UkRsTzJwVUpQeUlNQ0hzU1lLaHpWRno0VzdQeFA0N0Z1a0k?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOalIwM24zRWdKWjJUVkhHbzZSTDlURlpWdTdobE5PdDVacUctR2FDOUNWYlhpQUp6M3FwQzR1ZTAwS3RGZ3d4OGE5NXJXV3REY2dfS010N1hlXzMza09nYVUzNEprV3JzSXVyUHBuSnZKUUlSVmVQOGhFSHhiYkJZdTZMVXpfYmk0QW9YdWZYTDI1YTNtRHpMRm8zS01sZTFqNWdmdUE4MFNEN0NJUHU4aXdkMEpSbTIyZmtaeXk1WVpLZ2JKY09XVkRwYllQQVhpejFkNTA3R05ZVFd4UkRsTzJwVUpQeUlNQ0hzU1lLaHpWRno0VzdQeFA0N0Z1a0nSAYQCQVVfeXFMUEtYRFNSTjlTcHpsLS1GWW1CU1VDLThuNHZ3MWNKXzBCYzN6THBEZU1uN2xFOXNPZHFMekVTUDZrVldqS2FjZGlUY0FFSk5scGYwTWdMOV92blBhbFRIWjU4WXVWbkVqOWpfalZ6dVdEdUhXQ2Facm1Jc2FYWHBKTkNRTEUzNUJFZm9oV2lNQmRjZWNJUG5kR2FaZTlhdW0yQ2RZNml6UGRHNEhPLXZSc3FoU3BYeVF4N3FoNjB0ejdVWEpNdDB1TXNjc1cwUG9fZzlialdCZXJfN3ZSQ3NsNEtnNlkzXzdjVExoZHFrbWRWclBVdWZ4RVE4Y1JqVHpZRVpleE0?oc=5",
      "theme": "Results"
     },
     {
@@ -9984,6 +10081,13 @@
      "theme": "People"
     },
     {
+     "title": "Udaya Kumar Hebbar Assumes Charge as MD & CEO of Karnataka Bank",
+     "outlet": "PSU Connect",
+     "date": "2026-12-04",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3dkeGlNc1Qwa21rUUtJVWxTMkgzMG5NYm5nQlZTTHdpVnc2VnQ1SlBjTFVZa1JNUDV4a2Q4Q1JPM1U2RzhQVHJJT2VuRlZWNUpEcVJSVnUyZm84dm9hRDNyUWI2ZkNwVF9OSjlYN0FOOWItVHNLWW5iVG5vMHJ6b1B2MUQwVWktSlAzbDNGb3pHOXk0ZWpDV0VQYkpZT0oxd093QjlB?oc=5",
+     "theme": "People"
+    },
+    {
      "title": "Udaya Kumar Hebbar assumes charge as managing director and CEO of Karnataka Bank",
      "outlet": "Daijiworld",
      "date": "2026-12-04",
@@ -9995,13 +10099,6 @@
      "outlet": "Free Press Journal",
      "date": "2026-12-04",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTMzRFA3RjJGbFdEX0JMQnZDNDJjVTE3VXA2X1BRTmZQRzJmelA4aDRLN3VHRWZaVkV3Ri0wMVNZeHZrOUwwSl9iZU9EbjJPalBMNGM3bWRCR1VfV29Xc0pxMl8zeWhqNW1zal9HVFdMUGIyaXlRd3NRWlQwWFU2NkM0ajdEeHBFT2xLamt3cWJ6NVY0bEdyV3MweUgwTlo0RTB6aGEwakx4bWZwcjktb2l1YWw4aVg4ay1tZE9zVHbSAcYBQVVfeXFMTjVQN2JEVUZXR0NudV9CNnZnMUVQYVRYSjVFYzdEM0VpREJOTFRDYnI3c3JsNWJDNklGWDQzbHdCOEpnWnNzYjhxN2RRZmM4alpyaEFaVDNjd0Y3cXhtN0JzalpDS3NEcG0zR1NOay1WMzFxX2JrcVJZVkgzV3YxcFRqZTJjbkY2MmFKT1YzVE1Da2dYeVVnd1JoUXZCdjZqQ05kUDJvV3RNSklpbk9fb2c4NVMwMWkyTmhsYTYxZGk3SEExT193?oc=5",
-     "theme": "People"
-    },
-    {
-     "title": "Udaya Kumar Hebbar Assumes Charge as MD & CEO of Karnataka Bank",
-     "outlet": "PSU Connect",
-     "date": "2026-12-04",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3dkeGlNc1Qwa21rUUtJVWxTMkgzMG5NYm5nQlZTTHdpVnc2VnQ1SlBjTFVZa1JNUDV4a2Q4Q1JPM1U2RzhQVHJJT2VuRlZWNUpEcVJSVnUyZm84dm9hRDNyUWI2ZkNwVF9OSjlYN0FOOWItVHNLWW5iVG5vMHJ6b1B2MUQwVWktSlAzbDNGb3pHOXk0ZWpDV0VQYkpZT0oxd093QjlB?oc=5",
      "theme": "People"
     },
     {
@@ -10089,7 +10186,7 @@
      "theme": "People"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 12,
    "themes_30d": {
     "People": 7,
@@ -10097,7 +10194,7 @@
     "Results": 1,
     "Claims & service": 1
    },
-   "share_of_voice_pct": 1.04
+   "share_of_voice_pct": 1.01
   },
   "godigit": {
    "status": "ok",
@@ -10208,18 +10305,32 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 8,
    "themes_30d": {
     "Results": 3,
     "Other": 3,
     "Claims & service": 2
    },
-   "share_of_voice_pct": 0.69
+   "share_of_voice_pct": 0.67
   },
   "acko": {
    "status": "ok",
    "items": [
+    {
+     "title": "Acko files IPO draft papers; Why women must be active agents of development",
+     "outlet": "YourStory.com",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRF83RXNtNHM5M2d0TE93UzB4RzJBeWd2ZXpxVkpQSUY1bFloeG5mQ1RTTVFybDAyMjV1YUhBWHZqbHEtYm9vR1VXRFdjdkNVVVFZTlo0MWVYbkJycXMwdVlfUy1VSllDbnpXMEJWV1VFeGZJN0pCYl90c2x2YXFnN1BSUXVGTmpmWmNxT0ZpQ0Q3enIzNWdBVHdGNkJwMTN0RVE?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko Files DRHP for Rs 3,000-crore IPO, targets Rs 18,000-crore valuation",
+     "outlet": "Daijiworld",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CT3dJMERmYlRUdFdsU3VKUnJUV3V3al92cHhBOFZ6cll6WDF1cThoOTVsckZEdGd3MlItc2JxTnExLVNORy0tUFI4NV9pdXFTbjk3MnM5VERqcnZkWEJxYTkzaEk?oc=5",
+     "theme": "Deal & capital"
+    },
     {
      "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
      "outlet": "YourStory.com",
@@ -10228,18 +10339,46 @@
      "theme": "Deal & capital"
     },
     {
-     "title": "Acko General breaches expense limits for third year, seeks Irdai exemption ahead of IPO",
+     "title": "Acko General breaches expense limits for third year, seeks Irdai exemption ahead of parent's IPO",
      "outlet": "Livemint",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGNZWDltNWctRUllWm8zUk1IZ1hCYVR5dW5taXIzSWoxeVNHWHk4Q2s3eHRoYy1URjVfNVVzSm1vdVhUMkdOa0xKTGVyOVEwXzNCcEtoZHFSNGRCOWs5eWZNODZEajlEeC1HLUR6VG1udG9RSmd3YnlpVV8yQVZIeFRRbXNES3dNWEs3SFZfTVhxVzRrZk9yVHAtNkVveE1qb0VFYnlNV1dMYm9LODIyQjZMd9IBuAFBVV95cUxPaXo0Q3JWUUFVTjhVbTV2T2RlMWIzVzB1NUJhLTFweF9DMmFaNlFxWGc3YU5rZFVOZTRtY3JhZGVRdk8xSklDOEpRamNpZmszT3JyZHNSb3IzMnAzbjFpbGxlT01fTjJOR0dyb3pkQV82YTZ4UTl5RFRMQjhLXzlUT0xkUVo2Z2hHdldLNEY1SG51R25wc0RiZXRqR2N0VkFoaHg0VERYLTZhd2xzZW5TT2lLcDM5ZEZR?oc=5",
      "theme": "Regulatory"
     },
     {
-     "title": "Upcoming IPO: Acko files DRHP with SEBI for ₹1,250 crore fresh issue, OFS of 1.9 crore shares",
-     "outlet": "Upstox",
+     "title": "Acko files papers for ₹2,700-3,000 cr IPO; Amazon, Lightspeed to exit part",
+     "outlet": "Business Standard",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkRUWW5HbGF4YnFSclcwcXVGUkNIc2I2MzRGR2k2c0JPNHlWNkJWVDdlYTdsc3lsSUdaNXRoM2p3akdHN3J0dTRTRnhjdEE0WGNaNnY1QUhHMWF5RkZMNGluOTNBdjNIaXlTUU1HM2ZCdS16MGZNaWpBcHVyQ0FNOEdGZHhuajFpbTlUeUw1Vm9CMjBBX2F3a3dJdFNydzRnNkRGTWRib1o0MkVJSmpENEtqbEk5ancyOGgtUUltS0REbFZmYmNXYnhaWFFScHNaYjFxZDhvb3h3dmt4a0ZR?oc=5",
-     "theme": "Regulatory"
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGJ3WDdJaWRBeXVFMm93RFBHWUlOSFVqYVkwcmZqSU5NZlhWa2VCU09pVzZLbk5oNWNLM0I0alNqc29CaGpoWk1hSko3RE1kV2dzMzNyMFIzUzRESEhiTlRvVmZFVml4OWtJOVNUSXUybmhvUGtOR3BwTlNKU0tETi1vbGNZWkpmZG5KZE9YNUdxUDBITXlqYXN2TnljejdxaTFBUFBCbzFoNk12UHJ2Z1BDcWhiaS1ySE51TXF4T2JHU0RDSG56Yi1vYlUyVm02M0VOdXptUdIB3AFBVV95cUxNUWl3SVQtY0FSSU5FMEtlZTdycFh3QjRhU21weG4xZ3A1WVM1T1duUG5idjYyR0x1UVNweGptd3VMYUh1dVlvZWlvdzFmbjZVZmI0VTN0TXRQQnBHXzFBVkVqTjduNXNPUUVieE5BcDFfVFBGbmFrM1lXU3ZzMEMwbG4wMUVwOWVrV0NfMmt3NWtUZWd6R1pUdmJKeU1jTzkxQ3RDUHI5b1dFbHBXN1oyZkFKR3ZDa1AtUVVOZjhRNTZ4WXFPZmVfdGxxZ21mU1BhOVp3Q0lPNWNxRzQ2?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko files DRHP for IPO, seeks ₹1,250 crore fresh capital; Amazon, Lightspeed among sellers",
+     "outlet": "bfsi.economictimes.indiatimes.com",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUVDQWk4VUgyTW1YMmo2Q1gzYWM2WFJTNHdlMEtVeGpyck94WEVEQUdEQlNsLXBSRzd0UW5RTU9WNW40SmdYUzFKVHZwaVJiOGpHMS1XZFNnX3c0c2llU0k2T0xxQkY3Wk5ETWZBSmtzVjJqUmQ3U1N4MERlcl9YQVRNMjhZWm5ublFHdm1nNTlFaHF0OVBQWnFVankxYWhORG5pWnYyU3BjWlNDamJacmpJMlp2dnBEaVBTdGxlNUlKTGVuWE95dXFtNVNJeHdyYUk4ZGJvQnJPbEJlYzc0NtIB5gFBVV95cUxQMjFCbnpSMC1aYzI3OWtzUjliQV93M1Q0V0VBdlVQeEtfVGZoX3FraG5CcDNUdVN3bHdsWEEtRGZZelVXOU9jWC1YV0IyT1RrQk9ub1NYdmhPWG9sb05TSXZkZFdRc19IYjRPUGpuelpvYzZ1RHR3dm55eW9GSnVvdXdKSlJKNWZhS1R1UlVpcnZqSzdJeG9hWlRyVE1RZC1xWFp6Tk1aY3RTaFg1WlhKM2JRUTdSODdIVkZfVW5sUFV2VzJ5U2gtbV90aXoxOWRSaFBJa1hVQlNFTWdVTmpDSG53a1ZqZw?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko files for $135M IPO, eyes $2B valuation",
+     "outlet": "Dealroom",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNtQ3p0WlBWVWxWM09jbWZFbnJZMnhuY1VwOVE1RGtVSFF1STNheTROeUhUcDZJN2JFMlNldXd6amdfX3lVNVdnMXltLWNuN1l5R3Z6dkhZTFV6NnpSM0FQR1V4MmVYenpZbFNGNkVmYmJWczRpU0pkaUMzbHZEQQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko Raises Rs 550 Cr Through Rights Issue Ahead Of Proposed IPO",
+     "outlet": "BW Disrupt",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGJsTlcwdzVIbVJrVTBOWjVGRWRaM0JnOWljZFVzQ3IwSUl6NkdYR1JuMFRMM1pzUGRmejhheVhjVTZfQWMycHprUGlxOHhrUXhGOE5OMGpPakItalhGLTZuMmNQSmZTNUlRdDMwZ2NLcFctOTFVU1duUXZDSGlDLUVpMTM0TFh5b2dXU1RFRVBBbjh4cHdkUlJzUjJCX3BnTXRvUGJsUFo?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Digital insurer ACKO files DRHP for ₹3,000 cr IPO; eyes $2 bn market valuation",
+     "outlet": "Fortune India",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWFWbnBSMi1qQ1RfbmpTUHZ2T3hiYmMtTHBEbFQxNXdjUXRYcEQzT0Z5NEtKbDNzbE5LOFBVamFnRnhnQlllRkFMbUNORU5kb2FlcUJ0NlVJbDg5YTZ4TnVMSHc3Y0tPWUdvTHVWcUw4VUpRNExnUjZCYWgtNURaUXQxOUt2UzhINzlsQUxZTUtEajRNbGNISEtCUnFiVnRkVDZoWktEYnhyejB0RmNHVm9pTkU2cjNnc1hLYnJXNNIBzAFBVV95cUxOSXZTVFkwQVlqVWlnalNsVlZCbGRwbEgxUG5MMTZCM3N2VnpLVFBfc205b1RxdzNKeWw5Zmg2WVl5YUs4NGtOUGtfVm0yVW9UaGo2aDZyRzh6Sm5BWXU3dGhzT2NqMzA5bUhVQTlOZUZ2QmZ4bmdnbjZvdFBpX3ltNHNxbEk3akdNTWRJRVdJY0xRUFN3NjBOQU9UeHlCbE1lYVhELW9idkZyOG1lWXZaX1E1MzdqVXUxeUVXb1pfY3FLLTd0UDVHZ2VuVDQ?oc=5",
+     "theme": "Deal & capital"
     },
     {
      "title": "Acko's IPO to include Rs 1,250 crore fresh issue; Lightspeed, Amazon among sellers",
@@ -10249,31 +10388,17 @@
      "theme": "Deal & capital"
     },
     {
+     "title": "Acko files draft papers with SEBI for IPO; issue size pegged at Rs 2,700-3,000 cr",
+     "outlet": "Daily Excelsior",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0FVX1F0c09CWVdqcHlfX0lnUE5MRi1rZlZaY0xSRXhMTlZfRU9QbGIwNi11S2NhZ3V3RVNZT0tqWHdDd1kyLWgtU0kwWXVzanhHMk03ZWhSMndqRFZIamZUZlZNUGlfSnlfdUZqYWgyemxndl9uWGFYN01pTVEyZmN3R3RiU1J5ZEs5T2RBTUFhQ1hYNXBzR2MtWThEeEx2QXhzXzFkWFBoUDh1eDJB0gGzAUFVX3lxTE56VERqMHhBSEhJbTBVLXd6b3ZLTkpKQ1lQVTV4V1hBWnhZaFpMR0Jkc1ZYN2I5ZTZhbURNcWV5em55SXJTTllRamRJUEdXQ091cjVOMGJMR3ZmV0p1XzctZlZlNmhQWmZxNVM0dm81bTZtSm9SRnhpUXNQTlBCZXhqSEJLa1Badi1mZTNiUmNLV1gya0NyUUdiVEpyZlR3cWduaHhDdk5ic0Z4LW5nVmxJSlVn?oc=5",
+     "theme": "Regulatory"
+    },
+    {
      "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
      "outlet": "Inc42",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUd5ajZqT2g4MjFMVVZvcmF5dVZIMENWejdSLWpWWUs1akc5c0RLX0kzbklyaVllTF85eHNVRzVMYzluTGF1Q1BLVGZ2MVZRVk1TTEdsdHJmdFVyYmhSUEhxMWszX0FIT3c1aTlRcUd2dmpNeXhEal9Bekg2T3hMOGN6YUprVkNCY2d2RThUaVhFa1FUSkotbmxjTlFDbWtaY2ZpYy1ickZYOEc3ZXVSSEg2MXo?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "Amazon-Backed Acko Files For IPO: Key Risks, Financials And How It Compares With Peers",
-     "outlet": "NDTV Profit",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUhuVXFCVjM4NXR3dEN0N0VrQ2hLQVBCQzVfcXRneFhfWGlBQTktM3BUQ0cwcWhCSldHZVNscGs4VXR5SWVKbUpGQ0otTHZEOW4wSXJ6UnRSUlcxeUFDcURXOWN1aFdBN3ZXcHZwbzVQUVRNZlNsdEYwZjhfWEhTR3ZJcUdCc1d6cnNCakxjVFYtVGFEVERqWFVjTThNU1lramgzUV9PWjdZTnVwUndiZUNDcy1QLTlkWm1ldVI0YjMzanBnNUg40gHPAUFVX3lxTE9jaXU5THRsX2VxLXVIQmRpRlZBTHBfa1RQSXFHeDhuMmt0dlY1eHRGUWp1VWVveFk5NkxWYUNlZkUtbXlYclNrNlJ1V0VnX1VXbHJxbjdrdGVnazlPNXAyRmlZUWlBZzhpM2NMbnJkdW1tWG1WYktXSTgzRVNGaHRPWXRJZ0U4dXVEWUhQcjc3eUFrZWtfVVBLbkJIbW1XemlGQ29FZG9EZHBRS2lHMkdTS1dKUGlUVS1KX21Hc3h0dGN6SkxNTFFCS2ZBZG83VQ?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "Acko IPO DRHP: ₹1,250 cr fresh issue, 1.9 cr OFS; Amazon, Lightspeed to trim stake",
-     "outlet": "The Financial Express",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZkV6WmU4clhHSnNrXzJWMEFKT3o5SWVCNmVzUm5YVm1tcUlqQ0tZMUxXTWJiR3FfTlNaRkY3YzJaRkthYWh0RFpvWEM2WmE1eFFoNjFsaTRqMHFtN3BMa21PbUV5d3Q2U0lLZHl2bWFtbV84b0FMUng5Z3M5T1hOb3VYa0h6R1EwNEJodlpsN0xFblpwTXFXc2hXcXFkNmVKNlg4aVM1TnZZLS04NzVPM1JoT3RISmViZXpPSHZSdkY0WEZaaG9zakN4bHNpdVVBSll2UTZnTUQydE3SAdYBQVVfeXFMTjF6alNTSGN5eWo5eDFsT0lyRkhkWENjRmVJd1FzdzlLMVc0cE9pLXd6NzFvT3ljYkszaEtWUDJpSEV3ZFJRb2xmMDFERHlfQTFvandWLXdfWFB4aXYzS3hBMURqU2haY2R4ZndxbXJrMVlENEdhXzFJc1dVWWlobUVGbnJia3ZzWFZHdzNvUG9wYmhvd0pnVmZhU0dWZnRrMFp1RzMwaXMxZmVuVnpMT0lwbFpSSmpId196SUhyNTVINmp4UjNQUWlSbjg4QmFlUWNqRlhsQQ?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
-     "title": "Acko Files for IPO: Targets Rs 2,700-3,000 Cr Issue",
-     "outlet": "Rediff Money",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUUxeUh2LWFBMWFsTEl2SG5EYnpJSHBoaUdaeGUxdzB3ZEpCWFBMRnlKaXE0ZzYzbU8wVy1VTVd1YnFWVjl1Y3lOUlpzNml5X0ZfZFJFcTMzblRTYmJaWXhDeVFLM2VmSTVUZFJoSm14d1ZmcWZiM1VnTmZpQWFxRUdBc2hwd0pNVExsT1ZqeVZNOENVVU9wZFhXRjYxZXRHcEY1TdIBqgFBVV95cUxOamJaTVFsei1ERUR2Vk04TWpIbmpNNmdwZi1FWHdTdnpLT1JlYkl5WlRHU0hrb3MzUm0zeEtxNWVEM0tia2YzdHhIZWtJQjB3WnMzb3JkWmVkOFZmbU5QVG5VZ0NJT3VSUngzUEpHTFFuRWxHY2M3d1ZSaHZLM19jcE1Bd0ctcXZkZl9HbVVqUXRCU3FfOW9Hb2tMa1lERGZwVHZfNC1TMFNYUQ?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -10284,17 +10409,24 @@
      "theme": "Launch"
     },
     {
-     "title": "D2C insurer ACKO files DRHP, eyes ₹1,250 crore in fresh capital",
-     "outlet": "BusinessLine",
+     "title": "Acko IPO DRHP: ₹1,250 cr fresh issue, 1.9 cr OFS; Amazon, Lightspeed to trim stake",
+     "outlet": "The Financial Express",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG8yT2JGMXFTUGpxQjdRcjVnNERDZjlRWnh5WWFiWEFtdDN2OGhoQ19MM2tGcjkzUHdYRG9OaXQ4d0VQQmZiLTlNam1nV1dpLXZmSmpYR1ZXdmNPM2k0WmZUS2dieWFKSGdVdkRsNVVQZ2kwcWlBa2xKbHlmd3NjbERJX3hxRDdaWlYzbk5DbTRPMXc2bVUyS0JfOFlGT01TNUVhbkxiRlN6TTlZQUZxQ0pSUDluVC1qWFlNa0dPUzAzSW_SAcoBQVVfeXFMUFZoSm9jaVpqY3J1LWl2U2U4TU5tRjM4anNSTURHcHdrTHBiSVdQbXl3ZlZWZEZ2ejdCQ09LV04wN0hDcUVEOEVUX0lLYTdHQ3phRkx6ZEZMckdPYTFXSk5MdzhVeGhQV0xvdTdzV2k2TVBUVDJ6eXcyaGNtZlFfMHhEcWtacUZzMWFrRk9VRjJVQzJueE13TmZORm1JZndSXzNfa0prZVRYODFnN09UaGtkaGVDbXlEd0d4XzFENVlKSXFMaFhSa1p4UQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVlFxaHJMSEtyTi1KMWpWNEY4SkZOWWNXelZ4Z0FzbnBWZG5XRUFyd1drOVZpQXlTWUpXZjk4ZE1IMDdjYjJUSzNONk9mUGVuQVByeEpmdi1Cc2NWczFVcTVvWXVhWEFCX3JzTEpVVDVqUFZiMWxaeklpY1VuNlJUa2FEa21KWjlqWXJkVHVsXzZmNnJrSjRHNHFZcXQzNFFSZWc3Y0t2Sm9IaWc4NVpMazE2WjA4OUIwb29Mbjc5RlRTUTNGU3QzcWJXZV9PQlXSAdYBQVVfeXFMTjF6alNTSGN5eWo5eDFsT0lyRkhkWENjRmVJd1FzdzlLMVc0cE9pLXd6NzFvT3ljYkszaEtWUDJpSEV3ZFJRb2xmMDFERHlfQTFvandWLXdfWFB4aXYzS3hBMURqU2haY2R4ZndxbXJrMVlENEdhXzFJc1dVWWlobUVGbnJia3ZzWFZHdzNvUG9wYmhvd0pnVmZhU0dWZnRrMFp1RzMwaXMxZmVuVnpMT0lwbFpSSmpId196SUhyNTVINmp4UjNQUWlSbjg4QmFlUWNqRlhsQQ?oc=5",
      "theme": "Deal & capital"
     },
     {
-     "title": "MS Dhoni's Insurtech Bet Set to Go Public: ACKO Files Draft Papers for IPO",
-     "outlet": "Dalal Street Investment Journal",
+     "title": "Acko Files DRHP for ₹1,250-Crore IPO; Varun Dua, Amazon, Lightspeed Among Share Sellers",
+     "outlet": "APAC Media",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWlNMXN2SzFiX3ByT29CVURQZlJUNGpWQzVnanE3RVA0VFhZVFo0S1d3Ymo3S0NBdExoMC1KNXBCUXpoUW4zQXJlSzNtNG5vM3FPWlVIcUppRmEwY205YXl5T0hMNzBucTVPMmgwd1lqWUREWmlJNlUycEJxbllUSzctWWQ2RW8ycFBSdHZMSm0yS2NveExNWm0tLV9BVUE2ZWt1a0diYWxzWmJ0ZG9NZjVGN0tTdG9KaVFpTWpn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTllpR1JmY25kcG9JT1JXS2FKNGxKM0ExaTNja2h6eEF0WnptaUg4eGVPUzk2VHNSeV84a3hmUEF2Nld2WXZLSWNmWDNjN2dveWRiaWkyRXZXWm5mV24xWG9tTHRselllMnpPWUtDUGRIT3hSUVZ6TGxTdVVwODlzMUVmb013Mm56MUJ6YXVMRGFRc0E4eEpZNjVoYzR1MFE3QkE?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "ACKO files draft papers for IPO with fresh issue of up to ₹1,250 crore",
+     "outlet": "MediaBrief",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJZXV2c3pXVUUwLTdiNVRoUWZmSkJOQjFzTVJSSUZOY0w1cXZwMm1nZ1hMLUtjMlJJQUM2QUw1YmR0Nk9GaWZNN3dZd0lSTkJZRmNTbU4zVWthY19lNTNndzlrd2JhUEk?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -10312,17 +10444,101 @@
      "theme": "Other"
     },
     {
-     "title": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
-     "outlet": "Dailyhunt",
+     "title": "Acko Seeks $135 Million in Indian IPO as Digital Insurer Opens Books",
+     "outlet": "BigGo Finance",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa2xUZmFyeHZ1NldDcnVMRGQ1b3dXRHI3eUxuall1dU93QjE1OHZOUWtoLVUxcnRrZ3RYRzVNbkxmaldSSExieVRuRTNzTlBkT18tdmZTWlFHeGxwd2R5T2ZsbVNWVlhkNG5VZXhNVUkwRXlKSXFmajNNZU1QZHhfTk9kNzJya0I0Vi10Tm01enE3cHltZUc4SjdjZ2E2X2RZdWd1RVhLdjZuaGo1WVYzQUY4R2VETnFDRlI3RUFTMXRNZWc0b21Rb1NuQW5HWG1vUzE2WjNKclg2VF82SlRRdVpDTWVyeEVKbGVaZnE2Rjd5M2FzS2F4S01UcFVxdWR5?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQWmFhczlXZFhBdnFUZnpUOW93UGVhUFBTRWtCenZKcU5GOEgzdTZNd0J1R1BLUmx2N29fbUM0OHo0Q2NPQTh6Y3o4R24zVk9mUmVQLVRHaXNydVBhMEZlRGNEbXE0WFVncnZhMUVYaVVqNDJoOGc?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Amazon-Backed Acko Files For IPO: Key Risks, Financials And How It Compares With Peers",
+     "outlet": "NDTV Profit",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUhuVXFCVjM4NXR3dEN0N0VrQ2hLQVBCQzVfcXRneFhfWGlBQTktM3BUQ0cwcWhCSldHZVNscGs4VXR5SWVKbUpGQ0otTHZEOW4wSXJ6UnRSUlcxeUFDcURXOWN1aFdBN3ZXcHZwbzVQUVRNZlNsdEYwZjhfWEhTR3ZJcUdCc1d6cnNCakxjVFYtVGFEVERqWFVjTThNU1lramgzUV9PWjdZTnVwUndiZUNDcy1QLTlkWm1ldVI0YjMzanBnNUg40gHPAUFVX3lxTE9jaXU5THRsX2VxLXVIQmRpRlZBTHBfa1RQSXFHeDhuMmt0dlY1eHRGUWp1VWVveFk5NkxWYUNlZkUtbXlYclNrNlJ1V0VnX1VXbHJxbjdrdGVnazlPNXAyRmlZUWlBZzhpM2NMbnJkdW1tWG1WYktXSTgzRVNGaHRPWXRJZ0U4dXVEWUhQcjc3eUFrZWtfVVBLbkJIbW1XemlGQ29FZG9EZHBRS2lHMkdTS1dKUGlUVS1KX21Hc3h0dGN6SkxNTFFCS2ZBZG83VQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko Cuts FY26 Loss 30% YoY To ₹226 Cr",
+     "outlet": "Inc42",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhb1VPdlc1d09aSllSVjRzeTlBLXU4dUJ2V2Z0Q1pCMEQ5blQ1anFoazN4bzNFT0NURjUtamRjTHlNSFJmR0lzaHdnU251M3RDcnc2TWVhSWVQdHhNazNGS1VKV0x0M2p4OUNCWWx4SU91a1d3alZlVg?oc=5",
+     "theme": "Results"
+    },
+    {
+     "title": "Indian Digital Insurer Acko Files for IPO with 1,250 Crore Rupee Fresh Share Issue",
+     "outlet": "ইন্স্যুরেন্স নিউজ বিডি",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjakpxdm9DMFR2SnBsaG53OVpfM1ZXdGh5X1F5YzFjblZ2M0REWUY4QmNQd3c0el9QSjdneDF4blV4emQxaDdaMk1XazRycVduYWNtdmlXSlZDTUF6bWc?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Indian digital insurer Acko proposes $135m IPO, share sale",
+     "outlet": "Tech in Asia",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDlFTWJseUw5N0ZIMDk2Y0t0WUNkWkQyemx6UHNCaFVwQkhnSnYxUWpaandIaWZ5cXVuaU5HbUlqNDlaTWhDMlBQeU96cVJpTU5Pa2tjRnhUX0ROaFdkQVZSSHdpdUZFV081WUYxeGJ2N1VsdGV3NlRUeWVPTGhlNlRjVWRxR0ttSG54T3otTjZLQQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Tech3 | Royal Enfield looks to jump on River’s EV ride; Acko seeks Rs 1,250 crore in IPO; and more",
+     "outlet": "Moneycontrol.com",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX25pRjlEYVFzVFVxYlhVTXZpX05hanI5OXZtMEViVjl3dkpDWHpFWDBmOWZ1LTAzM0FseGt2WjRmZkVmWHU5bE50OWU4QzVyXzhXZDhnWUNadVRhTkgtNDlNQ2l1bWhHTWx5UXE1allVMG5yNHBLbTEwZzNJNW9QZVRyNktwX3AxbjJydU5nZ00wWVFNUGFXNmh3aUgwYnlwYzA2dDNIZEt3ZVRmdGJ2cDlYV3Z3ZXVXUzNOTUpsTWtHR3hxd1MxZl84WmRkalJpRDBGdk1DSUl1Z0NoZW4tUzMxMFY3LTlpdlk0Q1dtdzBwRHNIdExOa3Z0Qno?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "D2C insurer ACKO files DRHP, eyes ₹1,250 crore in fresh capital",
+     "outlet": "BusinessLine",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG8yT2JGMXFTUGpxQjdRcjVnNERDZjlRWnh5WWFiWEFtdDN2OGhoQ19MM2tGcjkzUHdYRG9OaXQ4d0VQQmZiLTlNam1nV1dpLXZmSmpYR1ZXdmNPM2k0WmZUS2dieWFKSGdVdkRsNVVQZ2kwcWlBa2xKbHlmd3NjbERJX3hxRDdaWlYzbk5DbTRPMXc2bVUyS0JfOFlGT01TNUVhbkxiRlN6TTlZQUZxQ0pSUDluVC1qWFlNa0dPUzAzSW_SAcoBQVVfeXFMUFZoSm9jaVpqY3J1LWl2U2U4TU5tRjM4anNSTURHcHdrTHBiSVdQbXl3ZlZWZEZ2ejdCQ09LV04wN0hDcUVEOEVUX0lLYTdHQ3phRkx6ZEZMckdPYTFXSk5MdzhVeGhQV0xvdTdzV2k2TVBUVDJ6eXcyaGNtZlFfMHhEcWtacUZzMWFrRk9VRjJVQzJueE13TmZORm1JZndSXzNfa0prZVRYODFnN09UaGtkaGVDbXlEd0d4XzFENVlKSXFMaFhSa1p4UQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
+     "outlet": "The Economic Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2xMZlo4b2pLcGZ0dHNNTXBzS3VvSm9yZ1p2UU0zRWFpUUFPdi1FVHRBeURMQlJPUU5WQS1KUlJ6SlEyaGM1dzIwLVJQb0xYdEVVbGkyZUpmblo5U1BSU3NnUlZwMWM2OEZjdUJUR1lMUWwxSUdlVUtMeU5wSjAxNUd6cWJpTlVnNDFUcFhDdm5nTGgzcnRCRXJFS0Rfc01RQTI2S2ZobUF5T2ktY1ZHbDZ5TWdpWUhlMHdaeklUZ0hBQThaaUdrSE5DbU5RdV85ai1IOEtB?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "MS Dhoni's Insurtech Bet Set to Go Public: ACKO Files Draft Papers for IPO",
+     "outlet": "Dalal Street Investment Journal",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWlNMXN2SzFiX3ByT29CVURQZlJUNGpWQzVnanE3RVA0VFhZVFo0S1d3Ymo3S0NBdExoMC1KNXBCUXpoUW4zQXJlSzNtNG5vM3FPWlVIcUppRmEwY205YXl5T0hMNzBucTVPMmgwd1lqWUREWmlJNlUycEJxbllUSzctWWQ2RW8ycFBSdHZMSm0yS2NveExNWm0tLV9BVUE2ZWt1a0diYWxzWmJ0ZG9NZjVGN0tTdG9KaVFpTWpn?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
+     "title": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
+     "outlet": "Entrackr",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazJONjVQbzVSNTA5SlNPUTQyRGNGRGVJYjZTeGYzRzkyTjQxQlBtTFFScXN0VHlFaW9adDFwSDhwYmM4b0U5NFJuUjdPazd4SzRiR3k5SU5ROTBYQnNQQ0F2Y2VVM0UtcGduVFB3eUtYQ0xiT0xvckY5S0xvQnZ0dEpYVEFSZFhJck04akRoVnZtb3VqNExSbkQxT1ZOX08weU9TNF81T0N1Q194cjZrc2NEONIBswFBVV95cUxNazJONjVQbzVSNTA5SlNPUTQyRGNGRGVJYjZTeGYzRzkyTjQxQlBtTFFScXN0VHlFaW9adDFwSDhwYmM4b0U5NFJuUjdPazd4SzRiR3k5SU5ROTBYQnNQQ0F2Y2VVM0UtcGduVFB3eUtYQ0xiT0xvckY5S0xvQnZ0dEpYVEFSZFhJck04akRoVnZtb3VqNExSbkQxT1ZOX08weU9TNF81T0N1Q194cjZrc2NEOA?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "Acko files DRHP with SEBI: Rs 1,250-crore fresh issue, 1.9 crore shares in OFS",
+     "outlet": "Zee Business",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGhHZ1dVOURNTFRnZmtILVRMeDVYTTFaSWtGUUNYZ0J6RWw0M0lKQ2NESmpQd0VMZm9xZVNfQjhSVm1QejVqdjZjVmU2MnVraTRGc3NCOVpFVC10N2o4d2tUSzNaOUlxZm1LUXZOUUw5eUFXcFpDeXRDWnJ1SXQ3RmFWUFJpMElEX3JHYWxNY3J0V0xpU3Q4ZkhOa2FiOVlfdWVjMEU0Rkk2WjE1dWFJSVZwQ2VtOWhpZ2ZaZ2lR?oc=5",
+     "theme": "Regulatory"
+    },
+    {
+     "title": "Acko files draft papers with SEBI for IPO, plans to raise Rs 2,700-3,000 crore",
+     "outlet": "India TV News",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNejJySkh6NkkwYmlCZGxBcmJHcnl6cmo0M2xlOTRUQ0FXVXlJNmFFLVdELXdhME45NHB0MVlpYVVFZGNvRUhVWWIxX0Q0dUdlOGZodlJ6S3ZHNmoxOGd4YTdLWUItVnBwdHhqdHR6M2RKV2tUdHJhZW93enZYQ01QNTRXRjdZdjRhdkRzVW8wbXdiVjJKWDVnMWtzMHM4SXdham04WnNTeWNjRFh3R2RhQzU2Uk5RRV9ySFVEelk4aURUdnE5NnJ0bDJNVkpFcGxvcEZlUkZva03SAd4BQVVfeXFMTkdRQTJJTFBtaXNUeU9oM2preUI3b2dRejJ4TVV6c0JrcUdhMTJvUFhsbDkxX05UTjVEeVdnWkNwQTZNRExBVDhqYmhwSVBDLTFOek9Oak9yZzZ0TUY5cG5mcjJmaVdrOUpXSkc1bmlKVy1mMkdwY2Q2US1XOUJqWWpZUUJ6aXNXYmJWX0FYXy1oSGtRZlR2SFBWZ3pOWUt3RUNHRi1qMnh6ZHVHX0toaDZNSTE3SzF4dFR4SWNCcFhWWlNpMXd3R3lNY2YzVXltUkN5c3owTy1wcXFwZkR3?oc=5",
+     "theme": "Regulatory"
     },
     {
      "title": "Acko Takes IPO Leap With SEBI Filing, Targets ₹3,000 Crore Fundraise & $2 Billion Valuation",
      "outlet": "Free Press Journal",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObE53bFFRRV9XbndmQXktRUVnOF9heU1kMEszdGNEZ2w2QnEtQzRHVkJQSXhyNlVSallMcV9WTERBdjJTTUZhbEF4d2RORFlNd2pEOUlha3FKSklHZ3U0aFRyUmNQakNJQ3FIUHg3TlVyRHlrRjRySXNLY0N6NHpsczctV2tKNV9yeThVUW5seU82UDBNLWE1OWtBb2ZWWXJsOGkwWFRMTi1OdVRxNENLc1FoSUJSUHRJYUtkWHBMMWtQa3Rq0gHKAUFVX3lxTE9PekJEOW9xMVRPSkp0MzcwbEgtQll0d2pLQUlXeXlmU2VOLWxlNW1CV2pMNG5qcG5Jb0pZWmxVME5Hb0JqeXltb2RSeXpSQUNiaGUtYUYwVWNqRjNvYXI2RVZhSV9wZ280NGZrakpocGMxNHBhWkdxZGpUV2ptQmJ3LVNod1pNdEl1UGplajY4NW9paTc0UjQtVk1GSy1zenhxbkdtQ3hFQmJqSjhzcGI5NEFEM0o2b2J3VDBzd09aODNIQXBHVHIxbHc?oc=5",
+     "theme": "Regulatory"
+    },
+    {
+     "title": "Upcoming IPO: Acko files DRHP with SEBI for ₹1,250 crore fresh issue, OFS of 1.9 crore shares",
+     "outlet": "Dailyhunt",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaG45bEdQb0pZYlhhUGl2ajNkR0tuTXU3WEczMGFpMGI1aGpIZWZQZEQwVHFmZmN1OHlwVjQwRDhvWkFHeDdjejRhMllodmVjXzJJTlJLQ29XR0FxSjc2cFpScGM3eXc0dG9mdzBHWHUxYUluRlI2NzQ1QmJUd3I2aUw1ci1MZExKeW4xdUs2M3l6NldMNGtHQWJUQUJOUlhHZHhhX1ZQSVZRRHVXVUwxZjFSdnZtVGFXbktvMlBGY2Rmb0wtbTFWY2d2U0JrR0l1Z2dmUkVOLWZvc25ULThMRnFoeWtJNDFXUGphRE5pZC1jN3d1V0VXS1p0WXNMZw?oc=5",
      "theme": "Regulatory"
     },
     {
@@ -10336,7 +10552,7 @@
      "title": "Acko DRHP: IPO ₹1,250 crore fresh issue, OFS 1.9 crore shares, use of proceeds, selling shareholders",
      "outlet": "Business Upturn",
      "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQWtsU25OMk1pRDNvR2h1UFVCTXJnM1VvNGRKdWg3OVRhWlJ6SlpJMWtCMkZkejVPSEFidVZIdDkwR3FQSC1xSmtBY0RDd2xteG50Y3h6NTdYbVptcXRQajdfdExNMk1OYkFRRWRaMFZHTkJaYnIzN0Z6VTIxelpZTk5XTXktcHBwQWFMcjU5cEgydkNtTmR2a3NyY1dNNjkydXh0ZEtfcGh5cFl4bE1CY2h2c1R6Z21Yd2NhcjhDRTdTZHdBbGttb3N5ekVObDA4cFUxY2VtUXBWMWs?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGNHTThrNm82YmJ3U3ZmLXdzZzRBd0JPekdvZS0yczNQc04xTEhfWG5xWkJuTE1fWEtYMTVNZ2NEWWN6QlhGM2hOZWVmNjVMNEhYVzItVmt1WHl2dTZXMjMwRXhhVjZIaHJNSG16eldxcGlvSU5QeXkzd0VJbnlYZDM4ZUp5QXRvS3dpQXBGeXBINmtMRnhvY0V6WFRGblJXbENfWTBfNVQyLWkwNmdINHpfMWhTbS0zQ1F6aU9Cbmhsallmd3djS01RUVBSQlNZdEcxT29B?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -10347,9 +10563,23 @@
      "theme": "Deal & capital"
     },
     {
+     "title": "Acko General breaches expense limits for third year, seeks Irdai exemption ahead of IPO",
+     "outlet": "Livemint",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGNZWDltNWctRUllWm8zUk1IZ1hCYVR5dW5taXIzSWoxeVNHWHk4Q2s3eHRoYy1URjVfNVVzSm1vdVhUMkdOa0xKTGVyOVEwXzNCcEtoZHFSNGRCOWs5eWZNODZEajlEeC1HLUR6VG1udG9RSmd3YnlpVV8yQVZIeFRRbXNES3dNWEs3SFZfTVhxVzRrZk9yVHAtNkVveE1qb0VFYnlNV1dMYm9LODIyQjZMd9IBuAFBVV95cUxPaXo0Q3JWUUFVTjhVbTV2T2RlMWIzVzB1NUJhLTFweF9DMmFaNlFxWGc3YU5rZFVOZTRtY3JhZGVRdk8xSklDOEpRamNpZmszT3JyZHNSb3IzMnAzbjFpbGxlT01fTjJOR0dyb3pkQV82YTZ4UTl5RFRMQjhLXzlUT0xkUVo2Z2hHdldLNEY1SG51R25wc0RiZXRqR2N0VkFoaHg0VERYLTZhd2xzZW5TT2lLcDM5ZEZR?oc=5",
+     "theme": "Regulatory"
+    },
+    {
+     "title": "Acko Files for IPO: Targets Rs 2,700-3,000 Cr Issue",
+     "outlet": "Rediff Money",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUUxeUh2LWFBMWFsTEl2SG5EYnpJSHBoaUdaeGUxdzB3ZEpCWFBMRnlKaXE0ZzYzbU8wVy1VTVd1YnFWVjl1Y3lOUlpzNml5X0ZfZFJFcTMzblRTYmJaWXhDeVFLM2VmSTVUZFJoSm14d1ZmcWZiM1VnTmZpQWFxRUdBc2hwd0pNVExsT1ZqeVZNOENVVU9wZFhXRjYxZXRHcEY1TdIBqgFBVV95cUxOamJaTVFsei1ERUR2Vk04TWpIbmpNNmdwZi1FWHdTdnpLT1JlYkl5WlRHU0hrb3MzUm0zeEtxNWVEM0tia2YzdHhIZWtJQjB3WnMzb3JkWmVkOFZmbU5QVG5VZ0NJT3VSUngzUEpHTFFuRWxHY2M3d1ZSaHZLM19jcE1Bd0ctcXZkZl9HbVVqUXRCU3FfOW9Hb2tMa1lERGZwVHZfNC1TMFNYUQ?oc=5",
+     "theme": "Deal & capital"
+    },
+    {
      "title": "Acko Files IPO DRHP With SEBI for ₹1,250 Crore Fresh Issue",
      "outlet": "Elets BFSI",
-     "date": "2026-12-18",
+     "date": "2026-12-20",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVSEs5RWxEb3JERGZQdlgxcVAxV1p1V21RcXM3djFsY2t3bV9kNk1ZdFVhS2JyUE5tNUU1aGdzMTE0NnpNY0hvcGJ6UWxsRzJDcThDTV8wSUFnaWZmcDBENWdEa2Q?oc=5",
      "theme": "Regulatory"
     },
@@ -10359,6 +10589,13 @@
      "date": "2026-12-17",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdm9lUkZHSnBzQVNnaVpVbDRQaGpEbDVEZHlpNWlOU0tPMjRPVUJCVExGUWd6V1gwU1ZVYTB1ZU1CelNWd3pHbzh1SWhiUXd4VWgwa0E0bnNpQ1hYWFZTM0pGUlA3WktnV25FNDFwMExBbVFVTUdwMk9IeU1wR0RGdUk0ODJEQnIyVlRBT24xT3JfNy00RG9ES0o0QUVqQnNpSmh6dVdTS082MVMtTWt6YXJNWldxN01jMFQ1SVlrNkdYRklFUEo1elozYlRocnp6UXN4UVlhUlA1bEVf?oc=5",
      "theme": "Results"
+    },
+    {
+     "title": "Acko IPO: Insurtech Set to File DRHP for Up to ₹3,000 Crore",
+     "outlet": "Elets BFSI",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zb3R2NFZudTBlTGV2Uml0Zmh4eWE0OUNuQnE0aENjNk9sNEw3bmk3WWZHaDVkc000OV9aa09kYlB4QzhpQmxwMl9ubW4zZGIxTmJDelZNSlVGb1RNTFdfTTZObE0?oc=5",
+     "theme": "Deal & capital"
     },
     {
      "title": "Life insurers paid Rs. 70,451 crore in surrenders in H1 FY27",
@@ -10438,17 +10675,17 @@
      "theme": "Claims & service"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 30,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 50,
    "themes_30d": {
-    "Deal & capital": 11,
+    "Deal & capital": 26,
+    "Regulatory": 9,
     "Other": 8,
-    "Regulatory": 5,
+    "Results": 3,
     "Launch": 2,
-    "Results": 2,
     "Claims & service": 2
    },
-   "share_of_voice_pct": 2.59
+   "share_of_voice_pct": 4.19
   },
   "sahara": {
    "status": "ok",
@@ -10510,18 +10747,25 @@
      "theme": "Regulatory"
     }
    ],
-   "checked_on": "2026-12-22",
+   "checked_on": "2026-12-23",
    "mentions_30d": 6,
    "themes_30d": {
     "Regulatory": 4,
     "Other": 1,
     "Claims & service": 1
    },
-   "share_of_voice_pct": 0.52
+   "share_of_voice_pct": 0.5
   },
   "indiapost": {
    "status": "ok",
    "items": [
+    {
+     "title": "Japan: SCOR closes reinsurance deal with Japan Post Insurance",
+     "outlet": "Asia Insurance Review",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjh1MzE1VGUzS0RCa1A3VHFKRGN3RkJ5QUN3T2hFQVN6MDVhUjVpYjVWNjBnTldNMXVuR3VNTEJZSkZiV0dwSzFyaEd3U2JIeU04eDJhWV80LUpOeFFhZm5wTk1WbHBJMGZVN282WXVjT0QwUFVvS0NUSnBpd1F2dXVDTXhpc3oxSkpPSkRYWkNMQzF0Vkkzak9pckpvNDBkR0k4TDBkckJxZUhTQU5RWUw2SzF0WUlqenQzVDZmcnpRNmp3c3R0R3hKZF9iUndLLVhXTDM0WGF5SUZJZmsw?oc=5",
+     "theme": "Other"
+    },
     {
      "title": "SCOR finalizes reinsurance agreement with Japan Post Insurance",
      "outlet": "Atlas Magazine",
@@ -10530,18 +10774,18 @@
      "theme": "Other"
     },
     {
-     "title": "India Post Set for Major Modernisation Drive with ₹2,632 Crore Investment",
-     "outlet": "DD News",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlYyZnJNS0RGZlRtSHRJMGFCVFhjcUx1N1Yzek01Zl9LdlZvbzBuOTlBcFdabDVGY3FxNms3cGFfWnNlbzhZbzFFZWdDNFRhMVAzWHpNcjBnemx2Y0hQUDlhcHNsR1RlM0xYdEZ0amVpS3l5MVdzX09nMW1GMFVBY3ZONDhFbkRzQVVYVWl3dHVsZ1lCQnZpVHViUEZ3MHR3UWd6NjhKY01VUQ?oc=5",
-     "theme": "Deal & capital"
-    },
-    {
      "title": "RailTel Secures IT Infrastructure Order From Department Of Posts",
      "outlet": "Sahi",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFVQdlVJd3Z3R3JLeE9NWExaVGVhTGdUYmVNemdIQV9IckdWMkZROW50SjlQT05UeWVGb0sxR0lNUmlCWmowaWZ6NVFUYWpZNngxT04yRXpSRmtoR2JZNkFtTVk4N0UxZUFNcWR5QVhaOHN3SXpjREtqRkNHSS1yYktabGtSNVpYeVNWTWtxSWZMR19m?oc=5",
      "theme": "Other"
+    },
+    {
+     "title": "India Post Set for Major Modernisation Drive with ₹2,632 Crore Investment",
+     "outlet": "DD News",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlYyZnJNS0RGZlRtSHRJMGFCVFhjcUx1N1Yzek01Zl9LdlZvbzBuOTlBcFdabDVGY3FxNms3cGFfWnNlbzhZbzFFZWdDNFRhMVAzWHpNcjBnemx2Y0hQUDlhcHNsR1RlM0xYdEZ0amVpS3l5MVdzX09nMW1GMFVBY3ZONDhFbkRzQVVYVWl3dHVsZ1lCQnZpVHViUEZ3MHR3UWd6NjhKY01VUQ?oc=5",
+     "theme": "Deal & capital"
     },
     {
      "title": "Cabinet approves Rs 1,491 crore scheme to modernise India Post Infrastructure",
@@ -10573,9 +10817,9 @@
     },
     {
      "title": "Completion and Closing of the Reinsurance Transactions Relating to “Postal Life Insurance Policies” and of the Investment in a Reinsurance Vehicle Established by SCOR",
-     "outlet": "www.marketscreener.com",
+     "outlet": "Yahoo Finance",
      "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUDBJS2lCX19kU0lQdXFlZE9KUGZiaDZRWGJpRU9TVF9rOVkyV2RlQktwa1ppRmVMZTRKcXFsdktwX0E5dnVfVEs0eUVmZlVIbi04R2c1a2tlTDBwX05PdzVMblN5UEgtRU5laXBKMjFNemUwRlpxVXE3UkhGQ3VBaEU5SEpyal85VVJCeDdSdzVPVVRycFR3VzBTazM4V2dWTXZqZFVRckRsYTN6UUpqMFhsalA2ZjlOT0g3Q0FkUVZQV2tlelRDd1FGQlJ5czFNbm5KeWI4UHlVSEo3Rm5aNEJpVTZMUGM?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0t5YnpSRHlic19qaDhLLUQyYklKbmN0NV8tN2tYY2JLckNyWDVvQVFsOVh1ZUg3TDJ4TXJLdmIwcmZkVVFYZjI1bi1hdWRpd05ZbWtBSWJ0WVZ1TzUzdEZOQU9CeVpjTHdCMlIwMGFVblJhQWd4Q1ZycDJ6SmpycFRtYVZ1ZHZIQ2ZUWUhraXNnWElacFJUVXVvRFNfQmF0Q29lYkFEYXZSSG0zWGVHQ2N5VQ?oc=5",
      "theme": "Deal & capital"
     },
     {
@@ -10652,7 +10896,7 @@
      "title": "Vice-Chancellor Prof. Karamjeet Singh inaugurates N-Gen Sub Post Office at GNDU",
      "outlet": "Dailyhunt",
      "date": "2026-12-13",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeV8tQVRoNUN1SHZfRm54NWlFVjdrcTdQaEE4cmhBSkt0cTE5bU1Rem54ZEIydlJvY0c0STZiMVp5UmpyeG5Xa3hLSGp6WmhjbjZvOHVKWjh1dzUzOTF3M1JJTWFfZ3JvLTNMYWFnclZUbWMyOFhrNkhPWjVEcUtieTRVanBBOW9TZjVRRE91RVlIOEFILWxpbUFwU0pTZWw4aUIzSHNhX3lTeEN2V3dGTkEySXNhb3drcWdqX0ItX3ZVMlZVRExjREpvemhqMmRnOW1lMXJuTzBoZUtNQkhnTVVxcHhTeUVEaWx4UGZmM2hRdVI2NGtLTXNqTF9OSnlUcURV?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU2pjc1B2SE1JSXhac0kzOUhmaTNlOGlONzJtX3V5NDdlVGdVcjB1RWdEMGFvdE5ld3JBek1PMUZzYzN0U1JNZW1tMkhXS3BOSGNsMFk5cktud0szZm9lcnNjOHp4enFTOTFjSDZJWVEzWmNTU2dlVk5LblNRUGJOUER4WGNIV2ZwTE5lc29HSlVURTJ3Y0Z6M3hSVW1EVlFCckJmaUJSanNaRmhiX2lCSF9TbHp1bmd2Nks3OW1zeFBuLTVWTmJJQ3prcTdJVklNM2RneFBvWk5jbVd2MlVIeTV0RldiS3RmTUJMTG11azZhdm55aEh1aE9ENlRxeVZ0cFRSbA?oc=5",
      "theme": "Other"
     },
     {
@@ -10705,6 +10949,13 @@
      "theme": "Digital"
     },
     {
+     "title": "Scor and Japan Post Insurance shake on $19bn longevity risk transfer",
+     "outlet": "Bermuda Re",
+     "date": "2026-12-03",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWJIbFAzNWNULVFsdDd0Z1hFXzhLeWZXZVh6eGc2SzF4dkJxRWdRWXJid1liUUxUVDd2SG5BQWtzSkJOMnY5ajc2MUhmWmM2Y3AtVTc0U3ozbHpubG1IVHhaYlNaUGJ1Y0R2amotWDlMM1loeEowd1k1Nk5fbEFoRWNRZGNxOFNZQm1WMzl0QVhGM19qNzRHMXZIdF9ROVp5ZEYyamRnd3FaaUlxMHdHSkViVkxhMVU?oc=5",
+     "theme": "Other"
+    },
+    {
      "title": "India Post Gets Rs. 1,491 Crore for Five-Year Estates Modernisation",
      "outlet": "Realty Plus Magazine",
      "date": "2026-12-01",
@@ -10752,6 +11003,13 @@
      "date": "2026-11-27",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSU84d2pib2g2Sm5QTXFFN0tGcnItcjdlVUh0QlhaMXZwekJoSGJzd2h0QTRzNXpXdmw3aFNzUFVTeU9XUEt5OWhRaXhqeGhxSFZQRVJ5elhVanViZmQxNmdZc2ZOYkJkZUR1VzdjY3dPNVgxT1dkdWFPcWdFZFpmeWRZR2dPRjl4bG5INzIxRzZLTllxdzk2REhENVhXRmJwcHhtdkhkNTVzVlZuUWVRd0M4NkhJek5tWUtwMlVEU0NSRHlnVU5NVVFLMA?oc=5",
      "theme": "Deal & capital"
+    },
+    {
+     "title": "The Boards of Directors of SCOR and Japan Post Insurance approve partnership agreemment",
+     "outlet": "Atlas Magazine",
+     "date": "2026-11-27",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3o4bG8zQW4zSV9WOEVKOEFnUlVFRTQtQ1czRW5NUzdjZGF0U1E2bnVKRE5oS3ZYR3BfTVpKbVdHbm9jLWtiNzc4aHZ3N3NZN1FFN1A0YmNMWTc0WWV3OUxHcjY5ajBaRkIxbG1vSEFFUDc0SXJhblpJejB6M1hCcGtOQ1NBMVlKU2YzV2w5dm1uZWlKSS1rakFHaEp3cGlpZEhBWHFiSmJnV1lWN2hNbzZtTno?oc=5",
+     "theme": "Partnership"
     },
     {
      "title": "Japan Post Insurance to pass longevity risk on about ¥3tn of annuity reserves to SCOR",
@@ -10978,20 +11236,21 @@
      "theme": "Other"
     }
    ],
-   "checked_on": "2026-12-22",
-   "mentions_30d": 54,
+   "checked_on": "2026-12-23",
+   "mentions_30d": 57,
    "themes_30d": {
-    "Other": 42,
+    "Other": 44,
     "Deal & capital": 4,
     "Digital": 4,
     "Launch": 2,
+    "Partnership": 1,
     "Claims & service": 1,
     "Results": 1
    },
-   "share_of_voice_pct": 4.67
+   "share_of_voice_pct": 4.78
   }
  },
- "total_mentions_30d": 1157,
- "updated": "2026-12-22",
+ "total_mentions_30d": 1193,
+ "updated": "2026-12-23",
  "source": "Google News RSS search, India edition (headlines and links only)"
 }
