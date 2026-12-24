@@ -231,8 +231,8 @@ def main():
         roes = [x for x in (roe_y(d) for d in yb[1:]) if x is not None]
         r0 = roe_y(y0)
         thin = A["equity"][y0] / A["assets"][y0] < 0.005
-        nt = "equity is very thin against assets, so the ratio is stretched" if thin else None
-        if r0 is not None and abs(r0) < 100:
+        nt = None
+        if r0 is not None and abs(r0) < 100 and not thin:                     # equity under 0.5% of assets makes the ratio meaningless
             put("w_roe", cid, r0, per, S_STAT, nt, 4)
             if len(roes) >= 3:
                 put("w_roe_min", cid, min(roes), f"3 years to {per}", S_STAT, None, 4)
@@ -240,7 +240,7 @@ def main():
         old = [d for d in eq if d <= e1y]
         if ttm is not None and old and eq[max(old)] > 0 and eq[eqd] > 0:
             rt = ttm / ((eq[eqd] + eq[max(old)]) / 2) * 100
-            if abs(rt) < 100:
+            if abs(rt) < 100 and not thin:
                 put("w_roe_ttm", cid, rt, f"12 months to {period(ttm_p, 0)}", S_STAT, nt, 4)
         if prev and y0 in A["ni"]:
             aa, ae = (A["assets"][y0] + A["assets"][prev]) / 2, (A["equity"][y0] + A["equity"][prev]) / 2
@@ -653,11 +653,11 @@ def main():
     # ---------- closest peers ----------
     # Distance over standardised features. Two feature sets: what is published worldwide, and the richer Indian set used
     # when both insurers are Indian (channel mix, unit-linked and group share, cost).
-    WORLD_F = [("w_assets", 2.5, True), ("w_eqa", 1.5, True), ("w_roe", 1, False), ("w_nbv_m", 1.5, False), ("w_nbv_g", .5, False),
+    WORLD_F = [("w_assets", 2.5, True), ("w_eqa", 1.5, True), ("w_roe_ttm", 1, False), ("w_nbv_m", 1.5, False), ("w_nbv_g", .5, False),
                ("w_roev", 1, False), ("w_assets_rg", 1, False), ("w_p13", .75, False), ("w_nbv_ev", 1, False), ("w_debt", .5, False)]
     IND_F = [("w_assets", 2.5, True), ("ch_agency_pct", 1.5, False), ("ch_banca_pct", 1.5, False), ("ch_direct_pct", 1, False),
              ("linked_nb_share_pct", 1.5, False), ("group_share_of_nbp_pct", 1, False), ("total_cost_ratio_pct", 1, False),
-             ("w_nbv_m", 1, False), ("w_p13", .75, False), ("w_roe", .75, False), ("gwp_growth_pct", .5, False), ("ind_ticket_inr", .75, True)]
+             ("w_nbv_m", 1, False), ("w_p13", .75, False), ("w_roe_ttm", .75, False), ("gwp_growth_pct", .5, False), ("ind_ticket_inr", .75, True)]
 
     def zed(feats, ids):
         Z = {}

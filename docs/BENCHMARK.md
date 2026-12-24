@@ -32,6 +32,7 @@ mixed group, six in an Indian one. A measure needs five insurers.
 - US dollars at the balance-sheet date, or the year's average rate for flows. `ir` stores rupees per dollar for the same date.
 - Asset growth after home inflation. Return on equity over the latest twelve months, less the 10-year yield of the reporting currency.
 - Profit and assets per employee divided by home GDP per head in mixed groups.
+- Return on equity is dropped where equity is under 0.5% of assets (Legal & General, Standard Life plc).
 - Growth is dropped for mergers and disposals (`skip` in universe.json notes).
 
 ## Checks worth repeating

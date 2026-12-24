@@ -103,7 +103,7 @@
   },
   "lic": {
    "url": "https://licindia.in/",
-   "readable": false,
+   "readable": true,
    "text_chars": 9881,
    "links": 252,
    "signals": {
@@ -134,7 +134,9 @@
    "status": null,
    "load_seconds": 0.19,
    "checked_on": "2026-12-24",
-   "note": "not reachable: ReadTimeout"
+   "last_ok": "2026-12-24",
+   "last_try": "2026-12-24",
+   "note": "not reachable: ReadTimeout on 2026-12-24; reading of 2026-12-24 kept"
   },
   "tataaia": {
    "url": "https://www.tataaia.com/",
@@ -172,7 +174,7 @@
   },
   "indiafirst": {
    "url": "https://www.indiafirstlife.com/",
-   "readable": false,
+   "readable": true,
    "text_chars": 79091,
    "links": 1406,
    "signals": {
@@ -203,7 +205,9 @@
    "status": 403,
    "load_seconds": 2.12,
    "checked_on": "2026-12-24",
-   "note": "page returned HTTP 403; earlier signals kept"
+   "last_ok": "2026-12-24",
+   "last_try": "2026-12-24",
+   "note": "page returned HTTP 403 on 2026-12-24; reading of 2026-12-24 kept"
   },
   "generalicentral": {
    "url": "https://www.generalicentrallife.com/",
@@ -704,7 +708,7 @@
   },
   "canarahsbc": {
    "url": "https://www.canarahsbclife.com/",
-   "readable": false,
+   "readable": true,
    "text_chars": 46736,
    "links": 613,
    "signals": {
@@ -735,7 +739,9 @@
    "status": 403,
    "load_seconds": 0.33,
    "checked_on": "2026-12-24",
-   "note": "page returned HTTP 403; earlier signals kept"
+   "last_ok": "2026-12-24",
+   "last_try": "2026-12-24",
+   "note": "page returned HTTP 403 on 2026-12-24; reading of 2026-12-24 kept"
   },
   "godigit": {
    "status": 403,

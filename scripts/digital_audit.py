@@ -63,6 +63,15 @@ def websites():
     return {cid: c.get("website") for cid, c in m.items() if c.get("website")}
 
 
+def failed(prev, status, why, today):
+    """One bad day must not drop an insurer from the digital scores: keep the last good reading for 30 days."""
+    good = prev.get("last_ok") or (prev.get("checked_on") if prev.get("readable") else None)
+    if prev.get("signals") and good and (dt.date.fromisoformat(today) - dt.date.fromisoformat(good)).days <= 30:
+        return {**prev, "readable": True, "status": status, "checked_on": good, "last_ok": good, "last_try": today,
+                "note": f"{why} on {today}; reading of {good} kept"}
+    return {**prev, "status": status, "readable": False, "checked_on": today, "note": why}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--html-dir")
@@ -88,12 +97,11 @@ def main():
                 secs = round(time.time() - t0, 2)
                 if r.status_code == 200 and len(r.text) > 2000:
                     res = audit_html(r.text, r.url)
-                    res.update({"status": 200, "load_seconds": secs, "checked_on": today})
+                    res.update({"status": 200, "load_seconds": secs, "checked_on": today, "last_ok": today})
                 else:
-                    res = {**prev, "status": r.status_code, "readable": False, "checked_on": today,
-                           "note": f"page returned HTTP {r.status_code}; earlier signals kept" if prev.get("signals") else f"page returned HTTP {r.status_code}"}
+                    res = failed(prev, r.status_code, f"page returned HTTP {r.status_code}", today)
             except Exception as e:
-                res = {**prev, "status": None, "readable": False, "checked_on": today, "note": f"not reachable: {type(e).__name__}"}
+                res = failed(prev, None, f"not reachable: {type(e).__name__}", today)
             state["companies"][cid] = res
             time.sleep(1)
     state["updated"] = today
