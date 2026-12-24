@@ -1,0 +1,1862 @@
+[
+ {
+  "n": 1,
+  "url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-presentation.pdf",
+  "status": 200,
+  "final_url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-presentation.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "01_pingan-ar25-presentation.pdf",
+  "bytes": 3160251,
+  "sha256": "590bf3a0f130d6daf7a04ec7ba70a03b057197f0052170ea71b8f7cfa97da402"
+ },
+ {
+  "n": 2,
+  "url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/Summary-of-Solvency-Report-of-PAG-for-2025.pdf",
+  "status": 200,
+  "final_url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/Summary-of-Solvency-Report-of-PAG-for-2025.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "02_Summary-of-Solvency-Report-of-PAG-for-2025.pdf",
+  "bytes": 572379,
+  "sha256": "06482c154349c69c4124ddcc158ee394657eef31645cc5706d4ab6934d940132"
+ },
+ {
+  "n": 3,
+  "url": "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q4-2025_F9rp2VnQ",
+  "status": 200,
+  "final_url": "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-h2-2025_F9rp2VnQ",
+  "content_type": "text/html; charset=utf-8",
+  "file": "03_ping-an-insurance-group-company-of-china-ltd-2318-h2-2025_F9rp2VnQ.html",
+  "bytes": 174384,
+  "sha256": "3fe1c4ab152068221fd5bbd7259baaedfa245c6db72d83a79835b3b715bdb113",
+  "title": "Ping An Insurance (Group) Company of China (2318) H2 2025 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Ping An Insurance (Group) Company of China",
+    "https://quartr.com/companies/ping-an-insurance-group-company-of-china-ltd_15910"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "2318 Q3 2026 Operating profit rose 8.3% as equity-market weakness drove net profit down 27.3%.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q3-2026_F9rpxhj2"
+   ],
+   [
+    "2318 Q2 2026 Net profit surged 36.1% YoY to RMB92.6bn; interim dividend up 3.2% to RMB0.98/share.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q2-2026_F9rpx1a2"
+   ],
+   [
+    "2318 Q1 2026 Operating profit up 7.6% YoY, net profit down 7.4% amid volatility; insurance segments grew.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q1-2026_F9rp27YV"
+   ],
+   [
+    "2318 H1 2024 Net profit up 6.8%, Life & Health NBV up 11.0%, and strong solvency maintained.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-h1-2024_F9rpDMAj"
+   ],
+   [
+    "2318 H2 2024 Net profit up 47.8%, Life & Health NBV up 28.8%, and dividends rose for the 13th year.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-h2-2024_F9rpD09z"
+   ],
+   [
+    "2318 Q3 2024 Net profit jumped 36.1% YoY, with robust growth across core insurance and banking segments.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q3-2024_F9rpDJlo"
+   ],
+   [
+    "2318 Q1 2025 OPAT up 2.4% YoY, L&H NBV up 34.9%, solvency ratios robust, net profit down 26.4%.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q1-2025_F9rpDj2d"
+   ],
+   [
+    "2318 H1 2025 Operating profit up 3.7% YoY, Life & Health NBV up 39.8%, interim dividend up 2.2%.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-h1-2025_F9rpDjcv"
+   ],
+   [
+    "2318 Q3 2025 Net profit rose 11.5% YoY, driven by strong insurance, investment, and digital performance.",
+    "https://quartr.com/events/ping-an-insurance-group-company-of-china-ltd-2318-q3-2025_F9rp2sX7"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 4,
+  "url": "https://links.sgx.com/1.0.0/corporate-announcements/LNEPNAAMA9G4OO20/880681_GEH%20Annual%20Report%20FY2025.pdf",
+  "status": 200,
+  "final_url": "https://links.sgx.com/FileOpen/GEH%20Annual%20Report%20FY2025.ashx?App=Announcement&FileID=880681",
+  "content_type": "application/pdf",
+  "file": "04_GEH-20Annual-20Report-20FY2025.pdf",
+  "bytes": 7323902,
+  "sha256": "8ba8a183ab46a6a013f6a165289a41ad36ad80c5a21ee176abd165058c0cdc5d"
+ },
+ {
+  "n": 5,
+  "url": "https://links.sgx.com/1.0.0/corporate-announcements/W2GTVN0E0W8XJTXA/898053_20260731%20GEH%20Media%20Release.pdf",
+  "status": 200,
+  "final_url": "https://links.sgx.com/FileOpen/20260731%20GEH%20Media%20Release.ashx?App=Announcement&FileID=898053",
+  "content_type": "application/pdf",
+  "file": "05_20260731-20GEH-20Media-20Release.pdf",
+  "bytes": 230666,
+  "sha256": "a46aa2065bfd98ee6cfb79b7ff9950dace92d65f090e185919cf9a09a35e6221"
+ },
+ {
+  "n": 6,
+  "url": "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results",
+  "status": 200,
+  "final_url": "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "06_ocbc-group-third-quarter-2026-results.html",
+  "bytes": 73374,
+  "sha256": "80e07e410afe63fb46a5c6193a90095ac0b22398ad105895efd4570850a82689",
+  "title": "OCBC Group Third Quarter 2026 Net Profit at S$2.04 billion | OCBC Singapore",
+  "links": [
+   [
+    "",
+    "https://www.ocbc.com/group/gateway"
+   ],
+   [
+    "About Us",
+    "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results#about-us"
+   ],
+   [
+    "Media",
+    "https://www.ocbc.com/group/media/release/index"
+   ],
+   [
+    "Investors",
+    "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results#investors"
+   ],
+   [
+    "Sustainability",
+    "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results#sustainability"
+   ],
+   [
+    "Careers",
+    "https://www.ocbc.com/group/careers/index.page"
+   ],
+   [
+    "Research",
+    "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results#research"
+   ],
+   [
+    "Group Business",
+    "https://www.ocbc.com/group/about-us/group-business"
+   ],
+   [
+    "Corporate Strategy",
+    "https://www.ocbc.com/group/about-us/corporate-strategy"
+   ],
+   [
+    "Our Leadership",
+    "https://www.ocbc.com/group/about-us/our-leadership"
+   ],
+   [
+    "Purpose and Values",
+    "https://www.ocbc.com/group/about-us/purpose-values-and-ambition"
+   ],
+   [
+    "Awards",
+    "https://www.ocbc.com/group/about-us/awards"
+   ],
+   [
+    "View all",
+    "https://www.ocbc.com/group/about-us/group-business"
+   ],
+   [
+    "Overview",
+    "https://www.ocbc.com/group/investors/index"
+   ],
+   [
+    "Financial results",
+    "https://www.ocbc.com/group/investors/financials"
+   ],
+   [
+    "Annual Report and AGM",
+    "https://www.ocbc.com/group/investors/annual-report-and-agm"
+   ],
+   [
+    "Investor information",
+    "https://www.ocbc.com/group/investors/investor-information"
+   ],
+   [
+    "Regulatory disclosures",
+    "https://www.ocbc.com/group/investors/regulatory-disclosure"
+   ],
+   [
+    "Contact us",
+    "https://www.ocbc.com/group/investors/contact-us"
+   ],
+   [
+    "",
+    "https://www.ocbc.com/group/media/release/2026/ocbc-group-third-quarter-2026-results"
+   ],
+   [
+    "Sustainability approach",
+    "https://www.ocbc.com/group/sustainability/index.page"
+   ],
+   [
+    "Net-zero future",
+    "https://www.ocbc.com/group/sustainability/net-zero-future.page"
+   ],
+   [
+    "Community impact",
+    "https://www.ocbc.com/group/sustainability/community-impact.page"
+   ],
+   [
+    "One Group",
+    "https://www.ocbc.com/group/sustainability/one-group.page"
+   ],
+   [
+    "Responsible business",
+    "https://www.ocbc.com/group/sustainability/responsible-business.page"
+   ],
+   [
+    "Disclosures and resources",
+    "https://www.ocbc.com/group/sustainability/disclosures-and-resources.page"
+   ],
+   [
+    "Recent updates",
+    "https://www.ocbc.com/group/research/index"
+   ],
+   [
+    "Macro outlook",
+    "https://www.ocbc.com/group/research/research-with-filter"
+   ],
+   [
+    "FX and rates",
+    "https://www.ocbc.com/group/research/research-with-filter.page?category=fxandrates"
+   ],
+   [
+    "Special reports",
+    "https://www.ocbc.com/group/research/research-with-filter.page?category=special"
+   ],
+   [
+    "Company",
+    "https://www.ocbc.com/group/research/investment-reports"
+   ],
+   [
+    "Sectorial",
+    "https://www.ocbc.com/group/research/investment-reports.page#sectorial"
+   ],
+   [
+    "Equity Strategy",
+    "https://www.ocbc.com/group/research/investment-reports.page#equity"
+   ],
+   [
+    "Corporate News",
+    "https://www.ocbc.com/group/media/release/index.page??category=CorporateNews"
+   ],
+   [
+    "",
+    "https://www.ocbc.com/sites/group/media/release/2026/ocbc-group-third-quarter-2026-results.page"
+   ],
+   [
+    "Investor information",
+    "https://www.ocbc.com/group/investors/index"
+   ],
+   [
+    "International network",
+    "https://www.ocbc.com/group/about-us/international-network"
+   ],
+   [
+    "Careers",
+    "https://www.ocbc.com/group/careers/"
+   ],
+   [
+    "Research",
+    "https://www.ocbc.com/group/research/index"
+   ],
+   [
+    "Investor information",
+    "https://www.ocbc.com/group/investors/index"
+   ],
+   [
+    "International network",
+    "https://www.ocbc.com/group/about-us/international-network"
+   ],
+   [
+    "Careers",
+    "https://www.ocbc.com/group/careers/"
+   ],
+   [
+    "Research",
+    "https://www.ocbc.com/group/research/index"
+   ],
+   [
+    "Personal Banking",
+    "https://www.ocbc.com/personal-banking/?pid=Mass:ocbcgroup:PeB:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:PersonalBanking:"
+   ],
+   [
+    "Premier Banking",
+    "https://www.ocbc.com/personal-banking/premier/en.page?pid=Mass:ocbcgroup:PmB:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:PremierBanking:"
+   ],
+   [
+    "FRANK by OCBC",
+    "https://www.frankbyocbc.com/?pid=Mass:ocbcgroup:FRANK:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:FRANK:"
+   ],
+   [
+    "Business Banking",
+    "https://www.ocbc.com/business-banking?pid=Mass:ocbcgroup:BizBank:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:BusinessBanking:"
+   ],
+   [
+    "Personal Banking",
+    "https://www.ocbc.com/personal-banking/?pid=Mass:ocbcgroup:PeB:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:PersonalBanking:"
+   ],
+   [
+    "Premier Banking",
+    "https://www.ocbc.com/personal-banking/premier/en.page?pid=Mass:ocbcgroup:PmB:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:PremierBanking:"
+   ],
+   [
+    "FRANK by OCBC",
+    "https://www.frankbyocbc.com/?pid=Mass:ocbcgroup:FRANK:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:FRANK:"
+   ],
+   [
+    "Business Banking",
+    "https://www.ocbc.com/business-banking?pid=Mass:ocbcgroup:BizBank:AlwaysOn:Branding:Sep:2022:internal:GlobalFooter:BusinessBanking:"
+   ],
+   [
+    "",
+    "https://www.facebook.com/OCBCBank"
+   ],
+   [
+    "",
+    "https://www.twitter.com/ocbcbank"
+   ],
+   [
+    "",
+    "https://www.youtube.com/channelocbc"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/ocbc-bank"
+   ],
+   [
+    "Conditions of Access",
+    "https://www.ocbc.com/group/conditions-of-access"
+   ],
+   [
+    "Policies",
+    "https://www.ocbc.com/group/policies"
+   ],
+   [
+    "Notices",
+    "https://www.ocbc.com/group/notices"
+   ],
+   [
+    "Fair Dealing",
+    "https://www.ocbc.com/group/fair-dealing"
+   ],
+   [
+    "Security",
+    "https://www.ocbc.com/group/security"
+   ],
+   [
+    "Conditions of Access",
+    "https://www.ocbc.com/group/conditions-of-access"
+   ],
+   [
+    "Privacy and Security Policies",
+    "https://www.ocbc.com/group/policies"
+   ]
+  ]
+ },
+ {
+  "n": 7,
+  "url": "https://english.adnkronos.com/2026/05/26/all-4-major-japanese-life-insurers-log-higher-revenues/",
+  "status": 200,
+  "final_url": "https://english.adnkronos.com/2026/05/26/all-4-major-japanese-life-insurers-log-higher-revenues/",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "07_all-4-major-japanese-life-insurers-log-higher-revenues.html",
+  "bytes": 92191,
+  "sha256": "ada4c82585697996b3220c95a4d5f6020577b7c3d3a73b7fc16f210bd226aa15",
+  "title": "All 4 Major Japanese Life Insurers Log Higher Revenues – Adnkronos English",
+  "links": [
+   [
+    "",
+    "https://english.adnkronos.com/"
+   ],
+   [
+    "",
+    "https://english.adnkronos.com/"
+   ],
+   [
+    "News",
+    "https://english.adnkronos.com/category/news/"
+   ],
+   [
+    "",
+    "https://english.adnkronos.com/2026/12/24/lucca-61-year-old-man-missing-for-two-days-found-dead/"
+   ],
+   [
+    "Lucca: 61-Year-Old Man Missing for Two Days Found Dead",
+    "https://english.adnkronos.com/2026/12/24/lucca-61-year-old-man-missing-for-two-days-found-dead/"
+   ],
+   [
+    "",
+    "https://english.adnkronos.com/2026/12/24/japan-starts-talks-with-u-s-on-futenma-base-site-return-date/"
+   ],
+   [
+    "Japan Starts Talks with U.S. on Futenma Base Site Return Date",
+    "https://english.adnkronos.com/2026/12/24/japan-starts-talks-with-u-s-on-futenma-base-site-return-date/"
+   ],
+   [
+    "",
+    "https://english.adnkronos.com/"
+   ],
+   [
+    "",
+    "https://www.facebook.com/AgenziaAdnKronos/"
+   ],
+   [
+    "",
+    "https://twitter.com/Adnkronos"
+   ],
+   [
+    "",
+    "https://www.instagram.com/adnkronos_/"
+   ],
+   [
+    "",
+    "https://www.threads.net/@adnkronos_"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/adnkronos/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/channel/UCXXWh7wQAmi751M1X_ggQkA"
+   ],
+   [
+    "",
+    "https://t.me/adnkronosnews"
+   ],
+   [
+    "Copyright",
+    "https://www.adnkronos.com/copyright"
+   ],
+   [
+    "Privacy",
+    "https://www.adnkronos.com/privacy"
+   ],
+   [
+    "Disclaimer",
+    "https://www.adnkronos.com/disclaimer"
+   ],
+   [
+    "Contact",
+    "https://www.adnkronos.com/contatti"
+   ],
+   [
+    "News",
+    "https://english.adnkronos.com/category/news/"
+   ],
+   [
+    "Adnkronos RUSSIAN",
+    "https://russian.adnkronos.com/"
+   ],
+   [
+    "Adnkronos JAPANESE",
+    "https://japanese.adnkronos.com/"
+   ],
+   [
+    "Adnkronos.com",
+    "https://www.adnkronos.com/"
+   ],
+   [
+    "",
+    "https://www.facebook.com/AgenziaAdnKronos/"
+   ],
+   [
+    "",
+    "https://twitter.com/Adnkronos"
+   ],
+   [
+    "",
+    "https://www.instagram.com/adnkronos_/"
+   ],
+   [
+    "",
+    "https://www.threads.net/@adnkronos_"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/adnkronos/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/channel/UCXXWh7wQAmi751M1X_ggQkA"
+   ],
+   [
+    "",
+    "https://t.me/adnkronosnews"
+   ],
+   [
+    "",
+    "https://english.adnkronos.com/2026/12/24/lucca-61-year-old-man-missing-for-two-days-found-dead/"
+   ],
+   [
+    "Lucca: 61-Year-Old Man Missing for Two Days Found Dead",
+    "https://english.adnkronos.com/2026/12/24/lucca-61-year-old-man-missing-for-two-days-found-dead/"
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "url": "https://links.sgx.com/1.0.0/corporate-announcements/NVUM2RXHY2YDORC2/117e3d96df5376ad1512b7f8ff74b07d393c60da40e388a347c564398421f671",
+  "status": 200,
+  "final_url": "https://links.sgx.com/1.0.0/corporate-announcements/NVUM2RXHY2YDORC2/117e3d96df5376ad1512b7f8ff74b07d393c60da40e388a347c564398421f671",
+  "content_type": "text/html; charset=utf-8",
+  "file": "08_117e3d96df5376ad1512b7f8ff74b07d393c60da40e388a347c564398421f671.html",
+  "bytes": 6934,
+  "sha256": "2d5fe6813a95381c7a332cb9148f41df1af5abaa5139c4799b048e8df7dd617c",
+  "title": "Financial Statements and Related Announcement::Full Yearly Results",
+  "links": [
+   [
+    "The_Solvency_Margin_Ratio_as_of_March_31_2026.pdf",
+    "https://links.sgx.com/1.0.0/corporate-announcements/NVUM2RXHY2YDORC2/893656_The_Solvency_Margin_Ratio_as_of_March_31_2026.pdf"
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "url": "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/37c98562493d0de0a3e06bc5972d1b2c9165030e9ca34dc7602531452261e895",
+  "status": 200,
+  "final_url": "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/37c98562493d0de0a3e06bc5972d1b2c9165030e9ca34dc7602531452261e895",
+  "content_type": "text/html; charset=utf-8",
+  "file": "09_37c98562493d0de0a3e06bc5972d1b2c9165030e9ca34dc7602531452261e895.html",
+  "bytes": 7124,
+  "sha256": "657111c747cb22977b463af36d93ab04352db10be7833946791c519b54f2f32a",
+  "title": "Financial Statements and Related Announcement::Full Yearly Results",
+  "links": [
+   [
+    "SUMMARY OF FINANCIAL STATEMENTS FOR THE YEAR ENDED MARICH 31 2026.pdf",
+    "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/889660_SUMMARY%20OF%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%20MARICH%2031%202026.pdf"
+   ],
+   [
+    "Explanatory Material for Business Results forr the Yeat Ended March 31 2026.pdf",
+    "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/889661_Explanatory%20Material%20for%20Business%20Results%20forr%20the%20Yeat%20Ended%20March%2031%202026.pdf"
+   ],
+   [
+    "Difference in Consolidated Financial Results for the Year Enderd March 31 2026 Compared to March 31 2025.pdf",
+    "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/889662_Difference%20in%20Consolidated%20Financial%20Results%20for%20the%20Year%20Enderd%20March%2031%202026%20Compared%20to%20March%2031%202025.pdf"
+   ],
+   [
+    "Notice Regardind Dividend of Surplus for the Year Ended March 31 2026.pdf",
+    "https://links.sgx.com/1.0.0/corporate-announcements/KJADKFIV8REBE5YP/889663_Notice%20Regardind%20Dividend%20of%20Surplus%20for%20the%20Year%20Ended%20March%2031%202026.pdf"
+   ]
+  ]
+ },
+ {
+  "n": 10,
+  "url": "https://www.fsa.go.jp/en/news/2026/20260806/01.pdf",
+  "status": 200,
+  "final_url": "https://www.fsa.go.jp/en/news/2026/20260806/01.pdf",
+  "content_type": "application/pdf",
+  "file": "10_01.pdf",
+  "bytes": 155706,
+  "sha256": "702e0efd8fde4b27a57a10c751a4b0290ebae682c9baf40d2357bec5d55b8849"
+ },
+ {
+  "n": 11,
+  "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-02.pdf",
+  "status": 200,
+  "final_url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-02.pdf",
+  "content_type": "application/pdf",
+  "file": "11_pr0515en-3-02.pdf",
+  "bytes": 389872,
+  "sha256": "f6dad497c5a1cd837832f76da464cee334dc211062840cc97229bd8f73863fcc"
+ },
+ {
+  "n": 12,
+  "url": "https://quartr.com/events/prudential-plc-pru-q3-2026_ofgUVswn",
+  "status": 200,
+  "final_url": "https://quartr.com/events/prudential-plc-pru-q3-2026_ofgUVswn",
+  "content_type": "text/html; charset=utf-8",
+  "file": "12_prudential-plc-pru-q3-2026_ofgUVswn.html",
+  "bytes": 167881,
+  "sha256": "5a074dcae5ca6925e233d55386e2880ca142ad27dbd459b2982d6f75274f7e5b",
+  "title": "Prudential (PRU) Q3 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Prudential",
+    "https://quartr.com/companies/prudential-plc_11532"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "PRU H1 2026 (Q&A) Double-digit profit growth, margin expansion, and strong capital returns highlight 2026 results.",
+    "https://quartr.com/events/prudential-plc-pru-h1-2026-q-a_ofgUVp3X"
+   ],
+   [
+    "PRU H1 2026 Double-digit growth in profit, margins, and capital returns, with strong portfolio expansion.",
+    "https://quartr.com/events/prudential-plc-pru-h1-2026_ofgU6bqY"
+   ],
+   [
+    "PRU Investor Update $2 billion buyback, 242% free surplus ratio, and 7%-9% dividend growth support growth plans.",
+    "https://quartr.com/events/prudential-plc-pru-investor-update_ofgUP6C0"
+   ],
+   [
+    "PRU H1 2024 (Q&A) 8% new business profit growth, 9% higher operating profit, and $2B buyback support 2027 targets.",
+    "https://quartr.com/events/prudential-plc-pru-h1-2024-q-a_ofgUPeDI"
+   ],
+   [
+    "PRU Q1 2026 Double-digit new business profit growth and margin expansion achieved in Q1 2026.",
+    "https://quartr.com/events/prudential-plc-pru-q1-2026_ofgU63y4"
+   ],
+   [
+    "PRU H2 2025 (Q&A) Double-digit growth in 2025 across all key metrics, with strong capital returns and 2027 targets on track.",
+    "https://quartr.com/events/prudential-plc-pru-h2-2025-q-a_ofgUPjvk"
+   ],
+   [
+    "PRU H2 2025 Double-digit growth, strong capital, and robust returns support confidence in 2027 targets.",
+    "https://quartr.com/events/prudential-plc-pru-h2-2025_ofgU6dBG"
+   ],
+   [
+    "PRU H1 2024 New business profit up 8% ex-economics, $2B buyback, and strong capital position.",
+    "https://quartr.com/events/prudential-plc-pru-h1-2024_ofgUPMtC"
+   ],
+   [
+    "PRU H2 2024 11% new business profit growth, 13% dividend increase, and accelerated $2B buyback.",
+    "https://quartr.com/events/prudential-plc-pru-h2-2024_ofgUPoc2"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 13,
+  "url": "https://www.hl.co.uk/shares/share-research/prudential-q3-results-china-weighs-on-growth",
+  "status": 200,
+  "final_url": "https://www.hl.co.uk/shares/share-research/prudential-q3-results-china-weighs-on-growth",
+  "content_type": "text/html; charset=utf-8",
+  "file": "13_prudential-q3-results-china-weighs-on-growth.html",
+  "bytes": 352816,
+  "sha256": "feef300c831eff868379752d0bb1bd4ffbb14d699210465d1e70a2e3524e0d2f",
+  "title": "Prudential (Q3 Results): China weighs on growth | HL",
+  "links": [
+   [
+    "Skip to main content",
+    "https://www.hl.co.uk/shares/share-research/prudential-q3-results-china-weighs-on-growth#navSkipContent"
+   ],
+   [
+    "Hargreaves Lansdown",
+    "https://www.hl.co.uk/"
+   ],
+   [
+    "Join HL",
+    "https://www.hl.co.uk/investment-services"
+   ],
+   [
+    "My accounts",
+    "https://online.hl.co.uk/my-accounts"
+   ],
+   [
+    "Log in",
+    "https://online.hl.co.uk/my-accounts/login-step-one"
+   ],
+   [
+    "Transfer to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments/transfer-now"
+   ],
+   [
+    "homepage",
+    "https://www.hl.co.uk/"
+   ],
+   [
+    "Personal",
+    "https://www.hl.co.uk/"
+   ],
+   [
+    "Workplace",
+    "https://www.hl.co.uk/workplace"
+   ],
+   [
+    "Register",
+    "https://online.hl.co.uk/my-accounts/registration"
+   ],
+   [
+    "Watchlists",
+    "https://www.hl.co.uk/watchlists"
+   ],
+   [
+    "Help",
+    "https://www.hl.co.uk/help"
+   ],
+   [
+    "Contact us",
+    "https://www.hl.co.uk/contact-us"
+   ],
+   [
+    "Log out",
+    "https://online.hl.co.uk/my-accounts/login/forms/1002"
+   ],
+   [
+    "Financial Advice",
+    "https://www.hl.co.uk/financial-advice"
+   ],
+   [
+    "News & Insights",
+    "https://www.hl.co.uk/news"
+   ],
+   [
+    "Join HL",
+    "https://www.hl.co.uk/investment-services"
+   ],
+   [
+    "Transfer to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments/transfer-now"
+   ],
+   [
+    "Transfer to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments/transfer-now"
+   ],
+   [
+    "Log in",
+    "https://online.hl.co.uk/my-accounts/login-step-one"
+   ],
+   [
+    "My accounts",
+    "https://online.hl.co.uk/my-accounts"
+   ],
+   [
+    "Workplace services",
+    "https://www.hl.co.uk/workplace"
+   ],
+   [
+    "For employees",
+    "https://www.hl.co.uk/workplace/your-workplace-pension"
+   ],
+   [
+    "Join HL",
+    "https://www.hl.co.uk/investment-services"
+   ],
+   [
+    "Transfer to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments/transfer-now"
+   ],
+   [
+    "Transfer to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments/transfer-now"
+   ],
+   [
+    "Log in",
+    "https://online.hl.co.uk/my-accounts/login-step-one"
+   ],
+   [
+    "My accounts",
+    "https://online.hl.co.uk/my-accounts"
+   ],
+   [
+    "Unsure where to invest?",
+    "https://www.hl.co.uk/investing/unsure-where-to-invest"
+   ],
+   [
+    "Stocks and Shares ISA Invest free from UK tax with our most popular account",
+    "https://www.hl.co.uk/investment-services/isa"
+   ],
+   [
+    "Fund and Share Account Trade with our flexible dealing account",
+    "https://www.hl.co.uk/investment-services/fund-and-share-account"
+   ],
+   [
+    "Lifetime ISA Invest for your first home or later life and get a 25% government bonus (up to £1,000 per year)",
+    "https://www.hl.co.uk/investment-services/lifetime-isa"
+   ],
+   [
+    "Junior Stocks and Shares ISA Give your child a head start with the UK’s best value Junior Stocks and Shares ISA",
+    "https://www.hl.co.uk/investment-services/junior-isa"
+   ],
+   [
+    "Bare Trust Account Invest in trust for a child’s future",
+    "https://www.hl.co.uk/investment-services/investing-for-children/bare-trust-account"
+   ],
+   [
+    "Compare accounts",
+    "https://www.hl.co.uk/investment-services/compare-accounts"
+   ],
+   [
+    "Transfer your investments to HL",
+    "https://www.hl.co.uk/investment-services/transferring-your-existing-investments"
+   ],
+   [
+    "Foreign Currency Service",
+    "https://www.hl.co.uk/investment-services/currency-service"
+   ],
+   [
+    "HL Ready-Made Investments Choose your level of risk and leave the rest to our experts",
+    "https://www.hl.co.uk/funds/leave-it-to-an-expert"
+   ],
+   [
+    "HL Money Market Fund A lower-risk alternative to holding cash in an investment account",
+    "https://www.hl.co.uk/funds/hl-funds/hl-money-market-funds"
+   ],
+   [
+    "HL Building Blocks Get exposure to an entire sector or region in a single investment",
+    "https://www.hl.co.uk/funds/hl-funds/hl-building-blocks"
+   ],
+   [
+    "HL Select Funds For investors comfortable taking more risk for higher long-term potential",
+    "https://www.hl.co.uk/funds/hl-funds/hl-select"
+   ],
+   [
+    "Compare all HL funds",
+    "https://www.hl.co.uk/funds/hl-funds"
+   ],
+   [
+    "Shares",
+    "https://www.hl.co.uk/shares"
+   ],
+   [
+    "Funds",
+    "https://www.hl.co.uk/funds"
+   ],
+   [
+    "ETFs",
+    "https://www.hl.co.uk/shares/exchange-traded-funds-etfs"
+   ],
+   [
+    "Investment Trusts",
+    "https://www.hl.co.uk/shares/investment-trusts"
+   ],
+   [
+    "Gilts and bonds",
+    "https://www.hl.co.uk/shares/corporate-bonds-gilts"
+   ],
+   [
+    "IPOs and new issues",
+    "https://www.hl.co.uk/shares/ipos-and-new-issues"
+   ],
+   [
+    "Advanced Investing hub",
+    "https://www.hl.co.uk/investment-services/advanced-investments"
+   ],
+   [
+    "Wealth Shortlist",
+    "https://www.hl.co.uk/funds/help-choosing-funds/wealth-shortlist"
+   ],
+   [
+    "Market and company reports",
+    "https://www.hl.co.uk/shares/stock-market-news/market-reports"
+   ],
+   [
+    "Stock market data",
+    "https://www.hl.co.uk/shares"
+   ],
+   [
+    "Share Exchange",
+    "https://www.hl.co.uk/shares/share-exchange"
+   ],
+   [
+    "View all savings rates",
+    "https://www.hl.co.uk/savings/latest-savings-rates-and-products"
+   ],
+   [
+    "Active Savings Account Get great savings rates from multiple banks",
+    "https://www.hl.co.uk/savings/savings-account"
+   ],
+   [
+    "Cash ISA Save up to £20K tax-free with great rates from our partner banks",
+    "https://www.hl.co.uk/savings/cash-isa"
+   ],
+   [
+    "How saving with HL works",
+    "https://www.hl.co.uk/savings/savings-account/how-active-savings-works"
+   ],
+   [
+    "How to build your emergency cash savings",
+    "https://www.hl.co.uk/features/5-to-thrive/save-a-penny-for-a-rainy-day"
+   ],
+   [
+    "How much cash should you hold?",
+    "https://www.hl.co.uk/savings/guides/how-much-cash-should-you-hold"
+   ],
+   [
+    "View all savings insights",
+    "https://www.hl.co.uk/savings/guides"
+   ],
+   [
+    "Compare savings accounts",
+    "https://www.hl.co.uk/savings/compare-accounts"
+   ],
+   [
+    "Savings calculator",
+    "https://www.hl.co.uk/savings/guides/savings-calculator"
+   ],
+   [
+    "Should I save or invest?",
+    "https://www.hl.co.uk/learn/should-i-save-or-invest"
+   ],
+   [
+    "HL Ready-Made Pension Plan",
+    "https://www.hl.co.uk/pensions/sipp/ready-made-pension-plan"
+   ],
+   [
+    "SIPP (Self-invested Personal Pension) Invest for retirement with the UK’s largest direct SIPP provider",
+    "https://www.hl.co.uk/pensions/sipp"
+   ],
+   [
+    "Lifetime ISA Invest for your first home or later life and get a 25% government bonus (up to £1,000 per year)",
+    "https://www.hl.co.uk/investment-services/lifetime-isa"
+   ],
+   [
+    "Junior SIPP Make an early start by paying into a pension for your child",
+    "https://www.hl.co.uk/pensions/junior-sipp"
+   ],
+   [
+    "Transfer your pension to HL",
+    "https://www.hl.co.uk/pensions/transfer-to-the-sipp"
+   ],
+   [
+    "See if you're on track for retirement",
+    "https://www.hl.co.uk/pensions/pension-calculator"
+   ],
+   [
+    "Pension drawdown One of the most flexible ways to access your pension",
+    "https://www.hl.co.uk/retirement/drawdown"
+   ],
+   [
+    "Annuities Swap some, or all, of your pension for a regular income that's guaranteed to be paid for life",
+    "https://www.hl.co.uk/retirement/annuities"
+   ],
+   [
+    "Lump Sums (UFPLS) Taking a cash lump sum",
+    "https://www.hl.co.uk/retirement/ufpls"
+   ],
+   [
+    "Compare retirement options",
+    "https://www.hl.co.uk/retirement/preparing/retirement-options"
+   ],
+   [
+    "Explore financial advice",
+    "https://www.hl.co.uk/financial-advice"
+   ],
+   [
+    "Book a retirement consultation",
+    "https://www.hl.co.uk/retirement/callback-request"
+   ],
+   [
+    "Pension calculator",
+    "https://www.hl.co.uk/pensions/pension-calculator"
+   ],
+   [
+    "Which pensions not to transfer",
+    "https://www.hl.co.uk/pensions/insights/types-of-pensions-worth-holding-onto"
+   ],
+   [
+    "Pension tax relief calculator",
+    "https://www.hl.co.uk/pensions/tax-relief/calculator"
+   ],
+   [
+    "How much do I need to retire?",
+    "https://www.hl.co.uk/pensions/insights/how-much-do-i-need-to-retire"
+   ],
+   [
+    "Investment ideas for retirement income",
+    "https://www.hl.co.uk/funds/help-choosing-funds/shortlists/seeking-retirement-income"
+   ],
+   [
+    "Transfer your pension to HL",
+    "https://www.hl.co.uk/pensions/transfer-to-the-sipp"
+   ],
+   [
+    "Inheritance tax changes 2027",
+    "https://www.hl.co.uk/pensions/inheritance-tax-pensions"
+   ],
+   [
+    "Unsure where to invest?",
+    "https://www.hl.co.uk/investment-services/start-investing"
+   ],
+   [
+    "Ready-Made Investments Our all-in-one investment options, just choose a goal and risk level.",
+    "https://www.hl.co.uk/funds/leave-it-to-an-expert"
+   ],
+   [
+    "Ready-Made Pension Plan Not sure where to invest your pension? Our plan could help.",
+    "https://www.hl.co.uk/pensions/sipp/ready-made-pension-plan"
+   ],
+   [
+    "Unsure where to invest?",
+    "https://www.hl.co.uk/investment-services/start-investing"
+   ],
+   [
+    "Compare accounts",
+    "https://www.hl.co.uk/investment-services/compare-accounts"
+   ],
+   [
+    "Lifetime ISA Invest for your first home or later life and get a 25% government bonus (up to £1,000 per year)",
+    "https://www.hl.co.uk/investment-services/lifetime-isa"
+   ],
+   [
+    "Stocks and Shares ISA Invest free from UK tax with our most popular account",
+    "https://www.hl.co.uk/investment-services/isa"
+   ],
+   [
+    "Fund and Share Account Invest without limits with our flexible dealing account.",
+    "https://www.hl.co.uk/investment-services/fund-and-share-account"
+   ],
+   [
+    "Cash ISA Save up to £20K tax-free with great rates from our partner banks",
+    "https://www.hl.co.uk/savings/cash-isa"
+   ],
+   [
+    "Junior Stocks and Shares ISA Give your child a head start with the UK’s best value Junior Stocks and Shares ISA",
+    "https://www.hl.co.uk/investment-services/junior-isa"
+   ],
+   [
+    "SIPP (Self-Invested Personal Pension) Invest for retirement with the UK's most popular SIPP. Get up to 45% tax relief on pension contributions.",
+    "https://www.hl.co.uk/pensions/sipp"
+   ],
+   [
+    "Active Savings Account Get great savings rates from multiple banks",
+    "https://www.hl.co.uk/savings/savings-account"
+   ],
+   [
+    "Junior SIPP (Child's pension) Make an early start by paying into a pension for your child",
+    "https://www.hl.co.uk/pensions/junior-sipp"
+   ],
+   [
+    "Bare Trust Account Invest in trust for a child’s future",
+    "https://www.hl.co.uk/investment-services/investing-for-children/bare-trust-account"
+   ],
+   [
+    "Home",
+    "https://www.hl.co.uk/"
+   ],
+   [
+    "Shares",
+    "https://www.hl.co.uk/shares"
+   ],
+   [
+    "Share Research & Insight",
+    "https://www.hl.co.uk/shares/share-research"
+   ],
+   [
+    "Share research",
+    "https://www.hl.co.uk/shares/share-research/all-share-research"
+   ],
+   [
+    "Matt Britzman Senior Equity Analyst",
+    "https://www.hl.co.uk/writers/matt-britzman"
+   ],
+   [
+    "Written by Matt Britzman Senior Equity Analyst",
+    "https://www.hl.co.uk/writers/matt-britzman"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/sharing/share-offsite/?url=https://www.hl.co.uk/news/prudential-q3-results-china-weighs-on-growth"
+   ],
+   [
+    "",
+    "https://wa.me?text=https%3A%2F%2Fwww.hl.co.uk%2Fnews%2Fprudential-q3-results-china-weighs-on-growth"
+   ],
+   [
+    "",
+    "https://twitter.com/share?url=https://www.hl.co.uk/news/prudential-q3-results-china-weighs-on-growth&text=Prudential+(Q3+Results)%3A+China+weighs+on+growth"
+   ],
+   [
+    "View factsheet",
+    "https://www.hl.co.uk/shares/shares-search-results/undefined"
+   ],
+   [
+    "Sign up for email updates",
+    "https://www.hl.co.uk/shares/register-for-research-updates?sedols=undefined"
+   ],
+   [
+    "Tesla/SpaceX (Quick Take): no deal",
+    "https://www.hl.co.uk/shares/share-research/teslaspacex-quick-take-no-deal"
+   ],
+   [
+    "Next week on the stock market",
+    "https://www.hl.co.uk/shares/share-research/next-week-on-the-stock-market-07-12-2026"
+   ],
+   [
+    "Broadcom (Q4 Preview): all eyes on the guide",
+    "https://www.hl.co.uk/shares/share-research/broadcom-q4-preview-all-eyes-on-the-guide"
+   ],
+   [
+    "Next week on the stock market",
+    "https://www.hl.co.uk/shares/share-research/next-week-on-the-stock-market-30-11-2026"
+   ],
+   [
+    "Sign up to newsletter",
+    "https://www.hl.co.uk/free-guides/shares-insights"
+   ],
+   [
+    "Matt Britzman Senior Equity Analyst",
+    "https://www.hl.co.uk/writers/matt-britzman"
+   ],
+   [
+    "Learn more about our commitment to quality",
+    "https://www.hl.co.uk/news/our-content-review-process"
+   ],
+   [
+    "financial advisers",
+    "https://www.hl.co.uk/financial-advice"
+   ],
+   [
+    "important investment notes",
+    "https://www.hl.co.uk/important-investment-notes"
+   ],
+   [
+    "Statutory disclosures",
+    "https://www.hl.co.uk/disclaimer"
+   ],
+   [
+    "Important investment notes",
+    "https://www.hl.co.uk/important-investment-notes"
+   ],
+   [
+    "Terms & Conditions",
+    "https://www.hl.co.uk/terms-and-conditions"
+   ],
+   [
+    "Cookie policy",
+    "https://www.hl.co.uk/cookie-policy"
+   ],
+   [
+    "Privacy notice",
+    "https://www.hl.co.uk/privacy-policy"
+   ],
+   [
+    "Accessibility",
+    "https://www.hl.co.uk/accessibility"
+   ],
+   [
+    "Whistleblowing policy",
+    "https://www.hl.co.uk/about-us/whistleblowing"
+   ],
+   [
+    "Modern Slavery Act Statement",
+    "https://www.hl.co.uk/responsible-business/modern-slavery-act-statement"
+   ],
+   [
+    "Human Rights Policy",
+    "https://www.hl.co.uk/__data/assets/pdf_file/0006/18954564/HL-Human-Rights-policy-external.pdf"
+   ],
+   [
+    "Supplier Code of Conduct",
+    "https://dam.hl.uk/AssetLink/80wyw8411g7k5p814lqshf46ntupne58/Supplier-Code-of-Conduct.pdf"
+   ],
+   [
+    "About us",
+    "https://www.hl.co.uk/about-us"
+   ],
+   [
+    "Charges",
+    "https://www.hl.co.uk/charges"
+   ],
+   [
+    "Investor relations",
+    "https://www.hl.co.uk/investor-relations"
+   ],
+   [
+    "Corporate Social Responsibility",
+    "https://www.hl.co.uk/responsible-business"
+   ],
+   [
+    "Press",
+    "https://www.hl.co.uk/about-us/press"
+   ],
+   [
+    "Careers",
+    "https://careers.hl.co.uk"
+   ],
+   [
+    "Affiliate program",
+    "https://www.hl.co.uk/about-us/affiliate-program"
+   ],
+   [
+    "Market leading verification",
+    "https://www.hl.co.uk/about-us/platform"
+   ],
+   [
+    "Sitemap",
+    "https://www.hl.co.uk/sitemap"
+   ],
+   [
+    "Stocks and Shares ISA",
+    "https://www.hl.co.uk/investment-services/isa"
+   ],
+   [
+    "SIPP",
+    "https://www.hl.co.uk/pensions/sipp"
+   ],
+   [
+    "Fund dealing",
+    "https://www.hl.co.uk/funds/investing-in-funds"
+   ],
+   [
+    "Share Exchange",
+    "https://www.hl.co.uk/shares/share-exchange"
+   ],
+   [
+    "Pension drawdown",
+    "https://www.hl.co.uk/retirement/drawdown"
+   ],
+   [
+    "Savings accounts",
+    "https://www.hl.co.uk/savings/savings-account"
+   ],
+   [
+    "Lifetime ISA",
+    "https://www.hl.co.uk/investment-services/lifetime-isa"
+   ],
+   [
+    "Junior ISA",
+    "https://www.hl.co.uk/investment-services/junior-isa"
+   ],
+   [
+    "Security centre",
+    "https://www.hl.co.uk/security-centre"
+   ],
+   [
+    "Register for online access",
+    "https://online.hl.co.uk/my-accounts/registration"
+   ],
+   [
+    "HL Workplace (Company pensions)",
+    "https://www.hl.co.uk/workplace"
+   ],
+   [
+    "Contact us",
+    "https://www.hl.co.uk/contact-us"
+   ],
+   [
+    "Hargreaves Lansdown",
+    "https://www.hl.co.uk/"
+   ],
+   [
+    "Follow us on Facebook",
+    "https://www.facebook.com/pages/Hargreaves-Lansdown/139193179458411"
+   ],
+   [
+    "Linkedin",
+    "https://www.linkedin.com/company/hargreaves-lansdown"
+   ],
+   [
+    "Twitter",
+    "https://twitter.com/HLInvest"
+   ]
+  ]
+ },
+ {
+  "n": 14,
+  "url": "https://quartr.com/events/china-pacific-insurance-company-601601-h1-2026_Fsy7e95S",
+  "status": 200,
+  "final_url": "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-h1-2026_Fsy7e95S",
+  "content_type": "text/html; charset=utf-8",
+  "file": "14_china-pacific-insurance-group-co-ltd-601601-h1-2026_Fsy7e95S.html",
+  "bytes": 171349,
+  "sha256": "f35d065d1b7b2abe09ac98796dcd68721c19b819b53892ce18230019ae73999d",
+  "title": "China Pacific Insurance Company (601601) H1 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "China Pacific Insurance Company",
+    "https://quartr.com/companies/china-pacific-insurance-group-co-ltd_18012"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "601601 Investor Day 2026 Improved underwriting results pair with stronger catastrophe controls and climate-risk planning.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-investor-day-2026_Fsy7eXEi"
+   ],
+   [
+    "601601 H2 2023 Revenue and embedded value grew, but lower investment returns weighed on profit.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-h2-2023_Fsy7LML0"
+   ],
+   [
+    "601601 Q3 2026 Insurance service revenue grew, while investment volatility cut profits and P&C underwriting improved.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-q3-2026_Fsy7epCS"
+   ],
+   [
+    "601601 Q1 2026 Net profit rose 4.3% in Q1 to RMB 10.04 billion, with strong life and agent channel growth.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-q1-2026_Fsy73jqP"
+   ],
+   [
+    "601601 Q3 2025 Net profit rose 19.3% year-over-year, with strong growth in life and property insurance.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-q3-2025_Fsy7Lzs3"
+   ],
+   [
+    "601601 Q3 2024 Net profit surged 65.5% to RMB 38.31 billion, with assets up 14.5% to RMB 2.68 trillion.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-q3-2024_Fsy7LOzD"
+   ],
+   [
+    "601601 H2 2025 Profitable growth, global expansion, and digital focus drive strong results and higher solvency.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-h2-2025_Fsy7L061"
+   ],
+   [
+    "601601 H1 2024 Net profit up 37.1% and operating income rose 10.9% on strong insurance and investment results.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-h1-2024_Fsy7LMLN"
+   ],
+   [
+    "601601 H1 2025 Net profit up 11.0% YoY, with robust solvency and strong life insurance growth.",
+    "https://quartr.com/events/china-pacific-insurance-group-co-ltd-601601-h1-2025_Fsy7LX12"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ }
+]
