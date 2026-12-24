@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/FP.CPI.TOTL.ZG?format=json&date=2021:2025&per_page=500",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/FP.CPI.TOTL.ZG?format=json&date=2021:2025&per_page=500",
+  "content_type": "application/json;charset=utf-8",
+  "file": "01_FP.CPI.TOTL.json",
+  "bytes": 24106,
+  "sha256": "8823e8e6183b02fd877e2b65ca987b8576e0fd1835930f5403210464c0dd00b9"
+ },
+ {
+  "n": 2,
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/NY.GDP.PCAP.CD?format=json&date=2021:2025&per_page=500",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/NY.GDP.PCAP.CD?format=json&date=2021:2025&per_page=500",
+  "content_type": "application/json;charset=utf-8",
+  "file": "02_NY.GDP.PCAP.json",
+  "bytes": 23154,
+  "sha256": "bb92dbe05b0af76ff15438da7f78d03eb06d5b4ea49928e406aaa53f68f92894"
+ },
+ {
+  "n": 3,
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2021:2025&per_page=500",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2021:2025&per_page=500",
+  "content_type": "application/json;charset=utf-8",
+  "file": "03_NY.GDP.MKTP.KD.json",
+  "bytes": 22743,
+  "sha256": "113820859ef44822426e5cd78f163f13b5af2d61a5d88b8b3b484827f147d18a"
+ },
+ {
+  "n": 4,
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/SP.POP.TOTL?format=json&date=2021:2025&per_page=500",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/SP.POP.TOTL?format=json&date=2021:2025&per_page=500",
+  "content_type": "application/json;charset=utf-8",
+  "file": "04_SP.POP.json",
+  "bytes": 20876,
+  "sha256": "628f85ab201d29e444f2a08b368e8965b7f02f2e7252108b8c41f02588702fe5"
+ },
+ {
+  "n": 5,
+  "url": "https://api.worldbank.org/v2/sources/32/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/series/GFDD.DI.09/time/all?format=json&per_page=2000",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/sources/32/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/series/GFDD.DI.09/time/all?format=json&per_page=2000",
+  "content_type": "application/json;charset=utf-8",
+  "file": "05_all.json",
+  "bytes": 287253,
+  "sha256": "feb7141520980c9f94ea29dc0b0fd7eb5a91f30ff0afa7ff1db5e8c0b24229ee"
+ },
+ {
+  "n": 6,
+  "url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/GFDD.DI.09?format=json&date=2015:2024&per_page=1000",
+  "status": 200,
+  "final_url": "https://api.worldbank.org/v2/country/IND;CHN;HKG;JPN;KOR;SGP;THA;VNM;AUS;USA;CAN;GBR;DEU;FRA;ITA;CHE;NLD;BEL;NOR;ZAF;BRA/indicator/GFDD.DI.09?format=json&date=2015:2024&per_page=1000",
+  "content_type": "application/json;charset=utf-8",
+  "file": "06_GFDD.DI.json",
+  "bytes": 32272,
+  "sha256": "7ae997b0e230cf45712579dbd21f781c0fe0c2c886ab9ee592ce337434362c4b"
+ }
+]
