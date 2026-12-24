@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="sentry-trace" content="df1bc6c578cc4108b409e79038650f63-783035bb8d3e4b0f-1"/><meta name="baggage" content="sentry-trace_id=df1bc6c578cc4108b409e79038650f63,sentry-sample_rate=1,sentry-transaction=%2Fannouncement%2F%7Bsource%7D%2F%7Bcompany%7D%2F%7Bheadline%7D%2F%7Bid%7D,sentry-public_key=2b457eead75d1b8f2d35beeef1394aea,sentry-org_id=4507072679510016,sentry-release=f5540735d84906536a30d3ad071b2e875ee732ff,sentry-environment=production,sentry-sampled=true,sentry-sample_rand=0.253494"/>
+    <script>
+        window.sentryOnLoad = function () {
+            Sentry.init({
+                environment: "production",
+                release: "f5540735d84906536a30d3ad071b2e875ee732ff",
+                tracesSampleRate: 1,
+                // "Script error." is a cross-origin script failing with its details hidden by the browser; it can't be traced
+                // Also matches the "Event `ErrorEvent` captured as exception with message `Script error.`" wording
+                // "Object Not Found Matching Id:N, MethodName:update" comes from Microsoft's Outlook/Defender Safe Links scanner (CefSharp) opening emailed links
+                // "...rejection captured with value: undefined" is a third-party script (ads/consent/tracking) rejecting with nothing when its request is cancelled, e.g. by navigating away or a content blocker; our code never rejects bare
+                // "evaluating 'document.body.scrollHeight'" is a script injected by iOS browsers/in-app WebViews (Edge Mobile, WKWebView) before <body> exists; our page code never reads the top document's body height
+                ignoreErrors: [/(^|`)Script error\.?(`|$)/, /Object Not Found Matching Id:\d+, MethodName:\w+/, /Non-Error promise rejection captured with value: undefined$/, /^null is not an object \(evaluating 'document\.body\.scrollHeight'\)$/],
+                // Browser extensions inject their own scripts into the page, and reCAPTCHA's and TradingView's loaders break under old/bot browsers; none is ours to fix
+                denyUrls: [/^(chrome|moz|safari(-web)?|ms-browser)-extension:\/\//i, /^webkit-masked-url:\/\//i, /\/recaptcha\/releases\//i, /tradingview\.com\/external-embedding\//i],
+                beforeSend: function (event) {
+                    if (/bot|crawler|spider|crawling|webindexer|facebookexternalhit|headless/i.test(navigator.userAgent)) {
+                        return null;
+                    }
+                    // Pre-2021 browsers (no Array.prototype.at, e.g. Chrome < 92) crash inside Sentry's own bundled web-vitals; mostly scanners
+                    if (!Array.prototype.at) {
+                        return null;
+                    }
+                    // jQuery never loaded (local copy and CDN fallback both failed, or scripts blocked); not actionable
+                    var message = event.exception && event.exception.values && event.exception.values[0] && event.exception.values[0].value;
+                    if (!window.jQuery && /^(\$|jQuery) is not defined/.test(message || '')) {
+                        return null;
+                    }
+                    // Highcharts parses fine as served, so a SyntaxError inside it means the browser got a truncated or rewritten copy
+                    var exception = event.exception && event.exception.values && event.exception.values[0];
+                    var frames = (exception && exception.stacktrace && exception.stacktrace.frames) || [];
+                    if (exception && exception.type === 'SyntaxError' && frames.some(function (frame) { return /highcharts|highstock/i.test(frame.filename || ''); })) {
+                        return null;
+                    }
+                    return event;
+                },
+            });
+        };
+    </script>
+    <script src="https://js-de.sentry-cdn.com/2b457eead75d1b8f2d35beeef1394aea.min.js" crossorigin="anonymous"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+                <meta name="pageType" content="Announcement" />
+    <meta name="keywords"
+        content="announcements, investegate alerts, uk wire, uk news, news alerts, email news alerts, ftse news alerts, ftse email alerts, techMARK announcements, FTSE, regulatory news, rns announcements, ftse, equities, equity news, equity announcements, company news, shares,  corporate news, corporate financial news, corporate news releases, corporate finance news, company news, business news" />
+    <meta name="description"
+        content="Investegate announcements from 2025 Results Announcement" />
+    <script type="application/ld+json">
+        {
+            "@context":"http:\/\/schema.org\/",
+            "@type":"WebPage",
+            "name": "2025 Results Announcement | Company Announcement | Investegate",
+            "description":"Investegate announcements from 2025 Results Announcement",
+            "keywords":"announcements, investegate alerts, uk wire, uk news, news alerts, email news alerts, ftse news alerts, ftse email alerts, techMARK announcements, FTSE, regulatory news, rns announcements, ftse, equities, equity news, equity announcements, company news, shares,  corporate news, corporate financial news, corporate news releases, corporate finance news, company news, business news",
+            "dateCreated": "2026-03-05 07:01:38",
+            "dateModified": "2026-03-05 07:04:08",
+            "url": "https://www.investegate.co.uk/announcement/rns/aviva--av./2025-results-announcement/9459170"
+        }
+    </script>
+    
+    <meta name="author" content="Investegate">
+    <meta property='og:title'
+        content='2025 Results Announcement | Company Announcement | Investegate' />
+    <meta property='og:image' content='https://assets.investegate.co.uk/public/assets/images/linkedin-investegate-logo.jpg' />
+    <meta property='og:description'
+        content='Comprehensive details of regulatory and non regulatory announcements from FTSE 100, 250, AIM and techMARK quoted companies' />
+    <meta property='og:url' content='https://www.investegate.co.uk/announcement/rns/aviva--av./2025-results-announcement/9459170' />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+
+    <link rel="stylesheet" href="https://assets.investegate.co.uk/public/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://assets.investegate.co.uk/public/assets/css/all.min.css">
+    <link rel="stylesheet" href="https://assets.investegate.co.uk/public/assets/css/datatables.min.css">
+    <link rel="stylesheet" href="https://assets.investegate.co.uk/public/assets/css/style.css?v=3.1">
+    <link rel="stylesheet" href="https://assets.investegate.co.uk/public/assets/css/custom-style.css?v=4.4">
+    
+    <title>2025 Results Announcement | Company Announcement | Investegate</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="https://assets.investegate.co.uk/public/favicon.ico?v=3">
+<link rel="icon" type="image/x-icon" href="https://assets.investegate.co.uk/public/favicon.ico?v=3">
+    
+            <script src="https://www.google.com/recaptcha/api.js?hl=&render=6LdU30QrAAAAAHIiXrGcsLpqK5Jw5vMy2HdzDeUe"></script>
+    
+    <script>
+    function investegateConsentChanged(preference) {
+        window.investegateConsent = { preference: preference };
+        window.dispatchEvent(new CustomEvent('investegate:consent', { detail: window.investegateConsent }));
+    }
+
+    window._iub = window._iub || [];
+    _iub.csConfiguration = {
+        floatingPreferencesButtonDisplay: false,
+        callback: {
+            onPreferenceExpressedOrNotNeeded: function (preference) { investegateConsentChanged(preference); },
+            onPreferenceExpressed: function (preference) { investegateConsentChanged(preference); }
+        }
+    };
+</script>
+<script type="text/javascript" src="https://embeds.iubenda.com/widgets/4d53a736-0e15-410a-823c-bb69149cf621.js"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+
+    // Fallback if the widget failed to load (e.g. blocked): deny everything so Google tags never assume consent
+    if (!window.dataLayer.some(function (entry) { return entry && entry[0] === 'consent' && entry[1] === 'default'; })) {
+        gtag('consent', 'default', {
+            ad_storage: 'denied',
+            analytics_storage: 'denied',
+            functionality_storage: 'denied',
+            personalization_storage: 'denied',
+            security_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+        });
+        gtag('set', 'ads_data_redaction', true);
+    }
+</script>
+<script>
+    (function () {
+        var started = false;
+
+        function measurementAllowed(preference) {
+            // No preference: consent isn't needed where the visitor is
+            if (!preference) { return true; }
+            if (preference.purposes) { return preference.purposes['4'] === true; }
+            return preference.consent === true;
+        }
+
+        function start() {
+            started = true;
+            !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+
+            posthog.init("phc_uDkLXrAMSUDPzyGBUaaFG7VYuB6SwP5t4SGPXyZWhLYi", {
+                api_host: "https:\/\/eu.i.posthog.com",
+                defaults: '2026-08-30',
+                person_profiles: 'identified_only',
+                loaded: function (ph) {
+                    // Only started with consent, so clear an opt-out left from an earlier refusal
+                    if (ph.has_opted_out_capturing()) { ph.opt_in_capturing(); }
+
+                                            // Signed out since the last page: stop linking this browser to that user
+                        if (ph.get_property('$user_state') === 'identified') { ph.reset(); }
+                                    }
+            });
+        }
+
+        function apply(consent) {
+            var allowed = measurementAllowed(consent && consent.preference);
+
+            if (allowed && !started) {
+                start();
+            } else if (allowed && window.posthog && window.posthog.has_opted_out_capturing && window.posthog.has_opted_out_capturing()) {
+                window.posthog.opt_in_capturing();
+            } else if (!allowed && started) {
+                window.posthog.opt_out_capturing();
+                window.posthog.reset();
+            }
+        }
+
+        if (window.investegateConsent) { apply(window.investegateConsent); }
+        window.addEventListener('investegate:consent', function (event) { apply(event.detail); });
+    })();
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-WZL83QQ9');</script>
+<!-- End Google Tag Manager -->
+
+<!-- ShareThis -->
+<script type='text/javascript'
+    src='https://platform-api.sharethis.com/js/sharethis.js#property=65cb29271eabb90019a547e3&product=inline-share-buttons'
+    async='async'></script>
+<!-- ShareThis End -->
+
+    <!-- Investegate GAM -->
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+
+<script>
+    window.googletag = window.googletag || {
+        cmd: []
+    };
+    googletag.cmd.push(function() {
+
+        var topBottom =
+                googletag.sizeMapping()
+                .addSize([0, 0], [[300, 50], [300, 250]])
+                .addSize([780, 0], [[728, 90]])
+                .addSize([994, 0], [[970, 90], [970, 250], [978, 250]])
+                .build();
+
+        var side =
+                googletag.sizeMapping()
+                .addSize([0, 0], [[300, 50], [300, 250]])
+                .addSize([994, 0], [[300, 250], [300, 600]])
+                .build();
+
+
+        var rns =
+                googletag.sizeMapping()
+                .addSize([0, 0], [[300, 50]])
+                .addSize([994, 0], [[835, 90]])
+                .build();
+                
+        var acrossTheMarketsSide =
+                googletag.sizeMapping()
+                .addSize([0, 0], [[350, 68]])
+                .addSize([400, 0], [[399, 78]])
+                //.addSize([780, 0], [[350, 68]])
+                //.addSize([994, 0], [[399, 78]])
+                .addSize([767, 0], [[290, 57]])
+                .addSize([991, 0], [[290, 57]])
+                .addSize([1199, 0], [[350, 68]])
+                .addSize([1440, 0], [[399, 78]])
+                .build();
+                
+        var acrossTheMarketsLarge =
+                googletag.sizeMapping()
+                .addSize([0, 0], [[350, 68]])
+                //.addSize([400, 0], [[]])
+                .addSize([767, 0], [[450, 69]])
+                .addSize([991, 0], [[610, 93]])
+                .addSize([1199, 0], [[730, 111]])
+                .addSize([1440, 0], [[836, 126]])
+
+                .build();
+
+        googletag.defineSlot('/22903178295/Investegate/Header', [[320, 100], [300, 250],[728, 90],[970, 90],[970, 250],[978, 250]], 'div-gpt-ad-1682581319355-0').defineSizeMapping(topBottom).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/SideUnit1', [[300, 600],[300, 250]], 'div-gpt-ad-1682581421104-0').defineSizeMapping(side).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/SideUnit2', [[300, 600],[300, 250]], 'div-gpt-ad-1682581469288-0').defineSizeMapping(side).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/ATMS', [[350, 68], 'fluid', [290, 57], [399, 78]], 'div-gpt-ad-1759841513795-0').defineSizeMapping(acrossTheMarketsSide).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/ATML', [[450, 69], [836, 126], 'fluid', [730, 111], [399, 78], [350, 68], [610, 93]], 'div-gpt-ad-1759916941007-0').defineSizeMapping(acrossTheMarketsLarge).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/Footer', [[320, 100], [300, 250], [728, 90],[970, 90],[970, 250],[978, 250]], 'div-gpt-ad-1682581501421-0').defineSizeMapping(topBottom).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/RNSBottom', [[300, 90], [835, 90]], 'div-gpt-ad-1722421295934-0').defineSizeMapping(rns).addService(googletag.pubads());
+        //googletag.defineSlot('/22903178295/Investegate/mid', [[320, 100], [300, 250], [728, 90],[970, 90],[970, 250],[978, 250]], 'div-gpt-ad-1732280773082-0').defineSizeMapping(topBottom).addService(googletag.pubads());
+        googletag.defineSlot('/22903178295/Investegate/mid', [[728, 90], [835, 90]], 'div-gpt-ad-1732534749707-0').addService(googletag.pubads());
+
+        
+                    // Announcement page only targetting
+            googletag.setConfig({ targeting: { "Announcement-Pages": "announcement" } });
+        
+        
+        
+        
+        
+        // Commented so we can use lazy loading for ads, as this setting prevents from working
+        //googletag.pubads().enableSingleRequest();
+
+        googletag.setConfig({
+            lazyLoad: {
+                // Fetch slots within 0.3 viewports.
+                fetchMarginPercent: 30,
+                // Render slots within 0.3 viewports.
+                renderMarginPercent: 30,
+                // Double the above values on mobile.
+                mobileScaling: 2.0,
+            },
+            // Collapse ad divs that come back empty (replaces the deprecated pubads().collapseEmptyDivs())
+            collapseDiv: 'ON_NO_FILL',
+        });
+
+        /* Register event handlers to observe lazy loading behavior, use to see when ads fetched and load
+        googletag.pubads().addEventListener("slotRequested", (event) => {
+            console.log("Ad fetched: " + event.slot.getSlotElementId());
+        });
+
+        googletag.pubads().addEventListener("slotOnload", (event) => {
+            console.log("Ad rendered: " + event.slot.getSlotElementId());
+        });
+        */
+        
+        googletag.enableServices();
+    });
+</script>
+<!-- Investegate END GAM -->
+
+    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZL83QQ9" height="0" width="0"
+        style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <div class="container">
+        <header>
+    <nav class="navbar navbar-expand-lg sub-menu">
+        <div class="container justify-content-end px-0">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span>
+                    <i class="fal fa-bars"></i>
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto" id="submenu-list">
+                                        <li class="nav-item">
+                        <a class="nav-link" href="https://www.investegate.co.uk/welcome">Welcome</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.investegate.co.uk/content">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.investegate.co.uk/about-us">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.investegate.co.uk/contact-us">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.investegate.co.uk/help">Help</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="log-area mb-4">
+        <div class="container mt-4">
+            <div class="logo"><a href="https://www.investegate.co.uk"><img style="width: 340px;" alt="Investegate logo" src="https://assets.investegate.co.uk/public/assets/images/logo.png"></a></div>
+        </div>
+    </div>
+</header>        <div class="main-header">
+    <div class="main-header-links d-flex align-items-center justify-content-between flex-wrap">
+        <ul class="menu-list d-flex align-items-center" id="menu-list">
+            <li id="home-tab">
+                <a href="https://www.investegate.co.uk">Home</a>
+            </li>
+            <li>
+                <a href="https://www.investegate.co.uk/search-company">Companies</a>
+            </li>
+            <li id="advanced-search-tab">
+                <a href="https://www.investegate.co.uk/advanced-search">Advanced search</a>
+            </li>
+            <li id="announcement-archive-tab">
+                <a href="https://www.investegate.co.uk/announcement-archive">Archive</a>
+            </li>
+            <!--li id="short-positions-tab">
+                <a href="https://www.investegate.co.uk/short-positions">UK Short Positions</a>
+            </li-->
+            
+            <li id="meetings-tab">
+                <a  href="https://www.investegate.co.uk/meetings">Meetings</a>
+            </li>
+        </ul>
+        <ul class="menu-list d-flex align-items-center">
+                        <li>
+                <a href="https://www.investegate.co.uk/login" id="login-option">Login</a>
+            </li>
+            <li>
+                <a href="https://www.investegate.co.uk/register" id="login-option">Register</a>
+            </li>
+                    </ul>
+    </div>
+</div>
+        <div class="text-center mt-2 google-ad-common google-ad-header">
+    <div id='div-gpt-ad-1682581319355-0' style='min-width: 728px; min-height: 90px;'>
+        <script>
+            googletag.cmd.push(function() {
+                googletag.display('div-gpt-ad-1682581319355-0');
+            });
+        </script>
+    </div>
+</div>        <div class="row small-gutter mt-2">
+            <div class="col-md-8">
+                                                    <!-- Headline display -->
+    <div class="art-board py-3">
+        <h1 id="main-title">2025 Results Announcement</h1>
+    </div>
+
+    <!-- ShareThis BEGIN -->
+    <div class="sharethis-inline-share-buttons"></div>
+    <!-- ShareThis END -->
+
+            <div class="art-board py-3" id="ai-summary">
+            <div class="accordion" id="accordionSummary">
+                <h2 id="summary-header">AI Summary<span class="ai-summary-toggle">Close
+                        X</span></h2>
+
+                <div id="collapseSummary" class="collapse show" data-parent="#accordionSummary">
+                    Aviva plc has released its 2025 Full Year Results and Annual Report and Accounts, announcing a final dividend of 26.2 pence per share, payable on 14 May 2026 to shareholders on the register as of 27 March 2026, subject to shareholder approval and regulatory conditions. As of 31 December 2025, Aviva Group held £454 billion in assets under management and reported an estimated Solvency II shareholder capital surplus of £7.1 billion. The company also noted that it paid £31.9 billion in claims and benefits to its 25.2 million customers in 2025.
+                    <p id="summary-disclaimer"><a href="#" id="summary-disclaimer-link" data-toggle="modal"
+                            data-target="#modal-ai-summary-disclaimer"><small>Disclaimer*</small></a></p>
+                </div>
+            </div>
+        </div>
+    
+    <!-- New RNS Ad Block -->
+    <div id="ad-rns-content"></div>
+
+    <div class="art-board py-3 news-window">
+        
+            <div class="announcement-shadow-wrapper">
+                <template shadowrootmode="open">
+                    <style>
+    :host {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        font-family: inherit;
+        color: inherit;
+        line-height: inherit;
+    }
+    a {
+        color: #009da5;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    table {
+        max-width: 100%;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    .fr-view-element {
+        width: unset !important;
+        max-width: 100%;
+    }
+    .fr-view-element table {
+        width: unset !important;
+    }
+    .eqs-announcement table,
+    .prn-announcement table,
+    .gnw-announcement table,
+    .bzw-announcement table {
+        table-layout: fixed;
+        width: 100% !important;
+    }
+    .fnw-announcement img {
+        max-width: 100%;
+    }
+    @media screen and (max-width: 767px) {
+        .fr-view-element {
+            padding-left: 0px !important;
+            padding-right: 0px !important;
+        }
+        .fr-view-element > * {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+        }
+        .fr-view-element table {
+            margin-left: 0 !important;
+            max-width: 100%;
+        }
+    }
+</style>
+
+                    
+                                                                                                            <html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=us-ascii" />
+<style type="text/css">
+/*<![CDATA[*/
+/**/
+/**/
+/**/
+/**/
+ol{margin-bottom:0cm;}ul{margin-bottom:0cm;}link{ color: blue }visited{ color: purple }
+.w{size:595.0pt 841.9pt;margin:14.2pt 42.55pt 42.55pt 42.55pt;}div.w{}p.bi{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";text-align:justify;line-height:115%}span.bg{font-size:11.0pt;line-height:115%;font-family:Lora}p.a,li.a,div.a{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";}span.be{font-size:11.0pt}span.bd{font-size:11.0pt;font-family:Lora}span.bc{font-size:11.0pt;font-family:"Schibsted Grotesk"}span.bb{font-size:16.0pt;font-family:"Schibsted Grotesk"}p.bj{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:6.0pt;text-align:center}
+p.bk{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";text-indent:36.0pt}span.az{font-size:11.0pt; font-family:Lora}p.bl{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:6.0pt;text-align:justify}p.bm{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:6.0pt}span.aw{font-size:6.0pt; font-family:"Schibsted Grotesk"}p.bn{margin:0cm;margin-bottom:.0001pt;font-size:11.0pt;font-family:"Arial","sans-serif";color:black;border:none;margin-bottom:6.0pt;text-align:justify}span.au{font-family:"Schibsted Grotesk"}p.bo{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";text-align:justify}span.at{font-size:11.0pt; font-family:"Schibsted Grotesk"}table.bp{margin-left:-5.4pt;border-collapse:collapse}
+td.aq{width:243.9pt;padding:0cm 5.4pt 0cm 5.4pt}p.bq{margin:0cm;margin-bottom:.0001pt;text-align:justify;font-size:11.0pt;font-family:"Arial","sans-serif";color:black;border:none;margin-bottom:6.0pt;text-indent:-5.95pt}p.br{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";text-align:justify;text-indent:-6.0pt}p.bs{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:6.0pt;text-align:justify;text-indent: -5.95pt}p.bt{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:11.0pt;line-height:120%}span.am{font-size:11.0pt;line-height:120%;font-family:"Schibsted Grotesk ExtraBold"; color:black}p.bu{margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:36.0pt;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Calibri","sans-serif";margin-top:0cm;margin-right:0cm; margin-bottom:5.0pt;margin-left:18.0pt;text-indent:-18.0pt;line-height:120%}span.ak{font-size:11.0pt;line-height:120%;font-family:Symbol;color:black}span.aj{font-size:11.0pt;line-height:120%;font-family:"Schibsted Grotesk"; color:black}p.bv{margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:36.0pt;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Calibri","sans-serif";margin-top:0cm;margin-right:0cm; margin-bottom:5.0pt;margin-left:18.0pt;text-indent:-18.0pt;line-height:120%}
+span.ah{font-size:11.0pt; line-height:120%;font-family:"Schibsted Grotesk";color:black;text-decoration: none}span.ag{font-size:11.0pt;line-height:120%;font-family:"Schibsted Grotesk"; color:black;text-decoration:none}span.af{font-size:11.0pt; line-height:120%;font-family:"Schibsted Grotesk";color:black}span.ae{font-size: 11.0pt;line-height:120%;font-family:"Schibsted Grotesk";color:black}p.bw{margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:36.0pt;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Calibri","sans-serif";margin-top:0cm;margin-right:0cm; margin-bottom:5.0pt;margin-left:72.0pt;text-indent:-18.0pt;line-height:120%}span.ad{font-size:11.0pt;line-height:120%;font-family:"Courier New";color:black}span.ac{font-size: 11.0pt;line-height:120%;font-family:"Schibsted Grotesk";color:black;text-decoration: none}p.bx{margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:36.0pt;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Calibri","sans-serif";margin-top:0cm;margin-right:0cm; margin-bottom:5.0pt;margin-left:18.0pt;text-indent:-18.0pt;line-height:120%}p.by{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";text-align:right;line-height:120%}span.z{font-size:8.0pt;line-height:120%;font-family:"Schibsted Grotesk"; color:black}
+p.bz{margin:0cm;margin-bottom:.0001pt;font-size:12.0pt;font-family:"Times New Roman","serif";margin-bottom:6.0pt;text-align:justify;text-autospace: none}span.y{font-size:11.0pt;font-family:"Schibsted Grotesk";color:black} .fr-view-element{font-family: sans-serif;font-size: 12pt;line-height: 140%;padding: 20px;box-sizing: border-box;overflow-x: auto;min-height: 60px;text-align: left;margin-bottom: 10px;width: 837px;} .fr-view-element img{padding: 0 1px;} .fr-view-element .w{margin: 63.8pt 1.6cm 62.35pt 1.6cm;} .fr-view-element p{font-size: 10pt;}
+/**/
+/**/
+/**/
+/**/
+/*]]>*/
+</style>
+<title></title>
+</head>
+<body><img src="https://tracker.live.rns-distribution.com/track.live-rns/6041509_d9353a075fe0b610698e373da828b7e4.png" width="1" height="1" /><div style="text-align:left;font-family:Arial, Helvetica, sans-serif; font-size: 10pt;">  <div>Aviva PLC</div>  <div>05 March 2026</div>  <div>&#160;</div></div>
+<div class="fr-view-element">
+<div class="w">
+<p class="bi"><img style="width: 272px;height: 98px;float: right;text-align:right;" src="https://dw6uz0omxro53.cloudfront.net/3654418/d44bc447-aa0e-4c96-8eae-795fb5d6e217.gif" /><span class="bg">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</span></p>
+<p class="a"><span class="be">&#160;</span></p>
+<p class="a"><span class="bd">&#160;</span></p>
+<p class="a"><span class="bd">&#160;</span></p>
+<p class="a"><span class="bc">05 March 2026</span></p>
+<p class="a"><span class="bb">&#160;</span></p>
+<p class="bj" style="text-align:center;"><span class="bb">Aviva plc</span></p>
+<p class="bj" style="text-align:center;"><span class="bb">2025 Full Year Results and Annual Report and Accounts</span></p>
+<p class="bk"><span class="az">&#160;</span></p>
+<p class="bl"><span class="bc">Aviva plc's Full Year Results and Annual Report and Accounts for the year ending 31 December 2025 are available at:</span></p>
+<p class="bl"><span class="bc"><a href="http://www.rns-pdf.londonstockexchange.com/rns/4029V_1-2026-3-4.pdf" id="isPasted" name="isPasted">http://www.rns-pdf.londonstockexchange.com/rns/4029V_1-2026-3-4.pdf</a></span></p>
+<p class="bl"><span class="bc"><a href="http://www.rns-pdf.londonstockexchange.com/rns/4029V_2-2026-3-4.pdf" id="isPasted" name="isPasted">http://www.rns-pdf.londonstockexchange.com/rns/4029V_2-2026-3-4.pdf</a></span></p>
+<p class="bl"><span class="bc">The Full Year Results and Annual Report and Accounts will be available shortly on the Aviva corporate website at</span> <span class="bc"><a href="http://www.aviva.com/investors/results-presentations-reports">www.aviva.com/investors/results-presentations-reports</a></span> <span class="bc">and both documents have been submitted in full unedited text to the Financial Conduct Authority's National Storage Mechanism and will shortly be available for inspection at</span> <span class="bc"><a href="https://data.fca.org.uk/#/nsm/nationalstoragemechanism">https://data.fca.org.uk/#/nsm/nationalstoragemechanism</a></span><span>.</span></p>
+<p class="bm"><span class="aw">&#160;</span></p>
+<p class="bj" style="text-align:center;"><span class="bb">Dividend declaration</span></p>
+<p class="bl"><span class="bc">Aviva announces a final dividend of 26.2 pence per share on Ordinary shares of 32 17/19 pence. Subject to shareholder approval at the 2026 Annual General Meeting and the condition below, the final dividend for the year ending 31 December 2025 will be paid on 14 May 2026 to shareholders on the Register of Members at the close of business on 27 March 2026. Holders of Aviva American Depository Receipts will be paid the dividend approximately four business days after the payment to Ordinary shareholders. The last election date for the Dividend Reinvestment Plan is 22 April 2026. The dividend is conditional upon the Directors not having determined (at their discretion) to cancel the dividend at any point prior to its payment.</span></p>
+<p class="bl"><span class="bc">In compliance with the rules issued by the Prudential Regulation Authority and other regulatory requirements to which the Group is subject, the dividend is required to remain cancellable at any point prior to it becoming due and payable. The dividend is therefore conditional upon the Directors not having determined (at their discretion) to cancel the dividend at any point prior its payment. The Directors have no intention of exercising this cancellation right, other than where they determine it may be necessary or appropriate to do so as a result of legal or regulatory requirements (including without limitation if, prior to payment, the Group ceases to hold capital resources equal to or in excess of its Solvency Capital Requirement, or if that would be the case if the dividend were paid).</span></p>
+<p class="bn"><span class="au">This announcement contains regulated information as per Disclosure Guidance and Transparency Rule (DTR) 6.3.</span></p>
+<p class="bo"><span class="at">&#160;</span></p>
+<p class="bo"><span class="at">-ends-</span></p>
+<p class="bo"><span class="at">&#160;</span></p>
+<table class="bp" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bq"><span style="font-weight: bold;"><span class="au">Enquiries</span></span><span class="au">:</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at"><br /></span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bq"><span class="au">Media:</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at"><br /></span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc">Andrew Reid</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at">+44 (0)7800 694 276</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc">Sarah Swailes</span></p>
+<p class="br"><span class="bc">Marion Fischer</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at">+44 (0)7800 694 859</span></p>
+<p class="bo"><span class="at">+44 (0)7800 693 219</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc"><br /></span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at"><br /></span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bs"><span class="bc">Analysts:</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at"><br /></span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc">Greg Neilson</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at">+44 (0)7800 694 564</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc">Joel von Sternberg</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at">+44 (0)7384 231 238</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 325;" valign="top" class="aq">
+<p class="br"><span class="bc">Michael O'Hara</span></p>
+</td>
+<td style="width: 325;" valign="top" class="aq">
+<p class="bo"><span class="at">+44 (0)7387 234 388</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="bt"><span style="font-weight: bold;"><span class="am">&#160;</span></span></p>
+<p class="bt"><span style="font-weight: bold;"><span class="am">Notes to editors</span></span></p>
+<p class="bu"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">We are the UK's only diversified insurer and we operate in the UK, Ireland and Canada. We also have international investments in India and China.</span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">We help our 25.2 million customers make the most out of life, plan for the future, and have the confidence that if things go wrong we'll be there to put it right.</span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">We have been taking care of people for more than 325 years, in line with our purpose of being 'with you today, for a better tomorrow'. In 2025, we paid &#163;31.9 billion in claims and benefits to our customers.</span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">Aviva is a Living Wage, Living Pension and Living Hours employer and provides market-leading benefits for our people, including flexible working, paid carers leave and equal parental leave. Find out more at</span> <span class="ah"><a href="https://www.aviva.com/about-us/our-people/">www.aviva.com/about-us/our-people</a></span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">As at 31 December 2025, total Group assets under management at Aviva Group were &#163;454&#160;billion and our estimated Solvency II shareholder capital surplus was &#163;7.1 billion. Our shares are listed on the London Stock Exchange and we are a member of the FTSE 100 index.</span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">For more details on what we do, our business and how we help our customers, visit</span> <span class="ag"><a href="https://www.aviva.com/about-us/">www.aviva.com/about-us</a></span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">The Aviva newsroom at</span> <span class="ah"><a href="https://www.aviva.com/newsroom/">www.aviva.com/newsroom</a></span> <span class="af">includes links to our spokespeople images, podcasts, research reports and our news release archive.</span> <span class="ag"><a href="https://www.aviva.com/newsroom/get-our-latest-news-and-updates-by-email/">Sign up</a></span> <span class="ae">to get the latest news from Aviva by email.</span></p>
+<p class="bv"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">You can follow us on:</span></p>
+<p class="bw"><span class="ad">o&#160;</span> <span class="aj">X:</span> <span class="ac"><a href="https://x.com/avivaplc">www.x.com/avivaplc</a></span></p>
+<p class="bw"><span class="ad">o&#160;</span> <span class="aj">LinkedIn:</span> <span class="ah"><a href="https://www.linkedin.com/company/aviva-plc">www.linkedin.com/company/aviva-plc</a></span></p>
+<p class="bw"><span class="ad">o&#160;</span> <span class="aj">Instagram:</span> <span class="ag"><a href="https://www.instagram.com/avivaplc/">www.instagram.com/avivaplc/</a></span></p>
+<p class="bx"><span class="ak">&#183;&#160;&#160;&#160;</span> <span class="aj">For the latest corporate films from around our business, subscribe to our YouTube channel:</span> <span class="ag"><a href="https://www.youtube.com/aviva">www.youtube.com/aviva</a></span></p>
+<p class="by" style="text-align:right;"><span class="aj">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="aj">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="aj">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="aj">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="z">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="z">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="z">&#160;</span></p>
+<p class="by" style="text-align:right;"><span class="z">&#160;</span></p>
+<p class="bz"><span class="y">&#160;</span></p>
+<p class="bz"><span class="y">&#160;</span></p>
+</div>
+</div>
+
+
+<div style="text-align:left;font-family:Arial, Helvetica, sans-serif; font-size: 10pt;"><div>This information is provided by RNS, the news service of the London Stock Exchange. RNS is approved by the Financial Conduct Authority to act as a Primary Information Provider in the United Kingdom. Terms and conditions relating to the use and distribution of this information may apply. For further information, please contact <a href="mailto:rns@lseg.com">rns@lseg.com</a> or visit <a href="http://www.rns.com/">www.rns.com</a>.<br/><br/>RNS may use your IP address to confirm compliance with the terms and conditions, to analyse how you engage with the information contained in this communication, and to share such analysis on an anonymised basis with others as part of our commercial services. For further information about how RNS and the London Stock Exchange use the personal data you provide us, please see our <a href="https://www.lseg.com/privacy-and-cookie-policy">Privacy Policy</a>.</div><div>&#160;</div>  END</div><div>&#160;</div><div>&#160;</div></body></html>
+                            
+                                    </template>
+            </div>
+            <script>
+                if (!HTMLTemplateElement.prototype.hasOwnProperty('shadowRootMode')) {
+                    document.querySelectorAll('template[shadowrootmode]').forEach(function (template) {
+                        var shadowRoot = template.parentElement.attachShadow({ mode: template.getAttribute('shadowrootmode') || 'open' });
+                        shadowRoot.appendChild(template.content);
+                        template.remove();
+                    });
+                }
+            </script>
+            <script>
+    // IMC reader tools: font size buttons, links in a new tab and read progress (posted to the
+    // parent when embedded in IMC). Only touches the announcement's shadow root, not the page.
+    // Runs straight away rather than on window load: this is included right after the announcement's
+    // shadow root, so it already exists, and waiting for every image and ad to load made the content
+    // visibly jump when the styles and buttons were finally applied.
+    (function () {
+        const host = document.querySelector('.announcement-shadow-wrapper');
+        const root = host && host.shadowRoot;
+        if (!root) {
+            return;
+        }
+
+        let percentagesArr = [1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100];
+        let showed = {};
+        let timeout;
+        let previousPercentage;
+        let initialScroll = false;
+        const minFont = 6;
+        const maxFont = 24;
+        let fontSize = 12;
+
+        // How much of the announcement has been scrolled into view, as a percentage
+        const readPercentage = () => {
+            const rect = host.getBoundingClientRect();
+            if (rect.height <= 0) {
+                return 0;
+            }
+
+            return Math.max(0, Math.min(100, Math.round((window.innerHeight - rect.top) / rect.height * 100)));
+        };
+
+        // Get font size from session
+        if (sessionStorage.getItem('fontSize')) {
+            fontSize = Number(sessionStorage.getItem('fontSize'));
+        }
+
+        // Remove negative side margins (Word style hanging indents), which push text past the edges of
+        // the announcement. Only negative margins are touched, so others keep their units and scale.
+        root.querySelectorAll('p').forEach(function (p) {
+            const computed = getComputedStyle(p);
+            if (parseFloat(computed.marginLeft) < 0) {
+                p.style.marginLeft = '0px';
+            }
+            if (parseFloat(computed.marginRight) < 0) {
+                p.style.marginRight = '0px';
+            }
+        });
+
+        // Styles with fontSize from variable. Inside the shadow root, so they only apply to the announcement.
+        const style = () => {
+            return `
+                .fr-view-element {
+                    width: auto !important;
+                    overflow-x: auto !important;
+                    padding: 0 !important;
+                    line-height: normal !important;
+                }
+                :host {
+                    /* Lets the rules below respond to the announcement's width rather than the window's */
+                    container-type: inline-size;
+                }
+                div {
+                    font-size: ` + fontSize + `pt !important;
+                }
+                /* Feeds indent content with side margins, which wastes too much space on narrow screens */
+                @container (max-width: 580px) {
+                    div,
+                    table {
+                        margin-left: 0 !important;
+                        margin-right: 0 !important;
+                    }
+                }
+                p{
+                    line-height: normal !important;
+                }
+                p, span, li {
+                    font-size: ` + fontSize + `pt !important;
+                    text-indent: 0 !important;
+                }
+                table {
+                    display: block;
+                    width: 100% !important;
+                    max-width: 100%;
+                    overflow-x: auto;
+                    -webkit-overflow-scrolling: touch;
+                }
+                td {
+                    padding: 4px !important;
+                    text-indent: 0 !important;
+                    text-align: start !important;
+                    font-size: ` + fontSize + `pt !important
+                }
+                .scale-buttons-container {
+                    float: left;
+                    position: sticky;
+                    width: 100%;
+                    top: 8px;
+                    left: 8px;
+                    margin-bottom: 10px;
+                    z-index: 1;
+                }
+                .scale-button {
+                    color: white;
+                    background-color: #132346;
+                    border: none;
+                    border-radius: 0.5rem;
+                    width: 40px;
+                    height: 40px;
+                    margin-right: 0.2rem !important;
+                    opacity: 0.6;
+                    cursor: pointer;
+                    float: left;
+                    position: relative;
+                }
+                .scale-button:hover {
+                    opacity: 0.8 !important;
+                }
+                .scale-button-disabled {
+                    opacity: 0.4 !important;
+                }
+                .icon {
+                    width: 1.5rem;
+                    height: 1.5rem;
+                    color: white;
+                    left: 8px;
+                    top: 8px;
+                    position: absolute;
+                }
+                .aspose-root {
+                    width: 100% !important;
+                    max-width: 100% !important;
+                    overflow-x: hidden !important;
+                }
+            `;
+        };
+
+        const styleSheet = document.createElement('style');
+        styleSheet.textContent = style();
+        root.appendChild(styleSheet);
+
+        // Create font resize buttons
+        const increaseButton = document.createElement('div');
+        fontSize === maxFont
+            ? increaseButton.className = 'scale-button scale-button-disabled'
+            : increaseButton.className = 'scale-button';
+
+        const decreaseButton = document.createElement('div');
+        fontSize === minFont
+            ? decreaseButton.className = 'scale-button scale-button-disabled'
+            : decreaseButton.className = 'scale-button';
+
+        // Create SVGs
+        const plusSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        plusSvg.classList.add('icon');
+        plusSvg.setAttribute('aria-hidden', 'true');
+        plusSvg.setAttribute('focusable', 'false');
+        plusSvg.setAttribute('viewBox', '0 0 24 24');
+
+        const minusSvg = plusSvg.cloneNode();
+
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('fill', 'currentColor');
+
+        const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+
+        const pathOne = path.cloneNode();
+        const pathTwo = path.cloneNode();
+        const pathThree = path.cloneNode();
+        const pathFour = path.cloneNode();
+
+        pathOne.setAttribute('d',
+            'M10.77,18.3a7.53,7.53,0,1,1,7.53-7.53A7.53,7.53,0,0,1,10.77,18.3Zm0-13.55a6,6,0,1,0,6,6A6,6,0,0,0,10.77,4.75Z');
+        pathTwo.setAttribute('d',
+            'M20,20.75a.74.74,0,0,1-.53-.22L15.34,16.4a.75.75,0,0,1,1.06-1.06l4.13,4.13a.75.75,0,0,1,0,1.06A.74.74,0,0,1,20,20.75Z');
+        pathThree.setAttribute('d',
+            'M13.25,11.5h-5a.75.75,0,0,1,0-1.5h5a.75.75,0,0,1,0,1.5Z');
+        pathFour.setAttribute('d',
+            'M10.75,14a.76.76,0,0,1-.75-.75v-5a.75.75,0,0,1,1.5,0v5A.76.76,0,0,1,10.75,14Z');
+
+        group.append(pathOne, pathTwo, pathThree);
+        minusSvg.appendChild(group);
+
+        const plusGroup = group.cloneNode(true);
+        plusGroup.append(pathFour);
+        plusSvg.appendChild(plusGroup);
+
+        // Change font sizes, keeping the choice for the session
+        const incrementFont = (change) => {
+            if (fontSize + change >= minFont && fontSize + change <= maxFont) {
+                fontSize += change;
+
+                // Reset the content of the stylesheet with the new font-size
+                styleSheet.textContent = style();
+
+                // Change class to disabled if font min/max is reached
+                if (fontSize === maxFont) {
+                    increaseButton.classList.add('scale-button-disabled');
+                } else if (fontSize === minFont) {
+                    decreaseButton.classList.add('scale-button-disabled');
+                } else if ([...increaseButton.classList].includes('scale-button-disabled')) {
+                    increaseButton.classList.remove('scale-button-disabled');
+                } else if ([...decreaseButton.classList].includes('scale-button-disabled')) {
+                    decreaseButton.classList.remove('scale-button-disabled');
+                }
+
+                sessionStorage.setItem('fontSize', fontSize);
+            }
+        };
+
+        // Set appearance and function of increment and decrement button
+        increaseButton.append(plusSvg);
+        increaseButton.onclick = () => incrementFont(2);
+
+        decreaseButton.append(minusSvg);
+        decreaseButton.onclick = () => incrementFont(-2);
+
+        // Create div and append resize buttons
+        const buttonDiv = document.createElement('div');
+        buttonDiv.className = 'scale-buttons-container';
+
+        buttonDiv.append(decreaseButton);
+        buttonDiv.append(increaseButton);
+
+        // Add the buttons above the announcement content
+        root.prepend(buttonDiv);
+
+        // Add target _blank to all links in the announcement
+        root.querySelectorAll('a').forEach(link => link.setAttribute('target', '_blank'));
+
+        // Report initial read progress once images have loaded, so the announcement's height is final
+        window.addEventListener('load', function () {
+            window.parent.postMessage({currentPercentage: readPercentage()}, '*');
+        });
+
+        window.addEventListener('scroll', function () {
+            let scrollPercentage = readPercentage();
+            let currentPercentage = 0;
+            let i = 0;
+
+            if (!initialScroll) {
+                window.parent.postMessage({initialScroll: true}, '*');
+                initialScroll = true;
+            }
+
+            while (percentagesArr[i] <= scrollPercentage) {
+                currentPercentage = percentagesArr[i++];
+            }
+
+            if (previousPercentage !== currentPercentage) {
+                clearTimeout(timeout);
+                timeout = currentPercentage !== 0 && !showed[currentPercentage]
+                    ? setTimeout(() => {
+                        showed[currentPercentage] = true;
+
+                        window.parent.postMessage({currentPercentage: currentPercentage}, '*');
+                    }, 500)
+                    : null;
+                previousPercentage = currentPercentage;
+            }
+        });
+    })();
+</script>
+            </div>
+
+    <div class="modal fade investegate-common-modal ai-summary-disclaimer-modal" id="modal-ai-summary-disclaimer"
+    data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header d-flex align-items-center justify-content-between"
+                style="padding: 12px 16px !important; background: #002060;">
+                <h5 class="modal-title mb-0" id="staticBackdropLabel"
+                    style="color: #ffffff; font-size: 18px; font-weight: 600; line-height: 1.2; font-family: 'Montserrat', sans-serif;">
+                    AI Summary Disclaimer <span class="badge badge-warning"
+                        style="font-size: 11px; vertical-align: middle; margin-left: 6px; font-weight: 700; padding: 3px 6px;">BETA</span>
+                </h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"
+                    style="color: #ffffff; opacity: 1; margin: 0; padding: 0 4px; font-size: 24px; line-height: 1; text-shadow: none;">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p style="font-size: 14px;">The content you are viewing has been generated or assisted by artificial
+                    intelligence (AI). While efforts are made to ensure accuracy and clarity, AI-generated text may
+                    contain inaccuracies, outdated information, or subjective interpretations. This content is intended
+                    for general informational purposes only and should not be considered professional advice or factual
+                    confirmation.</p>
+
+                <p style="font-size: 14px;">We encourage you to independently verify any information provided,
+                    especially if it will be relied upon for making decisions or taking action. Any reliance you place
+                    on this material is strictly at your own risk. The AI system that produced this content cannot
+                    assess the specifics of individual circumstances, and results may vary based on context and
+                    individual needs.</p>
+                <!--
+                <div class="modal-footer common-button-group">
+                </div>
+                -->
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- /22903178295/Investegate/RNSBottom -->
+    <div class="text-center google-ad-common rns-ad">
+        <div id='div-gpt-ad-1722421295934-0'>
+            <script>
+                googletag.cmd.push(function () {
+                    googletag.display('div-gpt-ad-1722421295934-0');
+                });
+            </script>
+        </div>
+    </div>
+
+            </div>
+            <div class="col-md-4">
+                        <div class="art-board mb-2">
+            <h2 style="margin-bottom:10px;">Companies</h2>
+                            <a href="https://www.investegate.co.uk/company/AV." style="font-size:14px;">Aviva
+                    (AV.)</a><br />
+                    </div>
+                    <!-- FTSE price chart from Trading View -->
+<div class="art-board" style="margin-top:0px !important;">
+    <!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container">
+<h6 align="center"><b>UK 100</b></h6>
+  <div class="tradingview-widget-container__widget"></div>
+  <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank"><span class="blue-text">FTSE quotes</span></a> by TradingView</div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+  {
+  "symbols": [
+    [
+      "SPREADEX:FTSE|1D|GBP"
+    ]
+  ],
+  "chartOnly": true,
+  "width": "100%",
+  "height": "100%",
+  "locale": "en",
+  "colorTheme": "light",
+  "autosize": true,
+  "showVolume": false,
+  "showMA": false,
+  "hideDateRanges": false,
+  "hideMarketStatus": true,
+  "hideSymbolLogo": true,
+  "scalePosition": "right",
+  "scaleMode": "Normal",
+  "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
+  "fontSize": "10",
+  "noTimeScale": false,
+  "valuesTracking": "1",
+  "changeMode": "no-values",
+  "chartType": "line",
+  "lineWidth": 3,
+  "lineType": 0,
+  "dateRanges": [
+    "1d|3",
+    "1m|30",
+    "3m|60",
+    "12m|1D",
+    "60m|1W",
+    "all|1M"
+  ]
+}
+  </script>
+</div>
+<!-- TradingView Widget END -->
+<style>
+    .tradingview-widget-container {
+        max-height: 310px;
+        overflow-y: auto;
+    }
+
+    .tradingview-widget-container iframe {
+        height: 250px !important;
+    }
+</style></div>
+
+
+
+<!-- Ad block 1 -->
+<div class="add-block text-center">
+    <div id='div-gpt-ad-1682581469288-0' style='min-width: 300px; min-height: 250px;margin-bottom:20px;'>
+        <script>
+            googletag.cmd.push(function() {
+                googletag.display('div-gpt-ad-1682581469288-0');
+            });
+        </script>
+    </div>
+</div>
+
+<!-- IMC upcoming meetings Widget -->
+<div id="imc-meetings-widget" style="margin-top:0px;overflow:hidden;margin-bottom:20px;">
+    <div ref="imcContainer" class="imc-widget-container">
+        <div class="imc-container-widget"></div>
+        <script type="text/javascript" src="https://widgets.investormeetcompany.com/imc-embed-widget.js" async>
+        {
+            "width": "100%",
+            "height": "370",
+            "locale": "en",
+            "autosize": true,
+            "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
+            "fontSize": 10,
+            "widgetPadding" : 0,
+            "buttonColor": "#132346",
+            "borderColor": "#CBD5E1",
+            "roundedBorders": true,
+            "buttonColor":  0,
+            "viewMeetingsUrl":  "https://www.investormeetcompany.com/upcoming-meetings?utm_source=imc-widget&utm_medium=website&utm_campaign=imc-landing-page&utm_id=imc-landing-page&utm_content=imc-widget"
+        }
+        </script>
+    </div>
+</div>
+
+<!-- Ad block 2 -->
+<div class="add-block text-center">
+    <div id='div-gpt-ad-1682581421104-0' style='min-width: 300px; min-height: 250px;margin-bottom:20px;'>
+        <script>
+            googletag.cmd.push(function() {
+                googletag.display('div-gpt-ad-1682581421104-0');
+            });
+        </script>
+    </div>
+</div>
+
+<!-- Director Dealings -->
+<div class="art-board">
+    <div class="head-area mb-3">
+        <h2 style="margin-bottom:10px;">Latest directors dealings</h2>
+    </div>
+    <div class="directors-list">
+        <ul>
+                        <li>
+                <span>5 hours ago</span>
+                <a href="https://www.investegate.co.uk/announcement/rns/chariot-limited--char/director-dealing/9943976">Chariot Limited</a>
+            </li>
+                        <li>
+                <span>6 hours ago</span>
+                <a href="https://www.investegate.co.uk/announcement/rns/taylor-maritime-investments-limited-npv--tmip/director-pdmr-shareholding/9943945">Taylor Maritime Investments Limited NPV</a>
+            </li>
+                        <li>
+                <span>6 hours ago</span>
+                <a href="https://www.investegate.co.uk/announcement/gnw/shell--shel/director-pdmr-shareholding/9943769">Shell</a>
+            </li>
+                        <li>
+                <span>7 hours ago</span>
+                <a href="https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/director-pdmr-shareholding/9943760">CAB Payments Holdings 1/3P (WI)</a>
+            </li>
+                        <li>
+                <span>7 hours ago</span>
+                <a href="https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/director-pdmr-shareholding/9943745">InterContinental Hotels Group</a>
+            </li>
+                    </ul>
+        <div class="directors-list-footer mt-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <span>
+                    <a href="/category/directors-dealings">All directors dealings today</a>
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+                <div class="text-center google-ad-common">
+    <div id='div-gpt-ad-1682581501421-0'>
+        <script>
+            googletag.cmd.push(function() {
+                googletag.display('div-gpt-ad-1682581501421-0');
+            });
+        </script>
+    </div>
+</div>        <footer class="site-footer mt-2">
+    <p>
+        All intraday prices are subject to a delay of fifteen (15) minutes.
+    </p>
+    <p>
+        Investegate takes no responsibility for the accuracy of the information within this site.
+    </p>
+    <p>
+        The announcements are supplied by the denoted source. Queries about the content of an announcement should be directed to the source. Investegate reserves the right to publish a filtered set of announcements. NAV, EMM/EPT, Rule 8 and FRN Variable Rate Fix announcements are filtered from this site.
+    </p>
+    <div class="footer-bottom d-flex align-items-center flex-wrap justify-content-between">
+    <div>
+        <div class="logo"><a href="https://www.investegate.co.uk"><img style="width: 300px;" alt="Investegate logo" src="https://assets.investegate.co.uk/public/assets/images/logo-white.png"></a></div>
+    </div>
+    <div>
+        <span class="copywrite text-center">
+            © 2026 Investor Meet Company Ltd
+        </span>
+        <span class="link">
+            <a href="https://www.investegate.co.uk/privacy-policy">Privacy Policy</a>
+            <a href="https://www.investegate.co.uk/cookie-policy">Cookie Policy</a>
+            <a href="#" class="iubenda-cs-preferences-link">Update Cookie Preferences</a>
+            <a href="https://www.investegate.co.uk/terms-of-use">Terms</a>
+            <a href="https://www.investegate.co.uk/acceptable-use-policy">Acceptable Use Policy</a>
+        </span>
+        <br/>
+        <span class="link">
+            <a href="https://www.investegate.co.uk/advertise">Advertise with Us</a>
+        </span>
+    </div>
+    <div class="mx-auto mx-xl-0 mt-2 mt-xl-0">
+        <span class="link text-center d-block" style="color:white">
+            Our other sites
+        </span>
+        <div class="footer-links">
+            <ul class="d-flex">
+                <li><a href="https://www.investormeetcompany.com" target="_blank">Investor Meet Company</a></li>
+                <li><a href="https://www.bookbuild.live/" target="_blank">Bookbuild</a></li>
+                <li><a href="https://www.uknewswire.co.uk/" target="_blank">UK Newswire</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+</footer>
+    </div>
+
+    <!-- scripts -->
+    <script src="https://assets.investegate.co.uk/public/assets/js/jquery.min.js"></script>
+<script>
+    window.jQuery || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"><\/script>');
+</script>
+    <script src="https://assets.investegate.co.uk/public/assets/js/popper.min.js"></script>
+    <script src="https://assets.investegate.co.uk/public/assets/js/bootstrap.min.js"></script>
+    <script src="https://assets.investegate.co.uk/public/assets/js/datatables.min.js"></script>
+    <script src="https://assets.investegate.co.uk/public/assets/js/custom.js"></script>
+        <div class="modal fade investegate-common-modal private-investor-modal" id="modal-ownership" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">This website is for Private Investors*</h5>
+            </div>
+            <div class="modal-body">
+                <div class="common-button-group text-center">
+                    <button type="button" class="btn btn-primary" id="private-investor" >I am a Private Investor</button>
+                </div>
+                <br/>
+                <p>*A <strong>Private Investor</strong> is a recipient of the information who meets all of the conditions set out below, the recipient:</p>
+                <ol>
+                    <li>Obtains access to the information in a personal capacity;</li>
+                    <li>Is not required to be regulated or supervised by a body concerned with the regulation or supervision of investment or financial services;</li>
+                    <li>Is not currently registered or qualified as a professional securities trader or investment adviser with any national or state exchange, regulatory authority, professional association or recognised professional body;</li>
+                    <li>Does not currently act in any capacity as an investment adviser, whether or not they have at some time been qualified to do so;</li>
+                    <li>Uses the information solely in relation to the management of their personal funds and not as a trader to the public or for the investment of corporate funds;</li>
+                    <li>Does not distribute, republish or otherwise provide any information or derived works to any third party in any manner or use or process information or derived works for any commercial purposes.</li>
+                </ol>
+                <p>To continue using Investegate, please confirm that you are a private investor as well as agreeing to our <a href="https://www.investegate.co.uk/privacy-policy">Privacy Policy</a>, <a href="https://www.investegate.co.uk/cookie-policy">Cookie Policy</a> & <a href="https://www.investegate.co.uk/terms-of-use">Terms</a>.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function () {
+        var popup = $('#modal-ownership');
+
+        $('#private-investor').on('click', function () {
+            fetch("\/private-investor\/confirm", {
+                method: 'POST',
+                credentials: 'same-origin',
+                keepalive: true,
+                headers: { 'X-CSRF-TOKEN': "e1kgY5w6zr1PRtvtpt4BsnnsG1gN56au3aY2L5c7", 'X-Requested-With': 'XMLHttpRequest', 'Accept': 'application/json' }
+            }).catch(function () {});
+            popup.modal('hide');
+        });
+
+        $(function () { popup.modal('show'); });
+    })();
+</script>
+            <div class="modal fade investegate-common-modal announcement-limit-modal" id="modal-announcement-limit" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticAnnouncementLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="signupModalLabel">
+                    Create an Account
+                </h5>
+                <!--
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                -->
+            </div>
+
+            <div class="modal-body">
+                <p style="font-size: 16px; font-family: 'Montserrat';">
+                    Create your FREE account to receive personalised announcements, watchlists, market updates, investment insights and new features.
+                </p>
+            </div>
+
+            <div class="modal-footer" style="justify-content: center;">
+                <a href="https://www.investegate.co.uk/register" class="btn btn-primary">
+                    Sign Up
+                </a>
+
+                <a href="https://www.investegate.co.uk/login" class="btn btn-outline-secondary">
+                    Log In
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>    <div class="modal fade investegate-common-modal announcement-limit-signed-in-modal" id="modal-announcement-limit-signed-in" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticAnnouncementSignedInLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="signupModalLabel">
+                    Personalise your experience
+                </h5>
+                <!--
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                -->
+            </div>
+
+            <div class="modal-body">
+                <p style="font-size: 16px; font-family: 'Montserrat';">
+                    Tell us a little about yourself to receive personalised content, announcements and relevant investment opportunities.
+                </p>
+            </div>
+
+            <div class="modal-footer" style="justify-content: center;">
+                <a href="https://www.investegate.co.uk/my-account#profile" class="btn btn-primary">
+                    Complete Profile
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+    <script>
+        // Turning off datatables errors and instead putting them in the console
+        if ($.fn.dataTable !== undefined) {
+            $.fn.dataTable.ext.errMode = 'none';
+            $.fn.dataTable.ext.errMode = function (settings, helpPage, message) {
+                // Need to add some kind of error message alert here to explain what has happened or why data is not showing
+                //$('#DataTables_Table_0 tbody').html('Something went wrong.');
+                //console.log(message);
+            };
+        }
+        var urlPath = window.location.href;
+        var urlOrigin = window.location.origin;
+
+        $('#menu-list').find('a').each(function () {
+            if ($(this).attr('href') == urlPath) {
+                $(this).closest('li').addClass('active')
+            }
+
+            if (urlOrigin + '/' == urlPath && $(this).attr('href') == urlOrigin) {
+                $(this).closest('li').addClass('active')
+            }
+        });
+
+        if (($('#menu-list form').attr('action')) == urlPath) {
+            $('#menu-list form').find('li').addClass('active')
+        }
+    </script>
+                <script>
+        $('#summary-header').click(function () {
+            if ($('#collapseSummary').hasClass('show')) {
+                $('.ai-summary-toggle').html('');
+            } else {
+                $('.ai-summary-toggle').html('Close X');
+            }
+            $('#collapseSummary').collapse('toggle');
+        });
+
+        // Load RNS Ad
+        $(document).ready(function () {
+            $.get('https://www.investegate.co.uk/ad/rns/get', function (response) {
+                if (response && response !== 'NO_AD') {
+                    $('#ad-rns-content').html(response);
+                }
+            });
+        });
+
+                    // Signup modal logic for non-logged in users
+            document.addEventListener('DOMContentLoaded', function () {
+
+                const storageKey = 'announcements_viewed';
+
+                let announcementsViewed = localStorage.getItem(storageKey);
+
+                //console.log(announcementsViewed);
+                //console.log(isNaN(announcementsViewed));
+                if (!announcementsViewed || isNaN(announcementsViewed)) {
+                    console.log('Setting announcements_viewed to 0');
+                    localStorage.setItem(storageKey, 0);
+                    announcementsViewed = 0;
+                    //console.log(localStorage.getItem('announcements_viewed', 0));
+                }
+
+                let shouldShowModal = false;
+
+                // If viewed 3 announcements already, show modal
+                if (parseInt(announcementsViewed) > 3) {
+                    shouldShowModal = true;
+                    //console.log(shouldShowModal);
+                } else {
+                    localStorage.setItem(storageKey, parseInt(announcementsViewed) + 1);
+                }
+
+                //console.log('Announcements viewed:', parseInt(announcementsViewed));
+
+                if (shouldShowModal) {
+                                            //$('#modal-announcement-limit').modal("show");
+                                    }
+
+            });
+            </script>
+</body>
+
+</html>
