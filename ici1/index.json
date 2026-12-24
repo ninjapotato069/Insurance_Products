@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ICICILIFE.NS?range=5y&interval=1wk&events=div%2Csplit",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/ICICILIFE.NS?range=5y&interval=1wk&events=div%2Csplit",
+  "content_type": "application/json;charset=utf-8",
+  "file": "01_ICICILIFE.json",
+  "bytes": 25789,
+  "sha256": "3fa38f75a95004b02856f3d3b2f7ee7f1eb9fc6a2b18c250eef8d61ba107020d"
+ },
+ {
+  "n": 2,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ICICILIFE.NS?symbol=ICICILIFE.NS&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ICICILIFE.NS?symbol=ICICILIFE.NS&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "content_type": "application/json;charset=utf-8",
+  "file": "02_ICICILIFE.json",
+  "bytes": 34436,
+  "sha256": "0d3b069de00c269fcc2545a2e7af6b5719cda462828700536dd859e7047cab34"
+ },
+ {
+  "n": 3,
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/ICICILIFE.BO?range=5y&interval=1wk&events=div%2Csplit",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/ICICILIFE.BO?range=5y&interval=1wk&events=div%2Csplit",
+  "content_type": "application/json;charset=utf-8",
+  "file": "03_ICICILIFE.json",
+  "bytes": 26110,
+  "sha256": "28271f8350204e7ff26efc0447f430c9ae977cfa875e48a98b3786fe7146eb5f"
+ },
+ {
+  "n": 4,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ICICILIFE.BO?symbol=ICICILIFE.BO&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ICICILIFE.BO?symbol=ICICILIFE.BO&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "content_type": "application/json;charset=utf-8",
+  "file": "04_ICICILIFE.json",
+  "bytes": 34436,
+  "sha256": "17191ab02df5fb1d6c98eb04cca3dd0c0fd510e07a6a00f71b5e365debccf603"
+ },
+ {
+  "n": 5,
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/540133.BO?range=5y&interval=1wk&events=div%2Csplit",
+  "status": 404,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/540133.BO?range=5y&interval=1wk&events=div%2Csplit",
+  "content_type": "application/json;charset=utf-8",
+  "file": "05_540133.json",
+  "bytes": 108,
+  "sha256": "f0b5f9feeac9f1fc93c31b1edc03fbc1fda4acb3ec5e233ebb39d6f8b66e1769"
+ },
+ {
+  "n": 6,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/540133.BO?symbol=540133.BO&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/540133.BO?symbol=540133.BO&type=annualTotalExpenses,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualNormalizedIncome,annualTotalPremiumsEarned,annualNetPolicyholderBenefitsAndClaims,annualTotalAssets,annualCommonStockEquity,annualStockholdersEquity,annualTotalDebt,annualOrdinarySharesNumber,annualTangibleBookValue,annualInvestmentsAndAdvances,annualCashDividendsPaid,annualCommonStockDividendPaid,annualRepurchaseOfCapitalStock,annualInterestExpense,quarterlyTotalExpenses,quarterlyPretaxIncome,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyTotalPremiumsEarned,quarterlyTotalAssets,quarterlyCommonStockEquity,quarterlyTotalDebt,quarterlyOrdinarySharesNumber,trailingNetIncome,trailingNetIncomeCommonStockholders&period1=493590046&period2=1798140350&merge=false&padTimeSeries=false&lang=en-US&region=US",
+  "content_type": "application/json;charset=utf-8",
+  "file": "06_540133.json",
+  "bytes": 2137,
+  "sha256": "77a346cf5d23a164cc8c99c35afe7022aef75040bc1e36a21f5d761d41e6a0db"
+ }
+]
