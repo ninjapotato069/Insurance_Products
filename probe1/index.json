@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/MET?symbol=MET&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/MET?symbol=MET&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "content_type": "application/json;charset=utf-8",
+  "file": "01_MET.json",
+  "bytes": 6591,
+  "sha256": "f37e9c4a9919d3c8f6579d7971b82e1aa83b3c7f46efb4fdf0df66692abb6c6a"
+ },
+ {
+  "n": 2,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/1299.HK?symbol=1299.HK&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/1299.HK?symbol=1299.HK&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "content_type": "application/json;charset=utf-8",
+  "file": "02_1299.json",
+  "bytes": 5427,
+  "sha256": "fa26ab264fba000f1173ceb0709dd0ac6997a6312b4575951de7d049d3926eec"
+ },
+ {
+  "n": 3,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/HDFCLIFE.NS?symbol=HDFCLIFE.NS&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/HDFCLIFE.NS?symbol=HDFCLIFE.NS&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "content_type": "application/json;charset=utf-8",
+  "file": "03_HDFCLIFE.json",
+  "bytes": 12067,
+  "sha256": "16da18627a9f0a35ba391b2a72efea6ef2ff78cb1a59bfd0978db3abc31a8109"
+ },
+ {
+  "n": 4,
+  "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/8750.T?symbol=8750.T&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/8750.T?symbol=8750.T&type=annualTotalRevenue,annualNetIncomeCommonStockholders,annualStockholdersEquity,annualTotalAssets,annualDilutedEPS,quarterlyNetIncomeCommonStockholders,quarterlyTotalRevenue,quarterlyStockholdersEquity,quarterlyMarketCap,trailingMarketCap,trailingPeRatio,trailingPbRatio,trailingForwardPeRatio&period1=1483228800&period2=1798761600&merge=false&padTimeSeries=false",
+  "content_type": "application/json;charset=utf-8",
+  "file": "04_8750.json",
+  "bytes": 6115,
+  "sha256": "e94f4183f99e288f4be6211f89f430afebfcdef357eac54e57382bd98c982e70"
+ },
+ {
+  "n": 5,
+  "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=MET,1299.HK",
+  "status": 401,
+  "final_url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=MET,1299.HK",
+  "content_type": "application/json;charset=utf-8",
+  "file": "05_quote.json",
+  "bytes": 157,
+  "sha256": "d691adbf0172ae2460f45c5e5fd2dbd34c2e96689c94e8cf68e12b17a39a1e28"
+ },
+ {
+  "n": 6,
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/1299.HK?range=5y&interval=1wk&events=div%2Csplit",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/1299.HK?range=5y&interval=1wk&events=div%2Csplit",
+  "content_type": "application/json;charset=utf-8",
+  "file": "06_1299.json",
+  "bytes": 27300,
+  "sha256": "bcca14f0f7c26da31c40f71fbcaff2223c180b41b4aa156d1473f5e05a74897e"
+ },
+ {
+  "n": 7,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001099219/us-gaap/NetIncomeLoss.json",
+  "status": 200,
+  "final_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001099219/us-gaap/NetIncomeLoss.json",
+  "content_type": "application/json",
+  "file": "07_NetIncomeLoss.json",
+  "bytes": 57209,
+  "sha256": "ba2d02b8cf6a3b37dc197a15a47bf2ef489ba31eb095c4c33eac39170fa2a373"
+ }
+]
