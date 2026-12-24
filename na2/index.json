@@ -1,0 +1,1788 @@
+[
+ {
+  "n": 1,
+  "url": "https://investors.principal.com/node/37251/pdf",
+  "status": 200,
+  "final_url": "https://investors.principal.com/node/37251/pdf",
+  "content_type": "application/pdf",
+  "file": "01_pdf.pdf",
+  "bytes": 561172,
+  "sha256": "2e0f1f0327804fea29fd7f9b52090f346c67e301c57fc50cf6ef6ad3b0220617"
+ },
+ {
+  "n": 2,
+  "url": "https://www.lincolnfinancial.com/pbl-static/pdf/IR---Earnings-4Q2025-Conference---press-release---PDF.pdf",
+  "status": 200,
+  "final_url": "https://www.lincolnfinancial.com/pbl-static/pdf/IR---Earnings-4Q2025-Conference---press-release---PDF.pdf",
+  "content_type": "application/pdf",
+  "file": "02_IR---Earnings-4Q2025-Conference---press-release---PDF.pdf",
+  "bytes": 213008,
+  "sha256": "9c8bb07b56cf6f62b62b49ce03ea5e67351ded3c99559ee0e5821527d4b3c66b"
+ },
+ {
+  "n": 3,
+  "url": "https://s201.q4cdn.com/405089319/files/doc_financials/2025/q4/Corebridge-Financial-Press-Release-4Q25.pdf",
+  "status": 200,
+  "final_url": "https://s201.q4cdn.com/405089319/files/doc_financials/2025/q4/Corebridge-Financial-Press-Release-4Q25.pdf",
+  "content_type": "application/pdf",
+  "file": "03_Corebridge-Financial-Press-Release-4Q25.pdf",
+  "bytes": 199149,
+  "sha256": "3e63a8dfe481a99ce708c0fb1294e34641ae0134cd44336e64602177e967723b"
+ },
+ {
+  "n": 4,
+  "url": "https://s24.q4cdn.com/845726123/files/doc_financials/2025/q4/EQH-4Q25-Earnings-Release.pdf",
+  "status": 200,
+  "final_url": "https://s24.q4cdn.com/845726123/files/doc_financials/2025/q4/EQH-4Q25-Earnings-Release.pdf",
+  "content_type": "application/pdf",
+  "file": "04_EQH-4Q25-Earnings-Release.pdf",
+  "bytes": 322959,
+  "sha256": "790e7230ffc606a2541c5e02c725a89841f785f6f29ae3b81094589cb827bdfa"
+ },
+ {
+  "n": 5,
+  "url": "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025",
+  "status": 200,
+  "final_url": "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025",
+  "content_type": "text/html;charset=utf-8",
+  "file": "05_record-financial-results-for-2025.html",
+  "bytes": 180238,
+  "sha256": "1a3ae244bfd40690b22cb59be438b69c9d470c51acf549685e494260c2d9b349",
+  "title": "Record 2025 results underscore New York Life’s financial strength and mutual advantage",
+  "links": [
+   [
+    "",
+    "https://www.newyorklife.com/"
+   ],
+   [
+    "Term life insurance Temporary protection, at a lower cost than other options, that can be converted to permanent",
+    "https://www.newyorklife.com/products/insurance/term-life"
+   ],
+   [
+    "Whole life insurance Permanent policies with a guaranteed death benefit and guaranteed cash value that grows over time",
+    "https://www.newyorklife.com/products/insurance/whole-life"
+   ],
+   [
+    "Universal life insurance Long-term coverage that’s highly customizable to your needs and budget",
+    "https://www.newyorklife.com/products/insurance/universal-life"
+   ],
+   [
+    "Variable universal life insurance Long-term coverage protection with the ability to invest your policy’s cash value in the market",
+    "https://www.newyorklife.com/products/insurance/variable-universal-life"
+   ],
+   [
+    "Long-term care insurance Helps to pay for someone to help you with everyday tasks, if you ever need it",
+    "https://www.newyorklife.com/products/insurance/long-term-care-insurance"
+   ],
+   [
+    "Individual disability insurance Helps to replace lost income if sickness or injury prevent you from working",
+    "https://www.newyorklife.com/products/insurance/individual-disability-insurance"
+   ],
+   [
+    "All insurance",
+    "https://www.newyorklife.com/products/insurance"
+   ],
+   [
+    "Annuities Stable, long-term options that eventually provide an income stream",
+    "https://www.newyorklife.com/products/investments/annuities"
+   ],
+   [
+    "Mutual funds Professionally managed investments with potential market gains",
+    "https://www.newyorklife.com/products/investments/mutual-funds"
+   ],
+   [
+    "Exchange traded funds (ETFs) Bundled investments with low fees that you can quickly buy or sell",
+    "https://www.newyorklife.com/products/investments/exchange-traded-funds"
+   ],
+   [
+    "529 college savings plans Investments designed to help you pay for college or other education expenses",
+    "https://www.newyorklife.com/products/investments/college-savings-529-plans"
+   ],
+   [
+    "All investments",
+    "https://www.newyorklife.com/products/investments"
+   ],
+   [
+    "Immediate income annuities Start to receive income now, for as long as you need it, with potential for additional earnings",
+    "https://www.newyorklife.com/products/retirement/immediate-income-annuities"
+   ],
+   [
+    "Deferred income annuities Receive income for life and larger payouts by delaying them for at least a few years",
+    "https://www.newyorklife.com/products/retirement/deferred-income-annuities"
+   ],
+   [
+    "All retirement options",
+    "https://www.newyorklife.com/products/retirement"
+   ],
+   [
+    "Wealth management Expertise and guidance to create your investment strategy and help you plan for future financial needs",
+    "https://www.newyorklife.com/products/advisory-services/wealth-management"
+   ],
+   [
+    "Estate planning Guidance to help identify potential needs and set you up with an estate plan that can protect your legacy",
+    "https://www.newyorklife.com/products/advisory-services/estate-planning"
+   ],
+   [
+    "Small business Insurance for employees, executives, or business owners, plus many other options to help a small business thrive",
+    "https://www.newyorklife.com/products/advisory-services/small-business-services"
+   ],
+   [
+    "All advisory services",
+    "https://www.newyorklife.com/products/advisory-services"
+   ],
+   [
+    "Life insurance",
+    "https://www.newyorklife.com/products/insurance/life-insurance"
+   ],
+   [
+    "Locate an agent near you Search by zip code, areas of expertise, community focus, and/or language(s) spoken",
+    "https://www.newyorklife.com/agents/find-an-agent/locator"
+   ],
+   [
+    "Let us connect you with someone Submit a request for an agent to contact you about your specific needs",
+    "https://www.newyorklife.com/leads-agents/contact-a-financial-specialist"
+   ],
+   [
+    "Why work with an agent?",
+    "https://www.newyorklife.com/agents"
+   ],
+   [
+    "Life insurance 101 Everything you need to know about finding the right type and amount of life insurance for you",
+    "https://www.newyorklife.com/resources/life-insurance-101"
+   ],
+   [
+    "Prepare for life Learn how our custom solutions can help you through many different phases of your life",
+    "https://www.newyorklife.com/resources/prepare-for-life"
+   ],
+   [
+    "Calculators and tools Get a better sense of your needs and goals to simplify the process of getting started",
+    "https://www.newyorklife.com/resources/financial-calculators"
+   ],
+   [
+    "Glossary Frequently used insurance terms, annuity definitions, and other financial terminology that you might encounter",
+    "https://www.newyorklife.com/resources/glossary"
+   ],
+   [
+    "All articles and insights",
+    "https://www.newyorklife.com/resources"
+   ],
+   [
+    "See how it works",
+    "https://www.newyorklife.com/financial-planning"
+   ],
+   [
+    "Our financial strength See why New York Life consistently earns the highest financial ratings",
+    "https://www.newyorklife.com/report-to-policy-owners"
+   ],
+   [
+    "Corporate responsibility We’re committed to doing what’s right for our customers and our communities",
+    "https://www.newyorklife.com/about/corporate-social-responsibility"
+   ],
+   [
+    "Game-changing partnerships We’re teaming up with sports leagues to create connection and opportunity",
+    "https://www.newyorklife.com/about/partnerships"
+   ],
+   [
+    "About New York Life",
+    "https://www.newyorklife.com/about"
+   ],
+   [
+    "Our purpose Making a difference at a local and national level through charitable giving",
+    "https://www.newyorklife.com/foundation"
+   ],
+   [
+    "Grants Financial support for bereavement, education, workplace, and local initiatives",
+    "https://www.newyorklife.com/foundation/grant-opportunities"
+   ],
+   [
+    "Resources Bereavement support and information for families, schools, and communities",
+    "https://www.newyorklife.com/foundation/bereavement-support"
+   ],
+   [
+    "Taking action See how our outreach has affected communities and young people across the country",
+    "https://www.newyorklife.com/foundation/taking-action"
+   ],
+   [
+    "New York Life Foundation overview",
+    "https://www.newyorklife.com/foundation"
+   ],
+   [
+    "Financial professional careers Increase your income potential while helping families protect their own financial futures",
+    "https://www.newyorklife.com/careers/financial-professionals"
+   ],
+   [
+    "Corporate careers Experience personal and professional growth at a purpose-driven company",
+    "https://www.newyorklife.com/careers/corporate"
+   ],
+   [
+    "Our culture See what it’s like to be part of our diverse and welcoming workplace",
+    "https://www.newyorklife.com/careers/our-culture"
+   ],
+   [
+    "All careers",
+    "https://www.newyorklife.com/careers"
+   ],
+   [
+    "Awards See why we’ve been recognized by many organizations as an industry leader",
+    "https://www.newyorklife.com/newsroom/featured-awards"
+   ],
+   [
+    "Press resources Press releases, media contacts, leadership bios, and news articles",
+    "https://www.newyorklife.com/newsroom/press-resources"
+   ],
+   [
+    "Newsroom home",
+    "https://www.newyorklife.com/newsroom"
+   ],
+   [
+    "See why",
+    "https://www.newyorklife.com/about/corporate-social-responsibility"
+   ],
+   [
+    "Contact Us",
+    "https://www.newyorklife.com/contact-us"
+   ],
+   [
+    "Claims",
+    "https://www.newyorklife.com/claims"
+   ],
+   [
+    "register now",
+    "https://www.mynyl.newyorklife.com/VSCRegWebApp/registration/full"
+   ],
+   [
+    "Trouble Logging In?",
+    "https://www.mynyl.newyorklife.com/VSCRegWebApp/passwordReset"
+   ],
+   [
+    "NYLIFE Securities",
+    "https://investor.wealthscape.com/NYLIFEsecurities/investor-index.html?login"
+   ],
+   [
+    "MainStay Mutual Funds",
+    "https://secureaccountview.com/BFWeb/clients/nylifunds/index"
+   ],
+   [
+    "Retirement Plan Services",
+    "https://www.newyorklifeinvestments.com/info/account"
+   ],
+   [
+    "Make a payment",
+    "https://www.guestpay.newyorklife.com/mynyl-guest-payments/"
+   ],
+   [
+    "Service forms",
+    "https://www.newyorklife.com/my-account/service-forms-selection"
+   ],
+   [
+    "Account services",
+    "https://www.newyorklife.com/resources/client-forms-and-resources/how-to-videos"
+   ],
+   [
+    "Download our app",
+    "http://www.mynyl.com/mobile"
+   ],
+   [
+    "Get Started",
+    "https://www.newyorklife.com/leads-agents/get-started-now"
+   ],
+   [
+    "Newsroom",
+    "https://www.newyorklife.com/newsroom"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "www.newyorklife.com",
+    "http://www.newyorklife.com/"
+   ],
+   [
+    "https://fortune.com/company/new-york-life-insurance/",
+    "https://fortune.com/company/new-york-life-insurance/"
+   ],
+   [
+    "Go back to our newsroom",
+    "https://www.newyorklife.com/newsroom"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+   ],
+   [
+    "Read more",
+    "https://www.newyorklife.com/newsroom/press-resources/press-releases"
+   ],
+   [
+    "Contact us",
+    "https://www.newyorklife.com/contact-us"
+   ],
+   [
+    "Connect with an agent",
+    "https://www.newyorklife.com/leads-agents/contact-a-financial-specialist"
+   ],
+   [
+    "Find an agent",
+    "https://www.newyorklife.com/agents/find-an-agent/locator"
+   ],
+   [
+    "How an agent can help",
+    "https://www.newyorklife.com/agents"
+   ],
+   [
+    "Agent directory",
+    "https://www.newyorklife.com/agents/find-an-agent"
+   ],
+   [
+    "Recruiter directory",
+    "https://www.newyorklife.com/careers/financial-professionals/find-a-recruiter"
+   ],
+   [
+    "General office directory",
+    "https://www.newyorklife.com/careers/our-offices"
+   ],
+   [
+    "Agent careers",
+    "https://www.newyorklife.com/careers/financial-professionals"
+   ],
+   [
+    "Corporate careers",
+    "https://www.newyorklife.com/careers/corporate"
+   ],
+   [
+    "Corporate governance",
+    "https://www.newyorklife.com/about/corporate-governance"
+   ],
+   [
+    "Corporate responsibility",
+    "https://www.newyorklife.com/about/corporate-social-responsibility"
+   ],
+   [
+    "Financial information",
+    "https://www.newyorklife.com/about/financial-information"
+   ],
+   [
+    "New York Life Foundation",
+    "https://www.newyorklife.com/foundation"
+   ],
+   [
+    "New York Life Ventures",
+    "https://www.nylventures.com"
+   ],
+   [
+    "Our financial strength",
+    "https://www.newyorklife.com/report-to-policy-owners"
+   ],
+   [
+    "Newsroom",
+    "https://www.newyorklife.com/newsroom"
+   ],
+   [
+    "Log in",
+    "https://www.mynyl.newyorklife.com/VSCRegWebApp/login"
+   ],
+   [
+    "Make a payment",
+    "https://www.guestpay.newyorklife.com/mynyl-guest-payments/"
+   ],
+   [
+    "Service forms",
+    "https://www.newyorklife.com/my-account/service-forms-selection"
+   ],
+   [
+    "Start a claim",
+    "https://www.newyorklife.com/claims"
+   ],
+   [
+    "Download our app",
+    "http://www.mynyl.com/mobile"
+   ],
+   [
+    "Insurance",
+    "https://www.newyorklife.com/products/insurance"
+   ],
+   [
+    "Life insurance",
+    "https://www.newyorklife.com/products/insurance/life-insurance"
+   ],
+   [
+    "Term life insurance",
+    "https://www.newyorklife.com/products/insurance/term-life"
+   ],
+   [
+    "Whole life insurance",
+    "https://www.newyorklife.com/products/insurance/whole-life"
+   ],
+   [
+    "Long-term care insurance",
+    "https://www.newyorklife.com/products/insurance/long-term-care-insurance"
+   ],
+   [
+    "Individual disability insurance",
+    "https://www.newyorklife.com/products/insurance/individual-disability-insurance"
+   ],
+   [
+    "Investments",
+    "https://www.newyorklife.com/products/investments"
+   ],
+   [
+    "Annuities",
+    "https://www.newyorklife.com/products/investments/annuities"
+   ],
+   [
+    "529 college savings plans",
+    "https://www.newyorklife.com/products/investments/college-savings-529-plans"
+   ],
+   [
+    "Wealth management",
+    "https://www.newyorklife.com/products/advisory-services/wealth-management"
+   ],
+   [
+    "Estate planning",
+    "https://www.newyorklife.com/products/advisory-services/estate-planning"
+   ],
+   [
+    "Small business",
+    "https://www.newyorklife.com/products/advisory-services/small-business-services"
+   ],
+   [
+    "Medium term notes",
+    "https://www.newyorklife.com/guaranteed-products/medium-term-notes"
+   ],
+   [
+    "Pension risk transfer",
+    "https://www.newyorklife.com/guaranteed-products/pension-risk-transfer"
+   ],
+   [
+    "Stable value investments",
+    "https://www.newyorklifeinvestments.com/investment-products/stable-value-funds"
+   ],
+   [
+    "Bank and corporate-owned life insurance",
+    "https://www.newyorklife.com/amn/institutional-life"
+   ],
+   [
+    "Group insurance solutions for employers",
+    "https://www.newyorklife.com/group-benefit-solutions/employers"
+   ],
+   [
+    "Group insurance solutions for associations",
+    "https://www.newyorklife.com/group-benefit-solutions/producers"
+   ],
+   [
+    "Investments",
+    "https://www.newyorklife.com/products/investments"
+   ],
+   [
+    "New York Life Investment Management",
+    "https://www.nylim.com"
+   ],
+   [
+    "New York Life Group Benefit Solutions",
+    "https://www.newyorklife.com/group-benefit-solutions"
+   ],
+   [
+    "New York Life Direct",
+    "https://www.nylaarp.com/"
+   ],
+   [
+    "Group Membership Association Division",
+    "https://www.newyorklife.com/groupmembership"
+   ],
+   [
+    "Institutional Retirement & Risk Solutions",
+    "https://www.newyorklife.com/guaranteed-products/institutional-retirement-and-risk-solutions"
+   ],
+   [
+    "Institutional Life",
+    "https://www.newyorklife.com/amn/institutional-life"
+   ],
+   [
+    "New York Life Seguros Monterrey",
+    "https://www.mnyl.com.mx/"
+   ],
+   [
+    "",
+    "https://twitter.com/NewYorkLife"
+   ],
+   [
+    "",
+    "https://www.facebook.com/newyorklife/"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/newyorklife"
+   ],
+   [
+    "",
+    "https://www.instagram.com/newyorklife/"
+   ],
+   [
+    "",
+    "https://www.youtube.com/user/newyorklife"
+   ],
+   [
+    "Terms of use",
+    "https://www.newyorklife.com/about/privacy/terms-of-use"
+   ],
+   [
+    "Privacy & other policies",
+    "https://www.newyorklife.com/about/privacy-policy"
+   ],
+   [
+    "Sitemap",
+    "https://www.newyorklife.com/sitemap"
+   ],
+   [
+    "",
+    "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025#bottom"
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "url": "https://www.newyorklife.com/assets/newsroom/docs/pdfs/corporate-communications-2026%20-corporate-fact%20-sheet.pdf",
+  "status": 404,
+  "final_url": "https://www.newyorklife.com/assets/newsroom/docs/pdfs/corporate-communications-2026%20-corporate-fact%20-sheet.pdf",
+  "content_type": "text/html;charset=utf-8",
+  "file": "06_corporate-communications-2026-20-corporate-fact-20-sheet.html",
+  "bytes": 732,
+  "sha256": "962c0a7a4dc4fe2f95516e42e4ce0df93bd460b642599dd29ad387ee9f5cc021",
+  "title": "404 Resource at '/content/dam/nyl/newsroom/docs/pdfs/corporate-communications-2026 -corporate-fact -sheet.pdf' not found: No resource found",
+  "links": []
+ },
+ {
+  "n": 7,
+  "url": "https://www.northwesternmutual.com/2025-annual-report/detailed-financial-results/",
+  "status": 200,
+  "final_url": "https://www.northwesternmutual.com/2025-annual-report/detailed-financial-results/",
+  "content_type": "text/html",
+  "file": "07_detailed-financial-results.html",
+  "bytes": 177346,
+  "sha256": "d2ce0bdcef4ae04efa73beee350d27f4475f1878f0c88e8e720fdef83fd359b8",
+  "title": "2025 Detailed Financial Results | Northwestern Mutual",
+  "links": [
+   [
+    "Skip to main content",
+    "https://www.northwesternmutual.com/2025-annual-report/detailed-financial-results/#main"
+   ],
+   [
+    "Northwestern Mutual",
+    "https://www.northwesternmutual.com/"
+   ],
+   [
+    "Home",
+    "https://www.northwesternmutual.com/"
+   ],
+   [
+    "About Us",
+    "https://www.northwesternmutual.com/who-we-are/"
+   ],
+   [
+    "About Us Overview",
+    "https://www.northwesternmutual.com/who-we-are/"
+   ],
+   [
+    "Working With an Advisor",
+    "https://www.northwesternmutual.com/financial-advisor/"
+   ],
+   [
+    "Our Financial Strength",
+    "https://www.northwesternmutual.com/financial-information/"
+   ],
+   [
+    "Sustainability and Impact",
+    "https://www.northwesternmutual.com/who-we-are/sustainability-impact/"
+   ],
+   [
+    "Financial Planning",
+    "https://www.northwesternmutual.com/financial-planning/"
+   ],
+   [
+    "Financial Planning Overview",
+    "https://www.northwesternmutual.com/financial-planning/"
+   ],
+   [
+    "Retirement Planning",
+    "https://www.northwesternmutual.com/retirement-planning/"
+   ],
+   [
+    "Retirement Planning Overview",
+    "https://www.northwesternmutual.com/retirement-planning/"
+   ],
+   [
+    "Retirement Calculator",
+    "https://www.northwesternmutual.com/retirement-planning/retirement-calculator/"
+   ],
+   [
+    "College Savings Plans",
+    "https://www.northwesternmutual.com/college-savings-plans/"
+   ],
+   [
+    "Private Wealth Management",
+    "https://www.northwesternmutual.com/private-wealth-management/"
+   ],
+   [
+    "Estate Planning",
+    "https://www.northwesternmutual.com/financial-planning/estate-planning/"
+   ],
+   [
+    "Long-Term Care",
+    "https://www.northwesternmutual.com/long-term-care-planning/"
+   ],
+   [
+    "Business Services",
+    "https://www.northwesternmutual.com/financial-planning/business-services/"
+   ],
+   [
+    "Insurance",
+    "https://www.northwesternmutual.com/insurance/"
+   ],
+   [
+    "Insurance Overview",
+    "https://www.northwesternmutual.com/insurance/"
+   ],
+   [
+    "Life Insurance",
+    "https://www.northwesternmutual.com/life-insurance/"
+   ],
+   [
+    "Life Insurance Overview",
+    "https://www.northwesternmutual.com/life-insurance/"
+   ],
+   [
+    "Whole Life Insurance",
+    "https://www.northwesternmutual.com/life-insurance/whole-life-insurance/"
+   ],
+   [
+    "Universal Life Insurance",
+    "https://www.northwesternmutual.com/life-insurance/universal-life-insurance/"
+   ],
+   [
+    "Variable Universal Life Insurance",
+    "https://www.northwesternmutual.com/life-insurance/variable-universal-life-insurance-vul/"
+   ],
+   [
+    "Term Life Insurance",
+    "https://www.northwesternmutual.com/life-insurance/term-life-insurance/"
+   ],
+   [
+    "Life Insurance Calculator",
+    "https://www.northwesternmutual.com/life-insurance/life-insurance-calculator/"
+   ],
+   [
+    "Disability Insurance",
+    "https://www.northwesternmutual.com/disability-insurance/"
+   ],
+   [
+    "Disability Insurance Overview",
+    "https://www.northwesternmutual.com/disability-insurance/"
+   ],
+   [
+    "Disability Insurance For Individuals",
+    "https://www.northwesternmutual.com/disability-insurance/"
+   ],
+   [
+    "Disability Insurance For Doctors and Dentists",
+    "https://www.northwesternmutual.com/disability-insurance/physicians-and-dentists-disability-insurance/"
+   ],
+   [
+    "Disability Insurance Calculator",
+    "https://www.northwesternmutual.com/disability-insurance/disability-insurance-calculator/"
+   ],
+   [
+    "Long-Term Care",
+    "https://www.northwesternmutual.com/long-term-care-planning/"
+   ],
+   [
+    "Income Annuities",
+    "https://www.northwesternmutual.com/annuities/"
+   ],
+   [
+    "Investments",
+    "https://www.northwesternmutual.com/investments/"
+   ],
+   [
+    "Investments Overview",
+    "https://www.northwesternmutual.com/investments/"
+   ],
+   [
+    "Brokerage Accounts & Services",
+    "https://www.northwesternmutual.com/investments/brokerage-accounts-services/"
+   ],
+   [
+    "Private Wealth Management",
+    "https://www.northwesternmutual.com/private-wealth-management/"
+   ],
+   [
+    "Investment Advisory Services",
+    "https://www.northwesternmutual.com/investments/investment-advisory-services/"
+   ],
+   [
+    "Fixed & Variable Annuities",
+    "https://www.northwesternmutual.com/investments/fixed-annuity-vs-variable-annuity/"
+   ],
+   [
+    "Market Commentary",
+    "https://www.northwesternmutual.com/life-and-money/market-commentary/"
+   ],
+   [
+    "Life & Money",
+    "https://www.northwesternmutual.com/life-and-money/"
+   ],
+   [
+    "Life & Money Overview",
+    "https://www.northwesternmutual.com/life-and-money/"
+   ],
+   [
+    "Educational Resources About Financial Planning",
+    "https://www.northwesternmutual.com/life-and-money/financial-planning/"
+   ],
+   [
+    "Educational Resources About Investing",
+    "https://www.northwesternmutual.com/life-and-money/investing/"
+   ],
+   [
+    "Educational Resources About Insurance",
+    "https://www.northwesternmutual.com/life-and-money/insurance/"
+   ],
+   [
+    "Educational Resources About Everyday Money",
+    "https://www.northwesternmutual.com/life-and-money/everyday-money/"
+   ],
+   [
+    "Educational Resources About Family & Work",
+    "https://www.northwesternmutual.com/life-and-money/family-and-work/"
+   ],
+   [
+    "Market Commentary",
+    "https://www.northwesternmutual.com/life-and-money/market-commentary/"
+   ],
+   [
+    "Podcast",
+    "https://www.northwesternmutual.com/podcast/"
+   ],
+   [
+    "Log in",
+    "https://login.northwesternmutual.com"
+   ],
+   [
+    "Claims",
+    "https://www.northwesternmutual.com/claims/"
+   ],
+   [
+    "Find a Financial Advisor",
+    "https://www.northwesternmutual.com/find-a-financial-advisor/"
+   ],
+   [
+    "Home",
+    "https://www.northwesternmutual.com/"
+   ],
+   [
+    "2025 Annual Report",
+    "https://www.northwesternmutual.com/2025-annual-report/"
+   ],
+   [
+    "Detailed Financial Results",
+    "https://www.northwesternmutual.com/2025-annual-report/detailed-financial-results/"
+   ],
+   [
+    "FINRA",
+    "https://www.finra.org/"
+   ],
+   [
+    "SIPC",
+    "https://www.sipc.org/"
+   ],
+   [
+    "Northwestern Mutual",
+    "https://www.northwesternmutual.com/"
+   ],
+   [
+    "About Us",
+    "https://www.northwesternmutual.com/who-we-are/"
+   ],
+   [
+    "Newsroom",
+    "https://news.northwesternmutual.com/"
+   ],
+   [
+    "Careers",
+    "https://www.northwesternmutual.com/careers/"
+   ],
+   [
+    "Information Protection",
+    "https://www.northwesternmutual.com/security-and-privacy/"
+   ],
+   [
+    "Business Services",
+    "https://www.northwesternmutual.com/financial-planning/business-services/"
+   ],
+   [
+    "Podcast",
+    "https://www.northwesternmutual.com/podcast/"
+   ],
+   [
+    "Contact Us",
+    "https://www.northwesternmutual.com/contact-us/"
+   ],
+   [
+    "FAQs",
+    "https://www.northwesternmutual.com/faq/"
+   ],
+   [
+    "Legal Notice",
+    "https://www.northwesternmutual.com/legal-information/"
+   ],
+   [
+    "Sitemap",
+    "https://www.northwesternmutual.com/sitemap/"
+   ],
+   [
+    "Privacy Notices",
+    "https://www.northwesternmutual.com/privacy-notices/"
+   ],
+   [
+    "",
+    "https://apps.apple.com/us/app/northwestern-mutual/id1132579006"
+   ],
+   [
+    "",
+    "https://play.google.com/store/apps/details?id=com.nm.nm"
+   ],
+   [
+    "Northwestern Mutual on LinkedIn",
+    "https://www.linkedin.com/company/northwestern-mutual/"
+   ],
+   [
+    "Northwestern Mutual on Facebook",
+    "https://www.facebook.com/northwesternmutual/"
+   ],
+   [
+    "Northwestern Mutual on Instagram",
+    "https://instagram.com/northwesternmutual/"
+   ],
+   [
+    "Northwestern Mutual on YouTube",
+    "https://www.youtube.com/northwesternmutual/"
+   ],
+   [
+    "Find an Advisor",
+    "https://www.northwesternmutual.com/find-a-financial-advisor/"
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "url": "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx",
+  "status": 200,
+  "final_url": "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx",
+  "content_type": "text/html; charset=utf-8",
+  "file": "08_massmutual-posts-record-2025-earnings-boosts-dividend-567124.html",
+  "bytes": 97144,
+  "sha256": "38a505bee84e778ae059ed820fbe07d72b632f051a748b7d14aaf1635afc0325",
+  "title": "MassMutual posts record 2025 earnings, boosts dividend | Insurance Business",
+  "links": [
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/"
+   ],
+   [
+    "News",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/"
+   ],
+   [
+    "Insurance News",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/"
+   ],
+   [
+    "Industry News",
+    "https://www.insurancebusinessmag.com/us/news/industry-news/"
+   ],
+   [
+    "Columns",
+    "https://www.insurancebusinessmag.com/us/news/columns/"
+   ],
+   [
+    "Diversity & Inclusion",
+    "https://www.insurancebusinessmag.com/us/news/diversity-inclusion/"
+   ],
+   [
+    "Mergers & Acquisitions",
+    "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/"
+   ],
+   [
+    "Legal Advisory Board",
+    "https://www.insurancebusinessmag.com/us/news/legal-advisory-board/"
+   ],
+   [
+    "Reinsurance",
+    "https://www.insurancebusinessmag.com/reinsurance/"
+   ],
+   [
+    "Risk Management",
+    "https://www.insurancebusinessmag.com/us/news/risk-management/"
+   ],
+   [
+    "TV",
+    "https://www.insurancebusinessmag.com/us/tv/"
+   ],
+   [
+    "Group Benefits",
+    "https://www.insurancebusinessmag.com/us/benefits/"
+   ],
+   [
+    "Digital Transformation",
+    "https://www.insurancebusinessmag.com/us/news/technology/"
+   ],
+   [
+    "E&S",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "Resources",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+   ],
+   [
+    "Annual Guides",
+    "https://www.insurancebusinessmag.com/us/annual-guides/"
+   ],
+   [
+    "Business Strategy",
+    "https://www.insurancebusinessmag.com/us/business-strategy/"
+   ],
+   [
+    "Data Hub",
+    "https://www.insurancebusinessmag.com/us/data-hub/"
+   ],
+   [
+    "E-mag",
+    "https://www.insurancebusinessmag.com/us/e-magazines/"
+   ],
+   [
+    "Events",
+    "https://www.insurancebusinessmag.com/us/events/"
+   ],
+   [
+    "Guides",
+    "https://www.insurancebusinessmag.com/us/guides/"
+   ],
+   [
+    "IB Talk",
+    "https://www.insurancebusinessmag.com/us/ib-talk/"
+   ],
+   [
+    "Industry Reports",
+    "https://www.insurancebusinessmag.com/us/industry-reports/"
+   ],
+   [
+    "Insurance Companies",
+    "https://www.insurancebusinessmag.com/us/companies/"
+   ],
+   [
+    "Leaders Network",
+    "https://www.insurancebusinessmag.com/us/leaders-network/"
+   ],
+   [
+    "Risk, Compliance & Legal",
+    "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/"
+   ],
+   [
+    "Opinion",
+    "https://www.insurancebusinessmag.com/us/opinion/"
+   ],
+   [
+    "Premium Content",
+    "https://www.insurancebusinessmag.com/us/premium/"
+   ],
+   [
+    "The KM Reserve",
+    "https://www.insurancebusinessmag.com/us/the-km-reserve/"
+   ],
+   [
+    "Webinars",
+    "https://www.insurancebusinessmag.com/us/webinars/"
+   ],
+   [
+    "White papers",
+    "https://www.insurancebusinessmag.com/us/white-papers/"
+   ],
+   [
+    "Best In Insurance",
+    "https://www.insurancebusinessmag.com/us/best-insurance/"
+   ],
+   [
+    "Specialty",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+   ],
+   [
+    "Cannabis",
+    "https://www.insurancebusinessmag.com/us/news/cannabis/"
+   ],
+   [
+    "Catastrophe & Flood",
+    "https://www.insurancebusinessmag.com/us/news/catastrophe/"
+   ],
+   [
+    "Claims",
+    "https://www.insurancebusinessmag.com/us/news/claims/"
+   ],
+   [
+    "Construction & Engineering",
+    "https://www.insurancebusinessmag.com/us/news/construction/"
+   ],
+   [
+    "Cyber",
+    "https://www.insurancebusinessmag.com/us/news/cyber/"
+   ],
+   [
+    "Digital Transformation",
+    "https://www.insurancebusinessmag.com/us/news/technology/"
+   ],
+   [
+    "Environmental",
+    "https://www.insurancebusinessmag.com/us/news/environmental/"
+   ],
+   [
+    "E&S",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "Hospitality",
+    "https://www.insurancebusinessmag.com/us/news/hospitality/"
+   ],
+   [
+    "Life & Health",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/"
+   ],
+   [
+    "Marine",
+    "https://www.insurancebusinessmag.com/us/news/marine/"
+   ],
+   [
+    "Motor & Fleet",
+    "https://www.insurancebusinessmag.com/us/news/auto-motor/"
+   ],
+   [
+    "Non-Profits & Charities",
+    "https://www.insurancebusinessmag.com/us/news/non-profits/"
+   ],
+   [
+    "Professional Risks",
+    "https://www.insurancebusinessmag.com/us/news/professional-liability/"
+   ],
+   [
+    "Programs",
+    "https://www.insurancebusinessmag.com/us/news/programs/"
+   ],
+   [
+    "Property",
+    "https://www.insurancebusinessmag.com/us/news/property/"
+   ],
+   [
+    "SME",
+    "https://www.insurancebusinessmag.com/us/news/sme/"
+   ],
+   [
+    "Travel",
+    "https://www.insurancebusinessmag.com/us/news/travel/"
+   ],
+   [
+    "Workers Comp",
+    "https://www.insurancebusinessmag.com/us/news/workers-comp/"
+   ],
+   [
+    "Contact Us",
+    "https://www.insurancebusinessmag.com/us/contact-us/"
+   ],
+   [
+    "Contact Us",
+    "https://www.insurancebusinessmag.com/us/contact-us/"
+   ],
+   [
+    "E-newsletter",
+    "https://www.insurancebusinessmag.com/us/newsletter/"
+   ],
+   [
+    "Authors",
+    "https://www.insurancebusinessmag.com/us/authors/"
+   ],
+   [
+    "Regular Contributors",
+    "https://www.insurancebusinessmag.com/us/regular-contributors/"
+   ],
+   [
+    "Advertise",
+    "https://info.insurancebusinessmag.com/media-kit-ib-us-2026/p/1"
+   ],
+   [
+    "News",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/"
+   ],
+   [
+    "Insurance News",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/"
+   ],
+   [
+    "Industry News",
+    "https://www.insurancebusinessmag.com/us/news/industry-news/"
+   ],
+   [
+    "Columns",
+    "https://www.insurancebusinessmag.com/us/news/columns/"
+   ],
+   [
+    "Diversity & Inclusion",
+    "https://www.insurancebusinessmag.com/us/news/diversity-inclusion/"
+   ],
+   [
+    "Mergers & Acquisitions",
+    "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/"
+   ],
+   [
+    "Legal Advisory Board",
+    "https://www.insurancebusinessmag.com/us/news/legal-advisory-board/"
+   ],
+   [
+    "Reinsurance",
+    "https://www.insurancebusinessmag.com/reinsurance/"
+   ],
+   [
+    "Risk Management",
+    "https://www.insurancebusinessmag.com/us/news/risk-management/"
+   ],
+   [
+    "TV",
+    "https://www.insurancebusinessmag.com/us/tv/"
+   ],
+   [
+    "Group Benefits",
+    "https://www.insurancebusinessmag.com/us/benefits/"
+   ],
+   [
+    "Digital Transformation",
+    "https://www.insurancebusinessmag.com/us/news/technology/"
+   ],
+   [
+    "E&S",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "Resources",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+   ],
+   [
+    "Annual Guides",
+    "https://www.insurancebusinessmag.com/us/annual-guides/"
+   ],
+   [
+    "Business Strategy",
+    "https://www.insurancebusinessmag.com/us/business-strategy/"
+   ],
+   [
+    "Data Hub",
+    "https://www.insurancebusinessmag.com/us/data-hub/"
+   ],
+   [
+    "E-mag",
+    "https://www.insurancebusinessmag.com/us/e-magazines/"
+   ],
+   [
+    "Events",
+    "https://www.insurancebusinessmag.com/us/events/"
+   ],
+   [
+    "Guides",
+    "https://www.insurancebusinessmag.com/us/guides/"
+   ],
+   [
+    "IB Talk",
+    "https://www.insurancebusinessmag.com/us/ib-talk/"
+   ],
+   [
+    "Industry Reports",
+    "https://www.insurancebusinessmag.com/us/industry-reports/"
+   ],
+   [
+    "Insurance Companies",
+    "https://www.insurancebusinessmag.com/us/companies/"
+   ],
+   [
+    "Leaders Network",
+    "https://www.insurancebusinessmag.com/us/leaders-network/"
+   ],
+   [
+    "Risk, Compliance & Legal",
+    "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/"
+   ],
+   [
+    "Opinion",
+    "https://www.insurancebusinessmag.com/us/opinion/"
+   ],
+   [
+    "Premium Content",
+    "https://www.insurancebusinessmag.com/us/premium/"
+   ],
+   [
+    "The KM Reserve",
+    "https://www.insurancebusinessmag.com/us/the-km-reserve/"
+   ],
+   [
+    "Webinars",
+    "https://www.insurancebusinessmag.com/us/webinars/"
+   ],
+   [
+    "White papers",
+    "https://www.insurancebusinessmag.com/us/white-papers/"
+   ],
+   [
+    "Best In Insurance",
+    "https://www.insurancebusinessmag.com/us/best-insurance/"
+   ],
+   [
+    "Specialty",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+   ],
+   [
+    "Cannabis",
+    "https://www.insurancebusinessmag.com/us/news/cannabis/"
+   ],
+   [
+    "Catastrophe & Flood",
+    "https://www.insurancebusinessmag.com/us/news/catastrophe/"
+   ],
+   [
+    "Claims",
+    "https://www.insurancebusinessmag.com/us/news/claims/"
+   ],
+   [
+    "Construction & Engineering",
+    "https://www.insurancebusinessmag.com/us/news/construction/"
+   ],
+   [
+    "Cyber",
+    "https://www.insurancebusinessmag.com/us/news/cyber/"
+   ],
+   [
+    "Digital Transformation",
+    "https://www.insurancebusinessmag.com/us/news/technology/"
+   ],
+   [
+    "Environmental",
+    "https://www.insurancebusinessmag.com/us/news/environmental/"
+   ],
+   [
+    "E&S",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "Hospitality",
+    "https://www.insurancebusinessmag.com/us/news/hospitality/"
+   ],
+   [
+    "Life & Health",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/"
+   ],
+   [
+    "Marine",
+    "https://www.insurancebusinessmag.com/us/news/marine/"
+   ],
+   [
+    "Motor & Fleet",
+    "https://www.insurancebusinessmag.com/us/news/auto-motor/"
+   ],
+   [
+    "Non-Profits & Charities",
+    "https://www.insurancebusinessmag.com/us/news/non-profits/"
+   ],
+   [
+    "Professional Risks",
+    "https://www.insurancebusinessmag.com/us/news/professional-liability/"
+   ],
+   [
+    "Programs",
+    "https://www.insurancebusinessmag.com/us/news/programs/"
+   ],
+   [
+    "Property",
+    "https://www.insurancebusinessmag.com/us/news/property/"
+   ],
+   [
+    "SME",
+    "https://www.insurancebusinessmag.com/us/news/sme/"
+   ],
+   [
+    "Travel",
+    "https://www.insurancebusinessmag.com/us/news/travel/"
+   ],
+   [
+    "Workers Comp",
+    "https://www.insurancebusinessmag.com/us/news/workers-comp/"
+   ],
+   [
+    "Contact Us",
+    "https://www.insurancebusinessmag.com/us/contact-us/"
+   ],
+   [
+    "Contact Us",
+    "https://www.insurancebusinessmag.com/us/contact-us/"
+   ],
+   [
+    "E-newsletter",
+    "https://www.insurancebusinessmag.com/us/newsletter/"
+   ],
+   [
+    "Authors",
+    "https://www.insurancebusinessmag.com/us/authors/"
+   ],
+   [
+    "Regular Contributors",
+    "https://www.insurancebusinessmag.com/us/regular-contributors/"
+   ],
+   [
+    "Advertise",
+    "https://info.insurancebusinessmag.com/media-kit-ib-us-2026/p/1"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/"
+   ],
+   [
+    "Life & Health",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/"
+   ],
+   [
+    "LIFE & HEALTH",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/"
+   ],
+   [
+    "Josh Recamara",
+    "https://www.insurancebusinessmag.com/us/authors/josh-recamara/"
+   ],
+   [
+    "MS&AD to acquire 18% stake in Barings from MassMutual for $1.44 billion",
+    "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/msandad-to-acquire-18-stake-in-barings-from-massmutual-for-1-44-billion-556843.aspx"
+   ],
+   [
+    "MassMutual to reintegrate Haven Technologies, cut 65 jobs",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/massmutual-to-reintegrate-haven-technologies-cut-65-jobs-511570.aspx"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/as-retail-brokers-start-to-specialize-wholesalers-are-told-to-go-a-mile-deep-601915.aspx"
+   ],
+   [
+    "As retail brokers start to specialize, wholesalers are told to go \"a mile deep\"",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/as-retail-brokers-start-to-specialize-wholesalers-are-told-to-go-a-mile-deep-601915.aspx"
+   ],
+   [
+    "Excess and Surplus",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/happy-holidays-from-insurance-business-america-with-our-thanks-601913.aspx"
+   ],
+   [
+    "Happy holidays from Insurance Business America, with our thanks",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/happy-holidays-from-insurance-business-america-with-our-thanks-601913.aspx"
+   ],
+   [
+    "Insurance News",
+    "https://www.insurancebusinessmag.com/us/news/breaking-news/"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/property-rates-are-falling-and-brokers-are-still-selling-parametric-601912.aspx"
+   ],
+   [
+    "Property rates are falling, and brokers are still selling parametric",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/property-rates-are-falling-and-brokers-are-still-selling-parametric-601912.aspx"
+   ],
+   [
+    "Excess and Surplus",
+    "https://www.insurancebusinessmag.com/us/news/excess-surplus/"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/news/professional-liability/independent-agents-missing-from-agentic-ai-table-warns-agency-founder-601911.aspx"
+   ],
+   [
+    "Independent agents missing from agentic AI table, warns agency founder",
+    "https://www.insurancebusinessmag.com/us/news/professional-liability/independent-agents-missing-from-agentic-ai-table-warns-agency-founder-601911.aspx"
+   ],
+   [
+    "Professional Risks",
+    "https://www.insurancebusinessmag.com/us/news/professional-liability/"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/news/claims/icw-group-claims-chief-built-the-team-before-newline-claims-arrived-601910.aspx"
+   ],
+   [
+    "ICW Group claims chief built the team before new-line claims arrived",
+    "https://www.insurancebusinessmag.com/us/news/claims/icw-group-claims-chief-built-the-team-before-newline-claims-arrived-601910.aspx"
+   ],
+   [
+    "Claims",
+    "https://www.insurancebusinessmag.com/us/news/claims/"
+   ],
+   [
+    "",
+    "https://www.insurancebusinessmag.com/us/"
+   ],
+   [
+    "",
+    "https://www.facebook.com/insuranceBusinessAmerica"
+   ],
+   [
+    "",
+    "https://x.com/InsuranceBizUS"
+   ],
+   [
+    "",
+    "https://www.linkedin.com/company/insurance-business-us/"
+   ],
+   [
+    "People",
+    "https://www.insurancebusinessmag.com/us/tools/people/"
+   ],
+   [
+    "Glossary",
+    "https://www.insurancebusinessmag.com/us/glossary/"
+   ],
+   [
+    "Terms & conditions",
+    "https://www.keymedia.com/terms-and-conditions"
+   ],
+   [
+    "Privacy policy",
+    "https://www.insurancebusinessmag.com/us/privacy-policy/"
+   ],
+   [
+    "Cookie policy",
+    "https://www.insurancebusinessmag.com/us/cookie-policy/"
+   ],
+   [
+    "Your Privacy Choices",
+    "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+   ],
+   [
+    "Conditions of Use",
+    "https://www.insurancebusinessmag.com/us/conditions-of-use/"
+   ],
+   [
+    "About us",
+    "https://www.insurancebusinessmag.com/us/about-us/"
+   ],
+   [
+    "Contact us",
+    "https://www.insurancebusinessmag.com/us/contact-us/"
+   ],
+   [
+    "Sitemap",
+    "https://www.insurancebusinessmag.com/us/sitemap/"
+   ],
+   [
+    "Rss",
+    "https://www.insurancebusinessmag.com/us/rss/"
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "url": "https://www.discovery.co.za/assets/discoverycoza/corporate/investor-relations/2026/annual-results-double-page.pdf",
+  "status": 200,
+  "final_url": "https://www.discovery.co.za/assets/discoverycoza/corporate/investor-relations/2026/annual-results-double-page.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "09_annual-results-double-page.pdf",
+  "bytes": 4049662,
+  "sha256": "a991e6484b5825d004b0c323d5a4c65a4111e7f978b80fc5efa76bab8ebe3264"
+ },
+ {
+  "n": 10,
+  "url": "https://quartr.com/events/discovery-limited-dsy-h2-2026_F9adCIok",
+  "status": 200,
+  "final_url": "https://quartr.com/events/discovery-limited-dsy-h2-2026_F9adCIok",
+  "content_type": "text/html; charset=utf-8",
+  "file": "10_discovery-limited-dsy-h2-2026_F9adCIok.html",
+  "bytes": 171100,
+  "sha256": "e6369b2c43011302f12f1cc167a895e86d41be7c16e21b8e222e7fc25edecd56",
+  "title": "Discovery (DSY) H2 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Discovery",
+    "https://quartr.com/companies/discovery-limited_15887"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "DSY CMD 2026 Higher cash conversion and Superbank targets anchor sustained growth.",
+    "https://quartr.com/events/discovery-limited-dsy-cmd-2026_F9adSZBc"
+   ],
+   [
+    "DSY H2 2025 29% profit growth, ZAR 15.2bn operating profit, and 76.7% cash conversion highlight strong results.",
+    "https://quartr.com/events/discovery-limited-dsy-h2-2025_F9adnAYE"
+   ],
+   [
+    "DSY H2 2024 Normalized operating profit up 17% and new business up 18%, with strong growth across segments.",
+    "https://quartr.com/events/discovery-limited-dsy-h2-2024_F9adqFeZ"
+   ],
+   [
+    "DSY CMD 2024 Aiming for 15%-20% annual growth, scaling Vitality and Discovery Bank with global data-driven partnerships.",
+    "https://quartr.com/events/discovery-limited-dsy-cmd-2024_F9adnkZ9"
+   ],
+   [
+    "DSY H1 2026 Normalised operating profit up 24%, headline earnings up 29%, and interim dividend up 28%.",
+    "https://quartr.com/events/discovery-limited-dsy-h1-2026_F9adnK10"
+   ],
+   [
+    "DSY H1 2026 TU Profit and earnings surged, with strong segment growth and new business momentum.",
+    "https://quartr.com/events/discovery-limited-dsy-h1-2026-tu_F9adCZk9"
+   ],
+   [
+    "DSY AGM 2024 Strong financial results, board diversity gains, and all resolutions approved at the AGM.",
+    "https://quartr.com/events/discovery-limited-dsy-agm-2024_F9adnkva"
+   ],
+   [
+    "DSY H1 2025 27% operating profit growth, 34% higher headline earnings, and strong cash generation.",
+    "https://quartr.com/events/discovery-limited-dsy-h1-2025_F9adqjEF"
+   ],
+   [
+    "DSY AGM 2025 All resolutions passed, profit up 29%, and board diversity targets exceeded.",
+    "https://quartr.com/events/discovery-limited-dsy-agm-2025_F9adn2XZ"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ }
+]
