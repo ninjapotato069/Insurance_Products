@@ -1,13 +1,13 @@
 {
- "name": "Life Insurance Benchmark (India)",
+ "name": "Life Insurance Benchmark",
  "short_name": "Life Benchmark",
- "description": "Every Indian life insurer in one league: department grades, missions, head-to-head duels, badges, products, claims, ownership, strategy and news. Refreshed daily.",
+ "description": "Indian and international life insurers on the same measures: growth, new business value, returns, capital, cost, customers, valuation and quarterly results. Refreshed daily.",
  "start_url": "./#home",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#eef1f8",
- "theme_color": "#0d1a45",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "icons/icon-192.png",
@@ -30,20 +30,20 @@
  ],
  "shortcuts": [
   {
-   "name": "Home",
+   "name": "Position",
    "url": "./#home"
   },
   {
-   "name": "League table",
-   "url": "./#benchmark"
+   "name": "Scoreboard",
+   "url": "./#score"
   },
   {
-   "name": "Duel",
-   "url": "./#duel"
+   "name": "Compare",
+   "url": "./#grid"
   },
   {
-   "name": "News",
-   "url": "./#news"
+   "name": "Results",
+   "url": "./#results"
   }
  ]
 }

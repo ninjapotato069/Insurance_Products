@@ -1176,10 +1176,11 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116B056V02",
-  "title": "116B056V02 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life Family Protect Rider: version 02 on sale",
+  "details": "Official on-sale list shows 116B056V02 in place of V01",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-25"
  },
  {
   "id": "2026-12-21-bajaj-new_version-116L196V06",
@@ -1187,10 +1188,11 @@
   "company_id": "bajaj",
   "type": "new_version",
   "uin": "116L196V06",
-  "title": "116L196V06 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Bajaj Life Fortune Gain II: version 06 on sale",
+  "details": "Official on-sale list shows 116L196V06 in place of V05",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-25"
  },
  {
   "id": "2026-12-21-bajaj-missing_uin-116B056V01",
@@ -1199,9 +1201,10 @@
   "type": "missing_uin",
   "uin": "116B056V01",
   "title": "Bajaj Life Family Protect Rider is no longer on the product list",
-  "details": "Possible withdrawal or new version; needs confirmation.",
+  "details": "Replaced by 116B056V02 on the official on-sale list",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-25"
  },
  {
   "id": "2026-12-21-bajaj-missing_uin-116L196V05",
@@ -1210,8 +1213,9 @@
   "type": "missing_uin",
   "uin": "116L196V05",
   "title": "Bajaj Life Fortune Gain II is no longer on the product list",
-  "details": "Possible withdrawal or new version; needs confirmation.",
+  "details": "Replaced by 116L196V06 on the official on-sale list",
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-25"
  }
 ]

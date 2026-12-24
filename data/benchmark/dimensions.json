@@ -1,0 +1,2838 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "title": "Life insurance benchmark: dimensions and measures",
+ "tiers": {
+  "A": "Same formula. This project applies one calculation to every insurer's statements and share price.",
+  "B": "Company figure. The insurer's own published number for the same concept.",
+  "C": "Not scored. Depends on home-market rules or accounting, shown for reference.",
+  "I": "India only. IRDAI and public-disclosure data with no comparable international source."
+ },
+ "dims": [
+  {
+   "id": "growth",
+   "name": "Growth",
+   "q": "Is the business getting bigger in real terms, and is profit growing with it?",
+   "scored": true
+  },
+  {
+   "id": "value",
+   "name": "New business value",
+   "q": "How much value does each year of new sales add, and what does the existing book earn?",
+   "scored": true
+  },
+  {
+   "id": "returns",
+   "name": "Profit and returns",
+   "q": "What does the insurer earn on shareholders' money, and by how much does it beat a local government bond?",
+   "scored": true
+  },
+  {
+   "id": "capital",
+   "name": "Capital and solvency",
+   "q": "How much cushion stands behind the promises?",
+   "scored": true
+  },
+  {
+   "id": "efficiency",
+   "name": "Cost and productivity",
+   "q": "What does it cost to run the business, and how much does each employee carry?",
+   "scored": true
+  },
+  {
+   "id": "distribution",
+   "name": "Distribution and reach",
+   "q": "Who sells the policies, where, and how productively?",
+   "scored": true
+  },
+  {
+   "id": "customer",
+   "name": "Customers and claims",
+   "q": "Do customers stay, get paid and stay satisfied?",
+   "scored": true
+  },
+  {
+   "id": "product",
+   "name": "Products and mix",
+   "q": "What is on the shelf and what actually sells?",
+   "scored": true
+  },
+  {
+   "id": "investments",
+   "name": "Investments",
+   "q": "What backs the liabilities and what does it yield?",
+   "scored": true
+  },
+  {
+   "id": "market",
+   "name": "Market value",
+   "q": "What do investors pay for the business and what have they earned?",
+   "scored": true
+  },
+  {
+   "id": "digital",
+   "name": "Digital and operations",
+   "q": "How well do the website, app and servicing channels work?",
+   "scored": true
+  },
+  {
+   "id": "people",
+   "name": "People and governance",
+   "q": "How large and stable is the workforce, and how is the company governed?",
+   "scored": true
+  },
+  {
+   "id": "scale",
+   "name": "Scale",
+   "q": "How big is it? Shown for context; size is not scored.",
+   "scored": false
+  }
+ ],
+ "world": [
+  {
+   "id": "w_mcap",
+   "name": "Market value",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Share price times shares outstanding, in US dollars.",
+   "sc": ""
+  },
+  {
+   "id": "w_assets",
+   "name": "Total assets",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Balance-sheet total at the last financial year end, in US dollars at that day's rate. Indian insurers without a listing: balance-sheet total from form L-3, or assets under management where that is all there is.",
+   "sc": ""
+  },
+  {
+   "id": "w_equity",
+   "name": "Shareholders' equity",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Common shareholders' equity (net worth) at the last financial year end, in US dollars. For US mutuals: statutory surplus.",
+   "sc": ""
+  },
+  {
+   "id": "w_ni",
+   "name": "Net profit, 12 months",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Profit attributable to common shareholders over the latest twelve months reported, in US dollars at average rates.",
+   "sc": ""
+  },
+  {
+   "id": "w_op",
+   "name": "Operating profit after tax",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Operating, core, underlying or adjusted profit after tax, as each group defines it. Groups with general insurance or banks report it for the whole group.",
+   "sc": ""
+  },
+  {
+   "id": "w_rev",
+   "name": "Total revenue",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "C",
+   "scope": "world",
+   "def": "Total expenses plus pre-tax profit. Accounting rules decide what counts: insurers on IFRS 17 leave out savings premiums that Indian and US rules include, so this is shown but not scored.",
+   "sc": ""
+  },
+  {
+   "id": "w_nbv",
+   "name": "Value of new business",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Present value of future profits from policies sold in the year (VNB, NBV or VONB), in US dollars.",
+   "sc": ""
+  },
+  {
+   "id": "w_ape",
+   "name": "Annualised new premium",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Regular first-year premium plus 10% of single premium (APE or ANP), in US dollars.",
+   "sc": ""
+  },
+  {
+   "id": "w_ev",
+   "name": "Embedded value",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Net worth plus the value of policies already in force, as published, in US dollars.",
+   "sc": ""
+  },
+  {
+   "id": "w_csm",
+   "name": "Contractual service margin",
+   "dim": "scale",
+   "unit": "usdm",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Unearned profit on in-force policies under IFRS 17. Indian insurers start reporting it when Ind AS 117 applies.",
+   "sc": ""
+  },
+  {
+   "id": "w_emp",
+   "name": "Employees",
+   "dim": "people",
+   "unit": "count",
+   "better": "none",
+   "tier": "B",
+   "scope": "world",
+   "def": "Headcount in the latest annual report or, for Indian insurers, form L-45.",
+   "sc": ""
+  },
+  {
+   "id": "w_assets_rg",
+   "name": "Real asset growth, 3 years",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Yearly growth in total assets over three years after home-market inflation. Taking inflation out puts a 12% grower in India and a 5% grower in Japan on the same scale.",
+   "sc": "b"
+  },
+  {
+   "id": "w_assets_g",
+   "name": "Asset growth, 3 years",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Yearly growth in total assets over three years, in the insurer's own currency.",
+   "sc": ""
+  },
+  {
+   "id": "w_ni_g",
+   "name": "Net profit growth, last year",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Change in net profit over the last financial year, own currency.",
+   "sc": "b"
+  },
+  {
+   "id": "w_ni_g3",
+   "name": "Net profit growth, 3 years",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Yearly growth in net profit over three financial years, own currency. Needs a profit in both end years.",
+   "sc": "b"
+  },
+  {
+   "id": "w_ni_q",
+   "name": "Net profit growth, latest quarter",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit in the latest reported quarter against the same quarter a year earlier, own currency. Indian insurers: April to September against the same half last year where the quarter is not available. One quarter can swing on market moves, so this is shown and not scored.",
+   "sc": ""
+  },
+  {
+   "id": "w_op_g",
+   "name": "Operating profit growth",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Growth in the insurer's own operating profit measure in the last financial year.",
+   "sc": "b"
+  },
+  {
+   "id": "w_nbv_m",
+   "name": "New business margin",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Value of new business as a share of annualised new premium. Insurers that publish it only on present value of premiums are listed separately.",
+   "sc": "b"
+  },
+  {
+   "id": "w_nbv_g",
+   "name": "New business value growth",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Growth in value of new business in the last financial year, at constant exchange rates where published.",
+   "sc": "b"
+  },
+  {
+   "id": "w_nbv_ytd",
+   "name": "New business value growth, latest",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Growth in value of new business (Korean insurers: new business CSM) in the year to date: nine months or first half of 2026, or H1 FY2026-27 in India.",
+   "sc": "b"
+  },
+  {
+   "id": "w_roev",
+   "name": "Return on embedded value",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Operating return on embedded value, as published.",
+   "sc": "b"
+  },
+  {
+   "id": "w_ev_g",
+   "name": "Embedded value growth",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Change in embedded value over the last financial year, own currency, after dividends.",
+   "sc": "b"
+  },
+  {
+   "id": "w_nbv_ev",
+   "name": "New business engine",
+   "dim": "value",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Value of new business divided by opening embedded value: how fast new sales alone would grow the book.",
+   "sc": "b"
+  },
+  {
+   "id": "w_nbv_mpv",
+   "name": "Margin on present value of premiums",
+   "dim": "value",
+   "unit": "pct",
+   "better": "none",
+   "tier": "B",
+   "scope": "world",
+   "def": "New business margin measured against the present value of all future premiums. Always much lower than the annualised-premium margin; do not mix the two.",
+   "sc": ""
+  },
+  {
+   "id": "w_roe_ttm",
+   "name": "Return on equity",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit over the latest twelve months divided by average shareholders' equity. The last financial year is used where nothing newer is published.",
+   "sc": "i"
+  },
+  {
+   "id": "w_roe",
+   "name": "Return on equity, last financial year",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit divided by average shareholders' equity in the last financial year.",
+   "sc": ""
+  },
+  {
+   "id": "w_spread",
+   "name": "Return over government bond",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Return on equity over the latest twelve months minus the 10-year government yield in the reporting currency. This is what allows a fair comparison between countries with very different interest rates.",
+   "sc": "w"
+  },
+  {
+   "id": "w_op_roe",
+   "name": "Operating return on equity",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Return on equity on the insurer's own operating, core or adjusted basis.",
+   "sc": "b"
+  },
+  {
+   "id": "w_roa",
+   "name": "Return on assets",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit divided by average total assets.",
+   "sc": "b"
+  },
+  {
+   "id": "w_roe_min",
+   "name": "Weakest year of the last three, return on equity",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Lowest return on equity in the last three financial years: a simple test of steadiness.",
+   "sc": "b"
+  },
+  {
+   "id": "w_npm",
+   "name": "Profit margin",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "none",
+   "tier": "C",
+   "scope": "world",
+   "def": "Net profit as a share of revenue. First step of the return on equity chain; depends on accounting rules.",
+   "sc": ""
+  },
+  {
+   "id": "w_turn",
+   "name": "Revenue to assets",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "none",
+   "tier": "C",
+   "scope": "world",
+   "def": "Revenue divided by average assets. Second step of the chain.",
+   "sc": ""
+  },
+  {
+   "id": "w_lev",
+   "name": "Assets to equity",
+   "dim": "returns",
+   "unit": "x",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Average assets divided by average equity. Third step of the chain.",
+   "sc": ""
+  },
+  {
+   "id": "w_eqa",
+   "name": "Equity to assets",
+   "dim": "capital",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Shareholders' equity as a share of total assets.",
+   "sc": "b"
+  },
+  {
+   "id": "w_debt",
+   "name": "Debt to capital",
+   "dim": "capital",
+   "unit": "pct",
+   "better": "low",
+   "tier": "A",
+   "scope": "world",
+   "def": "Borrowings divided by borrowings plus equity.",
+   "sc": "b"
+  },
+  {
+   "id": "w_cover",
+   "name": "Solvency cover",
+   "dim": "capital",
+   "unit": "x",
+   "better": "none",
+   "tier": "C",
+   "scope": "world",
+   "def": "Published solvency ratio divided by the level at which the regulator intervenes: 150% in India, 100% elsewhere. Capital models differ, so this is shown but not scored. US risk-based capital multiples are left out.",
+   "sc": ""
+  },
+  {
+   "id": "w_solv",
+   "name": "Solvency ratio as published",
+   "dim": "capital",
+   "unit": "pct",
+   "better": "none",
+   "tier": "C",
+   "scope": "world",
+   "def": "Ratio under the home regime: IRDAI, C-ROSS (China), LCSM (Hong Kong), ESR (Japan), K-ICS (Korea), Solvency II, Swiss Solvency Test, LICAT (Canada), RBC (US). The regimes are not interchangeable.",
+   "sc": ""
+  },
+  {
+   "id": "w_ni_emp_a",
+   "name": "Profit per employee against local income",
+   "dim": "efficiency",
+   "unit": "x",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit per employee divided by the home country's GDP per head. Pay in Switzerland is some forty times pay in India, so this is what lets a labour-heavy market stand beside a rich one.",
+   "sc": "w"
+  },
+  {
+   "id": "w_as_emp_a",
+   "name": "Assets per employee against local income",
+   "dim": "efficiency",
+   "unit": "x",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Total assets per employee divided by the home country's GDP per head.",
+   "sc": "w"
+  },
+  {
+   "id": "w_ni_emp",
+   "name": "Net profit per employee",
+   "dim": "efficiency",
+   "unit": "usdk",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Net profit over the latest twelve months divided by headcount, US$ thousand. Agents are not employees and are not counted.",
+   "sc": "i"
+  },
+  {
+   "id": "w_as_emp",
+   "name": "Assets per employee",
+   "dim": "efficiency",
+   "unit": "usdm1",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Total assets divided by headcount, US$ million.",
+   "sc": "i"
+  },
+  {
+   "id": "w_agents",
+   "name": "Agents",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "none",
+   "tier": "B",
+   "scope": "world",
+   "def": "Individual or tied agents as published. Some insurers count all licensed agents, others only active ones.",
+   "sc": ""
+  },
+  {
+   "id": "w_nbv_agent",
+   "name": "New business value per agent",
+   "dim": "distribution",
+   "unit": "usd",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Value of new business divided by agents. Bank and other sales are in the numerator, so bank-led insurers look higher.",
+   "sc": ""
+  },
+  {
+   "id": "w_cust",
+   "name": "Customers",
+   "dim": "distribution",
+   "unit": "mn",
+   "better": "none",
+   "tier": "B",
+   "scope": "world",
+   "def": "Customers in millions, as published.",
+   "sc": ""
+  },
+  {
+   "id": "w_p13",
+   "name": "13th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Share of first-year premium still being paid after the first anniversary. China Life reports a 14-month rate.",
+   "sc": "b"
+  },
+  {
+   "id": "w_p25",
+   "name": "25th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Share of premium still being paid after the second anniversary. China Life reports a 26-month rate.",
+   "sc": "b"
+  },
+  {
+   "id": "w_p61",
+   "name": "61st-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "B",
+   "scope": "world",
+   "def": "Share of premium still being paid after the fifth anniversary. Published in India only.",
+   "sc": "i"
+  },
+  {
+   "id": "w_tsr1",
+   "name": "Shareholder return, 1 year",
+   "dim": "market",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Share price change plus dividends over one year, in US dollars.",
+   "sc": "b"
+  },
+  {
+   "id": "w_tsr3",
+   "name": "Shareholder return, 3 years a year",
+   "dim": "market",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Share price change plus dividends over three years, per year, in US dollars.",
+   "sc": "b"
+  },
+  {
+   "id": "w_tsr5",
+   "name": "Shareholder return, 5 years a year",
+   "dim": "market",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Share price change plus dividends over five years, per year, in US dollars.",
+   "sc": "b"
+  },
+  {
+   "id": "w_shy",
+   "name": "Dividend and buyback yield",
+   "dim": "market",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Dividends paid over twelve months plus last year's share buybacks, against market value.",
+   "sc": "b"
+  },
+  {
+   "id": "w_vol",
+   "name": "Volatility",
+   "dim": "market",
+   "unit": "pct",
+   "better": "low",
+   "tier": "A",
+   "scope": "world",
+   "def": "Yearly standard deviation of weekly share price moves over two years.",
+   "sc": "b"
+  },
+  {
+   "id": "w_dd",
+   "name": "Deepest fall, 3 years",
+   "dim": "market",
+   "unit": "pct",
+   "better": "high",
+   "tier": "A",
+   "scope": "world",
+   "def": "Largest drop from a peak over the last three years.",
+   "sc": "b"
+  },
+  {
+   "id": "w_pe",
+   "name": "Price to earnings",
+   "dim": "market",
+   "unit": "x",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Market value divided by net profit over the latest twelve months.",
+   "sc": ""
+  },
+  {
+   "id": "w_pb",
+   "name": "Price to book",
+   "dim": "market",
+   "unit": "x",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Market value divided by the latest shareholders' equity.",
+   "sc": ""
+  },
+  {
+   "id": "w_pev",
+   "name": "Price to embedded value",
+   "dim": "market",
+   "unit": "x",
+   "better": "none",
+   "tier": "B",
+   "scope": "world",
+   "def": "Market value divided by the latest full-year embedded value. Life insurers only.",
+   "sc": ""
+  },
+  {
+   "id": "w_dy",
+   "name": "Dividend yield",
+   "dim": "market",
+   "unit": "pct",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Dividends per share over twelve months divided by the share price.",
+   "sc": ""
+  },
+  {
+   "id": "w_payout",
+   "name": "Cash returned from profit",
+   "dim": "market",
+   "unit": "pct",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Dividends plus buybacks over three years as a share of net profit.",
+   "sc": ""
+  },
+  {
+   "id": "w_beta",
+   "name": "Beta",
+   "dim": "market",
+   "unit": "x",
+   "better": "none",
+   "tier": "A",
+   "scope": "world",
+   "def": "Sensitivity to the home stock index over three years, weekly.",
+   "sc": ""
+  }
+ ],
+ "india": {
+  "gwp_growth_pct": {
+   "name": "Total premium growth",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Total premium against the previous financial year.",
+   "sc": "i"
+  },
+  "gwp_cagr3_pct": {
+   "name": "Total premium growth, 3-year CAGR",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Compound annual growth of total premium over three financial years.",
+   "sc": "i"
+  },
+  "nbp_ytd_growth_pct": {
+   "name": "New business premium growth, year to date",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date new business premium against the same period last year.",
+   "sc": "i"
+  },
+  "ind_nbp_growth_pct": {
+   "name": "Individual new business growth, year to date",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date individual new business premium against the same period last year.",
+   "sc": "i"
+  },
+  "ind_regular_growth_pct": {
+   "name": "Individual regular-premium growth, year to date",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date individual non-single premium against the same period last year.",
+   "sc": "i"
+  },
+  "month_growth_pct": {
+   "name": "Latest month new business growth",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "New business premium in the latest month against the same month last year.",
+   "sc": ""
+  },
+  "group_nbp_growth_pct": {
+   "name": "Group new business growth, year to date",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date group new business premium against the same period last year.",
+   "sc": ""
+  },
+  "ind_policies_growth_pct": {
+   "name": "Individual policies sold, growth",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date individual policies issued against the same period last year.",
+   "sc": "i"
+  },
+  "renewal_growth_pct": {
+   "name": "Renewal premium growth",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Renewal premium against the previous financial year.",
+   "sc": "i"
+  },
+  "renewal_cagr3_pct": {
+   "name": "Renewal premium growth, 3-year CAGR",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Compound annual growth of renewal premium over three years.",
+   "sc": ""
+  },
+  "share_change_bps": {
+   "name": "Change in market share",
+   "dim": "growth",
+   "unit": "bps",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date share of industry new business minus the same period last year, in basis points.",
+   "sc": "i"
+  },
+  "state_share_gain_states": {
+   "name": "States where retail share grew",
+   "dim": "growth",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "States and UTs where the insurer's share of individual new business premium rose over the previous year.",
+   "sc": "i"
+  },
+  "protection_intensity": {
+   "name": "Protection intensity of retail sales",
+   "dim": "value",
+   "unit": "x",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Sum assured on individual new business per rupee of individual new business premium, year to date.",
+   "sc": "i"
+  },
+  "roe_pct": {
+   "name": "Return on equity",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Profit after tax divided by average shareholders' funds.",
+   "sc": ""
+  },
+  "pat_margin_pct": {
+   "name": "Profit after tax to premium",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Profit after tax divided by total premium.",
+   "sc": "i"
+  },
+  "ph_surplus_pct": {
+   "name": "Policyholder surplus to premium",
+   "dim": "returns",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Surplus (deficit) in the policyholders' account divided by premium.",
+   "sc": "i"
+  },
+  "pat_cr": {
+   "name": "Profit after tax",
+   "dim": "returns",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Shareholders' profit after tax for the financial year.",
+   "sc": ""
+  },
+  "solvency_ratio": {
+   "name": "Solvency ratio",
+   "dim": "capital",
+   "unit": "x",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Available solvency margin divided by required solvency margin at the latest quarter end in the source (IRDAI's control level is 1.5).",
+   "sc": "i"
+  },
+  "solvency_change": {
+   "name": "Solvency change over 4 quarters",
+   "dim": "capital",
+   "unit": "x",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Latest solvency ratio minus the ratio four quarters earlier.",
+   "sc": "i"
+  },
+  "net_worth_cr": {
+   "name": "Shareholders' funds (net worth)",
+   "dim": "capital",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share capital, reserves and surplus and fair value change, at 31 March.",
+   "sc": ""
+  },
+  "net_worth_growth_pct": {
+   "name": "Net worth growth",
+   "dim": "capital",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Shareholders' funds against a year earlier.",
+   "sc": "i"
+  },
+  "reinsurance_ceded_pct": {
+   "name": "Reinsurance ceded to premium",
+   "dim": "capital",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Premium ceded to reinsurers divided by gross premium.",
+   "sc": ""
+  },
+  "opex_ratio_pct": {
+   "name": "Operating expense ratio",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Operating expenses related to insurance business divided by premium.",
+   "sc": "i"
+  },
+  "commission_ratio_pct": {
+   "name": "Commission ratio",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Commission paid divided by total premium.",
+   "sc": ""
+  },
+  "total_cost_ratio_pct": {
+   "name": "Total cost ratio",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Operating expenses plus commission, divided by premium.",
+   "sc": "i"
+  },
+  "commission_ratio_change": {
+   "name": "Commission ratio, 3-year change",
+   "dim": "efficiency",
+   "unit": "pp",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Commission ratio now minus three years earlier, in percentage points.",
+   "sc": ""
+  },
+  "opex_per_policy_inr": {
+   "name": "Operating expense per policy in force",
+   "dim": "efficiency",
+   "unit": "inr",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Operating expenses divided by individual policies in force.",
+   "sc": ""
+  },
+  "nbp_per_office_cr": {
+   "name": "New business premium per office",
+   "dim": "efficiency",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Annual new business premium divided by offices.",
+   "sc": "i"
+  },
+  "premium_per_office_cr": {
+   "name": "Total premium per office",
+   "dim": "efficiency",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Total premium divided by offices.",
+   "sc": "i"
+  },
+  "ind_premium_per_office_cr": {
+   "name": "Individual new business per office",
+   "dim": "efficiency",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium divided by offices, all states.",
+   "sc": ""
+  },
+  "policies_per_office": {
+   "name": "Individual policies issued per office",
+   "dim": "efficiency",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies issued in the year divided by offices.",
+   "sc": "i"
+  },
+  "pif_per_office": {
+   "name": "Policies in force per office",
+   "dim": "efficiency",
+   "unit": "count",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies in force divided by offices.",
+   "sc": ""
+  },
+  "agency_premium_cr": {
+   "name": "Agency new business",
+   "dim": "distribution",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium sold through individual agents.",
+   "sc": ""
+  },
+  "agency_policies": {
+   "name": "Agency policies sold",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies sold through individual agents.",
+   "sc": ""
+  },
+  "ch_agency_pct": {
+   "name": "Agency share of individual new business",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium sold by individual agents, share of total.",
+   "sc": ""
+  },
+  "agents_count": {
+   "name": "Individual agents",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Licensed individual agents at 31 March.",
+   "sc": ""
+  },
+  "agents_growth_pct": {
+   "name": "Agent force growth",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual agents against a year earlier.",
+   "sc": "i"
+  },
+  "agent_nbp_lakh": {
+   "name": "New business premium per agent",
+   "dim": "distribution",
+   "unit": "inr_lakh",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average individual new business premium per individual agent.",
+   "sc": "i"
+  },
+  "agent_policies": {
+   "name": "Policies per agent",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average individual policies sold per individual agent.",
+   "sc": "i"
+  },
+  "agency_ticket_inr": {
+   "name": "Agency average premium per policy",
+   "dim": "distribution",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Agency new business premium divided by agency policies.",
+   "sc": ""
+  },
+  "direct_premium_cr": {
+   "name": "Direct new business",
+   "dim": "distribution",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium from the insurer's own direct sales force and online.",
+   "sc": ""
+  },
+  "direct_policies": {
+   "name": "Proprietary and direct policies sold",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies from direct selling and online.",
+   "sc": ""
+  },
+  "ch_direct_pct": {
+   "name": "Direct and online share",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium from direct selling and online, share of total.",
+   "sc": ""
+  },
+  "direct_ticket_inr": {
+   "name": "Direct average premium per policy",
+   "dim": "distribution",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Direct and online new business premium divided by policies.",
+   "sc": ""
+  },
+  "proprietary_share_pct": {
+   "name": "Proprietary channels share (agency + direct)",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium from agency, direct selling and online, share of total.",
+   "sc": ""
+  },
+  "online_nb_pct": {
+   "name": "Online share of individual new business",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium from online sales and web aggregators, share of total.",
+   "sc": "i"
+  },
+  "banca_premium_cr": {
+   "name": "Bank partner new business",
+   "dim": "distribution",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through bank corporate agents.",
+   "sc": ""
+  },
+  "banca_policies": {
+   "name": "Bancassurance policies sold",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies sold through bank partners.",
+   "sc": ""
+  },
+  "ch_banca_pct": {
+   "name": "Bancassurance share",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through bank corporate agents, share of total.",
+   "sc": ""
+  },
+  "banca_ticket_inr": {
+   "name": "Bancassurance average premium per policy",
+   "dim": "distribution",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Bank channel new business premium divided by policies.",
+   "sc": ""
+  },
+  "corporate_agents": {
+   "name": "Corporate agent partners",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Corporate agents (banks and others) tied to the insurer at 31 March.",
+   "sc": ""
+  },
+  "ca_nbp_lakh": {
+   "name": "New business premium per corporate agent",
+   "dim": "distribution",
+   "unit": "inr_lakh",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average individual new business premium per corporate agent (banks and other partners), as IRDAI publishes it.",
+   "sc": "i"
+  },
+  "ca_policies": {
+   "name": "Policies per corporate agent",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average individual policies sold per corporate agent.",
+   "sc": "i"
+  },
+  "group_banca_pct": {
+   "name": "Bank share of group new business",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group new business premium through bank corporate agents (mostly credit life), share of group total.",
+   "sc": ""
+  },
+  "group_direct_pct": {
+   "name": "Direct share of group new business",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group new business premium won directly by the insurer, share of group total.",
+   "sc": ""
+  },
+  "broker_premium_cr": {
+   "name": "Broker new business premium",
+   "dim": "distribution",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through insurance brokers.",
+   "sc": ""
+  },
+  "other_ca_premium_cr": {
+   "name": "Non-bank partner new business premium",
+   "dim": "distribution",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through non-bank corporate agents (NBFCs, MFIs and others).",
+   "sc": ""
+  },
+  "ch_broker_pct": {
+   "name": "Broker share",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through brokers, share of total.",
+   "sc": ""
+  },
+  "ch_other_ca_pct": {
+   "name": "Other corporate agents share",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through non-bank corporate agents (NBFCs, MFIs and others), share of total.",
+   "sc": ""
+  },
+  "ch_other_pct": {
+   "name": "POSP, web aggregators and others",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium through point-of-sale persons, web aggregators, insurance marketing firms, micro-insurance agents, common service centres and others.",
+   "sc": ""
+  },
+  "channel_diversity": {
+   "name": "Channel diversity index",
+   "dim": "distribution",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "100 x (1 - sum of squared channel shares of individual new business premium). 0 = one channel only.",
+   "sc": "i"
+  },
+  "offices": {
+   "name": "Offices",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Offices across states and union territories at 31 March.",
+   "sc": ""
+  },
+  "office_states": {
+   "name": "States and UTs with an office",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "States and union territories where the insurer has at least one office at 31 March.",
+   "sc": "i"
+  },
+  "agents_per_office": {
+   "name": "Agents per office",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual agents divided by offices.",
+   "sc": ""
+  },
+  "offices_growth_5y_pct": {
+   "name": "Office network growth, 5 years",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Change in the number of offices over five years.",
+   "sc": ""
+  },
+  "rural_semiurban_office_pct": {
+   "name": "Offices in semi-urban and rural areas",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Semi-urban and rural offices as a share of all classified offices.",
+   "sc": ""
+  },
+  "states_present": {
+   "name": "States and UTs with individual business",
+   "dim": "distribution",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "States and union territories where the insurer wrote individual new business premium.",
+   "sc": "i"
+  },
+  "top3_state_share_pct": {
+   "name": "Top-3 states share of individual business",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of individual new business premium from the insurer's three largest states.",
+   "sc": "i"
+  },
+  "agent_activation_pct": {
+   "name": "Active agents",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Agents who sold at least one policy in the period as a share of all agents, where disclosed.",
+   "sc": ""
+  },
+  "agency_13m_persistency": {
+   "name": "Agency 13th-month persistency",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "13th-month persistency of agency-sourced policies, where disclosed.",
+   "sc": ""
+  },
+  "csr_count_pct": {
+   "name": "Death claims paid (by number)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual death claims paid divided by total claims (pending at start plus intimated).",
+   "sc": "i"
+  },
+  "csr_amount_pct": {
+   "name": "Death claims paid (by amount)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Amount of individual death claims paid divided by total claim amount.",
+   "sc": "i"
+  },
+  "claims_30d_pct": {
+   "name": "Death claims settled within 30 days",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual death claims settled within 30 days of intimation, share of claims settled.",
+   "sc": "i"
+  },
+  "claims_pending_pct": {
+   "name": "Death claims pending at year end",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual death claims pending at year end divided by total claims.",
+   "sc": "i"
+  },
+  "repudiation_pct": {
+   "name": "Death claims repudiated (by number)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual death claims repudiated divided by total claims for the year.",
+   "sc": ""
+  },
+  "repudiation_amt_pct": {
+   "name": "Death claims repudiated (by amount)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Amount of individual death claims repudiated divided by total claim amount.",
+   "sc": ""
+  },
+  "rejected_pct": {
+   "name": "Death claims rejected",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual death claims rejected (outside policy terms) divided by total claims.",
+   "sc": ""
+  },
+  "group_repudiation_pct": {
+   "name": "Group death claims repudiated",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group death claims repudiated divided by total group claims.",
+   "sc": ""
+  },
+  "group_csr_pct": {
+   "name": "Group death claims paid",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group death claims paid divided by total group claims.",
+   "sc": "i"
+  },
+  "csr_latest_pct": {
+   "name": "Death claims paid, latest disclosed",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Most recent claim settlement ratio by number as compiled from insurer disclosures.",
+   "sc": ""
+  },
+  "persistency_13": {
+   "name": "13th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of policies (by number) still in force at the 13th month, at 31 March.",
+   "sc": ""
+  },
+  "persistency_25": {
+   "name": "25th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of policies (by number) still in force at the 25th month.",
+   "sc": ""
+  },
+  "persistency_37": {
+   "name": "37th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of policies (by number) still in force at the 37th month.",
+   "sc": ""
+  },
+  "persistency_49": {
+   "name": "49th-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of policies (by number) still in force at the 49th month.",
+   "sc": ""
+  },
+  "persistency_61": {
+   "name": "61st-month persistency",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of policies (by number) still in force at the 61st month.",
+   "sc": ""
+  },
+  "persistency_13_change": {
+   "name": "13th-month persistency, 5-year change",
+   "dim": "customer",
+   "unit": "pp",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "13th-month persistency now minus five years earlier, in percentage points.",
+   "sc": ""
+  },
+  "lapse_ratio_pct": {
+   "name": "Lapse ratio (individual non-linked)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual non-linked policies forfeited or lapsed during the year as a share of policies (IRDAI's lapse ratio).",
+   "sc": "i"
+  },
+  "grievances_per_10k": {
+   "name": "Grievances per 10,000 policies",
+   "dim": "customer",
+   "unit": "per10k",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Grievances reported in the year per 10,000 individual policies in force.",
+   "sc": "i"
+  },
+  "grievance_resolution_pct": {
+   "name": "Grievances resolved in the year",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Grievances resolved divided by grievances open at start plus reported.",
+   "sc": "i"
+  },
+  "ombudsman_per_lakh": {
+   "name": "Ombudsman complaints per lakh policies",
+   "dim": "customer",
+   "unit": "count",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Complaints against the insurer received by the Insurance Ombudsman per 1,00,000 individual policies in force.",
+   "sc": "i"
+  },
+  "policy_complaints_per_10k": {
+   "name": "Policy complaints per 10,000 policies",
+   "dim": "customer",
+   "unit": "per10k",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Complaints about policies per 10,000 policies issued in the year to date, as the insurer reports it in Form L-41.",
+   "sc": ""
+  },
+  "claim_complaints_per_10k": {
+   "name": "Claim complaints per 10,000 claims",
+   "dim": "customer",
+   "unit": "per10k",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Claim-related complaints per 10,000 claims registered in the year to date (Form L-41). Claims include maturity and survival payouts, so the base is large for insurers with many money-back policies.",
+   "sc": ""
+  },
+  "ufbp_share_pct": {
+   "name": "Mis-selling share of complaints",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Complaints classed as unfair business practices (IRDAI's mis-selling category) as a share of all complaints, year to date (Form L-41). Industry: 22.1% of 1,20,429 life grievances in FY2024-25 (IRDAI Annual Report, Table II.16). Insurers classify differently: LIC files almost none under this head.",
+   "sc": ""
+  },
+  "ufbp_per_10k": {
+   "name": "Mis-selling complaints per 10,000 new policies",
+   "dim": "customer",
+   "unit": "per10k",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Unfair business practice complaints in the year to date per 10,000 policies issued in the same period (Form L-41).",
+   "sc": ""
+  },
+  "complaints_upheld_pct": {
+   "name": "Complaints upheld for the customer",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Complaints resolved fully or partly in the customer's favour as a share of complaints resolved in the quarter (Form L-41).",
+   "sc": ""
+  },
+  "complaints_pending_15d_pct": {
+   "name": "Open complaints older than 15 days",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of complaints still open at quarter end that are more than 15 days old (Form L-41 duration-wise pending).",
+   "sc": ""
+  },
+  "third_party_rating": {
+   "name": "Review-site rating",
+   "dim": "customer",
+   "unit": "stars",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average customer rating on review and aggregator sites.",
+   "sc": "i"
+  },
+  "nps_cues": {
+   "name": "Net Promoter Score (independent survey)",
+   "dim": "customer",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Net Promoter Score from Hansa Research's Life Insurance CuES survey of policyholders (2026 edition). Industry NPS 54, flat for two years; only scores the publisher released are shown.",
+   "sc": ""
+  },
+  "cues_rank": {
+   "name": "Customer experience rank (Hansa CuES)",
+   "dim": "customer",
+   "unit": "count",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Rank among Indian life insurers in Hansa Research's Life Insurance CuES 2026; ties share a rank.",
+   "sc": ""
+  },
+  "csat_pct": {
+   "name": "Customer satisfaction (CSAT), insurer-reported",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Customer satisfaction score the insurer or its group publishes (annual report, ESG report). Methods differ by insurer, so compare with care.",
+   "sc": ""
+  },
+  "tnps": {
+   "name": "Transactional NPS (touchpoint), insurer-reported",
+   "dim": "customer",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "NPS measured after a service interaction, where the insurer publishes it. No insurer publishes it consistently yet.",
+   "sc": ""
+  },
+  "benefits_ratio_pct": {
+   "name": "Benefits paid to premium",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Benefits paid (claims, maturities, surrenders) divided by premium.",
+   "sc": ""
+  },
+  "maturity_tat_days": {
+   "name": "Maturity payout time",
+   "dim": "customer",
+   "unit": "days",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average days to pay maturity claims after the due date, where disclosed (form L-39).",
+   "sc": ""
+  },
+  "unclaimed_cr": {
+   "name": "Unclaimed policyholder money",
+   "dim": "customer",
+   "unit": "cr",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Unclaimed amounts held for policyholders, from the insurer's mandatory disclosure.",
+   "sc": ""
+  },
+  "freelook_pct": {
+   "name": "Free-look cancellations",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Policies returned in the free-look period as a share of policies issued, where disclosed.",
+   "sc": ""
+  },
+  "issuance_tat_days": {
+   "name": "Average policy issuance time",
+   "dim": "customer",
+   "unit": "days",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Days from complete proposal to policy issuance, where disclosed.",
+   "sc": ""
+  },
+  "mortality_ae": {
+   "name": "Mortality experience (actual vs expected)",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Actual claims as a share of claims expected in pricing, where disclosed.",
+   "sc": ""
+  },
+  "decline_rate_pct": {
+   "name": "Proposals declined or postponed",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Proposals declined or postponed as a share of proposals, where disclosed.",
+   "sc": ""
+  },
+  "medical_share_pct": {
+   "name": "Proposals with medical underwriting",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of proposals that needed medical tests, where disclosed.",
+   "sc": ""
+  },
+  "nonmedical_limit_inr": {
+   "name": "Highest non-medical sum assured (term)",
+   "dim": "customer",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Largest cover issued without medical tests on the flagship term plan, where published.",
+   "sc": ""
+  },
+  "active_individual": {
+   "name": "Individual products on sale",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual plans currently on sale.",
+   "sc": ""
+  },
+  "category_breadth": {
+   "name": "Categories covered",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "How many of the six individual categories (term, ULIP, par savings, non-par savings, pension and annuity, health and CI) have at least one plan on sale.",
+   "sc": ""
+  },
+  "riders_active": {
+   "name": "Riders on sale",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Riders currently offered.",
+   "sc": ""
+  },
+  "group_products": {
+   "name": "Group products on sale",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group plans currently on sale (term, credit life, gratuity, superannuation, annuity and others).",
+   "sc": ""
+  },
+  "standard_products": {
+   "name": "IRDAI standard products offered",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Standard products on sale (Saral Jeevan Bima, Saral Pension and others).",
+   "sc": ""
+  },
+  "micro_products": {
+   "name": "Micro-insurance products",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Micro-insurance products on sale.",
+   "sc": ""
+  },
+  "regular_share_pct": {
+   "name": "Regular premium share of individual business",
+   "dim": "product",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual non-single premium as a share of individual new business premium, year to date.",
+   "sc": "i"
+  },
+  "single_premium_share_pct": {
+   "name": "Single premium share of individual business",
+   "dim": "product",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual single premium as a share of individual new business premium, year to date.",
+   "sc": ""
+  },
+  "linked_nb_share_pct": {
+   "name": "ULIP share of new business",
+   "dim": "product",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Linked new business premium as a share of total new business premium.",
+   "sc": ""
+  },
+  "term_max_cover_age": {
+   "name": "Longest term cover offered",
+   "dim": "product",
+   "unit": "yrs",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Highest maturity age across term plans on sale.",
+   "sc": ""
+  },
+  "online_pct": {
+   "name": "Plans buyable online",
+   "dim": "product",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Share of individual plans on sale that can be bought online.",
+   "sc": "i"
+  },
+  "launches_12m": {
+   "name": "Products launched in 12 months",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "New individual products launched in the last 12 months, from the change log.",
+   "sc": ""
+  },
+  "products_filed": {
+   "name": "Products and riders filed in the year",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Products and riders filed with IRDAI during the financial year (File & Use plus Use & File).",
+   "sc": ""
+  },
+  "revisions_12m": {
+   "name": "Product revisions in 12 months",
+   "dim": "product",
+   "unit": "count",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Existing products refiled as a new version in the last 12 months.",
+   "sc": ""
+  },
+  "health_products_premium_cr": {
+   "name": "Health products new business premium",
+   "dim": "product",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "New business premium from health insurance products sold by the life insurer (individual and group).",
+   "sc": ""
+  },
+  "health_rider_lives": {
+   "name": "Lives with health riders added",
+   "dim": "product",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Persons covered by health riders attached to new life policies.",
+   "sc": ""
+  },
+  "ind_ticket_inr": {
+   "name": "Average individual premium per policy",
+   "dim": "product",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date individual new business premium divided by individual policies.",
+   "sc": ""
+  },
+  "group_share_of_nbp_pct": {
+   "name": "Group share of new business",
+   "dim": "product",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group new business premium as a share of the insurer's total new business premium, year to date.",
+   "sc": ""
+  },
+  "ind_share_of_nbp_pct": {
+   "name": "Individual share of new business",
+   "dim": "product",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium as a share of the insurer's total new business premium, year to date.",
+   "sc": ""
+  },
+  "renewal_share_pct": {
+   "name": "Renewal share of total premium",
+   "dim": "product",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Renewal premium as a share of total premium.",
+   "sc": "i"
+  },
+  "group_premium_per_life_inr": {
+   "name": "Group premium per life covered",
+   "dim": "product",
+   "unit": "inr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Year-to-date group new business premium divided by lives covered.",
+   "sc": ""
+  },
+  "investment_income_yield_pct": {
+   "name": "Investment income yield",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Interest, dividends and rent (policyholders' and shareholders' accounts) divided by average assets under management. Excludes realised and unrealised gains.",
+   "sc": "i"
+  },
+  "aum_growth_pct": {
+   "name": "AUM growth",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Assets under management against a year earlier.",
+   "sc": ""
+  },
+  "ulip_aum_share_pct": {
+   "name": "Unit-linked share of AUM",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Unit-linked funds as a share of total assets under management.",
+   "sc": ""
+  },
+  "gsec_share_pct": {
+   "name": "Government securities share (non-linked funds)",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Central and state government and other approved securities as a share of non-linked life, pension and group funds.",
+   "sc": ""
+  },
+  "infra_share_pct": {
+   "name": "Housing and infrastructure share (life fund)",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Housing and infrastructure investments as a share of the life fund.",
+   "sc": ""
+  },
+  "other_inv_share_pct": {
+   "name": "'Other investments' share",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Investments outside IRDAI's approved categories as a share of all funds.",
+   "sc": ""
+  },
+  "aum_to_premium_x": {
+   "name": "AUM to total premium",
+   "dim": "investments",
+   "unit": "x",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Assets under management divided by total premium.",
+   "sc": ""
+  },
+  "investment_yield_pct": {
+   "name": "Investment yield",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Yield on policyholders' and shareholders' investments without unrealised gains (form L-34).",
+   "sc": ""
+  },
+  "npa_pct": {
+   "name": "Gross NPA in investments",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Gross non-performing investments as a share of total (form L-33).",
+   "sc": ""
+  },
+  "payments_digital": {
+   "name": "Digital premium payment options",
+   "dim": "digital",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "How many of: online premium payment, UPI or auto-pay mandate, Android app and iOS app links appear on the homepage (0-4).",
+   "sc": "i"
+  },
+  "onboarding_digital": {
+   "name": "Digital onboarding capabilities",
+   "dim": "digital",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "How many of: buy online or instant quote, video KYC / e-KYC / DigiLocker, and AI or need-analysis tools appear on the homepage (0-3).",
+   "sc": "i"
+  },
+  "servicing_digital": {
+   "name": "Digital self-service options",
+   "dim": "digital",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "How many of: customer login or self-service portal, online claims, WhatsApp service and chat assistant appear on the homepage (0-4).",
+   "sc": "i"
+  },
+  "communication_reach": {
+   "name": "Communication reach",
+   "dim": "digital",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "How many of: WhatsApp, chat assistant, a regional-language site, and four or more linked social platforms (0-4).",
+   "sc": "i"
+  },
+  "web_signals": {
+   "name": "Homepage digital capabilities",
+   "dim": "digital",
+   "unit": "score",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Count of 12 capabilities found on the homepage: WhatsApp service, chat assistant, app links (Android, iOS), online premium payment, online claims, customer login, buy online, regional language, video KYC, UPI auto-pay, AI tools.",
+   "sc": "i"
+  },
+  "app_installs": {
+   "name": "App installs (Android)",
+   "dim": "digital",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Lower bound of the Google Play install range for the customer app.",
+   "sc": ""
+  },
+  "android_rating": {
+   "name": "Android app rating",
+   "dim": "digital",
+   "unit": "stars",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Google Play rating of the customer app.",
+   "sc": "i"
+  },
+  "ios_rating": {
+   "name": "iOS app rating",
+   "dim": "digital",
+   "unit": "stars",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "App Store rating of the customer app.",
+   "sc": "i"
+  },
+  "app_rating_blend": {
+   "name": "App rating, both stores",
+   "dim": "digital",
+   "unit": "stars",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Average of Android and iOS ratings weighted by number of ratings.",
+   "sc": ""
+  },
+  "review_volume": {
+   "name": "App ratings given",
+   "dim": "digital",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Ratings on Google Play and the App Store combined.",
+   "sc": ""
+  },
+  "app_freshness_days": {
+   "name": "Days since app update",
+   "dim": "digital",
+   "unit": "days",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Days since the Android app was last updated.",
+   "sc": ""
+  },
+  "web_load_seconds": {
+   "name": "Homepage response time",
+   "dim": "digital",
+   "unit": "secs",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Seconds to download the homepage HTML from a cloud server (mobile user agent).",
+   "sc": ""
+  },
+  "pay_online": {
+   "name": "Online premium payment on homepage",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Pay or renew premium link on the homepage.",
+   "sc": ""
+  },
+  "upi_autopay": {
+   "name": "UPI / auto-pay mandate offered",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "UPI, auto-pay or e-mandate mentioned on the homepage.",
+   "sc": ""
+  },
+  "claims_online": {
+   "name": "Online claim intimation or tracking",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Claim intimation, tracking or status link on the homepage.",
+   "sc": ""
+  },
+  "whatsapp": {
+   "name": "WhatsApp service",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "WhatsApp service link or number on the homepage.",
+   "sc": ""
+  },
+  "social_platforms": {
+   "name": "Social platforms linked",
+   "dim": "digital",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Social networks linked from the homepage (Facebook, Instagram, LinkedIn, YouTube, X).",
+   "sc": ""
+  },
+  "regional_language": {
+   "name": "Regional-language website",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Hindi or another regional-language version of the website.",
+   "sc": ""
+  },
+  "ai_tools": {
+   "name": "AI or digital advisor tools",
+   "dim": "digital",
+   "unit": "bool",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "AI, robo-advice or need-analysis tools mentioned on the homepage.",
+   "sc": ""
+  },
+  "autodebit_share_pct": {
+   "name": "Renewals collected by auto-debit",
+   "dim": "digital",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Renewal premium collected through standing instructions, NACH or UPI mandates, where disclosed.",
+   "sc": ""
+  },
+  "news_30d": {
+   "name": "News mentions, last 30 days",
+   "dim": "digital",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Headlines naming the insurer in Google News (India) over 30 days.",
+   "sc": ""
+  },
+  "news_sov_pct": {
+   "name": "Share of voice",
+   "dim": "digital",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Insurer's news mentions as a share of mentions of all tracked insurers, 30 days.",
+   "sc": ""
+  },
+  "premium_per_employee_cr": {
+   "name": "Premium per employee",
+   "dim": "people",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Total premium divided by employees.",
+   "sc": ""
+  },
+  "employee_attrition_pct": {
+   "name": "Employee attrition",
+   "dim": "people",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Employees who left during the year as a share of average headcount.",
+   "sc": ""
+  },
+  "women_workforce_pct": {
+   "name": "Women in workforce",
+   "dim": "people",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Women as a share of employees (BRSR or annual report).",
+   "sc": ""
+  },
+  "independent_directors_pct": {
+   "name": "Independent directors on the board",
+   "dim": "people",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Independent directors as a share of the board (form L-31).",
+   "sc": ""
+  },
+  "ceo_tenure_yrs": {
+   "name": "CEO tenure",
+   "dim": "people",
+   "unit": "yrs",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Years since the current MD & CEO took office.",
+   "sc": ""
+  },
+  "penalties_3y": {
+   "name": "IRDAI penalties, 3 years",
+   "dim": "people",
+   "unit": "count",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Penalty orders issued by IRDAI against the insurer in the last three years.",
+   "sc": ""
+  },
+  "ad_spend_pct": {
+   "name": "Advertisement & publicity to premium",
+   "dim": "people",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Advertisement and publicity expense divided by total premium (schedule L-6).",
+   "sc": ""
+  },
+  "foreign_stake_pct": {
+   "name": "Foreign shareholding",
+   "dim": "people",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Foreign partner plus foreign portfolio holdings, where known.",
+   "sc": ""
+  },
+  "nbp_ytd_cr": {
+   "name": "New business premium, year to date",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "First-year plus single premium collected this financial year to date, individual and group.",
+   "sc": ""
+  },
+  "nbp_share_pct": {
+   "name": "New business market share",
+   "dim": "scale",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Insurer's new business premium as a share of all life insurers, year to date.",
+   "sc": ""
+  },
+  "nbp_private_share_pct": {
+   "name": "Share of private-sector new business",
+   "dim": "scale",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "New business premium as a share of the private insurers' total, year to date (not shown for LIC).",
+   "sc": ""
+  },
+  "ind_nbp_ytd_cr": {
+   "name": "Individual new business premium, year to date",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual single plus non-single first-year premium, year to date.",
+   "sc": ""
+  },
+  "ind_nbp_share_pct": {
+   "name": "Share of industry individual new business",
+   "dim": "scale",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new business premium as a share of the industry's, year to date.",
+   "sc": ""
+  },
+  "group_nbp_ytd_cr": {
+   "name": "Group new business premium, year to date",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Group single, non-single and yearly-renewable first-year premium this financial year to date.",
+   "sc": ""
+  },
+  "lives_ytd": {
+   "name": "Group lives covered, year to date",
+   "dim": "scale",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Lives covered under new group schemes this financial year to date.",
+   "sc": ""
+  },
+  "ind_policies_ytd": {
+   "name": "Individual policies issued, year to date",
+   "dim": "scale",
+   "unit": "count",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual new policies (single and regular premium) this financial year to date.",
+   "sc": ""
+  },
+  "sa_ytd_cr": {
+   "name": "Sum assured written, year to date",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Sum assured on new business this financial year to date.",
+   "sc": ""
+  },
+  "gwp_cr": {
+   "name": "Total premium (gross written)",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "First-year, single and renewal premium for the financial year.",
+   "sc": ""
+  },
+  "aum_cr": {
+   "name": "Assets under management",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Investments across life, pension and group, and unit-linked funds at 31 March.",
+   "sc": ""
+  },
+  "pif_lakh": {
+   "name": "Individual policies in force",
+   "dim": "scale",
+   "unit": "lakh",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Individual policies in force at 31 March, all lines of business.",
+   "sc": ""
+  },
+  "renewal_premium_cr": {
+   "name": "Renewal premium",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Total premium minus new business premium for the financial year.",
+   "sc": ""
+  },
+  "benefits_paid_cr": {
+   "name": "Benefits paid",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Claims, maturities, survival benefits, annuities and surrenders paid (net of reinsurance).",
+   "sc": ""
+  },
+  "death_claims_paid_cr": {
+   "name": "Individual death claims paid",
+   "dim": "scale",
+   "unit": "cr",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Amount of individual death claims paid in the year.",
+   "sc": ""
+  },
+  "q_gwp_g": {
+   "name": "Premium growth, latest half year",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Gross written premium in the latest half year against the same period a year earlier (form L-4).",
+   "sc": ""
+  },
+  "q_nbp_g": {
+   "name": "New business growth, latest half year",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "First-year plus single premium in the latest half year against a year earlier.",
+   "sc": ""
+  },
+  "q_ape_g": {
+   "name": "Annualised new premium growth, latest half year",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "First-year premium plus 10% of single premium, against a year earlier. Worked out from form L-4.",
+   "sc": "i"
+  },
+  "q_ren_g": {
+   "name": "Renewal growth, latest half year",
+   "dim": "growth",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "Renewal premium in the latest half year against a year earlier.",
+   "sc": ""
+  },
+  "q_cost": {
+   "name": "Total cost ratio, latest half year",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Commission plus operating expenses as a share of premium in the latest half year.",
+   "sc": ""
+  },
+  "q_opex": {
+   "name": "Opex ratio, latest half year",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Operating expenses as a share of premium in the latest half year.",
+   "sc": ""
+  },
+  "q_comm": {
+   "name": "Commission ratio, latest half year",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Commission as a share of premium in the latest half year.",
+   "sc": ""
+  },
+  "q_empc": {
+   "name": "Employee cost to premium",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Employee pay and benefits as a share of premium.",
+   "sc": ""
+  },
+  "q_adv": {
+   "name": "Advertising to premium",
+   "dim": "efficiency",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Advertising and publicity as a share of premium.",
+   "sc": ""
+  },
+  "q_p13": {
+   "name": "13th-month persistency, latest",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "By premium, individual regular-premium business, latest filing.",
+   "sc": ""
+  },
+  "q_p25": {
+   "name": "25th-month persistency, latest",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "By premium, latest filing.",
+   "sc": ""
+  },
+  "q_p37": {
+   "name": "37th-month persistency, latest",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "By premium, latest filing.",
+   "sc": ""
+  },
+  "q_p49": {
+   "name": "49th-month persistency, latest",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "By premium, latest filing.",
+   "sc": ""
+  },
+  "q_p61": {
+   "name": "61st-month persistency, latest",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "high",
+   "tier": "I",
+   "scope": "india",
+   "def": "By premium, latest filing.",
+   "sc": ""
+  },
+  "q_surr": {
+   "name": "Surrenders to premium",
+   "dim": "customer",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Surrender payments as a share of premium in the latest half year.",
+   "sc": ""
+  },
+  "q_ulip": {
+   "name": "Unit-linked share of new business, latest",
+   "dim": "product",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Unit-linked share of individual new business premium in the latest half year.",
+   "sc": ""
+  },
+  "q_mixa": {
+   "name": "Agency share, latest",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Agents' share of individual new business premium in the latest half year (form L-37).",
+   "sc": ""
+  },
+  "q_mixb": {
+   "name": "Bank partner share, latest",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Banks' share of individual new business premium in the latest half year.",
+   "sc": ""
+  },
+  "q_mixd": {
+   "name": "Direct share, latest",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Direct and online share of individual new business premium in the latest half year.",
+   "sc": ""
+  },
+  "q_eatt": {
+   "name": "Employee attrition, latest quarter annualised",
+   "dim": "people",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Employees who left in the latest quarter, times four, against opening headcount (form L-45).",
+   "sc": "i"
+  },
+  "q_aatt": {
+   "name": "Agent attrition, latest quarter annualised",
+   "dim": "distribution",
+   "unit": "pct",
+   "better": "low",
+   "tier": "I",
+   "scope": "india",
+   "def": "Agents and intermediaries who left in the latest quarter, times four, against the opening count (form L-45).",
+   "sc": "i"
+  },
+  "q_lnk": {
+   "name": "Unit-linked share of assets, latest",
+   "dim": "investments",
+   "unit": "pct",
+   "better": "none",
+   "tier": "I",
+   "scope": "india",
+   "def": "Unit-linked funds as a share of assets under management.",
+   "sc": ""
+  }
+ },
+ "india_quarterly": {
+  "q_gwp_g": "gwp_yoy_pct",
+  "q_nbp_g": "nbp_yoy_pct",
+  "q_ape_g": "ape_yoy_pct",
+  "q_ren_g": "renewal_prem_yoy_pct",
+  "q_cost": "cost_ratio_pct",
+  "q_opex": "opex_ratio_pct",
+  "q_comm": "commission_ratio_pct",
+  "q_empc": "emp_cost_ratio_pct",
+  "q_adv": "advt_ratio_pct",
+  "q_p13": "persist13_prem",
+  "q_p25": "persist25_prem",
+  "q_p37": "persist37_prem",
+  "q_p49": "persist49_prem",
+  "q_p61": "persist61_prem",
+  "q_surr": "surrender_ratio_pct",
+  "q_ulip": "nb_linked_share_pct",
+  "q_mixa": "mix_agents_pct",
+  "q_mixb": "mix_banks_pct",
+  "q_mixd": "mix_direct_pct",
+  "q_eatt": "emp_attrition_annual_pct",
+  "q_aatt": "agent_attrition_annual_pct",
+  "q_lnk": "linked_aum_share_pct"
+ }
+}

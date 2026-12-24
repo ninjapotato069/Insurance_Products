@@ -1,7 +1,8 @@
 name: Daily benchmark refresh
 
 # Every morning: IRDAI monthly new business (new month auto-detected), app ratings, news headlines,
-# homepage digital audit and listed-insurer prices; then rebuild the benchmark and the site.
+# homepage digital audit, listed-insurer prices, and world prices (statements when over 6 days old);
+# then rebuild the benchmark and the site.
 # Each feed step may fail on its own (a site blocks us, an API is down) without stopping the rest.
 on:
   schedule:
@@ -38,6 +39,9 @@ jobs:
       - name: Listed insurer prices
         continue-on-error: true
         run: python scripts/market_data.py
+      - name: World prices, dividends, FX and statements
+        continue-on-error: true
+        run: python scripts/world_market.py
       - name: Homepage digital audit
         continue-on-error: true
         run: python scripts/digital_audit.py
@@ -45,6 +49,7 @@ jobs:
         run: |
           python scripts/build.py
           python scripts/build_benchmark.py
+          python scripts/build_world.py || echo "world build refused, keeping the last good file"
           python scripts/make_site.py
       - name: Commit changes
         run: |

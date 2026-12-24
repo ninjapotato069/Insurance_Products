@@ -36,8 +36,8 @@
  },
  {
   "id": "icici",
-  "name": "ICICI Prudential Life Insurance",
-  "short": "ICICI Pru Life",
+  "name": "ICICI Life Insurance",
+  "short": "ICICI Life",
   "sector": "Private",
   "apps": {
    "android": "com.ipru.iciciprulife.customer.release",
@@ -66,7 +66,7 @@
  {
   "id": "bajaj",
   "name": "Bajaj Life Insurance",
-  "short": "Bajaj Life",
+  "short": "Bajaj Life Insurance",
   "sector": "Private",
   "former_names": [
    "Bajaj Allianz Life Insurance"

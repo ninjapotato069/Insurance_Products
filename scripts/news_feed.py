@@ -48,6 +48,16 @@ THEMES = [
 ]
 
 
+def unbreak(s):
+    """Repair headlines a publisher sent with broken encoding, such as a rupee sign shown as three odd characters."""
+    if "\u00e2" in s or "\u00c3" in s:
+        try:
+            return s.encode("cp1252").decode("utf-8")
+        except UnicodeError:
+            pass
+    return s
+
+
 def theme_of(title):
     t = title.lower()
     return next((name for name, pat in THEMES if re.search(pat, t)), "Other")
@@ -57,7 +67,7 @@ def parse_feed(xml_bytes):
     root = ET.fromstring(xml_bytes)
     items = []
     for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
+        title = unbreak((it.findtext("title") or "").strip())
         link = (it.findtext("link") or "").strip()
         src = it.find("source")
         outlet = (src.text or "").strip() if src is not None and src.text else ""

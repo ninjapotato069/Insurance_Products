@@ -1,0 +1,3442 @@
+{
+ "updated": "2026-12-25",
+ "note": "Company-reported life metrics collected by hand from results releases, presentations and annual reports. values: [value, period, source key, note]. Amounts are in millions of cur (Rs crore where cur is INRcr). statements: balance-sheet lines for insurers without a listing.",
+ "metrics": {
+  "ape": "annualised new premium",
+  "nbv": "value of new business",
+  "nbv_g": "growth in value of new business, %",
+  "nbv_m": "new business margin on annualised premium, %",
+  "nbv_mpv": "new business margin on present value of premiums, %",
+  "nbv_ytd_g": "latest year-to-date growth in new business value, %",
+  "ev": "embedded value",
+  "ev_g": "embedded value growth, %",
+  "roev": "operating return on embedded value, %",
+  "op": "operating profit after tax, company definition",
+  "op_g": "operating profit growth, %",
+  "op_roe": "operating return on equity, company definition, %",
+  "solv": "solvency ratio, home regime, %",
+  "csm": "contractual service margin",
+  "nbcsm": "new business CSM",
+  "p13": "13th-month persistency, %",
+  "p25": "25th-month persistency, %",
+  "agents": "agents",
+  "cust_m": "customers, millions",
+  "emp": "employees",
+  "emp_ft": "employees, full-time basis"
+ },
+ "sources": {
+  "abcl_fy": {
+   "title": "Aditya Birla Capital FY2026 results press release",
+   "url": "https://www.adityabirlacapital.com/-/media/ABCL/pdf/Quarterly-Results/040526_ABCL-Results-Press-Release.ashx"
+  },
+  "absli_ppt": {
+   "title": "ABSLI presentation summary (Multibagg)",
+   "url": "https://www.multibagg.ai/market-pulse/articles/aditya-birla-sun-life-insurance-ppt-cmx4jnurx000w2momzyo731fa"
+  },
+  "afl_fy": {
+   "title": "Aflac 4Q25 earnings release",
+   "url": "https://s24.q4cdn.com/367535798/files/doc_financials/2025/q4/FINAL-4Q25-Earnings-Release.pdf"
+  },
+  "ag_fy": {
+   "title": "Aegon second half 2025 results",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/19a45e77-3c9e-44df-89b3-b6e2d2f79b52"
+  },
+  "ags_q": {
+   "title": "Ageas 2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/ageas-sa-ags-h2-2025_F9WeHFF7"
+  },
+  "aia_fy": {
+   "title": "AIA 2025 results summary (Tiger Brokers)",
+   "url": "https://www.itiger.com/news/1152002283"
+  },
+  "aia_fy2": {
+   "title": "Insurance Business: AIA posts record 2025 results",
+   "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/aia-posts-record-2025-results-569208.aspx"
+  },
+  "aia_h1": {
+   "title": "AIA 2026 interim results (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000001.pdf"
+  },
+  "aia_q3": {
+   "title": "AIA Q3 2026 new business (Insurtech Insights)",
+   "url": "https://www.insurtechinsights.com/news/aia-group-reports-q3-2026-vonb-of-us1415m/7155/"
+  },
+  "asr_h1": {
+   "title": "ASR Nederland H1 2026 summary (Quartr)",
+   "url": "https://quartr.com/events/asr-nederland-asrnl-h1-2026_3Ph2f2eu"
+  },
+  "asr_q": {
+   "title": "ASR Nederland 2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/asr-nederland-asrnl-h2-2025_3Ph2jrw0"
+  },
+  "avp_fy": {
+   "title": "Aviva plc 2025 results announcement",
+   "url": "https://www.aviva.com/newsroom/news-releases/2026/03/full-year-2025-results-announcement/"
+  },
+  "axa_fy": {
+   "title": "AXA full year 2025 earnings",
+   "url": "https://www.axa.com/press/press-releases/2025-full-year-earnings"
+  },
+  "axa_h1": {
+   "title": "AXA half year 2026 earnings",
+   "url": "https://www.axa.com/press/press-releases/half-year-2026-earnings"
+  },
+  "axa_q": {
+   "title": "AXA half year 2026 summary (Quartr)",
+   "url": "https://quartr.com/events/axa-sa-csp-q2-2026_ozS5wVlm"
+  },
+  "az_fy": {
+   "title": "Allianz 4Q/12M 2025 earnings release",
+   "url": "https://www.cityam.com/?p=2403036"
+  },
+  "az_q3": {
+   "title": "Allianz 3Q/9M 2026 earnings release",
+   "url": "https://via.tt.se/pressmeddelande/4638244/allianz-delivers-record-nine-month-result-of-141-billion-euros-and-raises-2026-outlook?lang=en"
+  },
+  "bfs_deck": {
+   "title": "Bajaj Finserv investor presentation, July 2026 (NSE)",
+   "url": "https://nsearchives.nseindia.com/corporate/BAJAJFINSV_31072026180854_BFSInvestorPresentation.pdf"
+  },
+  "can_fy": {
+   "title": "Canara HSBC Life FY2026 press release (NSE)",
+   "url": "https://nsearchives.nseindia.com/corporate/CANARAHSBCLIFE_28042026183948_PressReleaseNSE.pdf"
+  },
+  "can_h1": {
+   "title": "Canara HSBC Life H1 FY2027 results release",
+   "url": "https://www.uniindia.com/prnewswire/canara-hsbc-life-insurance-reports-healthy-h1-fy27-results-embedded-value-reaches-7622-crore-operati/208631"
+  },
+  "cl_ar": {
+   "title": "China Life 2025 annual report (HKEX)",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0413/2026041300344.pdf"
+  },
+  "cl_q3": {
+   "title": "China Life 9M 2026 results (Tiger Brokers)",
+   "url": "https://www.itiger.com/news/1191896610"
+  },
+  "cl_sol": {
+   "title": "China Life Q3 2026 solvency (Tiger Brokers)",
+   "url": "https://www.itiger.com/news/1126772179"
+  },
+  "cnp_fy": {
+   "title": "CNP Assurances 2025 annual results",
+   "url": "https://www.cnp.fr/en/cnp/content/download/13719/file/CNP-Assurances-2025-annual-results.pdf"
+  },
+  "cnp_h1": {
+   "title": "CNP Assurances first half 2026 results",
+   "url": "https://www.cnp.fr/en/the-cnp-assurances-group/newsroom/press-releases/2026/first-half-2026-results"
+  },
+  "cpic_ar": {
+   "title": "CPIC 2025 annual report",
+   "url": "https://www.cpic.com.cn/upload/resources/file/2026/03/26/93817.pdf"
+  },
+  "cpic_h1": {
+   "title": "CPIC 2026 interim results (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700692.pdf"
+  },
+  "cpic_pr": {
+   "title": "CPIC 2025 results presentation",
+   "url": "https://www.cpic.com.cn/upload/resources/file/2026/03/26/93807.pdf"
+  },
+  "crbg_fy": {
+   "title": "Corebridge Financial 4Q25 earnings release",
+   "url": "https://s201.q4cdn.com/405089319/files/doc_financials/2025/q4/Corebridge-Financial-Press-Release-4Q25.pdf"
+  },
+  "dl_fy": {
+   "title": "Daiichi Life Group FY2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/daiichi-life-group-inc-8750-q4-2026_FYNPaMfR"
+  },
+  "dl_jp": {
+   "title": "Daiichi Life Group FY2025 analyst presentation (Japanese, TDnet)",
+   "url": "https://www2.jpx.co.jp/disc/87500/140120260513531638.pdf"
+  },
+  "dsy_fy": {
+   "title": "Discovery annual results, 30 June 2026",
+   "url": "https://www.discovery.co.za/assets/discoverycoza/corporate/investor-relations/2026/annual-results-double-page.pdf"
+  },
+  "eqh_fy": {
+   "title": "Equitable Holdings 4Q25 earnings release",
+   "url": "https://s24.q4cdn.com/845726123/files/doc_financials/2025/q4/EQH-4Q25-Earnings-Release.pdf"
+  },
+  "esr_ibm": {
+   "title": "Insurance Business: first ESR figures under J-ICS",
+   "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/japans-insurers-clear-the-bar-under-new-economic-solvency-rules-583838.aspx"
+  },
+  "fwd_fs": {
+   "title": "FWD Group FY2025 fact sheet",
+   "url": "https://www.fwd.com/files/v3/assets/blt7159ee3244a0ea01/blt3d8e09caaaed9a51/69b67d9c1c39020a95f6d0bc/FY_2025_Fact_sheet_EN.pdf"
+  },
+  "fwd_fy": {
+   "title": "FWD Group 2025 annual results (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600101.pdf"
+  },
+  "fwd_h1": {
+   "title": "FWD Group 2026 interim results (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600001.pdf"
+  },
+  "geh_ar": {
+   "title": "Great Eastern annual report FY2025 (SGX)",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/LNEPNAAMA9G4OO20/880681_GEH%20Annual%20Report%20FY2025.pdf"
+  },
+  "geh_fy": {
+   "title": "Great Eastern FY2025 media release (SGX)",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/CZ8U29FXNHYK9SE7/875678_20260224%20GEH%20Media%20Release.pdf"
+  },
+  "geh_h1": {
+   "title": "Great Eastern 1H 2026 media release (SGX)",
+   "url": "https://links.sgx.com/1.0.0/corporate-announcements/W2GTVN0E0W8XJTXA/898053_20260731%20GEH%20Media%20Release.pdf"
+  },
+  "gen_fy": {
+   "title": "Generali consolidated results 2025",
+   "url": "https://www.generali.com/info/discovering-generali/all/2026/Consolidated-Results-as-of-31-December-2025"
+  },
+  "gen_h1": {
+   "title": "Generali consolidated results, 30 June 2026",
+   "url": "https://www.generali.com/info/discovering-generali/all/2026/Consolidated-Results-as-of-30-June-2026"
+  },
+  "gwo_fy": {
+   "title": "Great-West Lifeco 2025 results release",
+   "url": "https://www.placera.se/pressmeddelanden/great-west-lifeco-great-west-lifeco-reports-record-2025-base-earnings-announces-dividend-increase-of-10-and-continued-share-repurchases-20260211"
+  },
+  "hdfc_h1": {
+   "title": "HDFC Life H1 FY2027 investor presentation",
+   "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/investor-presentation/HDFC-Life-H1-FY2027-Investor-Presentation.pdf"
+  },
+  "hl_fy": {
+   "title": "Hanwha Life 2025 results (Asia Business Daily)",
+   "url": "https://cm.asiae.co.kr/en/article/2026022316282864462"
+  },
+  "hl_q3": {
+   "title": "Hanwha Life Q3 2026 results (Herald Business)",
+   "url": "https://biz.heraldcorp.com/article/10935998"
+  },
+  "icici_fy": {
+   "title": "ICICI Prudential Life FY2026 results outcome (NSE)",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_14042026145134_Outcome_BM_April_14_2026_signed.pdf"
+  },
+  "icici_h1": {
+   "title": "ICICI Life H1 FY2027 earnings call summary (InvestyWise)",
+   "url": "https://www.investywise.com/icici-life-insurance-limited-announces-earnings-call-transcript-for-h1-fy2027/"
+  },
+  "jpi_ev": {
+   "title": "Japan Post Insurance embedded value, 31 Mar 2026",
+   "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0528en-01.pdf"
+  },
+  "jpi_res": {
+   "title": "Japan Post Insurance FY2025 results highlights",
+   "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-01.pdf"
+  },
+  "l45_absli": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://lifeinsurance.adityabirlacapital.com/uploads/Final_Public_Disclosure_Sep26_9b8eb03180.pdf"
+  },
+  "l45_axismax": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Website%20Disclosures%20September%202026.pdf"
+  },
+  "l45_bajaj": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.bajajlifeinsurance.com/content/dam/balic-web/pdf/financialinformation/Public%20Disclosure/2026-27/Q2/Public-Disclosure-For-Q2-FY27.pdf"
+  },
+  "l45_bharti": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.bhartiaxa.com/sites/default/files/PublicDisclosure/2026-2027/PD%20Form%20L-1%20To%20L-45%20Sept-26.pdf"
+  },
+  "l45_creditaccess": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://creditaccesslife.in/pdf/Financial_Disclosure/FY25-26/Mar_26_Q4_Website_Public_Disclosure.pdf"
+  },
+  "l45_edelweiss": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.edelweisslife.in/documents/20121/5563814/Quarter-2+July+2026+-+September+2026.pdf/aaece302-008e-e99a-2974-700f876ee595?download=true"
+  },
+  "l45_generalicentral": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.generalicentrallife.com/img/cwprod/Public_Disclosure_for_the_quarter_ended_September_2026_fffc762a67.pdf"
+  },
+  "l45_hdfc": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/about-us/pdf/investor-relations/financial-information/public-disclosure/FY2027/H1/website-publication-life-quarter-ended-sep-2026-upload.pdf"
+  },
+  "l45_indusindnippon": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.indusindnipponlife.com/documents/34625/1100927/Q4+Final+Public+Disclosure+formsv5.pdf"
+  },
+  "l45_lic": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://licindia.in/documents/20121/1882055/L-3-Balance+Sheet.pdf/329143a0-34df-1136-622c-f11e9188a90a?t=1793883431617"
+  },
+  "l45_pnbmetlife": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://www.pnbmetlife.com/content/dam/pnb-metlife/docs/financial_disclosure/Q2-Sep26.pdf"
+  },
+  "l45_pramerica": {
+   "title": "IRDAI Form L-45, insurer public disclosure",
+   "url": "https://pramericalife.in//admin/assets/pdf/pdfST/1793371112-Public%20Disclosure%20%E2%80%93%20Q2%20FY%2026-27.pdf"
+  },
+  "lg_fy": {
+   "title": "L&G 2025 full year results and analyst pack",
+   "url": "https://group.legalandgeneral.com/media/ajreexmv/2025-full-year-results-press-release-and-analyst-pack.pdf"
+  },
+  "lic_fy": {
+   "title": "LIC FY2026 performance press release",
+   "url": "https://licindia.in/documents/d/guest/final-press-release-q4-performance_21052026"
+  },
+  "lic_h1": {
+   "title": "LIC H1 FY2027 results summary (Multibagg)",
+   "url": "https://www.multibagg.ai/market-pulse/articles/lic-new-business-margin-fy27-ppt-cmw3n8jid00eg2kqqywvepoot"
+  },
+  "lnc_fy": {
+   "title": "Lincoln Financial 4Q25 earnings release",
+   "url": "https://www.lincolnfinancial.com/pbl-static/pdf/IR---Earnings-4Q2025-Conference---press-release---PDF.pdf"
+  },
+  "max_ar": {
+   "title": "Max Financial Services annual report 2026 (NSE)",
+   "url": "https://nsearchives.nseindia.com/corporate/Max_27072026140249_SEDANNUALREPORT2026.pdf"
+  },
+  "max_h1": {
+   "title": "Axis Max Life H1 FY2027 press release (The Week)",
+   "url": "https://www.theweek.in/wire-updates/business/2026/10/30/axis-max-life-s-profitability-measure-vnb-increases-21-yoy-individual-adjusted-first-year-premium-grew-12-yoy-in-h1-fy-27.html"
+  },
+  "met_fy": {
+   "title": "MetLife 4Q25 earnings release",
+   "url": "https://s201.q4cdn.com/280976757/files/2025-4Q/MET_4Q25_Earnings-Release-FINAL_v2.pdf"
+  },
+  "mfc_fy": {
+   "title": "Manulife Q4 2025 press release",
+   "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_QPR_2025_Q4_EN.pdf"
+  },
+  "mfc_q3": {
+   "title": "Manulife Q3 2026 results release",
+   "url": "https://finviz.com/news/416202/manulife-reports-third-quarter-2026-results"
+  },
+  "mm_fy": {
+   "title": "Insurance Business: MassMutual 2025 results",
+   "url": "https://www.insurancebusinessmag.com/us/news/life-insurance/massmutual-posts-record-2025-earnings-boosts-dividend-567124.aspx"
+  },
+  "mng_q": {
+   "title": "M&G plc 2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/m-g-plc-mng-h2-2025_oqbwzLiX"
+  },
+  "mtm_fy": {
+   "title": "Momentum Group FY2026 results summary (Quartr)",
+   "url": "https://quartr.com/events/momentum-group-limited-mtm-h2-2026_F9W4tMzZ"
+  },
+  "mtm_ms": {
+   "title": "Moonstone: Momentum Group FY2026 results",
+   "url": "https://www.moonstone.co.za/momentum-tops-r7bn-target-as-new-business-value-lags-sales-growth/"
+  },
+  "my_fy": {
+   "title": "Meiji Yasuda FY2025 results summary",
+   "url": "https://www.meijiyasuda.co.jp/english/disclosure/pdf/20260526_02.pdf"
+  },
+  "nci_q1": {
+   "title": "New China Life Q1 2026 report (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042901942.pdf"
+  },
+  "nci_q4": {
+   "title": "New China Life 2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q4-2025_FgYbhGs1"
+  },
+  "nis_pres": {
+   "title": "Nippon Life investor presentation, July 2026",
+   "url": "https://www.nissay.co.jp/assets/global/report/fy2025-investor-presentation.pdf"
+  },
+  "nm_fy": {
+   "title": "Northwestern Mutual 2025 detailed financial results",
+   "url": "https://www.northwesternmutual.com/2025-annual-report/detailed-financial-results/"
+  },
+  "nn_fy": {
+   "title": "NN Group full year 2025 press release",
+   "url": "https://www.nn-group.com/site/binaries/content/assets/nn-group/financial-results/2025/nn-group-press-release-fy25.pdf"
+  },
+  "nyl_fy": {
+   "title": "New York Life 2025 results",
+   "url": "https://www.newyorklife.com/newsroom/2026/record-financial-results-for-2025"
+  },
+  "pa_pr": {
+   "title": "Ping An 2025 annual results press release",
+   "url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-press-release.pdf"
+  },
+  "pa_pres": {
+   "title": "Ping An 2025 annual results presentation",
+   "url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-presentation.pdf"
+  },
+  "pa_sol": {
+   "title": "Ping An 2025 solvency summary",
+   "url": "https://group.pingan.com/resource/pingan/IR-Docs/2026/Summary-of-Solvency-Report-of-PAG-for-2025.pdf"
+  },
+  "pfg_fy": {
+   "title": "Principal 4Q25 earnings release",
+   "url": "https://investors.principal.com/node/37251/pdf"
+  },
+  "pru_fy": {
+   "title": "Prudential plc 2025 full year results",
+   "url": "https://www.prudentialplc.com/en/newsroom/company-news/2026/prudential-plc-2025-full-year-results/"
+  },
+  "pru_h1": {
+   "title": "Prudential plc half year 2026 report",
+   "url": "https://www.prudentialplc.com/content/dam/prudential-plc/investor/results-and-reports/all-reports/2026/prudential-hy2026-report-en.pdf"
+  },
+  "pru_q3": {
+   "title": "Prudential plc Q3 2026 summary (Quartr)",
+   "url": "https://quartr.com/events/prudential-plc-pru-q3-2026_ofgUVswn"
+  },
+  "sa_aegon": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/ams/AGN/company/"
+  },
+  "sa_aflac": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/afl/company/"
+  },
+  "sa_ageas": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/ebr/AGS/company/"
+  },
+  "sa_aia": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/hkg/1299/company/"
+  },
+  "sa_allianz": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/etr/ALV/company/"
+  },
+  "sa_asr": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/ams/ASRNL/company/"
+  },
+  "sa_aviva_plc": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/lon/AV/company/"
+  },
+  "sa_axa": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/epa/CS/company/"
+  },
+  "sa_baoviet": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/hose/BVH/company/"
+  },
+  "sa_bbseguridade": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/bvmf/BBSE3/company/"
+  },
+  "sa_brighthouse": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/bhf/company/"
+  },
+  "sa_canarahsbc": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/nse/CANHLIFE/company/"
+  },
+  "sa_cathay": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tpe/2882/company/"
+  },
+  "sa_challenger": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/asx/CGF/company/"
+  },
+  "sa_chinalife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/hkg/2628/company/"
+  },
+  "sa_cno": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/cno/company/"
+  },
+  "sa_corebridge": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/crbg/company/"
+  },
+  "sa_cpic": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/sha/601601/company/"
+  },
+  "sa_daiichi": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tyo/8750/company/"
+  },
+  "sa_equitable": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/eqh/company/"
+  },
+  "sa_fubon": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tpe/2881/company/"
+  },
+  "sa_generali": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/bit/G/company/"
+  },
+  "sa_globelife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/gl/company/"
+  },
+  "sa_greateastern": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/sgx/G07/company/"
+  },
+  "sa_gwl": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tsx/GWO/company/"
+  },
+  "sa_hanwhalife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/krx/088350/company/"
+  },
+  "sa_helvetiabaloise": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/swx/HBAN/company/"
+  },
+  "sa_ia": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tsx/IAG/company/"
+  },
+  "sa_icici": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/nse/ICICIPRULI/company/"
+  },
+  "sa_jackson": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/jxn/company/"
+  },
+  "sa_jpi": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tyo/7181/company/"
+  },
+  "sa_lgen": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/lon/LGEN/company/"
+  },
+  "sa_lincoln": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/lnc/company/"
+  },
+  "sa_manulife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tsx/MFC/company/"
+  },
+  "sa_metlife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/met/company/"
+  },
+  "sa_mng": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/lon/MNG/company/"
+  },
+  "sa_momentum": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/jse/MTM/company/"
+  },
+  "sa_nci": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/sha/601336/company/"
+  },
+  "sa_nn": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/ams/NN/company/"
+  },
+  "sa_oldmutual": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/jse/OMU/company/"
+  },
+  "sa_pfi": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/pru/company/"
+  },
+  "sa_pingan": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/sha/601318/company/"
+  },
+  "sa_primerica": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/pri/company/"
+  },
+  "sa_principal": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/pfg/company/"
+  },
+  "sa_pru_plc": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/lon/PRU/company/"
+  },
+  "sa_samsunglife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/krx/032830/company/"
+  },
+  "sa_sanlam": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/jse/SLM/company/"
+  },
+  "sa_sonyfg": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tyo/8729/company/"
+  },
+  "sa_stdlife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/lon/SDLF/company/"
+  },
+  "sa_storebrand": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/osl/STB/company/"
+  },
+  "sa_sunlife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tsx/SLF/company/"
+  },
+  "sa_swisslife": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/swx/SLHN/company/"
+  },
+  "sa_taiping": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/hkg/0966/company/"
+  },
+  "sa_td": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/tyo/8795/company/"
+  },
+  "sa_unum": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/unm/company/"
+  },
+  "sa_voya": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/stocks/voya/company/"
+  },
+  "sa_zurich": {
+   "title": "StockAnalysis company profile",
+   "url": "https://stockanalysis.com/quote/swx/ZURN/company/"
+  },
+  "sbi_fy": {
+   "title": "SBI Life FY2026 results presentation (NSE)",
+   "url": "https://nsearchives.nseindia.com/corporate/SBILIFE_22042026213921_SEPRREVISED22042026.pdf"
+  },
+  "sbi_h1": {
+   "title": "SBI Life H1 FY2027 press release (NSE)",
+   "url": "https://nsearchives.nseindia.com/corporate/SBILIFE_27102026185900_SEPR271026signed.pdf"
+  },
+  "sdl_fy": {
+   "title": "Standard Life plc 2025 full year results",
+   "url": "https://www.standardlifeplc.com/news-and-views/press-releases/article-page/2025-full-year-results"
+  },
+  "sfg_fy": {
+   "title": "Sony Financial Group FY2025 results presentation",
+   "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260514/20260513531500.pdf"
+  },
+  "sfg_q": {
+   "title": "Sony Financial Group FY2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/sony-financial-group-inc-8729-q4-2026_F4xfnw3h"
+  },
+  "sl_fy": {
+   "title": "Samsung Life FY2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q4-2025_FP7t7J3O"
+  },
+  "sl_q3": {
+   "title": "Samsung Life Q3 2026 results (Money Today)",
+   "url": "https://www.mt.co.kr/en/finance/2026/11/12/2026111215003765485"
+  },
+  "slf_fy": {
+   "title": "Insurance Business: Sun Life Q4 2025",
+   "url": "https://www.insurancebusinessmag.com/asia/news/life-insurance/sun-life-posts-200basispoint-victory-over-closest-competitor-565129.aspx"
+  },
+  "slf_q3": {
+   "title": "Sun Life Q3 2026 results release",
+   "url": "https://finviz.com/news/416188/sunlife-reports-third-quarter-2026-results"
+  },
+  "slh_fy": {
+   "title": "Swiss Life FY2025 results",
+   "url": "https://www.swisslife.com/content/dam/com/annualgeneralmeeting/agm-2026/swiss-life-fy-2025-results.pdf"
+  },
+  "slh_q": {
+   "title": "Swiss Life 2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/swiss-life-holding-ag-slhn-h2-2025_oqPHLMLa"
+  },
+  "slm_fy": {
+   "title": "Sanlam 2025 annual results (SENS)",
+   "url": "https://www.sanlam.com/downloads/results-announcements/2025/annual-results-sens-2025.pdf"
+  },
+  "sumi_oc": {
+   "title": "Sumitomo Life offering circular, 10 Nov 2026 (SGX)",
+   "url": "https://links.sgx.com/FileOpen/Sumitomo%20Life%20Insurance%20Company%20-%20Final%20Offering%20Circular%20dated%2010%20November%202026.ashx?App=Prospectus&FileID=71601"
+  },
+  "td_fy": {
+   "title": "T&D Holdings FY2025 results summary (Quartr)",
+   "url": "https://quartr.com/events/t-d-holdings-inc-8795-q4-2026_FYWBH88r"
+  },
+  "tli_pr": {
+   "title": "Thai Life Insurance press releases",
+   "url": "https://investor.thailife.com/en/newsroom/press-releases"
+  },
+  "tp_fy": {
+   "title": "China Taiping 2025 annual results (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032501078.pdf"
+  },
+  "zur_fy": {
+   "title": "Zurich 2025 annual results release",
+   "url": "https://www.zurich.com/media/news-releases/2026/2026-0219-01"
+  }
+ },
+ "companies": {
+  "aia": {
+   "cur": "USD",
+   "values": {
+    "nbv": [
+     5516,
+     "FY2025",
+     "aia_fy2",
+     null
+    ],
+    "nbv_g": [
+     15,
+     "FY2025",
+     "aia_fy2",
+     "constant exchange rates"
+    ],
+    "nbv_m": [
+     58.5,
+     "FY2025",
+     "aia_fy",
+     "VONB margin on ANP, excludes pensions"
+    ],
+    "ev": [
+     79678,
+     "31 Dec 2025",
+     "aia_h1",
+     "EV Equity"
+    ],
+    "roev": [
+     15.8,
+     "FY2025",
+     "aia_h1",
+     "operating ROEV"
+    ],
+    "op": [
+     7136,
+     "FY2025",
+     "aia_fy2",
+     "OPAT"
+    ],
+    "op_roe": [
+     15.5,
+     "FY2025",
+     "aia_h1",
+     "operating ROE"
+    ],
+    "solv": [
+     210,
+     "30 Jun 2026",
+     "aia_h1",
+     "shareholder capital ratio, LCSM PCR basis"
+    ],
+    "agents": [
+     100000,
+     "30 Jun 2026",
+     "aia_h1",
+     "active agents; company says \"more than 100,000\""
+    ],
+    "nbv_ytd_g": [
+     5,
+     "9M 2026",
+     "aia_q3",
+     "constant exchange rates"
+    ],
+    "emp": [
+     23000,
+     "latest annual report",
+     "sa_aia",
+     null
+    ]
+   }
+  },
+  "pru_plc": {
+   "cur": "USD",
+   "values": {
+    "ape": [
+     6661,
+     "FY2025",
+     "pru_fy",
+     null
+    ],
+    "nbv": [
+     2782,
+     "FY2025",
+     "pru_fy",
+     "new business profit, TEV basis"
+    ],
+    "nbv_g": [
+     12,
+     "FY2025",
+     "pru_fy",
+     "constant exchange rates"
+    ],
+    "nbv_m": [
+     42,
+     "FY2025",
+     "pru_fy",
+     "% of APE"
+    ],
+    "nbv_mpv": [
+     8.7,
+     "FY2025",
+     "pru_fy",
+     "computed: 2,782 / PVNBP 31,925"
+    ],
+    "ev": [
+     37803,
+     "31 Dec 2025",
+     "pru_fy",
+     "Group TEV equity"
+    ],
+    "ev_g": [
+     10,
+     "FY2025",
+     "pru_fy",
+     "actual exchange rates"
+    ],
+    "roev": [
+     15,
+     "FY2025",
+     "pru_fy",
+     "operating return on embedded value"
+    ],
+    "op": [
+     2772,
+     "FY2025",
+     "pru_fy",
+     "adjusted operating profit after tax"
+    ],
+    "op_g": [
+     7,
+     "FY2025",
+     "pru_fy",
+     null
+    ],
+    "op_roe": [
+     14,
+     "FY2025",
+     "pru_fy",
+     "operating return on IFRS equity"
+    ],
+    "solv": [
+     268,
+     "30 Jun 2026",
+     "pru_h1",
+     "shareholder GWS cover over GPCR"
+    ],
+    "nbv_ytd_g": [
+     6,
+     "9M 2026",
+     "pru_q3",
+     null
+    ],
+    "emp": [
+     15338,
+     "latest annual report",
+     "sa_pru_plc",
+     null
+    ]
+   }
+  },
+  "pingan": {
+   "cur": "CNY",
+   "values": {
+    "nbv": [
+     36897,
+     "FY2025",
+     "pa_pr",
+     "Life & Health"
+    ],
+    "nbv_g": [
+     29.3,
+     "FY2025",
+     "pa_pr",
+     null
+    ],
+    "nbv_m": [
+     28.5,
+     "FY2025",
+     "pa_pr",
+     "on ANP"
+    ],
+    "op": [
+     134415,
+     "FY2025",
+     "pa_pr",
+     "group OPAT, incl. P&C and bank"
+    ],
+    "op_g": [
+     10.3,
+     "FY2025",
+     "pa_pr",
+     "group"
+    ],
+    "p13": [
+     97.4,
+     "FY2025",
+     "pa_pr",
+     "Ping An Life"
+    ],
+    "p25": [
+     94.9,
+     "FY2025",
+     "pa_pr",
+     "Ping An Life"
+    ],
+    "ev": [
+     928630,
+     "31 Dec 2025",
+     "pa_pres",
+     "Life & Health EV"
+    ],
+    "ev_g": [
+     11.2,
+     "FY2025",
+     "pa_pres",
+     "computed from RMB 835,093 m"
+    ],
+    "roev": [
+     11.2,
+     "FY2025",
+     "pa_pres",
+     "Life & Health operating ROEV"
+    ],
+    "solv": [
+     175.7,
+     "31 Dec 2025",
+     "pa_sol",
+     "Ping An Life, C-ROSS comprehensive; group 193.3%"
+    ],
+    "csm": [
+     725119,
+     "31 Dec 2025",
+     "pa_pres",
+     "Life & Health"
+    ],
+    "emp": [
+     258806,
+     "latest annual report",
+     "sa_pingan",
+     null
+    ]
+   }
+  },
+  "chinalife": {
+   "cur": "CNY",
+   "values": {
+    "nbv": [
+     45752,
+     "FY2025",
+     "cl_ar",
+     "value of one year's sales"
+    ],
+    "nbv_g": [
+     35.7,
+     "FY2025",
+     "cl_ar",
+     null
+    ],
+    "ev": [
+     1467876,
+     "31 Dec 2025",
+     "cl_ar",
+     null
+    ],
+    "ev_g": [
+     4.8,
+     "FY2025",
+     "cl_ar",
+     "computed"
+    ],
+    "solv": [
+     197.56,
+     "30 Sep 2026",
+     "cl_sol",
+     "C-ROSS comprehensive"
+    ],
+    "p13": [
+     92.1,
+     "FY2025",
+     "cl_ar",
+     "14-month rate"
+    ],
+    "p25": [
+     88.8,
+     "FY2025",
+     "cl_ar",
+     "26-month rate"
+    ],
+    "nbv_ytd_g": [
+     13.1,
+     "9M 2026",
+     "cl_q3",
+     null
+    ],
+    "emp": [
+     96257,
+     "latest annual report",
+     "sa_chinalife",
+     null
+    ]
+   }
+  },
+  "cpic": {
+   "cur": "CNY",
+   "values": {
+    "nbv": [
+     18609,
+     "FY2025",
+     "cpic_ar",
+     "CPIC Life"
+    ],
+    "nbv_g": [
+     40.1,
+     "FY2025",
+     "cpic_ar",
+     null
+    ],
+    "nbv_m": [
+     19.8,
+     "FY2025",
+     "cpic_ar",
+     "on ANP basis as reported"
+    ],
+    "ev": [
+     613365,
+     "31 Dec 2025",
+     "cpic_ar",
+     "group EV"
+    ],
+    "ev_g": [
+     9.1,
+     "FY2025",
+     "cpic_pr",
+     null
+    ],
+    "op": [
+     36523,
+     "FY2025",
+     "cpic_ar",
+     "group OPAT, incl. P&C"
+    ],
+    "op_g": [
+     6.1,
+     "FY2025",
+     "cpic_ar",
+     null
+    ],
+    "solv": [
+     209,
+     "30 Jun 2026",
+     "cpic_h1",
+     "CPIC Life, C-ROSS comprehensive; group 255%"
+    ],
+    "p13": [
+     97.3,
+     "FY2025",
+     "cpic_pr",
+     "CPIC Life"
+    ],
+    "p25": [
+     95.5,
+     "FY2025",
+     "cpic_pr",
+     "CPIC Life"
+    ],
+    "agents": [
+     185000,
+     "31 Dec 2025",
+     "cpic_ar",
+     "agent headcount"
+    ],
+    "nbv_ytd_g": [
+     12.7,
+     "H1 2026",
+     "cpic_h1",
+     null
+    ],
+    "emp": [
+     94990,
+     "latest annual report",
+     "sa_cpic",
+     null
+    ]
+   }
+  },
+  "nci": {
+   "cur": "CNY",
+   "values": {
+    "nbv": [
+     9800,
+     "FY2025",
+     "nci_q4",
+     "RMB 9.8 bn as summarised"
+    ],
+    "nbv_g": [
+     57.4,
+     "FY2025",
+     "nci_q4",
+     null
+    ],
+    "nbv_m": [
+     16.2,
+     "FY2025",
+     "nci_q4",
+     null
+    ],
+    "ev": [
+     287840,
+     "31 Dec 2025",
+     "nci_q4",
+     null
+    ],
+    "ev_g": [
+     11.4,
+     "FY2025",
+     "nci_q4",
+     null
+    ],
+    "solv": [
+     204.41,
+     "31 Mar 2026",
+     "nci_q1",
+     "C-ROSS comprehensive"
+    ],
+    "p13": [
+     97.1,
+     "FY2025",
+     "nci_q4",
+     null
+    ],
+    "p25": [
+     93.3,
+     "FY2025",
+     "nci_q4",
+     null
+    ],
+    "emp": [
+     27007,
+     "latest annual report",
+     "sa_nci",
+     null
+    ]
+   }
+  },
+  "taiping": {
+   "cur": "CNY",
+   "values": {
+    "nbv": [
+     8661,
+     "FY2025",
+     "tp_fy",
+     "Taiping Life"
+    ],
+    "nbv_g": [
+     2.7,
+     "FY2025",
+     "tp_fy",
+     "RMB basis"
+    ],
+    "nbv_m": [
+     21.3,
+     "FY2025",
+     "tp_fy",
+     null
+    ],
+    "ev": [
+     253446,
+     "31 Dec 2025",
+     "tp_fy",
+     "group EV"
+    ],
+    "solv": [
+     230,
+     "31 Dec 2025",
+     "tp_fy",
+     "Taiping Life, C-ROSS comprehensive"
+    ],
+    "p13": [
+     98.8,
+     "FY2025",
+     "tp_fy",
+     "individual agency, by premium"
+    ],
+    "p25": [
+     97.8,
+     "FY2025",
+     "tp_fy",
+     "individual agency, by premium"
+    ],
+    "agents": [
+     166704,
+     "31 Dec 2025",
+     "tp_fy",
+     null
+    ],
+    "emp": [
+     57205,
+     "latest annual report",
+     "sa_taiping",
+     null
+    ]
+   }
+  },
+  "fwd": {
+   "cur": "USD",
+   "values": {
+    "ape": [
+     2446,
+     "FY2025",
+     "fwd_fy",
+     null
+    ],
+    "nbv": [
+     945,
+     "FY2025",
+     "fwd_fy",
+     "after global minimum tax provision"
+    ],
+    "nbv_g": [
+     13,
+     "FY2025",
+     "fwd_fy",
+     "constant exchange rates"
+    ],
+    "nbv_m": [
+     38.9,
+     "FY2025",
+     "fwd_fy",
+     "operating entities, % of APE"
+    ],
+    "ev": [
+     6850,
+     "31 Dec 2025",
+     "fwd_fy",
+     "group EV"
+    ],
+    "ev_g": [
+     19,
+     "FY2025",
+     "fwd_fy",
+     null
+    ],
+    "op": [
+     499,
+     "FY2025",
+     "fwd_fy",
+     "OPAT"
+    ],
+    "op_g": [
+     5,
+     "FY2025",
+     "fwd_fy",
+     null
+    ],
+    "solv": [
+     203,
+     "30 Jun 2026",
+     "fwd_h1",
+     "Group LCSM cover, PCR basis"
+    ],
+    "agents": [
+     40000,
+     "31 Dec 2025",
+     "fwd_fs",
+     "contracted agents, \"more than 40,000\""
+    ],
+    "cust_m": [
+     38,
+     "31 Dec 2025",
+     "fwd_fs",
+     "includes BRI Life"
+    ],
+    "emp": [
+     6900,
+     "31 Dec 2025",
+     "fwd_fs",
+     "\"more than 6,900\""
+    ],
+    "nbcsm": [
+     1476,
+     "FY2025",
+     "fwd_fy",
+     null
+    ]
+   }
+  },
+  "greateastern": {
+   "cur": "SGD",
+   "values": {
+    "nbv": [
+     739.7,
+     "FY2025",
+     "geh_fy",
+     "new business embedded value"
+    ],
+    "nbv_g": [
+     19,
+     "FY2025",
+     "geh_fy",
+     null
+    ],
+    "nbv_m": [
+     48.2,
+     "FY2025",
+     "geh_fy",
+     "computed on total weighted new sales"
+    ],
+    "op": [
+     1207.1,
+     "FY2025",
+     "geh_fy",
+     "profit attributable to shareholders"
+    ],
+    "op_g": [
+     21,
+     "FY2025",
+     "geh_fy",
+     null
+    ],
+    "ev": [
+     20100.4,
+     "31 Dec 2025",
+     "geh_ar",
+     null
+    ],
+    "ev_g": [
+     11.5,
+     "FY2025",
+     "geh_ar",
+     "computed from S$18,023.6 m"
+    ],
+    "nbv_ytd_g": [
+     28,
+     "H1 2026",
+     "geh_h1",
+     null
+    ],
+    "emp": [
+     5250,
+     "latest annual report",
+     "sa_greateastern",
+     null
+    ]
+   }
+  },
+  "daiichi": {
+   "cur": "JPY",
+   "values": {
+    "op": [
+     551500,
+     "FY to Mar 2026",
+     "dl_fy",
+     "group adjusted profit"
+    ],
+    "op_g": [
+     25,
+     "FY to Mar 2026",
+     "dl_fy",
+     null
+    ],
+    "op_roe": [
+     12.7,
+     "FY to Mar 2026",
+     "dl_jp",
+     "adjusted ROE"
+    ],
+    "ev": [
+     9700000,
+     "31 Mar 2026",
+     "dl_jp",
+     "group EV, about ¥9.7 trn"
+    ],
+    "ev_g": [
+     18,
+     "FY to Mar 2026",
+     "dl_jp",
+     null
+    ],
+    "nbv": [
+     173800,
+     "FY to Mar 2026",
+     "dl_jp",
+     "group"
+    ],
+    "nbv_g": [
+     1,
+     "FY to Mar 2026",
+     "dl_jp",
+     null
+    ],
+    "solv": [
+     220,
+     "31 Mar 2026",
+     "esr_ibm",
+     "group ESR, internal model, \"approximately 220%\""
+    ],
+    "emp": [
+     61050,
+     "latest annual report",
+     "sa_daiichi",
+     null
+    ]
+   }
+  },
+  "jpi": {
+   "cur": "JPY",
+   "values": {
+    "nbv": [
+     61500,
+     "FY to Mar 2026",
+     "jpi_ev",
+     null
+    ],
+    "nbv_g": [
+     -9.4,
+     "FY to Mar 2026",
+     "jpi_res",
+     null
+    ],
+    "nbv_mpv": [
+     5.93,
+     "FY to Mar 2026",
+     "jpi_ev",
+     "on PVNBP"
+    ],
+    "ev": [
+     4256500,
+     "31 Mar 2026",
+     "jpi_ev",
+     null
+    ],
+    "ev_g": [
+     8.0,
+     "FY to Mar 2026",
+     "jpi_ev",
+     "computed; method changed"
+    ],
+    "op": [
+     171500,
+     "FY to Mar 2026",
+     "jpi_res",
+     "adjusted profit"
+    ],
+    "op_g": [
+     17.6,
+     "FY to Mar 2026",
+     "jpi_res",
+     "computed from +¥25.7 bn"
+    ],
+    "emp": [
+     18935,
+     "latest annual report",
+     "sa_jpi",
+     null
+    ]
+   }
+  },
+  "td": {
+   "cur": "JPY",
+   "values": {
+    "nbv": [
+     169000,
+     "FY to Mar 2026",
+     "td_fy",
+     "three life insurers"
+    ],
+    "ev": [
+     4238600,
+     "31 Mar 2026",
+     "td_fy",
+     "group EV"
+    ],
+    "ev_g": [
+     7.4,
+     "FY to Mar 2026",
+     "td_fy",
+     "computed from +¥292.9 bn"
+    ],
+    "roev": [
+     12.1,
+     "FY to Mar 2026",
+     "td_fy",
+     null
+    ],
+    "op": [
+     158500,
+     "FY to Mar 2026",
+     "td_fy",
+     "group adjusted profit"
+    ],
+    "op_g": [
+     13.1,
+     "FY to Mar 2026",
+     "td_fy",
+     null
+    ],
+    "emp": [
+     21268,
+     "latest annual report",
+     "sa_td",
+     null
+    ]
+   }
+  },
+  "sonyfg": {
+   "cur": "JPY",
+   "values": {
+    "op": [
+     105100,
+     "FY to Mar 2026",
+     "sfg_q",
+     "consolidated adjusted net income, incl. bank and non-life"
+    ],
+    "op_g": [
+     71,
+     "FY to Mar 2026",
+     "sfg_q",
+     null
+    ],
+    "op_roe": [
+     10.6,
+     "FY to Mar 2026",
+     "sfg_q",
+     "adjusted ROE"
+    ],
+    "solv": [
+     177,
+     "31 Mar 2026",
+     "sfg_fy",
+     "group ESR"
+    ],
+    "csm": [
+     2055900,
+     "31 Mar 2026",
+     "sfg_fy",
+     "Sony Life, pre-tax"
+    ],
+    "emp": [
+     14042,
+     "latest annual report",
+     "sa_sonyfg",
+     null
+    ]
+   }
+  },
+  "samsunglife": {
+   "cur": "KRW",
+   "values": {
+    "op": [
+     2302800,
+     "FY2025",
+     "sl_q3",
+     "net profit; no operating measure published"
+    ],
+    "op_g": [
+     9.3,
+     "FY2025",
+     "sl_fy",
+     "net profit"
+    ],
+    "csm": [
+     13200000,
+     "31 Dec 2025",
+     "sl_fy",
+     null
+    ],
+    "nbcsm": [
+     3100000,
+     "FY2025",
+     "sl_fy",
+     null
+    ],
+    "solv": [
+     209,
+     "30 Sep 2026",
+     "sl_q3",
+     "K-ICS"
+    ],
+    "nbv_ytd_g": [
+     14.3,
+     "9M 2026",
+     "sl_q3",
+     "new business CSM"
+    ],
+    "emp": [
+     5042,
+     "latest annual report",
+     "sa_samsunglife",
+     null
+    ]
+   }
+  },
+  "hanwhalife": {
+   "cur": "KRW",
+   "values": {
+    "op": [
+     836300,
+     "FY2025",
+     "hl_fy",
+     "net profit; no operating measure published"
+    ],
+    "op_g": [
+     -3.4,
+     "FY2025",
+     "hl_fy",
+     "net profit"
+    ],
+    "csm": [
+     8713700,
+     "31 Dec 2025",
+     "hl_fy",
+     null
+    ],
+    "nbcsm": [
+     2066300,
+     "FY2025",
+     "hl_fy",
+     null
+    ],
+    "solv": [
+     171,
+     "30 Sep 2026",
+     "hl_q3",
+     "K-ICS"
+    ],
+    "nbv_ytd_g": [
+     40,
+     "9M 2026",
+     "hl_q3",
+     "new business CSM, \"more than 40%\""
+    ],
+    "emp": [
+     2648,
+     "latest annual report",
+     "sa_hanwhalife",
+     null
+    ]
+   }
+  },
+  "allianz": {
+   "cur": "EUR",
+   "values": {
+    "nbv": [
+     4829,
+     "FY2025",
+     "az_fy",
+     "Life/Health"
+    ],
+    "nbv_g": [
+     5.8,
+     "FY2025",
+     "az_fy",
+     "adjusted for FX and scope; +2.9% reported"
+    ],
+    "nbv_mpv": [
+     5.7,
+     "FY2025",
+     "az_fy",
+     "on PVNBP"
+    ],
+    "op_roe": [
+     18.1,
+     "FY2025",
+     "az_fy",
+     "group core ROE"
+    ],
+    "op": [
+     11100,
+     "FY2025",
+     "az_fy",
+     "group core net income, incl. P&C"
+    ],
+    "op_g": [
+     10.9,
+     "FY2025",
+     "az_fy",
+     "group"
+    ],
+    "csm": [
+     55700,
+     "31 Dec 2025",
+     "az_fy",
+     "Life/Health"
+    ],
+    "solv": [
+     219,
+     "30 Sep 2026",
+     "az_q3",
+     "Solvency II"
+    ],
+    "nbv_ytd_g": [
+     -5.9,
+     "9M 2026",
+     "az_q3",
+     "reported"
+    ],
+    "emp": [
+     138378,
+     "latest annual report",
+     "sa_allianz",
+     null
+    ]
+   }
+  },
+  "axa": {
+   "cur": "EUR",
+   "values": {
+    "solv": [
+     218,
+     "30 Jun 2026",
+     "axa_h1",
+     "Solvency II"
+    ],
+    "op_roe": [
+     18.3,
+     "H1 2026",
+     "axa_q",
+     "underlying ROE, group"
+    ],
+    "op": [
+     8400,
+     "FY2025",
+     "axa_fy",
+     "group underlying earnings, incl. P&C"
+    ],
+    "op_g": [
+     6,
+     "FY2025",
+     "axa_fy",
+     "group"
+    ],
+    "emp": [
+     107756,
+     "latest annual report",
+     "sa_axa",
+     null
+    ]
+   }
+  },
+  "generali": {
+   "cur": "EUR",
+   "values": {
+    "nbv": [
+     3100,
+     "FY2025",
+     "gen_fy",
+     null
+    ],
+    "nbv_g": [
+     6.2,
+     "FY2025",
+     "gen_fy",
+     null
+    ],
+    "op": [
+     4300,
+     "FY2025",
+     "gen_fy",
+     "group adjusted net result, incl. P&C"
+    ],
+    "op_g": [
+     14.5,
+     "FY2025",
+     "gen_fy",
+     "group"
+    ],
+    "solv": [
+     216,
+     "30 Jun 2026",
+     "gen_h1",
+     "Solvency II"
+    ],
+    "nbv_ytd_g": [
+     21.1,
+     "H1 2026",
+     "gen_h1",
+     null
+    ],
+    "emp": [
+     88255,
+     "latest annual report",
+     "sa_generali",
+     null
+    ]
+   }
+  },
+  "zurich": {
+   "cur": "USD",
+   "values": {
+    "op_roe": [
+     26.9,
+     "FY2025",
+     "zur_fy",
+     "group core ROE"
+    ],
+    "csm": [
+     13800,
+     "31 Dec 2025",
+     "zur_fy",
+     "Life"
+    ],
+    "solv": [
+     259,
+     "31 Dec 2025",
+     "zur_fy",
+     "Swiss Solvency Test"
+    ],
+    "emp": [
+     65000,
+     "latest annual report",
+     "sa_zurich",
+     null
+    ]
+   }
+  },
+  "swisslife": {
+   "cur": "CHF",
+   "values": {
+    "nbcsm": [
+     635,
+     "FY2025",
+     "slh_fy",
+     null
+    ],
+    "csm": [
+     15300,
+     "31 Dec 2025",
+     "slh_fy",
+     null
+    ],
+    "op": [
+     1260,
+     "FY2025",
+     "slh_q",
+     "net profit"
+    ],
+    "op_g": [
+     0,
+     "FY2025",
+     "slh_q",
+     "net profit stable"
+    ],
+    "op_roe": [
+     17.2,
+     "FY2025",
+     "slh_fy",
+     null
+    ],
+    "solv": [
+     210,
+     "31 Dec 2025",
+     "slh_fy",
+     "Swiss Solvency Test, \"around 210%\""
+    ],
+    "emp": [
+     12313,
+     "latest annual report",
+     "sa_swisslife",
+     null
+    ]
+   }
+  },
+  "lgen": {
+   "cur": "GBP",
+   "values": {
+    "op_roe": [
+     54.4,
+     "FY2025",
+     "lg_fy",
+     "operating ROE on IFRS equity thinned by asset revaluation"
+    ],
+    "csm": [
+     12400,
+     "31 Dec 2025",
+     "lg_fy",
+     null
+    ],
+    "solv": [
+     210,
+     "31 Dec 2025",
+     "lg_fy",
+     "Solvency II, pro forma"
+    ],
+    "op_g": [
+     6,
+     "FY2025",
+     "lg_fy",
+     "core operating profit, pre-tax"
+    ],
+    "emp": [
+     10500,
+     "latest annual report",
+     "sa_lgen",
+     null
+    ]
+   }
+  },
+  "aviva_plc": {
+   "cur": "GBP",
+   "values": {
+    "op_roe": [
+     17.5,
+     "FY2025",
+     "avp_fy",
+     "IFRS ROE"
+    ],
+    "op_g": [
+     25,
+     "FY2025",
+     "avp_fy",
+     "group operating profit, pre-tax; includes Direct Line"
+    ],
+    "csm": [
+     7723,
+     "31 Dec 2025",
+     "avp_fy",
+     null
+    ],
+    "solv": [
+     180,
+     "31 Dec 2025",
+     "avp_fy",
+     "Solvency II shareholder cover"
+    ],
+    "emp": [
+     39359,
+     "latest annual report",
+     "sa_aviva_plc",
+     null
+    ]
+   }
+  },
+  "stdlife": {
+   "cur": "GBP",
+   "values": {
+    "csm": [
+     3806,
+     "31 Dec 2025",
+     "sdl_fy",
+     "gross of tax"
+    ],
+    "op_g": [
+     15,
+     "FY2025",
+     "sdl_fy",
+     "IFRS adjusted operating profit, pre-tax"
+    ],
+    "emp": [
+     5519,
+     "latest annual report",
+     "sa_stdlife",
+     null
+    ]
+   }
+  },
+  "nn": {
+   "cur": "EUR",
+   "values": {
+    "nbv": [
+     442,
+     "FY2025",
+     "nn_fy",
+     null
+    ],
+    "nbv_g": [
+     11.7,
+     "FY2025",
+     "nn_fy",
+     null
+    ],
+    "solv": [
+     220,
+     "31 Dec 2025",
+     "nn_fy",
+     "Solvency II"
+    ],
+    "op_g": [
+     16.6,
+     "FY2025",
+     "nn_fy",
+     "operating result, pre-tax"
+    ],
+    "emp": [
+     16188,
+     "latest annual report",
+     "sa_nn",
+     null
+    ]
+   }
+  },
+  "aegon": {
+   "cur": "EUR",
+   "values": {
+    "op_g": [
+     15,
+     "FY2025",
+     "ag_fy",
+     "operating result, pre-tax"
+    ],
+    "solv": [
+     184,
+     "31 Dec 2025",
+     "ag_fy",
+     "group solvency; US RBC 424%"
+    ],
+    "emp": [
+     12100,
+     "latest annual report",
+     "sa_aegon",
+     null
+    ]
+   }
+  },
+  "cnp": {
+   "cur": "EUR",
+   "values": {
+    "op": [
+     1492,
+     "FY2025",
+     "cnp_fy",
+     "attributable net profit"
+    ],
+    "op_g": [
+     6,
+     "FY2025",
+     "cnp_fy",
+     "excluding exceptional tax; net profit"
+    ],
+    "csm": [
+     17400,
+     "31 Dec 2025",
+     "cnp_fy",
+     null
+    ],
+    "solv": [
+     247,
+     "30 Jun 2026",
+     "cnp_h1",
+     "Solvency II SCR cover"
+    ]
+   }
+  },
+  "nippon": {
+   "cur": "JPY",
+   "values": {
+    "solv": [
+     195,
+     "31 Mar 2026",
+     "esr_ibm",
+     "regulatory ESR, consolidated"
+    ]
+   }
+  },
+  "meijiyasuda": {
+   "cur": "JPY",
+   "values": {
+    "op": [
+     760200,
+     "FY to Mar 2026",
+     "my_fy",
+     "group net operating profit, pre-tax"
+    ],
+    "op_g": [
+     13.9,
+     "FY to Mar 2026",
+     "my_fy",
+     null
+    ],
+    "solv": [
+     208,
+     "31 Mar 2026",
+     "my_fy",
+     "group ESR, preliminary"
+    ]
+   }
+  },
+  "sumitomo": {
+   "cur": "JPY",
+   "values": {
+    "ev": [
+     7687500,
+     "31 Mar 2026",
+     "sumi_oc",
+     "group EEV"
+    ],
+    "ev_g": [
+     32.9,
+     "FY to Mar 2026",
+     "sumi_oc",
+     "computed from ¥5,784.8 bn"
+    ],
+    "solv": [
+     202.7,
+     "31 Mar 2026",
+     "sumi_oc",
+     "regulatory ESR, consolidated"
+    ]
+   }
+  },
+  "thailife": {
+   "cur": "THB",
+   "values": {
+    "nbv": [
+     7101,
+     "FY2025",
+     "tli_pr",
+     null
+    ],
+    "nbcsm": [
+     12089,
+     "FY2025",
+     "tli_pr",
+     null
+    ],
+    "op": [
+     11882,
+     "FY2025",
+     "tli_pr",
+     "net profit"
+    ]
+   }
+  },
+  "mng": {
+   "cur": "GBP",
+   "values": {
+    "solv": [
+     242,
+     "31 Dec 2025",
+     "mng_q",
+     "Solvency II shareholder cover"
+    ],
+    "op_g": [
+     0,
+     "FY2025",
+     "mng_q",
+     "adjusted operating profit before tax, broadly unchanged"
+    ],
+    "emp": [
+     6455,
+     "latest annual report",
+     "sa_mng",
+     null
+    ]
+   }
+  },
+  "asr": {
+   "cur": "EUR",
+   "values": {
+    "op_g": [
+     11.9,
+     "FY2025",
+     "asr_q",
+     "operating result, pre-tax"
+    ],
+    "op_roe": [
+     14.1,
+     "FY2025",
+     "asr_q",
+     "operating ROE"
+    ],
+    "solv": [
+     222,
+     "30 Jun 2026",
+     "asr_h1",
+     "Solvency II"
+    ],
+    "emp": [
+     9542,
+     "latest annual report",
+     "sa_asr",
+     null
+    ]
+   }
+  },
+  "ageas": {
+   "cur": "EUR",
+   "values": {
+    "op": [
+     1650,
+     "FY2025",
+     "ags_q",
+     "net operating result; includes a €300 m one-off in China"
+    ],
+    "op_g": [
+     33,
+     "FY2025",
+     "ags_q",
+     "includes one-off"
+    ],
+    "emp": [
+     20799,
+     "latest annual report",
+     "sa_ageas",
+     null
+    ]
+   }
+  },
+  "manulife": {
+   "cur": "CAD",
+   "values": {
+    "ape": [
+     9717,
+     "FY2025",
+     "mfc_fy",
+     null
+    ],
+    "nbv": [
+     3533,
+     "FY2025",
+     "mfc_fy",
+     null
+    ],
+    "nbv_g": [
+     18,
+     "FY2025",
+     "mfc_fy",
+     "constant exchange rates"
+    ],
+    "nbv_m": [
+     36.4,
+     "FY2025",
+     "mfc_fy",
+     "computed: 3,533 / 9,717"
+    ],
+    "op": [
+     7521,
+     "FY2025",
+     "mfc_fy",
+     "core earnings"
+    ],
+    "op_g": [
+     3,
+     "FY2025",
+     "mfc_fy",
+     "constant exchange rates"
+    ],
+    "op_roe": [
+     16.5,
+     "FY2025",
+     "mfc_fy",
+     "core ROE"
+    ],
+    "solv": [
+     136,
+     "30 Sep 2026",
+     "mfc_q3",
+     "LICAT"
+    ],
+    "emp": [
+     37000,
+     "latest annual report",
+     "sa_manulife",
+     null
+    ]
+   }
+  },
+  "sunlife": {
+   "cur": "CAD",
+   "values": {
+    "op": [
+     4201,
+     "FY2025",
+     "slf_fy",
+     "underlying net income"
+    ],
+    "op_g": [
+     9,
+     "FY2025",
+     "slf_fy",
+     null
+    ],
+    "op_roe": [
+     18.2,
+     "FY2025",
+     "slf_fy",
+     "underlying ROE"
+    ],
+    "solv": [
+     142,
+     "30 Sep 2026",
+     "slf_q3",
+     "SLF Inc. LICAT"
+    ],
+    "emp": [
+     32151,
+     "latest annual report",
+     "sa_sunlife",
+     null
+    ]
+   }
+  },
+  "gwl": {
+   "cur": "CAD",
+   "values": {
+    "op": [
+     4600,
+     "FY2025",
+     "gwo_fy",
+     "base earnings, C$4.6 bn"
+    ],
+    "op_g": [
+     11,
+     "FY2025",
+     "gwo_fy",
+     null
+    ],
+    "op_roe": [
+     18.2,
+     "FY2025",
+     "gwo_fy",
+     "base ROE"
+    ],
+    "solv": [
+     128,
+     "31 Dec 2025",
+     "gwo_fy",
+     "LICAT"
+    ],
+    "emp": [
+     33430,
+     "latest annual report",
+     "sa_gwl",
+     null
+    ]
+   }
+  },
+  "metlife": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     5943,
+     "FY2025",
+     "met_fy",
+     "adjusted earnings"
+    ],
+    "op_g": [
+     3,
+     "FY2025",
+     "met_fy",
+     null
+    ],
+    "op_roe": [
+     16.0,
+     "FY2025",
+     "met_fy",
+     "adjusted ROE excluding notable items"
+    ],
+    "emp": [
+     46000,
+     "latest annual report",
+     "sa_metlife",
+     null
+    ]
+   }
+  },
+  "aflac": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     4000,
+     "FY2025",
+     "afl_fy",
+     "adjusted earnings, US$4.0 bn"
+    ],
+    "op_g": [
+     -2.4,
+     "FY2025",
+     "afl_fy",
+     "computed from US$4.1 bn, rounded"
+    ],
+    "emp": [
+     12716,
+     "latest annual report",
+     "sa_aflac",
+     null
+    ]
+   }
+  },
+  "principal": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     1865.5,
+     "FY2025",
+     "pfg_fy",
+     "non-GAAP operating earnings"
+    ],
+    "op_g": [
+     14,
+     "FY2025",
+     "pfg_fy",
+     null
+    ],
+    "emp": [
+     19700,
+     "latest annual report",
+     "sa_principal",
+     null
+    ]
+   }
+  },
+  "lincoln": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     1537,
+     "FY2025",
+     "lnc_fy",
+     "adjusted operating income to common"
+    ],
+    "op_g": [
+     25.6,
+     "FY2025",
+     "lnc_fy",
+     "computed from US$1,224 m"
+    ],
+    "solv": [
+     420,
+     "31 Dec 2025",
+     "lnc_fy",
+     "RBC, company action level, \">420%\""
+    ],
+    "emp": [
+     9423,
+     "latest annual report",
+     "sa_lincoln",
+     null
+    ]
+   }
+  },
+  "corebridge": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     2388,
+     "FY2025",
+     "crbg_fy",
+     "adjusted after-tax operating income"
+    ],
+    "op_g": [
+     -6.2,
+     "FY2025",
+     "crbg_fy",
+     "computed from US$2,547 m"
+    ],
+    "solv": [
+     435,
+     "31 Dec 2025",
+     "crbg_fy",
+     "Life Fleet RBC, midpoint of 430-440%"
+    ],
+    "emp": [
+     4800,
+     "latest annual report",
+     "sa_corebridge",
+     null
+    ]
+   }
+  },
+  "equitable": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     1700,
+     "FY2025",
+     "eqh_fy",
+     "non-GAAP operating earnings, US$1.7 bn"
+    ],
+    "solv": [
+     475,
+     "31 Dec 2025",
+     "eqh_fy",
+     "combined NAIC RBC, \"approximately 475%\""
+    ],
+    "emp": [
+     8000,
+     "latest annual report",
+     "sa_equitable",
+     null
+    ]
+   }
+  },
+  "nyl": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     3600,
+     "FY2025",
+     "nyl_fy",
+     "operating earnings, statutory basis"
+    ],
+    "op_g": [
+     4,
+     "FY2025",
+     "nyl_fy",
+     null
+    ]
+   }
+  },
+  "massmutual": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     3900,
+     "FY2025",
+     "mm_fy",
+     "statutory operating earnings, \"nearly US$3.9 bn\""
+    ]
+   }
+  },
+  "northwestern": {
+   "cur": "USD",
+   "values": {
+    "op": [
+     831,
+     "FY2025",
+     "nm_fy",
+     "net gain from operations after US$9.3 bn of policyowner dividends"
+    ],
+    "op_g": [
+     26.5,
+     "FY2025",
+     "nm_fy",
+     "computed"
+    ]
+   }
+  },
+  "sanlam": {
+   "cur": "ZAR",
+   "values": {
+    "nbv": [
+     2294,
+     "FY2025",
+     "slm_fy",
+     null
+    ],
+    "nbv_g": [
+     -11,
+     "FY2025",
+     "slm_fy",
+     "normalised; -21% reported"
+    ],
+    "nbv_mpv": [
+     2.01,
+     "FY2025",
+     "slm_fy",
+     "on PVNBP"
+    ],
+    "roev": [
+     13.4,
+     "FY2025",
+     "slm_fy",
+     "return on group equity value per share"
+    ],
+    "op": [
+     15939,
+     "FY2025",
+     "slm_fy",
+     "net result from financial services"
+    ],
+    "op_g": [
+     3,
+     "FY2025",
+     "slm_fy",
+     "+20% normalised"
+    ],
+    "emp": [
+     23363,
+     "latest annual report",
+     "sa_sanlam",
+     null
+    ]
+   }
+  },
+  "discovery": {
+   "cur": "ZAR",
+   "values": {
+    "ev": [
+     142924,
+     "30 Jun 2026",
+     "dsy_fy",
+     "group EV"
+    ],
+    "ev_g": [
+     12.9,
+     "FY to Jun 2026",
+     "dsy_fy",
+     "computed from R126,554 m"
+    ],
+    "roev": [
+     14.1,
+     "FY to Jun 2026",
+     "dsy_fy",
+     null
+    ],
+    "nbv": [
+     2821,
+     "FY to Jun 2026",
+     "dsy_fy",
+     "total profit from new business at point of sale"
+    ],
+    "nbv_g": [
+     31,
+     "FY to Jun 2026",
+     "dsy_fy",
+     "computed from R2,154 m"
+    ],
+    "op": [
+     11795,
+     "FY to Jun 2026",
+     "dsy_fy",
+     "normalised headline earnings"
+    ],
+    "op_g": [
+     21,
+     "FY to Jun 2026",
+     "dsy_fy",
+     null
+    ],
+    "op_roe": [
+     16.5,
+     "FY to Jun 2026",
+     "dsy_fy",
+     "normalised ROE"
+    ]
+   }
+  },
+  "momentum": {
+   "cur": "ZAR",
+   "values": {
+    "nbv": [
+     491,
+     "FY to Jun 2026",
+     "mtm_ms",
+     null
+    ],
+    "nbv_g": [
+     5,
+     "FY to Jun 2026",
+     "mtm_ms",
+     null
+    ],
+    "nbv_mpv": [
+     0.5,
+     "FY to Jun 2026",
+     "mtm_ms",
+     "on PVNBP"
+    ],
+    "roev": [
+     24,
+     "FY to Jun 2026",
+     "mtm_fy",
+     null
+    ],
+    "op": [
+     7100,
+     "FY to Jun 2026",
+     "mtm_fy",
+     "normalised headline earnings"
+    ],
+    "op_g": [
+     13,
+     "FY to Jun 2026",
+     "mtm_fy",
+     null
+    ],
+    "op_roe": [
+     21.7,
+     "FY to Jun 2026",
+     "mtm_ms",
+     null
+    ],
+    "emp": [
+     14009,
+     "latest annual report",
+     "sa_momentum",
+     null
+    ]
+   }
+  },
+  "sbi": {
+   "cur": "INRcr",
+   "values": {
+    "ape": [
+     24270,
+     "FY2025-26",
+     "sbi_fy",
+     null
+    ],
+    "nbv": [
+     6670,
+     "FY2025-26",
+     "sbi_fy",
+     "VoNB"
+    ],
+    "nbv_g": [
+     12,
+     "FY2025-26",
+     "sbi_fy",
+     null
+    ],
+    "nbv_m": [
+     27.5,
+     "FY2025-26",
+     "sbi_fy",
+     null
+    ],
+    "ev": [
+     80790,
+     "31 Mar 2026",
+     "sbi_fy",
+     "IEV"
+    ],
+    "ev_g": [
+     15,
+     "FY2025-26",
+     "sbi_fy",
+     null
+    ],
+    "solv": [
+     197,
+     "30 Sep 2026",
+     "sbi_h1",
+     "IRDAI"
+    ],
+    "nbv_ytd_g": [
+     19,
+     "H1 FY2026-27",
+     "sbi_h1",
+     null
+    ],
+    "emp": [
+     30398,
+     "30 Sep 2026",
+     "sbi_h1",
+     null
+    ]
+   }
+  },
+  "hdfc": {
+   "cur": "INRcr",
+   "values": {
+    "ape": [
+     16640,
+     "FY2025-26",
+     "hdfc_h1",
+     null
+    ],
+    "nbv": [
+     4030,
+     "FY2025-26",
+     "hdfc_h1",
+     null
+    ],
+    "nbv_g": [
+     1.8,
+     "FY2025-26",
+     "hdfc_h1",
+     "computed from Rs 39.6 bn"
+    ],
+    "nbv_m": [
+     24.2,
+     "FY2025-26",
+     "hdfc_h1",
+     null
+    ],
+    "ev": [
+     62140,
+     "31 Mar 2026",
+     "hdfc_h1",
+     "IEV"
+    ],
+    "ev_g": [
+     12.1,
+     "FY2025-26",
+     "hdfc_h1",
+     "computed"
+    ],
+    "roev": [
+     15.0,
+     "FY2025-26",
+     "hdfc_h1",
+     "operating return on EV"
+    ],
+    "solv": [
+     180,
+     "30 Sep 2026",
+     "hdfc_h1",
+     "IRDAI"
+    ],
+    "nbv_ytd_g": [
+     12,
+     "H1 FY2026-27",
+     "hdfc_h1",
+     null
+    ],
+    "emp": [
+     39150,
+     "30 Sep 2026",
+     "l45_hdfc",
+     null
+    ]
+   }
+  },
+  "icici": {
+   "cur": "INRcr",
+   "values": {
+    "nbv": [
+     2629,
+     "FY2025-26",
+     "icici_fy",
+     null
+    ],
+    "nbv_g": [
+     10.9,
+     "FY2025-26",
+     "icici_fy",
+     "computed"
+    ],
+    "nbv_m": [
+     24.7,
+     "FY2025-26",
+     "icici_fy",
+     null
+    ],
+    "ev": [
+     52989,
+     "31 Mar 2026",
+     "icici_fy",
+     "IEV"
+    ],
+    "ev_g": [
+     10.5,
+     "FY2025-26",
+     "icici_fy",
+     "computed"
+    ],
+    "roev": [
+     11.9,
+     "FY2025-26",
+     "icici_fy",
+     null
+    ],
+    "nbv_ytd_g": [
+     22.3,
+     "H1 FY2026-27",
+     "icici_h1",
+     null
+    ],
+    "solv": [
+     229.9,
+     "30 Sep 2026",
+     "icici_h1",
+     "IRDAI"
+    ],
+    "emp": [
+     18963,
+     "latest annual report",
+     "sa_icici",
+     null
+    ]
+   }
+  },
+  "lic": {
+   "cur": "INRcr",
+   "values": {
+    "ape": [
+     66961,
+     "FY2025-26",
+     "lic_fy",
+     null
+    ],
+    "nbv": [
+     14179,
+     "FY2025-26",
+     "lic_fy",
+     "net VNB"
+    ],
+    "nbv_g": [
+     41.6,
+     "FY2025-26",
+     "lic_fy",
+     null
+    ],
+    "nbv_m": [
+     21.2,
+     "FY2025-26",
+     "lic_fy",
+     "net"
+    ],
+    "ev": [
+     789185,
+     "31 Mar 2026",
+     "lic_fy",
+     "IEV"
+    ],
+    "ev_g": [
+     1.6,
+     "FY2025-26",
+     "lic_fy",
+     null
+    ],
+    "solv": [
+     235,
+     "31 Mar 2026",
+     "lic_fy",
+     "IRDAI"
+    ],
+    "nbv_ytd_g": [
+     34,
+     "H1 FY2026-27",
+     "lic_h1",
+     null
+    ],
+    "emp": [
+     84565,
+     "31 Mar 2026",
+     "l45_lic",
+     null
+    ]
+   }
+  },
+  "axismax": {
+   "cur": "INRcr",
+   "values": {
+    "nbv": [
+     2647,
+     "FY2025-26",
+     "max_ar",
+     null
+    ],
+    "nbv_g": [
+     26,
+     "FY2025-26",
+     "max_ar",
+     null
+    ],
+    "nbv_m": [
+     25.2,
+     "FY2025-26",
+     "max_ar",
+     null
+    ],
+    "ev": [
+     28871,
+     "31 Mar 2026",
+     "max_ar",
+     null
+    ],
+    "ev_g": [
+     15,
+     "FY2025-26",
+     "max_ar",
+     null
+    ],
+    "roev": [
+     18.7,
+     "FY2025-26",
+     "max_ar",
+     "operating"
+    ],
+    "nbv_ytd_g": [
+     21,
+     "H1 FY2026-27",
+     "max_h1",
+     null
+    ],
+    "solv": [
+     197,
+     "30 Sep 2026",
+     "max_h1",
+     "IRDAI"
+    ],
+    "emp": [
+     25207,
+     "30 Sep 2026",
+     "l45_axismax",
+     null
+    ]
+   }
+  },
+  "canarahsbc": {
+   "cur": "INRcr",
+   "values": {
+    "nbv": [
+     627,
+     "FY2025-26",
+     "can_fy",
+     null
+    ],
+    "nbv_g": [
+     41,
+     "FY2025-26",
+     "can_fy",
+     null
+    ],
+    "nbv_m": [
+     22.4,
+     "FY2025-26",
+     "can_fy",
+     null
+    ],
+    "ev": [
+     7233,
+     "31 Mar 2026",
+     "can_fy",
+     null
+    ],
+    "roev": [
+     20.7,
+     "FY2025-26",
+     "can_fy",
+     "operating"
+    ],
+    "solv": [
+     180,
+     "30 Sep 2026",
+     "can_h1",
+     "IRDAI"
+    ],
+    "nbv_ytd_g": [
+     24,
+     "H1 FY2026-27",
+     "can_h1",
+     null
+    ],
+    "emp": [
+     11308,
+     "latest annual report",
+     "sa_canarahsbc",
+     null
+    ]
+   }
+  },
+  "absli": {
+   "cur": "INRcr",
+   "values": {
+    "nbv": [
+     1055,
+     "FY2025-26",
+     "abcl_fy",
+     "net VNB"
+    ],
+    "nbv_g": [
+     29,
+     "FY2025-26",
+     "abcl_fy",
+     null
+    ],
+    "nbv_m": [
+     20.6,
+     "FY2025-26",
+     "abcl_fy",
+     "net"
+    ],
+    "ev": [
+     15447,
+     "31 Mar 2026",
+     "absli_ppt",
+     null
+    ],
+    "emp": [
+     27613,
+     "30 Sep 2026",
+     "l45_absli",
+     null
+    ]
+   }
+  },
+  "bajaj": {
+   "cur": "USD",
+   "values": {
+    "ape": [
+     898,
+     "FY2025-26",
+     "bfs_deck",
+     "annualised premium, US$ as reported"
+    ],
+    "nbv": [
+     172.4,
+     "FY2025-26",
+     "bfs_deck",
+     "computed: 19.2% of US$898 m"
+    ],
+    "nbv_g": [
+     41.6,
+     "FY2025-26",
+     "bfs_deck",
+     "computed: 14.5% of US$840 m to 19.2% of US$898 m"
+    ],
+    "nbv_m": [
+     19.2,
+     "FY2025-26",
+     "bfs_deck",
+     "net, on ANP"
+    ],
+    "nbv_mpv": [
+     3.9,
+     "FY2025-26",
+     "bfs_deck",
+     "net, on PVGP"
+    ],
+    "ev": [
+     2677,
+     "31 Mar 2026",
+     "bfs_deck",
+     "US$ as reported"
+    ],
+    "ev_g": [
+     6.3,
+     "FY2025-26",
+     "bfs_deck",
+     "computed"
+    ],
+    "roev": [
+     14.1,
+     "FY2025-26",
+     "bfs_deck",
+     null
+    ],
+    "emp": [
+     65600,
+     "30 Sep 2026",
+     "l45_bajaj",
+     "all on-roll staff as filed; the Sep 2025 filing counted full-time staff only (26,217), which is used for productivity"
+    ],
+    "emp_ft": [
+     26217,
+     "30 Sep 2025",
+     "l45_bajaj",
+     "full-time staff only"
+    ]
+   }
+  },
+  "cathay": {
+   "cur": null,
+   "values": {
+    "emp": [
+     51797,
+     "latest annual report",
+     "sa_cathay",
+     null
+    ]
+   }
+  },
+  "fubon": {
+   "cur": null,
+   "values": {
+    "emp": [
+     42363,
+     "latest annual report",
+     "sa_fubon",
+     null
+    ]
+   }
+  },
+  "baoviet": {
+   "cur": null,
+   "values": {
+    "emp": [
+     6574,
+     "latest annual report",
+     "sa_baoviet",
+     null
+    ]
+   }
+  },
+  "challenger": {
+   "cur": null,
+   "values": {
+    "emp": [
+     522,
+     "latest annual report",
+     "sa_challenger",
+     null
+    ]
+   }
+  },
+  "helvetiabaloise": {
+   "cur": null,
+   "values": {
+    "emp": [
+     20597,
+     "latest annual report",
+     "sa_helvetiabaloise",
+     null
+    ]
+   }
+  },
+  "storebrand": {
+   "cur": null,
+   "values": {
+    "emp": [
+     2490,
+     "latest annual report",
+     "sa_storebrand",
+     null
+    ]
+   }
+  },
+  "pfi": {
+   "cur": null,
+   "values": {
+    "emp": [
+     36824,
+     "latest annual report",
+     "sa_pfi",
+     null
+    ]
+   }
+  },
+  "ia": {
+   "cur": null,
+   "values": {
+    "emp": [
+     10347,
+     "latest annual report",
+     "sa_ia",
+     null
+    ]
+   }
+  },
+  "unum": {
+   "cur": null,
+   "values": {
+    "emp": [
+     10910,
+     "latest annual report",
+     "sa_unum",
+     null
+    ]
+   }
+  },
+  "globelife": {
+   "cur": null,
+   "values": {
+    "emp": [
+     3695,
+     "latest annual report",
+     "sa_globelife",
+     null
+    ]
+   }
+  },
+  "jackson": {
+   "cur": null,
+   "values": {
+    "emp": [
+     3890,
+     "latest annual report",
+     "sa_jackson",
+     null
+    ]
+   }
+  },
+  "primerica": {
+   "cur": null,
+   "values": {
+    "emp": [
+     2833,
+     "latest annual report",
+     "sa_primerica",
+     null
+    ]
+   }
+  },
+  "voya": {
+   "cur": null,
+   "values": {
+    "emp": [
+     11000,
+     "latest annual report",
+     "sa_voya",
+     null
+    ]
+   }
+  },
+  "cno": {
+   "cur": null,
+   "values": {
+    "emp": [
+     3300,
+     "latest annual report",
+     "sa_cno",
+     null
+    ]
+   }
+  },
+  "brighthouse": {
+   "cur": null,
+   "values": {
+    "emp": [
+     1400,
+     "latest annual report",
+     "sa_brighthouse",
+     null
+    ]
+   }
+  },
+  "oldmutual": {
+   "cur": null,
+   "values": {
+    "emp": [
+     22026,
+     "latest annual report",
+     "sa_oldmutual",
+     null
+    ]
+   }
+  },
+  "bbseguridade": {
+   "cur": null,
+   "values": {
+    "emp": [
+     222,
+     "latest annual report",
+     "sa_bbseguridade",
+     null
+    ]
+   }
+  },
+  "bharti": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     4013,
+     "30 Sep 2026",
+     "l45_bharti",
+     null
+    ]
+   }
+  },
+  "creditaccess": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     80,
+     "30 Jun 2026",
+     "l45_creditaccess",
+     null
+    ]
+   }
+  },
+  "edelweiss": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     2900,
+     "30 Sep 2026",
+     "l45_edelweiss",
+     null
+    ]
+   }
+  },
+  "generalicentral": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     4005,
+     "30 Sep 2026",
+     "l45_generalicentral",
+     null
+    ]
+   }
+  },
+  "indusindnippon": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     10001,
+     "31 Mar 2026",
+     "l45_indusindnippon",
+     null
+    ]
+   }
+  },
+  "pnbmetlife": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     26286,
+     "30 Sep 2026",
+     "l45_pnbmetlife",
+     null
+    ]
+   }
+  },
+  "pramerica": {
+   "cur": "INRcr",
+   "values": {
+    "emp": [
+     3516,
+     "30 Sep 2026",
+     "l45_pramerica",
+     null
+    ]
+   }
+  }
+ },
+ "statements": {
+  "nippon": {
+   "cur": "JPY",
+   "fy": "2026-03-31",
+   "assets": 118862700,
+   "src": "nis_pres"
+  },
+  "meijiyasuda": {
+   "cur": "JPY",
+   "fy": "2026-03-31",
+   "assets": 59098500,
+   "equity": 6742900,
+   "assets_p": 53459300,
+   "equity_p": 5110400,
+   "src": "my_fy"
+  },
+  "sumitomo": {
+   "cur": "JPY",
+   "fy": "2026-03-31",
+   "assets": 53230556,
+   "equity": 2987441,
+   "assets_p": 51577425,
+   "equity_p": 2692693,
+   "src": "sumi_oc"
+  },
+  "nyl": {
+   "cur": "USD",
+   "fy": "2025-12-31",
+   "assets": 463500,
+   "equity": 34700,
+   "equity_p": 33300,
+   "eq_note": "surplus including asset valuation reserve, statutory basis",
+   "src": "nyl_fy"
+  },
+  "northwestern": {
+   "cur": "USD",
+   "fy": "2025-12-31",
+   "assets": 399014,
+   "equity": 42583,
+   "assets_p": 378324,
+   "equity_p": 40124,
+   "ni": 497,
+   "eq_note": "surplus including asset valuation reserve, statutory basis",
+   "src": "nm_fy"
+  },
+  "massmutual": {
+   "cur": "USD",
+   "fy": "2025-12-31",
+   "equity": 34400,
+   "eq_note": "total adjusted capital, statutory basis",
+   "src": "mm_fy"
+  },
+  "cnp": {
+   "cur": "EUR",
+   "fy": "2025-12-31",
+   "equity": 22700,
+   "equity_p": 21000,
+   "ni": 1492,
+   "src": "cnp_fy"
+  }
+ }
+}

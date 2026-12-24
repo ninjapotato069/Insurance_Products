@@ -79,15 +79,31 @@ No WebFetch here: download pages/PDFs with the `fetch-sources.yml` workflow (inp
   in workforce), governance (IRDAI penalties in 3 years, independent directors, CEO tenure), investments (L-34 yield,
   L-33 NPA), marketing (ad spend), and operations items insurers disclose unevenly: agency 13M persistency, active
   agents, issuance TAT, free-look cancellations, non-medical limits, medical share, declines, auto-debit share of
-  renewals, maturity payout TAT (L-39), unclaimed amounts. Department definitions: `data/benchmark/framework.json`.
+  renewals, maturity payout TAT (L-39), unclaimed amounts. Measure definitions: `data/benchmark/framework.json`; where each
+  one sits in the benchmark: `data/benchmark/dimensions.json`.
 When IRDAI publishes a new Handbook or Annual Report (usually Dec-Feb), fetch it and rerun
 `scripts/parse_irdai_handbook.py <folder> <FY> <url>` / `scripts/parse_irdai_annual.py <txt> <FY> <url>`.
 Also rerun `scripts/parse_irdai_states.py <folder> <FY> <url>` (state-level offices and business, Network tab).
-- Global peers (`data/benchmark/global.json`, Global tab): when foreign groups publish half- or full-year results
-  (Feb-Mar, Aug), refresh one or two groups per week from their results release; convert at the period-end
-  exchange rate (fetch `https://query1.finance.yahoo.com/v8/finance/chart/<CCY>=X`). Still missing: AIA margin,
-  Sun Life and Dai-ichi/Nippon new business value and solvency, Allianz and Ageas.
-Then `python3 scripts/build_benchmark.py`.
+Then `python3 scripts/build_benchmark.py && python3 scripts/build_world.py`.
+
+## 6c-2. International insurers (`docs/BENCHMARK.md` first) — 4 to 6 insurers per week
+Prices and statements refresh on their own; the life metrics do not. Take the insurers that reported in the last two weeks and
+update `data/benchmark/world_research.json` from their results release: new business value and growth, margin, embedded value,
+return on embedded value, operating profit, solvency, agents, staff. Same order of work every time: search for the release,
+fetch it, copy the figure with its period, add the source. Constant-currency growth where published. Never carry a figure over
+from an aggregator without saying so in the note.
+
+| Month | Who reports |
+|---|---|
+| Feb to Mar | full year: Europe, Asia Pacific, China, North America, South Africa |
+| Apr to May | first quarter: North America, China, Korea; full year: Japan, India (also refresh `data/financials.json`) |
+| Aug | half year: Europe, Asia Pacific, China; first quarter: Japan, India |
+| Oct to Nov | third quarter: North America, China, AIA, Prudential plc; half year: Japan, India |
+
+If the daily Action log shows `CHECK TICKERS`, find the new ticker first. Twice a year (Jan, Jul) refresh
+`data/benchmark/macro.json`. New L-forms: `scripts/parse_disclosures.py` (header of the script has the steps); add insurers still
+missing from `data/financials.json`: Tata AIA, Kotak, IndiaFirst, SUD, Shriram, Aviva, Bandhan, Go Digit, and the older
+quarters of Canara HSBC.
 
 ## 6d. Complaints, mis-selling and NPS — first run after each quarter's disclosures (Feb, May, Aug, Nov)
 Insurers publish Form L-41 (Grievance Disposal) within ~45 days of quarter end. For 6–8 insurers a week until all are
@@ -102,10 +118,11 @@ transactional NPS (`csat_pct`, `tnps`) when annual or ESG reports give them.
 ## 7. Build, publish, report
 ```
 python3 scripts/validate.py data/products/*.json     # fix every ERROR
-python3 scripts/build.py && python3 scripts/build_benchmark.py && python3 scripts/make_site.py
+python3 scripts/build.py && python3 scripts/build_benchmark.py && python3 scripts/build_world.py && python3 scripts/make_site.py
 git add -A && git commit -m "Weekly research update YYYY-MM-DD" && git push
 ```
 Republish the dashboard: `Artifact` action `read` on https://claude.ai/artifact/HpLvASohtx8BPfGpCPiqjh, then `publish` with
 `url` = https://claude.ai/artifact/HpLvASohtx8BPfGpCPiqjh, `file_path` = `src/dashboard.html`,
-`files` = `{"data/dashboard.json": "data/dashboard.json", "data/benchmark.json": "data/benchmark.json"}`.
+`files` = `{"data/dashboard.json": "data/dashboard.json", "data/benchmark.json": "data/benchmark.json",
+"data/world.json": "data/world.json", "data/financials.json": "data/financials.json"}`.
 Finish with at most five lines: launches, withdrawals, specs filled, metrics updated, open items.

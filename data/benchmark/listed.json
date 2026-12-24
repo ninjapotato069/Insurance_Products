@@ -4,7 +4,7 @@
     "lic": {"symbol": "LICI.NS", "entity": "Life Insurance Corporation of India", "pure_play": true, "shares_cr": null},
     "sbi": {"symbol": "SBILIFE.NS", "entity": "SBI Life Insurance Company Ltd", "pure_play": true, "shares_cr": null},
     "hdfc": {"symbol": "HDFCLIFE.NS", "entity": "HDFC Life Insurance Company Ltd", "pure_play": true, "shares_cr": null},
-    "icici": {"symbol": "ICICIPRULI.NS", "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)", "pure_play": true, "shares_cr": null},
+    "icici": {"symbol": "ICICILIFE.NS", "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)", "pure_play": true, "shares_cr": null},
     "canarahsbc": {"symbol": "CANHLIFE.NS", "entity": "Canara HSBC Life Insurance Company Ltd", "pure_play": true, "shares_cr": null},
     "axismax": {"symbol": "MFSL.NS", "entity": "Max Financial Services Ltd (holding company of Axis Max Life)", "pure_play": false, "shares_cr": null}
   }

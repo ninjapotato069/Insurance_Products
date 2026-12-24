@@ -1,19 +1,24 @@
-# Insurance_Products — Life Insurance Benchmark (India)
+# Life Insurance Benchmark
+
+Indian and international life insurers on the same measures, plus the Indian market in depth.
 
 **App:** https://ninjapotato069.github.io/Insurance_Products/ (installable on Android and iPhone: open it, then
 *Add to Home screen* / *Install app*). Needs GitHub Pages on: Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Benchmark
-- `data/benchmark/framework.json` — 20 departments in six families (sales & distribution, operations, technology &
-  change, product, finance & investments, leadership) plus strategy, with each KPI's definition, direction, source
-  and refresh. Core KPIs are percentile-scored within a peer group; department and overall scores follow.
-- Sources: IRDAI monthly new business statement (auto), IRDAI Handbook on Indian Insurance Statistics and Annual
-  Report (parsed by `scripts/parse_irdai_handbook.py`, `scripts/parse_irdai_annual.py`), app stores, homepage audit,
-  Google News headlines, NSE prices, desk research (`data/benchmark/research.json`, `data/benchmark/strategy.json`).
-- Build: `python3 scripts/build_benchmark.py` → `data/benchmark.json` (loaded by the app).
+27 Indian and 65 international insurers, 245 measures in 13 dimensions: growth, new business value, profit and returns,
+capital, cost and productivity, distribution, customers and claims, products, investments, market value, digital, people, scale.
+Method, files and scoring rules: `docs/BENCHMARK.md`.
+
+- Statements and prices: Yahoo Finance (`scripts/world_market.py`), daily; statements when over six days old.
+- New business value, embedded value, solvency, persistency, agents, staff: each insurer's own reports
+  (`data/benchmark/world_research.json`), refreshed by the weekly research run.
+- Indian depth: IRDAI monthly statement, Handbook and Annual Report, insurers' L-forms, app stores, homepage audit, news.
+- Build: `python3 scripts/build_benchmark.py && python3 scripts/build_world.py` → `data/benchmark.json`, `data/world.json`.
 - Daily GitHub Action `daily-refresh.yml` (06:17 IST) refreshes the automatic feeds and rebuilds; `fetch-sources.yml`
   downloads source files to the `raw-sources` branch for research sessions without web access.
 
+## The Indian market
 Product and company intelligence for every Indian life insurer: LIC, all private insurers licensed by
 IRDAI (including the 2024 entrants and Sahara India Life, under administration), and India Post's
 Postal Life Insurance / Rural PLI.
@@ -30,18 +35,15 @@ Postal Life Insurance / Rural PLI.
 Claude artifact built from the same source (`src/dashboard.html`; `scripts/make_site.py` wraps it,
 `scripts/make_icons.py` draws the app icons).
 
-- **Home**: pick *My company* in the header (defaults to Bajaj Life Insurance). Shows league position, index,
-  level and XP (index × 10; Rookie <35, Challenger 35, Contender 45, Pro 55, Elite 65, Legend 75), a scoreboard of
-  headline KPIs with ranks, a grade per department (S 80+, A 60-80, B 40-60, C 20-40, D <20) with medals for
-  top-three finishes, missions (reach the top-quartile mark on one ratio KPI and see the index gain and places
-  climbed, other insurers held constant), rivals, 18 badges and a feed of competitor moves.
-- **League**: podium, standings with movement since the last visit, level, medals and form (monthly change in
-  year-to-date share of new business), the department heatmap and department champions.
-- **Duel**: any two insurers department by department, with the KPIs where each leads.
-- **Search** (`/` or Ctrl/Cmd-K): insurers, departments, KPIs, products and views from one box. Star insurers to keep
-  them on the watchlist. My company, watchlist and movement history live in the browser (localStorage).
-- Also: market overview, departments, state network, global peers, strategy, news, insurer profiles, ownership,
-  product catalogue and detail with UIN decoding, side-by-side compare, change log.
+Pick *My insurer* in the header (starts on Bajaj Life Insurance) and a group to compare with: worldwide, a region, India,
+the same size or sales model, look-alikes, or your own list.
+
+- **Benchmark**: Position (scores, strengths, gaps, what closing them is worth, look-alikes), Scoreboard (everyone on every
+  dimension, with your own weights), Regions, Compare (any insurers on any measures, copy as CSV), Explore (scatter),
+  Valuation (multiples, return split, price lines), Results (annual and quarterly statements), Insurers.
+- **India market**: Market, Products (catalogue, detail, side by side), Network, Ownership, Strategy, News, Changes.
+- **Data**: Method, Sources.
+- **Search** (`/` or Ctrl/Cmd-K): insurers, measures, products and pages. Choices are kept in the browser only.
 
 ## Weekly refresh
 | When (IST) | What | Where |
@@ -53,6 +55,8 @@ Run the Action by hand from the Actions tab (`workflow_dispatch`).
 
 ## Layout
 ```
+data/world.json            built benchmark, all insurers (do not edit; docs/BENCHMARK.md)
+data/financials.json       L-form lines of Indian insurers by quarter
 data/companies.json        insurer master (names, former names, app ids)
 data/products/<id>.json    one catalogue per insurer (schema: docs/SPEC.md)
 data/metrics.json          company and industry metrics (docs/METRICS_SPEC.md)
@@ -69,7 +73,7 @@ src/dashboard.html         dashboard source
 
 ## Local use
 ```
-python3 scripts/build.py && python3 scripts/make_site.py
+python3 scripts/build.py && python3 scripts/build_benchmark.py && python3 scripts/build_world.py && python3 scripts/make_site.py
 python3 -m http.server 8000      # open http://localhost:8000
 python3 scripts/add_products.py <company_id> batch.json   # add or update products
 python3 scripts/validate.py data/products/*.json

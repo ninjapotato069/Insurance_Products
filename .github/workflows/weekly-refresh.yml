@@ -29,6 +29,7 @@ jobs:
         run: |
           python scripts/build.py
           python scripts/build_benchmark.py
+          python scripts/build_world.py || echo "world build refused, keeping the last good file"
           python scripts/make_site.py
       - name: Commit changes
         run: |

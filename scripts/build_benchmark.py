@@ -623,7 +623,7 @@ def main():
         "values": V, "scores": SC, "stats": STATS, "pillar_scores": PS, "index": INDEX, "series": SER, "profiles": PROF,
         "strategy": strategy.get("companies", {}),
         "strategy_meta": {k: v for k, v in strategy.items() if k != "companies"},
-        "news": news_out, "news_updated": news.get("updated"), "network": NET, "global": jload(B / "global.json"),
+        "news": news_out, "news_updated": news.get("updated"), "network": NET,
         "digital": {"updated": digital.get("updated"), "signals": digital.get("signals"),
                     "companies": {cid: {k: w.get(k) for k in ("signals", "score", "readable", "social", "checked_on", "status", "note")} for cid, w in digital.get("companies", {}).items()}},
         "market": {cid: {k: v for k, v in (mk or {}).items()} for cid, mk in market.get("companies", {}).items()},
