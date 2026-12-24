@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Response</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Leelawadee UI","Segoe UI","Noto Sans Thai",Tahoma,Arial,sans-serif;background:#fff;color:#003764;
+  padding:16px 12px;text-align:center;font-size:16px;line-height:1.45}
+.box{max-width:620px;margin:0 auto;border:2px solid #7f9bb1;text-align:left}
+.hd{background:#003764;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:8px 12px}
+.hd h1{font-size:22px;font-weight:400}
+.hd img{width:44px;height:41px}
+.bd{padding:12px 14px 14px}
+.en{display:block;color:#5a6876;font-size:13.5px}
+.intro{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.it{font-size:17px;flex:0 1 auto}
+.it,.it .en{white-space:nowrap}
+.chips{display:inline-flex;gap:6px;vertical-align:middle}
+.chip{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#00a09b;flex:none}
+.i{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dot{display:inline-block;background:#00a09b;color:#fff;width:20px;height:20px;line-height:20px;border-radius:50%;text-align:center;font-weight:600;font-size:13px}
+ol{list-style:none}
+li{display:flex;gap:10px;align-items:flex-start;margin-top:8px;font-size:17px}
+li>b{flex:none;background:#7fbc03;color:#003764;width:24px;height:24px;line-height:24px;text-align:center;font-weight:600;margin-top:2px}
+li>span{min-width:0;flex:1}
+.red{color:#e00000}
+.ts{display:inline-block;max-width:100%;margin-top:4px;padding:2px 8px;background:#fef3f2;border:1px solid #f3c4c0;border-radius:4px;
+  color:#e00000;font-weight:600;font-size:14px;font-family:Consolas,Menlo,monospace;word-break:break-all}
+.ts:empty{display:none}
+.url{font-size:13px;font-weight:500}
+.ct{margin-top:12px;padding-top:4px;border-top:1px solid #dde3ea}
+.c{display:flex;align-items:center;gap:12px;padding:8px 4px;min-height:48px;text-decoration:none;color:#003764;border-bottom:1px dashed #e6ebf0}
+.c:last-child{border-bottom:0}
+a.c:hover,a.c:active{background:#f3f8f8}
+.c small{display:block;font-size:12.5px;color:#5a6876;line-height:1.2}
+.c strong{color:#00807b;font-size:17px;word-break:break-all}
+.grp{align-items:flex-start}
+.grp .chip{margin-top:4px}
+.t{flex:1;min-width:0}
+.sub{display:flex;align-items:center;gap:10px;padding:6px 0;min-height:44px;text-decoration:none;color:#003764;border-top:1px dashed #e6ebf0}
+.sub:first-of-type{border-top:0}
+.sub:hover,.sub:active{background:#f3f8f8}
+.lb{flex:none;width:84px;font-size:14px;line-height:1.2}
+.lb em{font-style:normal;color:#5a6876;font-size:12.5px}
+.blk{display:block;line-height:1.25;white-space:nowrap}
+.k{font-size:14px;white-space:nowrap}
+.p{color:#5a6876;font-size:13px}
+.back{display:inline-block;margin-top:16px;color:#0645ad;padding:6px}
+a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+@media (max-width:440px){.it{font-size:15px}.it .en{font-size:12.5px}.intro{gap:8px}.intro .chips{gap:4px}.intro .chip{width:26px;height:26px}.intro .i{width:15px;height:15px}.bd{padding:12px 10px 14px}}
+@media (max-width:350px){.it,.it .en{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="hd"><h1>Blocking Response</h1><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAAyCAIAAACYtr+cAAAEpklEQVR4nO2XXUxbZRjH/4jpl62UwmJrwpdKu7CLHaoJS+dGAySyVDOSXcDFjF3EC7cLu8R5Z9zi3TSBCyVedFlvTOCCpEwbvHB4cKFhGg/FZEBXE4pVTptAKXDSliYmXpz5cjjtObTl0K2J/5u+n8/59Xmf5/2oQdcwnm0997QBDlcVID6vuEWzJanR5PhyPG7KZlRHNKgYorGec/YsnOz4U/0fH68Ea5oPdoSY9rIt1yiSLmccj95y/SIzIMGa/JPn4qypDOMKxOLApQfyfABesiTdw9NmS7IM+0dFdPYunLb/IWrcy6oSeQ5Ta3Lu4WljPVfqJ44Ui8Z6rrsnJGxZZF6jZzpTW3q+Stkjzt5QnZEjlAOXHvi8F0r6ypG86OxZEFanJt/0T54jfABCTPs3X10UerSlLd7aFq8QokabEy7x7AwVYtqhrkXPq3j/DXzYhcsU2uqzGZXvzoW97P7WQ9kjFUIUOmMvq5oPngKAfitsjVDVAoBBjX4rT0nfp/YnvlIpL5otm6S8stSczajQVo+XXxSPO9sCYGW5hTSQ0Dx2RKFSKT0ANL5QoM+gBiAMUAAl7T7KIGoOniiHKpst4VQsH1HomCdeWS3km/Ud5LlN5FR5HQXRIG7aSOP3g6mQ+wdzaziYxfm7urzK37qjq+aJb3v7XQ81mhx9v/NJ69wa1ndgOwF1LXZz+PUv7O6ZLckuxxKZuLLcXCFEACtLzStLed9b3cLqFqmZLUn38LSwv9Rbj/L3RV4abc5sTlL2iOgEn52hSgpESCE6exdEh68iSrCm/ZAoWpV7GCRYk+9OaRcIXse10CI9DHb8EOgqb+7xIiZYU3TVPB88VWr8CaXMw+BYVb2P1JMnYGusLEmeppb5XwlEg7rAteopqQoWugoQJRb6753KYshJAnF9h7/nPQuq3oUGABgNuoHzVKtFvPukuLQvEEztpklLq6XB7TorZccXmIuym6JGt8vRamlMcWn/7EKU3Wy1NAx0dxr1uii74QsEhSMlTxfK2kSP3ajTawv2bnMZ59UvQo9jfNVpt/009rEUIoDroxOj4z/yZaNB5799rbvTSnrX4pst5gZSXYzEnFe/JC4ovNBGg06GD0CdXkuP3TAadDJYQo14Bp12G1/2DPYJ+QAI+QCcbm8a9QySamFEt8shw0co3S5HkYgAPEN9ooKM3hNYLhyLRv2+e658flcYHG6X4+6nV0TDaCZcc+aDfDvCaCEuJ39+MRLzjEz4b1+r02u3uczAJ197hvounqdERg6/jImC1xcIEsQD/0o6t6QWxD8boplwKBLr7rSGIjGaCQMoB7EYyeeWvDwj40a9LsWlpQYog8gvVnlzybYgJQUQKWsTScltLkM2F17utx2ihC1VCiAKc8szMi6KXefrNinEIvcshd8uo9eHSMbc9N6TH/zRYC+A1G6aZsJ8rhSUAog0E97mMnws1um1nw2/I4849XOIpC1PCS9kEJW5RnhGxosffNN7b5vLFD++sBdpJgyv5Jxb3u/2hwEAfIEgzYQL3iR838/Rv4UBRNkNviX0OEa9e4u/NIjsRNkNYpzo/0eqEqoCxH8BDfKeQIskq6kAAAAASUVORK5CYII=" alt="ก.ล.ต. SEC"></div>
+  <div class="bd">
+    <div class="intro">
+      <p class="it">โปรดนำข้อมูลต่อไปนี้ แจ้งมาที่ Helpdesk<span class="en">Please send the following details to Helpdesk</span></p>
+      <span class="chips"><span class="chip" title="โทร / Call"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span><span class="chip" title="อีเมล / E-mail"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg></span></span>
+    </div>
+    <ol>
+      <li><b>1</b><span><span class="red">Support ID</span> ที่แสดง<span class="en">The <span class="red">Support ID</span> shown here</span><span class="ts">0.cdf3da17.1798136794.158847c9</span></span></li>
+      <li><b>2</b><span><span class="red">URL</span> ของหน้าเว็บที่เจอข้อความ support id นี้<span class="en">The <span class="red">URL</span> of the page showing this message</span><span class="ts url" id="url"></span></span></li>
+      <li><b>3</b><span><span class="red">ช่วงเวลา</span> ที่เจอ support id นี้<span class="en">The <span class="red">date and time</span> you saw this message</span><span class="ts" id="ts"></span></span></li>
+    </ol>
+    <div class="ct">
+      <div class="c grp"><span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span><span class="t"><small>โทร / Call</small>
+        <a class="sub" href="tel:1207"><span class="lb">ในประเทศ<br><em>Thailand</em></span><span><strong class="blk">1207</strong><span class="k">กด <span class="dot">3</span> <span class="p">press 3</span></span></span></a>
+        <a class="sub" href="tel:+6620339999"><span class="lb">ต่างประเทศ<br><em>Overseas</em></span><span><strong class="blk">+66 2033 9999</strong><span class="k">กด <span class="dot">3</span> <span class="p">press 3</span></span></span></a>
+      </span></div>
+      <a class="c" href="mailto:helpdesk@sec.or.th"><span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg></span><span class="t"><small>อีเมล / E-mail</small><strong>helpdesk@sec.or.th</strong></span></a>
+    </div>
+  </div>
+</div>
+<a class="back" href="javascript:history.back();">[ ย้อนกลับ / Back ]</a>
+<script>
+(function(){
+  var d=new Date(),t;
+  try{var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(d).forEach(function(x){p[x.type]=x.value});
+    t=p.day+'/'+p.month+'/'+p.year+' '+p.hour+':'+p.minute+':'+p.second+' (GMT+7)';}catch(e){t=d.toString();}
+  document.getElementById('ts').textContent=t;
+  try{
+    var u=location.href;
+    if(/^https?:/i.test(u)){
+      if(u.length>300)u=u.slice(0,300)+'…';
+      document.getElementById('url').textContent=u;
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

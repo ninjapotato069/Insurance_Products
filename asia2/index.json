@@ -1,0 +1,3123 @@
+[
+ {
+  "n": 1,
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600101.pdf",
+  "status": 200,
+  "final_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600101.pdf",
+  "content_type": "application/pdf",
+  "file": "01_2026031600101.pdf",
+  "bytes": 2434984,
+  "sha256": "3dc3b87f9392b180fca85634a7900e94e88ac00a85dfa98eba0111bfe55752a9"
+ },
+ {
+  "n": 2,
+  "url": "https://www.fwd.com/files/v3/assets/blt7159ee3244a0ea01/blt3d8e09caaaed9a51/69b67d9c1c39020a95f6d0bc/FY_2025_Fact_sheet_EN.pdf",
+  "status": 200,
+  "final_url": "https://www.fwd.com/files/v3/assets/blt7159ee3244a0ea01/blt3d8e09caaaed9a51/69b67d9c1c39020a95f6d0bc/FY_2025_Fact_sheet_EN.pdf",
+  "content_type": "application/pdf",
+  "file": "02_FY_2025_Fact_sheet_EN.pdf",
+  "bytes": 548907,
+  "sha256": "fdca0480d6c99d6bdc035d0dc0262c18123d88d8682b39a9c9af9ab7c84866e4"
+ },
+ {
+  "n": 3,
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600001.pdf",
+  "status": 200,
+  "final_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600001.pdf",
+  "content_type": "application/pdf",
+  "file": "03_2026082600001.pdf",
+  "bytes": 762921,
+  "sha256": "73c22d40ea80485f5be59ab857ec47d8ca0dede6ae4b388e92608fd7277f108e"
+ },
+ {
+  "n": 4,
+  "url": "https://market.sec.or.th/public/idisc/en/FinancialReport/ALLMIXED-0000000233/25661015-25691015?symbol=TLI",
+  "status": 403,
+  "final_url": "https://market.sec.or.th/public/idisc/en/FinancialReport/ALLMIXED-0000000233/25661015-25691015?symbol=TLI",
+  "content_type": "text/html",
+  "file": "04_25661015-25691015.html",
+  "bytes": 8437,
+  "sha256": "b15ad747f8edb348bcae9603fb26fa50e927d1012fd37154f4558b6cd8575eda",
+  "title": "Block Response",
+  "links": []
+ },
+ {
+  "n": 5,
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032501078.pdf",
+  "status": 200,
+  "final_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032501078.pdf",
+  "content_type": "application/pdf",
+  "file": "05_2026032501078.pdf",
+  "bytes": 3560945,
+  "sha256": "c0ee7be879a09dca9b2e3d9493cbf89427057a0939894753d4d1edc27c32b19c"
+ },
+ {
+  "n": 6,
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501549.pdf",
+  "status": 200,
+  "final_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501549.pdf",
+  "content_type": "application/pdf",
+  "file": "06_2026082501549.pdf",
+  "bytes": 1554782,
+  "sha256": "a4820b934eb5bce1607b0de5a2d0a0a1aa2136b6c93365b7db1d389b76548eb7"
+ },
+ {
+  "n": 7,
+  "url": "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q4-2025_FTIj43RN",
+  "status": 200,
+  "final_url": "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q4-2025_FTIj43RN",
+  "content_type": "text/html; charset=utf-8",
+  "file": "07_cathay-financial-holding-co-ltd-2882-q4-2025_FTIj43RN.html",
+  "bytes": 171711,
+  "sha256": "ae817a30ad96455aa0404c6c8ed4ec5f4fabaf20793529d51da636ecea8790ed",
+  "title": "Cathay Financial Holding (2882) Q4 2025 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Cathay Financial Holding",
+    "https://quartr.com/companies/cathay-financial-holding-co-ltd_22456"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "2882 Q3 2026 Record FVOCI-inclusive earnings of NT$223.7bn alongside strong subsidiary results.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q3-2026_FTIj4Ha4"
+   ],
+   [
+    "2882 Q2 2026 Record H1 profit, broad-based growth and strong capital underpin the outlook.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q2-2026_FTIj412F"
+   ],
+   [
+    "2882 Q1 2026 Q1 2026 net income hit NT$31.7B, with robust growth, strong capital, and IFRS 17 transition.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q1-2026_FTIj4Pvl"
+   ],
+   [
+    "2882 Investor update IFRS 17 transition boosts future earnings stability and capital strength through higher CSM and ALM.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-investor-update_FTIj43RW"
+   ],
+   [
+    "2882 Q2 2025 Net income fell to NT$45.91B, EPS NT$2.89, assets rose to NT$13.79T, capital ratio 120.22%.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q2-2025_FTIj43R0"
+   ],
+   [
+    "2882 Q3 2024 Record nine-month net income of NT$103.4 billion with robust growth and strong capital position.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q3-2024_FTIj43Rq"
+   ],
+   [
+    "2882 Q1 2025 Q1 2025 net income was TWD 32.2B, with strong core earnings and robust capital amid volatility.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q1-2025_FTIj43Rz"
+   ],
+   [
+    "2882 Q4 2024 Net income surged to TWD 111.2 billion, EPS hit TWD 7.29, and subsidiaries posted record results.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q4-2024_FTIj43Rf"
+   ],
+   [
+    "2882 Q2 2024 Record first-half 2024 net income, strong segment growth, and enhanced capital strength.",
+    "https://quartr.com/events/cathay-financial-holding-co-ltd-2882-q2-2024_FTIj43Rn"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "url": "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q4-2025_FgV0NBJx",
+  "status": 200,
+  "final_url": "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q4-2025_FgV0NBJx",
+  "content_type": "text/html; charset=utf-8",
+  "file": "08_fubon-financial-holding-co-ltd-2881-q4-2025_FgV0NBJx.html",
+  "bytes": 169870,
+  "sha256": "cbd59041f9afb129b79ea173967e3f978f8649f0d7765fd62d8d399c6971363d",
+  "title": "Fubon Financial (2881) Q4 2025 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Fubon Financial",
+    "https://quartr.com/companies/fubon-financial-holding-co-ltd_18947"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "2881 Q3 2026 9M26 earnings including FVOCI disposal gains reached NT$249.98bn.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q3-2026_FgV0crKh"
+   ],
+   [
+    "2881 Investor presentation Strong 1H26 returns and capital position meet Taiwan’s AI-driven growth opportunity.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-investor-presentation_FgV08e7o"
+   ],
+   [
+    "2881 Q4 2023 Net income rose as comprehensive income swung positive and capital adequacy strengthened.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q4-2023_FgV0brk8"
+   ],
+   [
+    "2881 Q2 2026 Record net income and asset growth driven by segment strength and IFRS 17 adoption.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q2-2026_FgV0cyhU"
+   ],
+   [
+    "2881 Q1 2026 Record Q1 2026 net income and EPS driven by robust growth in all major business segments.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q1-2026_FgV0cAdj"
+   ],
+   [
+    "2881 Q2 2024 Net profit surged 89.5%–91% YoY to NT$81.3bn, with strong growth and capital strength.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q2-2024_FgV0brkD"
+   ],
+   [
+    "2881 Q3 2025 Profit led peers but fell YoY; banking and insurance grew, life and securities declined.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q3-2025_FgV0N5f1"
+   ],
+   [
+    "2881 Q3 2024 Net profit rose 78.9% YoY to NT$121.3bn, with record results and strong capital actions.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q3-2024_FgV0b7SN"
+   ],
+   [
+    "2881 Q4 2024 Net profit soared 128% to NT$150.82B, with record EPS and top market positions in 2024.",
+    "https://quartr.com/events/fubon-financial-holding-co-ltd-2881-q4-2024_FgV0b7S0"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260514/20260513531500.pdf",
+  "status": 200,
+  "final_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260514/20260513531500.pdf",
+  "content_type": "application/pdf",
+  "file": "09_20260513531500.pdf",
+  "bytes": 1089082,
+  "sha256": "694dc74ddf4a758f64f28134ce656d5b54073d2ed2302548ca345c290706bcfd"
+ },
+ {
+  "n": 10,
+  "url": "https://quartr.com/events/sony-financial-group-inc-8729-q4-2026_F4xfnw3h",
+  "status": 200,
+  "final_url": "https://quartr.com/events/sony-financial-group-inc-8729-q4-2026_F4xfnw3h",
+  "content_type": "text/html; charset=utf-8",
+  "file": "10_sony-financial-group-inc-8729-q4-2026_F4xfnw3h.html",
+  "bytes": 168676,
+  "sha256": "008f0e17d328e4cb08bedb361f8cb64b272ff7635065be534f6ff3d0858da8c2",
+  "title": "Sony Financial Group (8729) Q4 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Sony Financial Group",
+    "https://quartr.com/companies/sony-financial-group-inc_21476"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "8729 Investor update Listing launches cross-business growth; FY26 ¥125bn income and at least 10% ROE targets stand.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-investor-update_F4xfC8kd"
+   ],
+   [
+    "8729 Q2 2026 Adjusted earnings fell as ordinary results turned to a loss; FY guidance held.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q2-2026_F4xfnG1c"
+   ],
+   [
+    "8729 Q1 2027 Q1 adjusted income rose 43.6% to ¥31.5B; FY2027 guidance held at ¥110B.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q1-2027_F4xfCVMo"
+   ],
+   [
+    "8729 Q3 2026 Adjusted income rose 10%, while rate pressures cut guidance and pushed ESR to 179%.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q3-2026_F4xfnglO"
+   ],
+   [
+    "8729 Q2 2027 Adjusted earnings grew, but OCI losses and Life, trust and cyber pressures persisted.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q2-2027_F4xfCZsn"
+   ],
+   [
+    "8729 Q1 2025 Group posted a ¥15.4B ordinary loss as revenues fell 11.9% YoY, mainly due to Sony Life's securities sales.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q1-2025_F4xfCZ6P"
+   ],
+   [
+    "8729 Q2 2025 Revenue and profit fell on weaker life insurance, but assets and comprehensive income improved.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q2-2025_F4xfCZ6g"
+   ],
+   [
+    "8729 Q3 2025 Profit attributable to owners of the parent rose 37.1% year-over-year to ¥36.5 billion.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q3-2025_F4xfCZ6Y"
+   ],
+   [
+    "8729 Q4 2025 Profit attributable to owners soared 91% on reserve reversal, despite lower revenues.",
+    "https://quartr.com/events/sony-financial-group-inc-8729-q4-2025_F4xfCZ6s"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 11,
+  "url": "https://quartr.com/events/daiichi-life-group-inc-8750-q4-2026_FYNPaMfR",
+  "status": 200,
+  "final_url": "https://quartr.com/events/daiichi-life-group-inc-8750-q4-2026_FYNPaMfR",
+  "content_type": "text/html; charset=utf-8",
+  "file": "11_daiichi-life-group-inc-8750-q4-2026_FYNPaMfR.html",
+  "bytes": 177561,
+  "sha256": "ca4ba81bba5261f96923d79b1e1c559eb42946e7b2b28e0894981f57e6616fba",
+  "title": "Daiichi Life Group (8750) Q4 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Daiichi Life Group",
+    "https://quartr.com/companies/daiichi-life-group-inc_18693"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "8750 ESG update Climate targets are ahead of schedule as sustainable investment and nature-risk work advance.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-esg-update_FYNPWQeO"
+   ],
+   [
+    "8750 Q2 2027 Domestic gains lifted H1 adjusted profit 33%, while rising rates reduced ESR to ~211%.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-q2-2027_FYNPazfD"
+   ],
+   [
+    "8750 Q4 2024 Adjusted profit rose 87%, while Group VNB fell 30%.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-q4-2024_FYNPcSlX"
+   ],
+   [
+    "8750 Investor update Strategic acquisitions, capital-light growth, and strong capital position support 2030 targets.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-investor-update_FYNPW3LV"
+   ],
+   [
+    "8750 Investor presentation Growth is driven by integrated protection, asset management, and digital transformation strategies.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-investor-presentation_FYNPa4Vr"
+   ],
+   [
+    "8750 Q3 2026 Record Q3 profit, raised full-year outlook, and higher dividends driven by strong business momentum.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-q3-2026_FYNP8FKP"
+   ],
+   [
+    "8750 Investor Day 2025 Profit targets for 2030 drive digital expansion and platform growth across business fields.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-investor-day-2025_FYNP8vCR"
+   ],
+   [
+    "8750 Status update Ambitious 2030 and FY2026 targets drive global leadership, profit growth, and disciplined investments.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-status-update_FYNPaz7m"
+   ],
+   [
+    "8750 Q1 2027 Adjusted profit up 113% year-over-year, with net income and revenues rising sharply.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-q1-2027_FYNPac1i"
+   ],
+   [
+    "8750 Investor Day 2026 Targets over 50% profit from international business and 10% from non-insurance by 2030.",
+    "https://quartr.com/events/daiichi-life-group-inc-8750-investor-day-2026_FYNPa0K5"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 12,
+  "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-01.pdf",
+  "status": 200,
+  "final_url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-01.pdf",
+  "content_type": "application/pdf",
+  "file": "12_pr0515en-3-01.pdf",
+  "bytes": 1048077,
+  "sha256": "22088b1be4bc06f54dd3bcceae813fce0c047d045a5767533d647b97c8af7fda"
+ },
+ {
+  "n": 13,
+  "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-04.pdf",
+  "status": 200,
+  "final_url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0515en-3-04.pdf",
+  "content_type": "application/pdf",
+  "file": "13_pr0515en-3-04.pdf",
+  "bytes": 155907,
+  "sha256": "4d0a260088111bfcc4b0991aa609e69853a019b8be5413576e50ae6dd4f191f0"
+ },
+ {
+  "n": 14,
+  "url": "https://www.jp-life.japanpost.jp/english/aboutus/financial/assets/pdf/2026/disc26-04.pdf",
+  "status": 200,
+  "final_url": "https://www.jp-life.japanpost.jp/english/aboutus/financial/assets/pdf/2026/disc26-04.pdf",
+  "content_type": "application/pdf",
+  "file": "14_disc26-04.pdf",
+  "bytes": 226844,
+  "sha256": "0b551c1b852c5c0cd82eff544cad5d4aa84c04e55d4e43264278d520949d089b"
+ },
+ {
+  "n": 15,
+  "url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0528en-01.pdf",
+  "status": 200,
+  "final_url": "https://www.jp-life.japanpost.jp/english/news/assets/pdf/2026/pr0528en-01.pdf",
+  "content_type": "application/pdf",
+  "file": "15_pr0528en-01.pdf",
+  "bytes": 498314,
+  "sha256": "c4ba93e502251b3bc7975dcc157f2141d965f9ae3a7ad3ce1eed74a139812439"
+ },
+ {
+  "n": 16,
+  "url": "https://quartr.com/events/t-d-holdings-inc-8795-q4-2026_FYWBH88r",
+  "status": 200,
+  "final_url": "https://quartr.com/events/t-d-holdings-inc-8795-q4-2026_FYWBH88r",
+  "content_type": "text/html; charset=utf-8",
+  "file": "16_t-d-holdings-inc-8795-q4-2026_FYWBH88r.html",
+  "bytes": 174580,
+  "sha256": "ebf4800e20a6789930e89f3934f4d9560c8ee6cf6efe168e6b4018b27291e034",
+  "title": "T&D (8795) Q4 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "T&D",
+    "https://quartr.com/companies/t-d-holdings-inc_18733"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "8795 Q1 2027 Adjusted profit rose 35%, while investment income offset lower premiums and dividends increased.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-q1-2027_FYWBUZ6U"
+   ],
+   [
+    "8795 Investor Day 2023 Lincoln boosts earnings potential as disciplined growth targets Japan and core reinsurance markets.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-investor-day-2023_FYWBBkIt"
+   ],
+   [
+    "8795 Q4 2023 JPY 130bn profit target pairs capital returns with investment and market risks.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-q4-2023_FYWBEhZA"
+   ],
+   [
+    "8795 ESG update Emissions fell 35.4% from 2013 as ESG-themed investment reached ¥840 billion.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-esg-update_FYWBBktc"
+   ],
+   [
+    "8795 Q4 2024 Adjusted profit rebounded, with further growth targeted alongside risk reduction and valuation improvement.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-q4-2024_FYWBEhZT"
+   ],
+   [
+    "8795 Investor update PayPay transaction funds resilience investment and buybacks as core-business and AI initiatives advance.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-investor-update_FYWBBk9I"
+   ],
+   [
+    "8795 Investor update Emissions targets advance as governance and capital priorities shape long-term growth.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-investor-update_FYWBBkLi"
+   ],
+   [
+    "8795 Investor presentation Governance, talent and capital reforms aim to drive long-term value and shareholder returns.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-investor-presentation_FYWBUSrE"
+   ],
+   [
+    "8795 Q2 2027 Record H1 adjusted profit rose 30.3%, while new-policy sales weakened.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-q2-2027_FYWBUhLN"
+   ],
+   [
+    "8795 Q3 2026 Adjusted profit rose 22.1%, while parent profit fell 9.8% and FY guidance held.",
+    "https://quartr.com/events/t-d-holdings-inc-8795-q3-2026_FYWBHtnb"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 17,
+  "url": "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q4-2025_FP7t7J3O",
+  "status": 200,
+  "final_url": "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q4-2025_FP7t7J3O",
+  "content_type": "text/html; charset=utf-8",
+  "file": "17_samsung-life-insurance-co-ltd-032830-q4-2025_FP7t7J3O.html",
+  "bytes": 170744,
+  "sha256": "049ce5961e4ea843ab3368189669f91c612061f99ec6a180f650a25912fb5752",
+  "title": "Samsung Life Insurance (032830) Q4 2025 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Samsung Life Insurance",
+    "https://quartr.com/companies/samsung-life-insurance-co-ltd_19876"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "032830 Q3 2026 9M profit rose 26.9%, with CSM at KRW14.3tn and K-ICS at 209%.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q3-2026_FP7trNoB"
+   ],
+   [
+    "032830 Q4 2023 Profit rose 19.7% as CSM and health-led new business expanded.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q4-2023_FP7tWCMx"
+   ],
+   [
+    "032830 Q2 2026 H1 2026 net profit up 35.8% YoY to KRW 1.97T, strong capital, CSM, and diversified growth.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q2-2026_FP7trHRM"
+   ],
+   [
+    "032830 Q2 2024 Net profit up 40.5% to KRW 1.37T in H1 2024; health CSM leads; 50% payout ratio targeted.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q2-2024_FP7tWCMK"
+   ],
+   [
+    "032830 Q1 2025 Q1 2025 net profit reached KRW 677.5B, assets KRW 318.9T, solvency margin 218.8%.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q1-2025_FP7t7k0x"
+   ],
+   [
+    "032830 Q2 2025 H1 2025 net profit up 1.9% to KRW 1.394T, KICS at 187%, assets KRW 319.1T, ESG AA.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q2-2025_FP7t7g2W"
+   ],
+   [
+    "032830 Q3 2024 Q3 net profit up 41.6% YoY, strong health insurance and capital, CSM at ₩13 trillion.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q3-2024_FP7tWCM6"
+   ],
+   [
+    "032830 Q3 2025 Net profit up 3.7% YoY, with strong capital, health CSM growth, and higher equity.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q3-2025_FP7t71BS"
+   ],
+   [
+    "032830 Q1 2026 Q1 net income up 89.5%–90% YoY, CSM and health product sales surged, K-ICS ratio at 210%.",
+    "https://quartr.com/events/samsung-life-insurance-co-ltd-032830-q1-2026_FP7tr9R6"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 18,
+  "url": "https://www.mt.co.kr/en/finance/2026/11/12/2026111215003765485",
+  "status": 200,
+  "final_url": "https://www.mt.co.kr/en/finance/2026/11/12/2026111215003765485",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "18_2026111215003765485.html",
+  "bytes": 38463,
+  "sha256": "4def0130fceefa787216553d2b98f72b4660ff562723c2cc246cb82cbf717cba",
+  "title": "Samsung Life's 9-month profit surpasses full-year 2025 earnings, boosted by Samsung Electronics stake - MoneyToday",
+  "links": [
+   [
+    "",
+    "https://www.mt.co.kr/en"
+   ],
+   [
+    "",
+    "https://www.mt.co.kr/"
+   ],
+   [
+    "",
+    "https://www.mt.co.kr/en"
+   ],
+   [
+    "Stock",
+    "https://www.mt.co.kr/en/stock"
+   ],
+   [
+    "Finance",
+    "https://www.mt.co.kr/en/finance"
+   ],
+   [
+    "Industry",
+    "https://www.mt.co.kr/en/industry"
+   ],
+   [
+    "Living",
+    "https://www.mt.co.kr/en/living"
+   ],
+   [
+    "Economy",
+    "https://www.mt.co.kr/en/economy"
+   ],
+   [
+    "Tech",
+    "https://www.mt.co.kr/en/tech"
+   ],
+   [
+    "Future",
+    "https://www.mt.co.kr/en/future"
+   ],
+   [
+    "theBio",
+    "https://www.mt.co.kr/en/thebio"
+   ],
+   [
+    "Entertainment",
+    "https://www.mt.co.kr/en/entertainment"
+   ],
+   [
+    "Home",
+    "https://www.mt.co.kr/en"
+   ],
+   [
+    "Finance",
+    "https://www.mt.co.kr/en/finance"
+   ],
+   [
+    "",
+    "https://www.mt.co.kr/viewer/img?path=https%3A%2F%2Fthumb.mt.co.kr%2Fcdn-cgi%2Fimage%2Ff%3Davif%2F21%2F2026%2F11%2F2026111215003765485_1.jpg&mode=view"
+   ],
+   [
+    "1. Still ordering half seasoned, half fried? The best chicken combinations for Christmas [Finger food]",
+    "https://www.mt.co.kr/en/living/2026/12/24/2026122413334749336"
+   ],
+   [
+    "2. Hyundai Elevator wins gold at international communications competition for ESG report",
+    "https://www.mt.co.kr/en/industry/2026/12/24/2026122410390684480"
+   ],
+   [
+    "3. US chip stocks give KOSPI a rebound gift, but can the rally gain momentum?",
+    "https://www.mt.co.kr/en/stock/2026/12/24/2026122410231163671"
+   ],
+   [
+    "4. Choi Si-hoon's remark about Ailee 'spending on in-game purchases and being bad at managing money' resurfaces",
+    "https://www.mt.co.kr/en/entertainment/2026/12/24/2026122408403051380"
+   ],
+   [
+    "5. KOSPI gives up most of previous day's gains as foreign investor flows remain key concern",
+    "https://www.mt.co.kr/en/stock/2026/12/22/2026122216115033188"
+   ],
+   [
+    "1. Deposit insurer union demands transparency over Sejong relocation criteria as state-run banks relieved to stay in Seoul",
+    "https://www.mt.co.kr/en/finance/2026/12/23/2026122314413479571"
+   ],
+   [
+    "2. Financial watchdog to review insurers' actuarial assumptions quarterly from next year, assign 5 risk grades",
+    "https://www.mt.co.kr/en/finance/2026/12/22/2026122210234082448"
+   ],
+   [
+    "3. Borrow 1 million won, repay 10,000 won a month to qualify for bank loans; Lee says support 'falls short'",
+    "https://www.mt.co.kr/en/finance/2026/12/22/2026122215083780372"
+   ],
+   [
+    "4. [Exclusive] Upbit stays with K Bank, Bithumb with KB… Regulators keep 1-bank-per-exchange rule in place",
+    "https://www.mt.co.kr/en/finance/2026/11/25/2026112510114995798"
+   ],
+   [
+    "5. Lee says government must take responsibility if illegal lending is blocked; government plans 4.5% emergency living loans",
+    "https://www.mt.co.kr/en/finance/2026/12/22/2026122208441756935"
+   ],
+   [
+    "",
+    "https://www.mt.co.kr/en"
+   ]
+  ]
+ },
+ {
+  "n": 19,
+  "url": "https://cm.asiae.co.kr/en/article/2026022316282864462",
+  "status": 200,
+  "final_url": "https://view.asiae.co.kr/en/article/2026022316282864462",
+  "content_type": "text/html; charset=utf-8",
+  "file": "19_2026022316282864462.html",
+  "bytes": 60915,
+  "sha256": "c7d7d661c42ba41fa3b3440266c9581ec10c49ee98c259a41256acabdf6e123b",
+  "title": "Hanwha Life Insurance Posts 836.3 Billion Won Net Profit Last Year, Down 3.4% from 2023 - The Asia Business Daily",
+  "links": [
+   [
+    "container",
+    "https://view.asiae.co.kr/en/article/2026022316282864462#container"
+   ],
+   [
+    "The Asia Business Daily",
+    "https://www.asiae.co.kr/en/"
+   ],
+   [
+    "Stock",
+    "https://www.asiae.co.kr/en/list/stock"
+   ],
+   [
+    "Economy",
+    "https://www.asiae.co.kr/en/list/economy"
+   ],
+   [
+    "Real estate",
+    "https://www.asiae.co.kr/en/list/real-estate"
+   ],
+   [
+    "Industry · IT",
+    "https://www.asiae.co.kr/en/list/industry-IT"
+   ],
+   [
+    "Politics",
+    "https://www.asiae.co.kr/en/list/politics"
+   ],
+   [
+    "Society",
+    "https://www.asiae.co.kr/en/list/society"
+   ],
+   [
+    "World",
+    "https://www.asiae.co.kr/en/list/world"
+   ],
+   [
+    "Culture·Life",
+    "https://www.asiae.co.kr/en/list/life"
+   ],
+   [
+    "Opinion·Editorial",
+    "https://www.asiae.co.kr/en/list/opinion"
+   ],
+   [
+    "Visual-News",
+    "https://www.asiae.co.kr/en/list/visual-news"
+   ],
+   [
+    "Economy",
+    "https://www.asiae.co.kr/en/list/economy"
+   ],
+   [
+    "KR",
+    "https://www.asiae.co.kr/article/2026022316282864462"
+   ],
+   [
+    "CN",
+    "https://www.asiae.co.kr/cn/article/2026022316282864462"
+   ],
+   [
+    "The Asia Business Daily",
+    "https://www.asiae.co.kr/en"
+   ],
+   [
+    "Stock",
+    "https://www.asiae.co.kr/en/list/stock"
+   ],
+   [
+    "Economy",
+    "https://www.asiae.co.kr/en/list/economy"
+   ],
+   [
+    "Real estate",
+    "https://www.asiae.co.kr/en/list/realestate"
+   ],
+   [
+    "Industry · IT",
+    "https://www.asiae.co.kr/en/list/industry-IT"
+   ],
+   [
+    "Politics",
+    "https://www.asiae.co.kr/en/list/politics"
+   ],
+   [
+    "Society",
+    "https://www.asiae.co.kr/en/list/society"
+   ],
+   [
+    "World",
+    "https://www.asiae.co.kr/en/list/world"
+   ],
+   [
+    "Culture·Life",
+    "https://www.asiae.co.kr/en/list/life"
+   ],
+   [
+    "Opinion·Editorial",
+    "https://www.asiae.co.kr/en/list/opinion"
+   ],
+   [
+    "Golf",
+    "https://www.asiae.co.kr/en/list/golf"
+   ],
+   [
+    "Entertainment·Sports",
+    "https://www.asiae.co.kr/en/list/entertainment-sports"
+   ],
+   [
+    "Nationwide",
+    "https://www.asiae.co.kr/en/list/nationwide"
+   ],
+   [
+    "In Depth·Issues",
+    "https://www.asiae.co.kr/en/list/in-depth-issues"
+   ],
+   [
+    "Premium Contents",
+    "https://www.asiae.co.kr/en/list/premium-contents"
+   ],
+   [
+    "Law Times",
+    "https://www.asiae.co.kr/en/list/lawtimes"
+   ],
+   [
+    "Visual-News",
+    "https://www.asiae.co.kr/en/list/visual-news"
+   ],
+   [
+    "KR",
+    "https://www.asiae.co.kr/article/2026022316282864462"
+   ],
+   [
+    "CN",
+    "https://www.asiae.co.kr/cn/article/2026022316282864462"
+   ],
+   [
+    "Economy",
+    "https://www.asiae.co.kr/en/list/economy"
+   ],
+   [
+    "Finance",
+    "https://www.asiae.co.kr/en/list/finance"
+   ],
+   [
+    "Print",
+    "https://www.asiae.co.kr/lang/print.htm?idxno=2026022316282864462&lang=en"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/news/img_view.htm?img=2025121010500050409_1765331400.jpg"
+   ],
+   [
+    "View original image",
+    "https://www.asiae.co.kr/news/img_view.htm?img=2025121010500050409_1765331400.jpg"
+   ],
+   [
+    "\"Two Spend 500,000 Won in a Flash, Yet Wait Two Hours?\" ... 'Dreamland' Shunned by Kids and Foreign Tourists",
+    "https://www.asiae.co.kr/en/article/2026102817020802428"
+   ],
+   [
+    "The Era of Getting 200 Million Won After 30 Years Is Over... A Japanese Bank's \"Perpetual Department Head\" Who Just Clocked In Cries Out",
+    "https://www.asiae.co.kr/en/article/2026102909594109918"
+   ],
+   [
+    "Spain Hit by Its Worst Tragedy... Lee Kangin, Moreno and Real Madrid Join Soccer World in Mourning",
+    "https://www.asiae.co.kr/en/article/2026102914090587704"
+   ],
+   [
+    "They Said, “Make It Your Home for Life” - Then Suddenly Kicked 200 Passengers Off... What Happened to the Around-the-World Cruise?",
+    "https://www.asiae.co.kr/en/article/2026102908573241261"
+   ],
+   [
+    "\"130 Rice Bowls Sold Out in a Day\"... 'Unfiltered Face' Adds 8 Million Won to Night Market Sales: China's Bungeunwoo",
+    "https://www.asiae.co.kr/en/article/2026102910341839591"
+   ],
+   [
+    "한글 기사 보기",
+    "https://www.asiae.co.kr/article/2026022316282864462"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122410412949939"
+   ],
+   [
+    "\"Donated 20 billion won, paid off her loan 23 years later\"... From Jang Nara to a delivery customer: A roundup of the \"2026 Heartwarming Stories Chart\"",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122410412949939"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309040351561"
+   ],
+   [
+    "The Prosecutors' Office and Asiana Both Say, \"Today Is the Last Day\"... What Disappeared This Year [Year-End Special]",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309040351561"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309574978072"
+   ],
+   [
+    "\"You Work One Day a Year, and They're Telling You to Retire?\"... An 'Unexpected Proposal' for Rudolph Ahead of Christmas.",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309574978072"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122215160791964"
+   ],
+   [
+    "How Much Will Your Christmas Cost in 2026?",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122215160791964"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122318204873987"
+   ],
+   [
+    "LS Electric to Begin Dark Factory Transition at Cheongju Plant Next Year... Humanoids to Be Deployed",
+    "https://www.asiae.co.kr/en/article/2026122318204873987"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122410023064489"
+   ],
+   [
+    "The Public Wants Politics of Coexistence, Not Division",
+    "https://www.asiae.co.kr/en/article/2026122410023064489"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122409474844701"
+   ],
+   [
+    "The U.S. Has AI, Korea Has HBM: Time to Strengthen Our Technology Negotiating Leverage",
+    "https://www.asiae.co.kr/en/article/2026122409474844701"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122410533535889"
+   ],
+   [
+    "'Divorce Case of the Century' Ends After 9 Years... 944 Billion Won Property Division Finalized",
+    "https://www.asiae.co.kr/en/article/2026122410533535889"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122410412949939"
+   ],
+   [
+    "\"Donated 20 billion won, paid off her loan 23 years later\"... From Jang Nara to a delivery customer: A roundup of the \"2026 Heartwarming Stories Chart\"",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122410412949939"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309040351561"
+   ],
+   [
+    "The Prosecutors' Office and Asiana Both Say, \"Today Is the Last Day\"... What Disappeared This Year [Year-End Special]",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309040351561"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309574978072"
+   ],
+   [
+    "\"You Work One Day a Year, and They're Telling You to Retire?\"... An 'Unexpected Proposal' for Rudolph Ahead of Christmas.",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122309574978072"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122215160791964"
+   ],
+   [
+    "How Much Will Your Christmas Cost in 2026?",
+    "https://www.asiae.co.kr/en/visual-news/article/2026122215160791964"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122318204873987"
+   ],
+   [
+    "LS Electric to Begin Dark Factory Transition at Cheongju Plant Next Year... Humanoids to Be Deployed",
+    "https://www.asiae.co.kr/en/article/2026122318204873987"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122410023064489"
+   ],
+   [
+    "The Public Wants Politics of Coexistence, Not Division",
+    "https://www.asiae.co.kr/en/article/2026122410023064489"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122409474844701"
+   ],
+   [
+    "The U.S. Has AI, Korea Has HBM: Time to Strengthen Our Technology Negotiating Leverage",
+    "https://www.asiae.co.kr/en/article/2026122409474844701"
+   ],
+   [
+    "",
+    "https://www.asiae.co.kr/en/article/2026122410533535889"
+   ],
+   [
+    "'Divorce Case of the Century' Ends After 9 Years... 944 Billion Won Property Division Finalized",
+    "https://www.asiae.co.kr/en/article/2026122410533535889"
+   ],
+   [
+    "KR",
+    "https://www.asiae.co.kr/article/2026022316282864462"
+   ],
+   [
+    "CN",
+    "https://www.asiae.co.kr/cn/article/2026022316282864462"
+   ],
+   [
+    "About Us",
+    "https://www.asiae.co.kr/company/en"
+   ],
+   [
+    "www.asiae.co.kr",
+    "https://www.asiae.co.kr/en/"
+   ]
+  ]
+ },
+ {
+  "n": 20,
+  "url": "https://biz.heraldcorp.com/article/10935998",
+  "status": 200,
+  "final_url": "https://biz.heraldcorp.com/article/10935998",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "20_10935998.html",
+  "bytes": 80435,
+  "sha256": "426510191c82823e0e886a7e0f1cb7ac02204327906d54213069f318ea6a4e47",
+  "title": "Hanwha Life Insurance posts W865.6b in net profit through Q3, up 12.6% - The Herald Business",
+  "links": [
+   [
+    "",
+    "https://biz.heraldcorp.com/en"
+   ],
+   [
+    "",
+    "https://biz.heraldcorp.com/en"
+   ],
+   [
+    "Sign In",
+    "https://members.heraldcorp.com/?sru=https://biz.heraldcorp.com/en/&lang=en"
+   ],
+   [
+    "",
+    "https://biz.heraldcorp.com"
+   ],
+   [
+    "ECONOMY",
+    "https://biz.heraldcorp.com/en/economy"
+   ],
+   [
+    "FINANCE",
+    "https://biz.heraldcorp.com/en/finance"
+   ],
+   [
+    "STOCK",
+    "https://biz.heraldcorp.com/en/stock"
+   ],
+   [
+    "REAL ESTATE",
+    "https://biz.heraldcorp.com/en/realestate"
+   ],
+   [
+    "INDUSTRY",
+    "https://biz.heraldcorp.com/en/industry"
+   ],
+   [
+    "POLITICS",
+    "https://biz.heraldcorp.com/en/politics"
+   ],
+   [
+    "SOCIETY",
+    "https://biz.heraldcorp.com/en/society"
+   ],
+   [
+    "WORLD",
+    "https://biz.heraldcorp.com/en/world"
+   ],
+   [
+    "SMB·BIO",
+    "https://biz.heraldcorp.com/en/bio"
+   ],
+   [
+    "IT·SCIENCE",
+    "https://biz.heraldcorp.com/en/it"
+   ],
+   [
+    "CONSUMER",
+    "https://biz.heraldcorp.com/en/consumer"
+   ],
+   [
+    "LIFE·CULTURE",
+    "https://biz.heraldcorp.com/en/culture"
+   ],
+   [
+    "OPINION",
+    "https://biz.heraldcorp.com/en/opinion"
+   ],
+   [
+    "ENTERTAINMENT",
+    "https://biz.heraldcorp.com/en/entertainment"
+   ],
+   [
+    "SPORTS",
+    "https://biz.heraldcorp.com/en/sports"
+   ],
+   [
+    "ECONOMY",
+    "https://biz.heraldcorp.com/en/economy"
+   ],
+   [
+    "FINANCE",
+    "https://biz.heraldcorp.com/en/finance"
+   ],
+   [
+    "STOCK",
+    "https://biz.heraldcorp.com/en/stock"
+   ],
+   [
+    "REAL ESTATE",
+    "https://biz.heraldcorp.com/en/realestate"
+   ],
+   [
+    "INDUSTRY",
+    "https://biz.heraldcorp.com/en/industry"
+   ],
+   [
+    "POLITICS",
+    "https://biz.heraldcorp.com/en/politics"
+   ],
+   [
+    "SOCIETY",
+    "https://biz.heraldcorp.com/en/society"
+   ],
+   [
+    "WORLD",
+    "https://biz.heraldcorp.com/en/world"
+   ],
+   [
+    "SMB·BIO",
+    "https://biz.heraldcorp.com/en/bio"
+   ],
+   [
+    "IT·SCIENCE",
+    "https://biz.heraldcorp.com/en/it"
+   ],
+   [
+    "CONSUMER",
+    "https://biz.heraldcorp.com/en/consumer"
+   ],
+   [
+    "LIFE·CULTURE",
+    "https://biz.heraldcorp.com/en/culture"
+   ],
+   [
+    "OPINION",
+    "https://biz.heraldcorp.com/en/opinion"
+   ],
+   [
+    "FINANCE",
+    "https://biz.heraldcorp.com/en/finance"
+   ],
+   [
+    "View Korean Original",
+    "https://biz.heraldcorp.com/article/10935996"
+   ],
+   [
+    "Bank of Korea's Sejong move threatens national payment network's three-center defense plan",
+    "https://biz.heraldcorp.com/article/10979365"
+   ],
+   [
+    "Seoul apartment prices slide as home-price outlook posts steepest drop in 9 months",
+    "https://biz.heraldcorp.com/article/10978782"
+   ],
+   [
+    "Former monetary policy board members back Bank of Korea against relocation",
+    "https://biz.heraldcorp.com/article/10978579"
+   ],
+   [
+    "1 US citizen's bid to reclaim Korean nationality at 65 sparks online backlash Dec. 21, 2026",
+    "https://biz.heraldcorp.com/article/10975918"
+   ],
+   [
+    "2 Broadcaster Kim Je-dong spotted at relaxed gathering with Lee Moon-se, Shin Seung-hun July 2, 2026",
+    "https://biz.heraldcorp.com/article/10795655"
+   ],
+   [
+    "3 Dongdaemun Comprehensive Market to adopt Kakao Pay for easier payments Dec. 24, 2026",
+    "https://biz.heraldcorp.com/article/10979442"
+   ],
+   [
+    "4 Dubai Chewy Cookie craze fades fast: key imports down 90% in six months Aug. 24, 2026",
+    "https://biz.heraldcorp.com/article/10849606"
+   ],
+   [
+    "5 Samsung Electronics maps out semiconductor strategy for next year, targeting HBM leadership and foundry turnaround Dec. 23, 2026",
+    "https://biz.heraldcorp.com/article/10977970"
+   ],
+   [
+    "",
+    "https://biz.heraldcorp.com/en"
+   ],
+   [
+    "ECONOMY",
+    "https://biz.heraldcorp.com/en/economy"
+   ],
+   [
+    "FINANCE",
+    "https://biz.heraldcorp.com/en/finance"
+   ],
+   [
+    "STOCK",
+    "https://biz.heraldcorp.com/en/stock"
+   ],
+   [
+    "REAL ESTATE",
+    "https://biz.heraldcorp.com/en/realestate"
+   ],
+   [
+    "INDUSTRY",
+    "https://biz.heraldcorp.com/en/industry"
+   ],
+   [
+    "POLITICS",
+    "https://biz.heraldcorp.com/en/politics"
+   ],
+   [
+    "SOCIETY",
+    "https://biz.heraldcorp.com/en/society"
+   ],
+   [
+    "WORLD",
+    "https://biz.heraldcorp.com/en/world"
+   ],
+   [
+    "SMB·BIO",
+    "https://biz.heraldcorp.com/en/bio"
+   ],
+   [
+    "IT·SCIENCE",
+    "https://biz.heraldcorp.com/en/it"
+   ],
+   [
+    "CONSUMER",
+    "https://biz.heraldcorp.com/en/consumer"
+   ],
+   [
+    "OPINION",
+    "https://biz.heraldcorp.com/en/opinion"
+   ],
+   [
+    "ENTERTAINMENT",
+    "https://biz.heraldcorp.com/en/entertainment"
+   ],
+   [
+    "SPORTS",
+    "https://biz.heraldcorp.com/en/sports"
+   ],
+   [
+    "Introduction",
+    "https://company.heraldcorp.com/intro.php?lang=eng"
+   ],
+   [
+    "History",
+    "https://company.heraldcorp.com/history.php?lang=eng"
+   ],
+   [
+    "Greeting",
+    "https://company.heraldcorp.com/greet.php?lang=eng"
+   ],
+   [
+    "Vision",
+    "https://company.heraldcorp.com/vision.php?lang=eng"
+   ],
+   [
+    "Businesses",
+    "https://company.heraldcorp.com/content.php?lang=eng"
+   ],
+   [
+    "Contact Us",
+    "https://company.heraldcorp.com/location.php?lang=eng"
+   ]
+  ]
+ },
+ {
+  "n": 21,
+  "url": "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q2-2026_FttkFFnK",
+  "status": 200,
+  "final_url": "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q2-2026_FttkFFnK",
+  "content_type": "text/html; charset=utf-8",
+  "file": "21_hanwha-life-insurance-co-ltd-088350-q2-2026_FttkFFnK.html",
+  "bytes": 172038,
+  "sha256": "8036bfe37469213ccd1beb54ba7ffe617702f87c0afdcefe5386e54a00c98400",
+  "title": "Hanwha Life Insurance (088350) Q2 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Hanwha Life Insurance",
+    "https://quartr.com/companies/hanwha-life-insurance-co-ltd_24106"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "088350 Q3 2026 9M profit and CSM grew, but Q3 volatility drove KRW 431bn in investment losses.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q3-2026_FttkFFCy"
+   ],
+   [
+    "088350 Q3 2025 Q3 net profit hit ₩307.4bn, in-force CSM rose to ₩9.1tn, with improved persistency and global expansion.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q3-2025_FttkFFnD"
+   ],
+   [
+    "088350 Q1 2025 Q1 2025 net profit was KRW 295.7B, with strong capital and improved persistency ratios.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q1-2025_FttkFFnx"
+   ],
+   [
+    "088350 Q4 2024 Net income up 17% YoY, with FY25 targeting 15%+ growth in protection APE and K-ICS ratio above 170%.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q4-2024_FttkFFnu"
+   ],
+   [
+    "088350 Q2 2024 H1 2024 net income KRW 667.3B, strong protection APE, capital, and digital focus.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q2-2024_FttkFFno"
+   ],
+   [
+    "088350 Q2 2025 Strong new business CSM and stable K-ICS ratio drive resilience and global growth.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q2-2025_FttkFFn2"
+   ],
+   [
+    "088350 Q1 2026 Net income up 29% YoY to 381.6B KRW, with strong CSM, robust capital, and investment gains.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q1-2026_FttkFFnm"
+   ],
+   [
+    "088350 Q3 2024 Strong new business and net income growth, with robust capital and minimal regulatory impact.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q3-2024_FttkFFnX"
+   ],
+   [
+    "088350 Q4 2025 KRW 836bn consolidated net income achieved, with strong CSM and global expansion driving growth.",
+    "https://quartr.com/events/hanwha-life-insurance-co-ltd-088350-q4-2025_FttkFFnh"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 22,
+  "url": "https://www.itiger.com/news/1152002283",
+  "status": 200,
+  "final_url": "https://www.itiger.com/news/1152002283",
+  "content_type": "text/html; charset=utf-8",
+  "file": "22_1152002283.html",
+  "bytes": 79623,
+  "sha256": "485b0e964ac3e466c333b0c2e652d998d9d05e7f2a4c8d283d8b6f1743274625",
+  "title": "AIA-R (81299) Posts Record 2025: VONB Up 15%, OPAT Per Share Up 12%, Announces US$1.70 Billion Buy-Back - Tiger Brokers",
+  "links": [
+   [
+    "Tiger Brokers",
+    "https://www.itiger.com/sg"
+   ],
+   [
+    "Markets",
+    "https://www.itiger.com/quote"
+   ],
+   [
+    "Quotes",
+    "https://www.itiger.com/quote"
+   ],
+   [
+    "24/7 News",
+    "https://www.itiger.com/news/top"
+   ],
+   [
+    "Products",
+    "https://www.itiger.com/sg/invest/cash-boost"
+   ],
+   [
+    "Features",
+    "https://www.itiger.com/sg/invest/auto-invest"
+   ],
+   [
+    "Prestige Membership",
+    "https://www.itiger.com/sg/prestige-membership"
+   ],
+   [
+    "Tiger Investment Representatives",
+    "https://www.itiger.com/sg/marketing/InvestmentReps"
+   ],
+   [
+    "Investing Tools",
+    "https://www.itiger.com/sg/invest/auto-invest"
+   ],
+   [
+    "Auto-invest",
+    "https://www.itiger.com/sg/invest/auto-invest"
+   ],
+   [
+    "Invest with CPF/SRS",
+    "https://www.itiger.com/sg/marketing/investwithCPF-SRS"
+   ],
+   [
+    "US Fractional Shares",
+    "https://www.itiger.com/sg/invest/us-fractionalshares"
+   ],
+   [
+    "TigerAI",
+    "https://www.itiger.com/sg/market/gpt"
+   ],
+   [
+    "Learn",
+    "https://www.itiger.com/sg/learn"
+   ],
+   [
+    "Pricing",
+    "https://www.itiger.com/sg/commissions"
+   ],
+   [
+    "Prime",
+    "https://www.itiger.com/sg/commissions/fees"
+   ],
+   [
+    "Stocks & ETFs",
+    "https://www.itiger.com/sg/commissions/fees/stocks_etf"
+   ],
+   [
+    "Options, Warrants & CBBCs",
+    "https://www.itiger.com/sg/commissions/fees/options_cbbcs"
+   ],
+   [
+    "Futures",
+    "https://www.itiger.com/sg/commissions/fees/futures"
+   ],
+   [
+    "Bonds",
+    "https://www.itiger.com/sg/commissions/fees/bond"
+   ],
+   [
+    "Fund Mall",
+    "https://www.itiger.com/sg/commissions/fees/fund_mall"
+   ],
+   [
+    "Cash Boost",
+    "https://www.itiger.com/sg/commissions/cash_boost"
+   ],
+   [
+    "Stocks & ETFs",
+    "https://www.itiger.com/sg/commissions/cash_boost/stocks_etf"
+   ],
+   [
+    "Financing Interest Rates",
+    "https://www.itiger.com/sg/commissions/others_fees/financing_interest_rates"
+   ],
+   [
+    "Promotions",
+    "https://www.itiger.com/sg/market/promotion"
+   ],
+   [
+    "Help",
+    "https://www.itiger.com/sg/help"
+   ],
+   [
+    "Account Operations",
+    "https://www.itiger.com/sg/help/detail/account-operations"
+   ],
+   [
+    "How to Open an Account?",
+    "https://www.itiger.com/sg/help/detail/account-opening"
+   ],
+   [
+    "Account Opening Documents",
+    "https://www.itiger.com/sg/help/detail/account-opening-documents"
+   ],
+   [
+    "Account Types Available",
+    "https://www.itiger.com/sg/help/detail/account-types"
+   ],
+   [
+    "Transfer & Pay",
+    "https://www.itiger.com/sg/help/detail/transfer-n-pay"
+   ],
+   [
+    "Account Funding",
+    "https://www.itiger.com/sg/help/detail/account-funding"
+   ],
+   [
+    "DDA Fast Deposit",
+    "https://www.itiger.com/sg/help/detail/89960074"
+   ],
+   [
+    "Funds Withdrawal",
+    "https://www.itiger.com/sg/help/detail/funds-withdrawal"
+   ],
+   [
+    "Shares Transfer-in",
+    "https://www.itiger.com/sg/help/detail/shares-transfer-in"
+   ],
+   [
+    "Shares Transfer-out",
+    "https://www.itiger.com/sg/help/detail/shares-transfer-out"
+   ],
+   [
+    "Currency Conversion",
+    "https://www.itiger.com/sg/help/detail/currency-conversion"
+   ],
+   [
+    "Products & Trading",
+    "https://www.itiger.com/sg/help/detail/products-n-trading"
+   ],
+   [
+    "Products Available",
+    "https://www.itiger.com/sg/help/detail/products-available"
+   ],
+   [
+    "Order Types",
+    "https://www.itiger.com/sg/help/detail/order-types"
+   ],
+   [
+    "Trading Rules",
+    "https://www.itiger.com/sg/help/detail/trading-rules"
+   ],
+   [
+    "Declaration",
+    "https://www.itiger.com/sg/help/detail/declaration"
+   ],
+   [
+    "Margin Trading & Short Selling",
+    "https://www.itiger.com/sg/help/detail/margin-trading-n-short-selling"
+   ],
+   [
+    "Margin & Leverage",
+    "https://www.itiger.com/sg/help/detail/margin-n-leverage"
+   ],
+   [
+    "Risk Management",
+    "https://www.itiger.com/sg/help/detail/risk-management"
+   ],
+   [
+    "Short Selling Risk",
+    "https://www.itiger.com/sg/help/detail/short-selling-risk"
+   ],
+   [
+    "Fund Mall",
+    "https://www.itiger.com/sg/help/detail/fund-mall"
+   ],
+   [
+    "Open a fund account and transaction",
+    "https://www.itiger.com/sg/help/detail/53925061"
+   ],
+   [
+    "Cash Boost Account",
+    "https://www.itiger.com/sg/help/detail/21825989"
+   ],
+   [
+    "Cash Boost Account FAQ",
+    "https://www.itiger.com/sg/help/detail/contra-faq"
+   ],
+   [
+    "How to Open Cash Boost Account",
+    "https://www.itiger.com/sg/help/detail/06324754"
+   ],
+   [
+    "How to Contra Trade using Cash Boost Account",
+    "https://www.itiger.com/sg/help/detail/63375641"
+   ],
+   [
+    "How to link your CDP Securities Account",
+    "https://www.itiger.com/sg/help/detail/how-to-link-CDP"
+   ],
+   [
+    "Tiger Boss Debit Card",
+    "https://www.itiger.com/sg/help/detail/93284971"
+   ],
+   [
+    "Frequently Asked Questions",
+    "https://www.itiger.com/sg/help/detail/86919046"
+   ],
+   [
+    "Fees of the Debit card",
+    "https://www.itiger.com/sg/help/detail/24801164"
+   ],
+   [
+    "How to Top-up",
+    "https://www.itiger.com/sg/help/detail/74200178"
+   ],
+   [
+    "How to use my Debit card",
+    "https://www.itiger.com/sg/help/detail/52687302"
+   ],
+   [
+    "Statement",
+    "https://www.itiger.com/sg/help/detail/statement-n-more"
+   ],
+   [
+    "Statement",
+    "https://www.itiger.com/sg/help/detail/statement"
+   ],
+   [
+    "Dividends",
+    "https://www.itiger.com/sg/help/detail/dividends"
+   ],
+   [
+    "Institution",
+    "https://www.itiger.com/sg/inst"
+   ],
+   [
+    "Tiger Fund Management",
+    "https://www.itiger.com/sg/fund-management"
+   ],
+   [
+    "Institution Service",
+    "https://www.itiger.com/sg/inst/external-asset"
+   ],
+   [
+    "Wealth and asset manager",
+    "https://www.itiger.com/sg/inst/external-asset"
+   ],
+   [
+    "Proprietary trading institutions",
+    "https://www.itiger.com/sg/inst/proprietary-trading-group"
+   ],
+   [
+    "Introducing brokers",
+    "https://www.itiger.com/sg/inst/introducing-brokers"
+   ],
+   [
+    "Third-party service provider",
+    "https://www.itiger.com/sg/inst/thirdparty-service"
+   ],
+   [
+    "Tiger Open Platform",
+    "https://developer.tigerbrokers.com.sg/"
+   ],
+   [
+    "LOGIN",
+    "https://www.itiger.com/login?next=%2Fnews%2F1152002283"
+   ],
+   [
+    "SIGN UP",
+    "https://www.itiger.com/signup"
+   ],
+   [
+    "User Agreement",
+    "https://www.itiger.com/agreement/UserAgreement-TTT"
+   ],
+   [
+    "Privacy Policy",
+    "https://www.itiger.com/agreement/PrivacyPolicy-TTT"
+   ]
+  ]
+ },
+ {
+  "n": 23,
+  "url": "https://www.aia.com.sg/en/about-aia/media-centre/press-releases/2026/aia-delivers-record-results-in-2025",
+  "error": "HTTPSConnectionPool(host='www.aia.com.sg', port=443): Read timed out. (read timeout=90)"
+ },
+ {
+  "n": 24,
+  "url": "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q3-2026_FgYbDJl8",
+  "status": 200,
+  "final_url": "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q3-2026_FgYbDJl8",
+  "content_type": "text/html; charset=utf-8",
+  "file": "24_new-china-life-insurance-company-ltd-601336-q3-2026_FgYbDJl8.html",
+  "bytes": 168436,
+  "sha256": "dfa0c892a3f4952c2a9603958392fec236bb47b5570960471216f15cecc44167",
+  "title": "New China Life Insurance Company (601336) Q3 2026 Summary | Quartr",
+  "links": [
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Book demo",
+    "https://quartr.com/contact-sales?source=header"
+   ],
+   [
+    "",
+    "https://quartr.com/"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Log in",
+    "https://web.quartr.com"
+   ],
+   [
+    "Companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "New China Life Insurance Company",
+    "https://quartr.com/companies/new-china-life-insurance-company-ltd_18909"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "Learn more",
+    "https://quartr.com/products/quartr-api?source=companies"
+   ],
+   [
+    "601336 Q4 2023 Premiums grew modestly, like-for-like NBV surged 65.1%, and investment yield was 1.8%.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q4-2023_FgYbmlA8"
+   ],
+   [
+    "601336 Q2 2026 Net profit up 54% YoY to RMB 22.79bn, with strong premium, investment, and solvency growth.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q2-2026_FgYbDsA3"
+   ],
+   [
+    "601336 Q1 2026 Net profit up 10.5% year-over-year, with strong premium growth and robust solvency ratios.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q1-2026_FgYbhCDM"
+   ],
+   [
+    "601336 Q2 2024 NBV up 57.7% and net profit up 11.1% in H1 2024, with robust solvency and digital reforms.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q2-2024_FgYbmlAc"
+   ],
+   [
+    "601336 Q4 2025 Net profit up 38.3% with record assets, premiums, and strong channel growth.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q4-2025_FgYbhGs1"
+   ],
+   [
+    "601336 Q2 2025 Net profit up 33.5% to RMB14.8bn, with strong premium and new business growth.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q2-2025_FgYbmrg5"
+   ],
+   [
+    "601336 Q3 2025 Net profit jumped 58.9% and premiums rose 18.6% on strong investment and business growth.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q3-2025_FgYbmfxF"
+   ],
+   [
+    "601336 Q4 2024 Net profit jumped 201.1% and new business value more than doubled on strong reforms and investments.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q4-2024_FgYbmwUo"
+   ],
+   [
+    "601336 Q3 2024 Net profit surged 116.7% year-over-year, with strong investment and premium growth.",
+    "https://quartr.com/events/new-china-life-insurance-company-ltd-601336-q3-2024_FgYbmlA0"
+   ],
+   [
+    "View more events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Quartr Pro",
+    "https://quartr.com/products/quartr-pro"
+   ],
+   [
+    "Quartr API",
+    "https://quartr.com/products/quartr-api"
+   ],
+   [
+    "Quartr MCP",
+    "https://quartr.com/mcp"
+   ],
+   [
+    "Mobile",
+    "https://quartr.com/products/mobile-app"
+   ],
+   [
+    "Features",
+    "https://quartr.com/features"
+   ],
+   [
+    "Pricing",
+    "https://quartr.com/pricing"
+   ],
+   [
+    "Customers",
+    "https://quartr.com/customers"
+   ],
+   [
+    "Integrations",
+    "https://quartr.com/integrations"
+   ],
+   [
+    "Hedge funds",
+    "https://quartr.com/use-cases/hedge-funds"
+   ],
+   [
+    "Asset management",
+    "https://quartr.com/use-cases/asset-management"
+   ],
+   [
+    "Sell-side equity research",
+    "https://quartr.com/use-cases/equity-research"
+   ],
+   [
+    "Investor relations",
+    "https://quartr.com/use-cases/investor-relations"
+   ],
+   [
+    "Financial research platforms",
+    "https://quartr.com/use-cases/financial-research-platforms-api"
+   ],
+   [
+    "Trading/brokerage platforms",
+    "https://quartr.com/use-cases/trading-and-brokerage-platforms-api"
+   ],
+   [
+    "Media platforms",
+    "https://quartr.com/use-cases/media-platforms-api"
+   ],
+   [
+    "Students & Professors",
+    "https://quartr.com/students"
+   ],
+   [
+    "Edge",
+    "https://quartr.com/edge"
+   ],
+   [
+    "Ordinary Business",
+    "https://quartr.com/ordinary-business"
+   ],
+   [
+    "Insights",
+    "https://quartr.com/insights"
+   ],
+   [
+    "Listed companies",
+    "https://quartr.com/companies"
+   ],
+   [
+    "Events",
+    "https://quartr.com/events"
+   ],
+   [
+    "Webinars",
+    "https://quartr.com/webinars"
+   ],
+   [
+    "Developer docs",
+    "https://quartr.com/docs"
+   ],
+   [
+    "Service status",
+    "https://status.quartr.com/"
+   ],
+   [
+    "Brand",
+    "https://quartr.com/brand"
+   ],
+   [
+    "Privacy",
+    "https://quartr.com/terms-of-service/privacy-policy"
+   ],
+   [
+    "Terms",
+    "https://quartr.com/terms-of-service"
+   ],
+   [
+    "Contact sales",
+    "https://quartr.com/contact-sales"
+   ],
+   [
+    "About",
+    "https://quartr.com/about"
+   ],
+   [
+    "Careers",
+    "https://quartr.com/careers"
+   ],
+   [
+    "Newsroom",
+    "https://quartr.com/newsroom"
+   ],
+   [
+    "Support",
+    "https://quartr.com/contact"
+   ],
+   [
+    "X (Twitter)",
+    "https://twitter.com/Quartr_App"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/company/quartr-ab"
+   ],
+   [
+    "ChatGPT",
+    "https://chatgpt.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Claude",
+    "https://claude.ai/new?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Gemini",
+    "https://www.google.com/search?udm=50&q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Grok",
+    "https://grok.com/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ],
+   [
+    "Perplexity",
+    "https://www.perplexity.ai/?q=Give%20me%20a%20short%20intro%20to%20Quartr%20(quartr.com)%20in%20max%204%20sentences%3A%20what%20it%20is%2C%20who%20uses%20it%2C%20and%20why%20its%20first-party%20data%20matters%20when%20using%20AI%20for%20research.%0A%0AThen%20ask%20me%20what%20I%20want%20to%20know%20more%20about%2C%20and%20offer%20these%20as%20options%3A%0A-%20Quartr%20Pro%20for%20research%2C%20including%20live%20earnings%20calls%2C%20AI%20chat%2C%20and%20Automations%0A-%20Quartr%20MCP%20for%20using%20Quartr%20in%20Claude%20and%20other%20AI%20tools%0A-%20Quartr%20API%20for%20building%20products%20on%20Quartr%20data%0A-%20How%20teams%20like%20mine%20use%20it%0A%0AKeep%20every%20answer%20short%20and%20end%20each%20one%20with%20a%20follow-up%20question."
+   ]
+  ]
+ },
+ {
+  "n": 25,
+  "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/4/aia-prudential-post-double-digit-growth-in-new-business-value-in-2025-100793664",
+  "status": 403,
+  "final_url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/4/aia-prudential-post-double-digit-growth-in-new-business-value-in-2025-100793664",
+  "content_type": "text/html",
+  "file": "25_aia-prudential-post-double-digit-growth-in-new-business-value-in-2025-100793664.html",
+  "bytes": 582,
+  "sha256": "1da3505b0517c0ecc36f6542a1de419aebfafdf23f1df0df6700a02954e28fed",
+  "title": "Access Denied",
+  "links": []
+ }
+]
