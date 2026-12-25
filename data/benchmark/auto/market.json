@@ -3,12 +3,12 @@
   "hdfc": {
    "symbol": "HDFCLIFE.NS",
    "currency": "INR",
-   "close": 587.3,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": -0.03,
-   "ret_1m_pct": 2.15,
-   "ret_1y_pct": -23.12,
-   "ret_ytd_pct": -21.7,
+   "close": 583.15,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": -0.71,
+   "ret_1m_pct": -3.02,
+   "ret_1y_pct": -22.8,
+   "ret_ytd_pct": -22.26,
    "high_52w": 777.85,
    "low_52w": 513.6,
    "weekly": [
@@ -249,8 +249,8 @@
      596.7
     ],
     [
-     "2026-12-23",
-     587.3
+     "2026-12-24",
+     583.15
     ]
    ],
    "entity": "HDFC Life Insurance Company Ltd",
@@ -259,12 +259,12 @@
   "lic": {
    "symbol": "LICI.NS",
    "currency": "INR",
-   "close": 404.5,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": -1.46,
-   "ret_1m_pct": -0.69,
-   "ret_1y_pct": -5.42,
-   "ret_ytd_pct": -5.14,
+   "close": 401.5,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": -0.74,
+   "ret_1m_pct": -1.68,
+   "ret_1y_pct": -5.96,
+   "ret_ytd_pct": -5.84,
    "high_52w": 450.92,
    "low_52w": 362.83,
    "weekly": [
@@ -505,8 +505,8 @@
      414.6
     ],
     [
-     "2026-12-23",
-     404.5
+     "2026-12-24",
+     401.5
     ]
    ],
    "entity": "Life Insurance Corporation of India",
@@ -515,12 +515,12 @@
   "sbi": {
    "symbol": "SBILIFE.NS",
    "currency": "INR",
-   "close": 1743.9,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": -0.23,
-   "ret_1m_pct": -3.38,
-   "ret_1y_pct": -13.87,
-   "ret_ytd_pct": -14.53,
+   "close": 1739.5,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": -0.25,
+   "ret_1m_pct": -4.63,
+   "ret_1y_pct": -14.12,
+   "ret_ytd_pct": -14.75,
    "high_52w": 2109.6,
    "low_52w": 1633.0,
    "weekly": [
@@ -761,8 +761,8 @@
      1809.7
     ],
     [
-     "2026-12-23",
-     1743.9
+     "2026-12-24",
+     1739.5
     ]
    ],
    "entity": "SBI Life Insurance Company Ltd",
@@ -1537,6 +1537,6 @@
    "pure_play": false
   }
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
