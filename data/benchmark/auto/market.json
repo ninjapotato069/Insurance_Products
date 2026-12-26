@@ -771,12 +771,12 @@
   "icici": {
    "symbol": "ICICILIFE.NS",
    "currency": "INR",
-   "close": 446.3,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": -0.16,
-   "ret_1m_pct": -4.02,
-   "ret_1y_pct": -31.43,
-   "ret_ytd_pct": -33.81,
+   "close": 447.25,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": 0.21,
+   "ret_1m_pct": -5.64,
+   "ret_1y_pct": -31.41,
+   "ret_ytd_pct": -33.67,
    "high_52w": 688.45,
    "low_52w": 407.0,
    "weekly": [
@@ -1017,8 +1017,8 @@
      451.9
     ],
     [
-     "2026-12-23",
-     446.3
+     "2026-12-24",
+     447.25
     ]
    ],
    "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)",
@@ -1027,12 +1027,12 @@
   "canarahsbc": {
    "symbol": "CANHLIFE.NS",
    "currency": "INR",
-   "close": 121.42,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": 0.25,
-   "ret_1m_pct": -2.49,
-   "ret_1y_pct": -13.94,
-   "ret_ytd_pct": -17.11,
+   "close": 120.38,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": -0.86,
+   "ret_1m_pct": -9.46,
+   "ret_1y_pct": -17.22,
+   "ret_ytd_pct": -17.82,
    "high_52w": 157.23,
    "low_52w": 119.63,
    "weekly": [
@@ -1273,8 +1273,8 @@
      125.42
     ],
     [
-     "2026-12-23",
-     121.42
+     "2026-12-24",
+     120.38
     ]
    ],
    "entity": "Canara HSBC Life Insurance Company Ltd",
@@ -1283,12 +1283,12 @@
   "axismax": {
    "symbol": "MFSL.NS",
    "currency": "INR",
-   "close": 1410.9,
-   "as_of": "2026-12-23",
-   "chg_1d_pct": 0.93,
-   "ret_1m_pct": -1.47,
-   "ret_1y_pct": -16.89,
-   "ret_ytd_pct": -15.72,
+   "close": 1420.0,
+   "as_of": "2026-12-24",
+   "chg_1d_pct": 0.64,
+   "ret_1m_pct": -1.66,
+   "ret_1y_pct": -15.4,
+   "ret_ytd_pct": -15.17,
    "high_52w": 1870.0,
    "low_52w": 1176.7,
    "weekly": [
@@ -1529,14 +1529,14 @@
      1415.3
     ],
     [
-     "2026-12-23",
-     1410.9
+     "2026-12-24",
+     1420.0
     ]
    ],
    "entity": "Max Financial Services Ltd (holding company of Axis Max Life)",
    "pure_play": false
   }
  },
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
