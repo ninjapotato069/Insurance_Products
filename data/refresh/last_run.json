@@ -1,9 +1,14 @@
 {
- "run_at": "2026-12-21T15:00+05:30",
+ "run_at": "2026-12-28T10:59+05:30",
  "source": "github-actions",
  "product_pages": {
-  "ok": 32,
+  "ok": 31,
   "failed": [
+   {
+    "company_id": "lic",
+    "url": "https://licindia.in/web/guest/riders",
+    "error": "ReadTimeout: HTTPSConnectionPool(host='licindia.in', port=443): Read timed out. (read timeout=40)"
+   },
    {
     "company_id": "icici",
     "url": "https://www.icicilife.com/icici-pru-active-and-withdrawn-products-list.html",
@@ -40,9 +45,29 @@
     "error": "HTTP 202"
    },
    {
+    "company_id": "canarahsbc",
+    "url": "https://www.canarahsbclife.com/product-list",
+    "error": "HTTP 403"
+   },
+   {
+    "company_id": "indiafirst",
+    "url": "https://www.indiafirstlife.com/download-forms/brochures",
+    "error": "HTTP 403"
+   },
+   {
+    "company_id": "ageasfederal",
+    "url": "https://www.ageasfederal.com/rider-plans",
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.ageasfederal.com', port=443): Read timed out. (read timeout=40)"
+   },
+   {
+    "company_id": "ageasfederal",
+    "url": "https://www.ageasfederal.com/withdrawn-products",
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.ageasfederal.com', port=443): Read timed out. (read timeout=40)"
+   },
+   {
     "company_id": "generalicentral",
     "url": "https://life2.futuregenerali.in/insurance-plans/guaranteed-plans",
-    "error": "HTTP 404"
+    "error": "HTTP 504"
    },
    {
     "company_id": "aviva",
@@ -75,14 +100,9 @@
     "error": "HTTP 403"
    },
    {
-    "company_id": "acko",
-    "url": "https://www.acko.com/life/product-disclosures/",
-    "error": "HTTP 403"
-   },
-   {
     "company_id": "indiapost",
     "url": "https://indiapost.gov.in/Financial/Pages/Content/pli.aspx",
-    "error": "HTTP 404"
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.indiapost.gov.in', port=443): Read timed out. (read timeout=40)"
    }
   ],
   "no_uin": [
@@ -104,19 +124,7 @@
    },
    {
     "company_id": "ageasfederal",
-    "url": "https://www.ageasfederal.com/rider-plans"
-   },
-   {
-    "company_id": "ageasfederal",
     "url": "https://www.ageasfederal.com/group-insurance-plans"
-   },
-   {
-    "company_id": "indusindnippon",
-    "url": "https://www.indusindnipponlife.com/all-plans"
-   },
-   {
-    "company_id": "indusindnippon",
-    "url": "https://websitedr.indusindnipponlife.com/all-plans/group-insurance-plans"
    },
    {
     "company_id": "edelweiss",
@@ -143,112 +151,27 @@
     "url": "https://www.policybazaar.com/insurance-companies/sahara-life-insurance"
    }
   ],
-  "flags_added": 4,
+  "flags_added": 3,
   "unmatched": [
    {
-    "company_id": "canarahsbc",
-    "uin": "136A016V01",
-    "url": "https://www.canarahsbclife.com/product-list"
+    "company_id": "indusindnippon",
+    "uin": "121L146V02",
+    "url": "https://www.indusindnipponlife.com/all-plans"
    },
    {
-    "company_id": "canarahsbc",
-    "uin": "136A018V01",
-    "url": "https://www.canarahsbclife.com/product-list"
+    "company_id": "indusindnippon",
+    "uin": "121N154V01",
+    "url": "https://www.indusindnipponlife.com/all-plans"
    },
    {
-    "company_id": "canarahsbc",
-    "uin": "136B017V01",
-    "url": "https://www.canarahsbclife.com/product-list"
+    "company_id": "indusindnippon",
+    "uin": "121L146V02",
+    "url": "https://websitedr.indusindnipponlife.com/all-plans/group-insurance-plans"
    },
    {
-    "company_id": "canarahsbc",
-    "uin": "136G046V01",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136L085V05",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136L088V03",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136L092V03",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136L094V01",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136L095V01",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N014V03",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N022V03",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N024V07",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N077V02",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N078V04",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N081V08",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N082V02",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N084V05",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N086V04",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N087V03",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N091V01",
-    "url": "https://www.canarahsbclife.com/product-list"
-   },
-   {
-    "company_id": "canarahsbc",
-    "uin": "136N098V06",
-    "url": "https://www.canarahsbclife.com/product-list"
+    "company_id": "indusindnippon",
+    "uin": "121N154V01",
+    "url": "https://websitedr.indusindnipponlife.com/all-plans/group-insurance-plans"
    }
   ]
  },
@@ -257,6 +180,5 @@
   "android_ok": 18,
   "ios_ok": 18,
   "failed": []
- },
- "ratings_run_at": "2026-12-27T12:07+05:30"
+ }
 }

@@ -1217,5 +1217,38 @@
   "source": "https://www.bajajlifeinsurance.com/on-sale-plans.html",
   "status": "dismissed",
   "resolved_on": "2026-12-25"
+ },
+ {
+  "id": "2026-12-28-axismax-new_version-104L084V22",
+  "date": "2026-12-28",
+  "company_id": "axismax",
+  "type": "new_version",
+  "uin": "104L084V22",
+  "title": "104L084V22 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-28-axismax-new_uin-104L139V01",
+  "date": "2026-12-28",
+  "company_id": "axismax",
+  "type": "new_uin",
+  "uin": "104L139V01",
+  "title": "104L139V01 appeared on the official product list",
+  "details": "Spotted automatically; needs research to name and spec it.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
+ },
+ {
+  "id": "2026-12-28-axismax-missing_uin-104L084V21",
+  "date": "2026-12-28",
+  "company_id": "axismax",
+  "type": "missing_uin",
+  "uin": "104L084V21",
+  "title": "Axis Max Life Shiksha Plus Super Plan is no longer on the product list",
+  "details": "Possible withdrawal or new version; needs confirmation.",
+  "source": "https://www.axismaxlife.com/all-insurance-plans",
+  "status": "needs_review"
  }
 ]
