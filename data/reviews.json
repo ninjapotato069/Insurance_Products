@@ -166,7 +166,7 @@
      "rating": 4.7,
      "reviews_count": 163,
      "url": "https://www.insurancedekho.com/life-insurance/term-insurance/max/user-reviews",
-     "observed_on": "2026-11-01"
+     "observed_on": "2026-12-28"
     }
    ],
    "positives": [
@@ -179,7 +179,7 @@
     "Misleading sales, with promised returns or terms that differ from what was sold (about 6 of 20)",
     "High charges and weak returns, including surrender charges (about 5 of 20)"
    ],
-   "review_summary": "Axis Max Life's Trustpilot page shows 1.5/5 from 48 reviews, about 90 percent one-star, citing unresolved post-sale complaints, payment and refund problems, and misleading sales. InsuranceDekho's 4.7 from 163 reviews mostly praises the broker's advice and buying process, so it says little about the insurer itself.",
+   "review_summary": "Axis Max Life's Trustpilot page shows 1.5/5 from 48 reviews, about 90 percent one-star, citing unresolved post-sale complaints, payment and refund problems, and misleading sales. InsuranceDekho's 4.7 from 163 reviews mostly praises the broker's advice and buying process, so it says little about the insurer itself. InsuranceDekho rechecked 28 Dec 2026: unchanged, newest visible review February 2025; Trustpilot blocked the check.",
    "digital_servicing": {
     "whatsapp": true,
     "whatsapp_number": "+91 7428396005",
@@ -868,16 +868,6 @@
    ]
   },
   "ageasfederal": {
-   "android": {
-    "package": "com.afli.ace",
-    "app_name": "Ageas Federal ACE",
-    "rating": 3.06,
-    "ratings_count": 51,
-    "installs": "5,000+",
-    "last_updated": "2026-12-21",
-    "observed_on": "2026-12-28",
-    "source": "https://play.google.com/store/apps/details?id=com.afli.ace"
-   },
    "ios": {
     "app_id": "6756178483",
     "app_name": "Ageas Federal Life Insurance",
@@ -892,7 +882,7 @@
      "rating": 5.0,
      "reviews_count": 63,
      "url": "https://www.insurancedekho.com/life-insurance/ageas-federal/user-reviews",
-     "observed_on": "2026-11-02"
+     "observed_on": "2026-12-28"
     }
    ],
    "positives": [
@@ -904,7 +894,7 @@
    "negatives": [
     "No complaints among the 30 visible reviews; two found plan choice confusing at first, and both resolved it by picking a plan"
    ],
-   "review_summary": "Ageas Federal Life's InsuranceDekho page shows 5.0 from 63 reviews, and the 30 visible ones praise helpful broker guidance, simple online buying and reasonable premiums. Twenty-nine of the 30 name the same plan with similar wording, none is negative and none describes a claim, so the sample is narrow and broker-led.",
+   "review_summary": "Ageas Federal Life's InsuranceDekho page shows 5.0 from 63 reviews, and the 30 visible ones praise helpful broker guidance, simple online buying and reasonable premiums. Twenty-nine of the 30 name the same plan with similar wording, none is negative and none describes a claim, so the sample is narrow and broker-led. Rechecked 28 Dec 2026: still 5.0 from 63, newest visible review from January 2024.",
    "digital_servicing": {
     "whatsapp": null,
     "whatsapp_number": null,
@@ -1247,10 +1237,19 @@
   "creditaccess": {
    "android": null,
    "ios": null,
-   "third_party": [],
+   "third_party": [
+    {
+     "site": "PolicyX",
+     "rating": 5.0,
+     "scale": 5,
+     "reviews_count": 1,
+     "url": "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+     "observed_on": "2026-12-28"
+    }
+   ],
    "positives": [],
    "negatives": [],
-   "review_summary": null,
+   "review_summary": "CreditAccess Life has almost no public customer reviews: PolicyX shows a single 5-star rating and nyvo notes the insurer is too new for a claim settlement ratio. Its business is group credit life for microfinance borrowers, so retail review sites see little of it.",
    "digital_servicing": {
     "whatsapp": null,
     "whatsapp_number": null,
@@ -1260,7 +1259,10 @@
     "notes": null
    },
    "notes": "No CreditAccess Life customer-review pages were found: the searches returned only generic Policybazaar life-insurance pages and a credit-life explainer, which were not used. Values from the 2026-10-28 run were not re-confirmed.",
-   "sources": []
+   "sources": [
+    "https://www.policyx.com/life-insurance/credit-access-life-insurance/",
+    "https://nyvo.in/term-insurance/companies/creditaccess-life"
+   ]
   },
   "acko": {
    "android": null,

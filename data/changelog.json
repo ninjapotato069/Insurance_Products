@@ -1224,21 +1224,23 @@
   "company_id": "axismax",
   "type": "new_version",
   "uin": "104L084V22",
-  "title": "104L084V22 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Axis Max Life Shiksha Plus Super Plan: version 22 on sale",
+  "details": "Official product list shows 104L084V22 in place of V21",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-28"
  },
  {
   "id": "2026-12-28-axismax-new_uin-104L139V01",
   "date": "2026-12-28",
   "company_id": "axismax",
-  "type": "new_uin",
+  "type": "launch",
   "uin": "104L139V01",
-  "title": "104L139V01 appeared on the official product list",
-  "details": "Spotted automatically; needs research to name and spec it.",
+  "title": "Axis Max Life Smart Online Pension Plan launched",
+  "details": "Online unit-linked pension plan (UIN 104L139V01), Classic and Life Shield variants, entry 18-60, vesting 40-70, minimum Rs 24,000 a year or Rs 1 lakh single",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "done",
+  "resolved_on": "2026-12-28"
  },
  {
   "id": "2026-12-28-axismax-missing_uin-104L084V21",
@@ -1249,6 +1251,29 @@
   "title": "Axis Max Life Shiksha Plus Super Plan is no longer on the product list",
   "details": "Possible withdrawal or new version; needs confirmation.",
   "source": "https://www.axismaxlife.com/all-insurance-plans",
-  "status": "needs_review"
+  "status": "dismissed",
+  "resolved_on": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-sbi-new_version-111N149V07",
+  "date": "2026-12-28",
+  "company_id": "sbi",
+  "type": "new_version",
+  "uin": "111N149V07",
+  "title": "SBI Life - Smart Annuity Income: version 07 on sale",
+  "details": "Current brochure carries 111N149V07 in place of V06",
+  "source": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_income_brochure_eng",
+  "status": "done"
+ },
+ {
+  "id": "2026-12-28-sbi-new_version-111N134V11",
+  "date": "2026-12-28",
+  "company_id": "sbi",
+  "type": "new_version",
+  "uin": "111N134V11",
+  "title": "SBI Life - Smart Annuity Plus: version 11 on sale",
+  "details": "Current brochure carries 111N134V11 in place of V10",
+  "source": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_plus_brochure_eng",
+  "status": "done"
  }
 ]

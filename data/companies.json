@@ -16,10 +16,7 @@
   "sector": "Private",
   "apps": {
    "ios": "1627221447"
-  },
-  "apps_auto": [
-   "ios"
-  ]
+  }
  },
  {
   "id": "hdfc",
@@ -42,10 +39,7 @@
   "apps": {
    "android": "com.ipru.iciciprulife.customer.release",
    "ios": "1495618064"
-  },
-  "apps_auto": [
-   "ios"
-  ]
+  }
  },
  {
   "id": "axismax",
@@ -58,10 +52,7 @@
   "apps": {
    "android": "com.maxlifeinsurance.www.twa",
    "ios": "6447048056"
-  },
-  "apps_auto": [
-   "ios"
-  ]
+  }
  },
  {
   "id": "bajaj",
@@ -180,12 +171,8 @@
   ],
   "apps": {
    "ios": "6756178483",
-   "android": "com.afli.ace"
-  },
-  "apps_auto": [
-   "android",
-   "ios"
-  ]
+   "android": "com.ageasfederal.customer"
+  }
  },
  {
   "id": "indusindnippon",

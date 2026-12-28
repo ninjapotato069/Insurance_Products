@@ -8828,6 +8828,181 @@
    ],
    "completeness": "partial",
    "last_verified": "2026-12-21"
+  },
+  {
+   "uin": "104L084V22",
+   "name": "Axis Max Life Shiksha Plus Super Plan",
+   "segment": "Individual",
+   "category": "ULIP",
+   "plan_structure": "Unit Linked",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Child",
+    "Wealth"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": 21,
+    "entry_age_max_years": 47,
+    "maturity_age_max_years": 65,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 25,
+    "whole_life": null,
+    "ppt_options": [
+     "Limited 5",
+     "Regular"
+    ],
+    "premium_modes": [],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Parent must have a child aged 0-18. Term 10 years or 15-25 years. Maximum maturity age 57 for 5-pay, 65 for regular pay. Sum assured 10x annualised premium."
+   },
+   "benefits": {
+    "death": "Sum assured paid on parent's death; future premiums funded by the insurer and fund continues for the child.",
+    "maturity": "Fund value at maturity.",
+    "survival_income": null,
+    "guaranteed": null,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "funds_count": 18,
+     "loyalty_additions": "Guaranteed loyalty additions"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Child ULIP with premium funding on parent's death",
+    "Choice of 18+ funds",
+    "Term of 10 or 15-25 years",
+    "Guaranteed loyalty additions"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Unit-linked child plan that keeps investing for the child's education if the parent dies.",
+   "urls": {
+    "product_page": "https://www.axismaxlife.com/child-insurance-plans/shiksha-plus-super",
+    "brochure": "https://www.axismaxlife.com/static-page/assets/homepage/SPS-Prospectus.pdf"
+   },
+   "sources": [
+    "https://www.axismaxlife.com/child-insurance-plans/shiksha-plus-super",
+    "https://www.axismaxlife.com/all-insurance-plans"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "uin": "104L139V01",
+   "name": "Axis Max Life Smart Online Pension Plan",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Pension Accumulation",
+   "sub_category": null,
+   "linkage": "Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [
+    {
+     "name": "Classic",
+     "summary": "Fund accumulation for retirement."
+    },
+    {
+     "name": "Life Shield",
+     "summary": "Adds life cover alongside fund accumulation."
+    }
+   ],
+   "eligibility": {
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 60,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single",
+     "Limited",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Single",
+     "Annual",
+     "Half-yearly",
+     "Quarterly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 24000,
+    "min_single_premium_inr": 100000,
+    "max_premium_text": null,
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Vesting age 40-70; QROPS cases need vesting age 55+."
+   },
+   "benefits": {
+    "death": "Fund value (Classic) or higher cover under Life Shield, paid to nominee.",
+    "maturity": "Fund value at vesting, available for annuity purchase or commutation within pension rules, with a 1% vesting booster.",
+    "survival_income": null,
+    "guaranteed": false,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": {
+     "loyalty_additions": "Guaranteed loyalty additions plus 1% vesting booster"
+    },
+    "savings": null,
+    "annuity": null,
+    "health": null
+   },
+   "key_features": [
+    "Online unit-linked pension plan",
+    "Classic and Life Shield variants",
+    "1% of fund added at vesting",
+    "Extra amount if annuity bought from Axis Max Life",
+    "Single, limited or regular pay"
+   ],
+   "riders_available": [],
+   "online_purchase": true,
+   "channels": [
+    "Direct/Online"
+   ],
+   "tax_benefits": null,
+   "description": "Online unit-linked pension plan for building a market-linked retirement corpus, with boosters at vesting.",
+   "urls": {
+    "product_page": "https://www.axismaxlife.com/pension-plans/smart-online-pension-plan",
+    "brochure": "https://www.axismaxlife.com/static-page/assets/homepage/SOPP-Prospectus.pdf"
+   },
+   "sources": [
+    "https://www.axismaxlife.com/pension-plans/smart-online-pension-plan",
+    "https://www.axismaxlife.com/all-insurance-plans"
+   ],
+   "completeness": "full",
+   "last_verified": "2026-12-28"
   }
  ],
  "notes": ""

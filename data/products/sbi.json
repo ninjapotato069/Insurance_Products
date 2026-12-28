@@ -1380,24 +1380,33 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
-    "policy_term_min_years": null,
-    "policy_term_max_years": null,
+    "entry_age_min_years": 18,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 65,
+    "policy_term_min_years": 10,
+    "policy_term_max_years": 30,
     "whole_life": null,
-    "ppt_options": [],
-    "premium_modes": [],
-    "min_annual_premium_inr": null,
+    "ppt_options": [
+     "Limited 7",
+     "Limited 10",
+     "Limited 15",
+     "Regular"
+    ],
+    "premium_modes": [
+     "Annual",
+     "Half-yearly",
+     "Monthly"
+    ],
+    "min_annual_premium_inr": 8050,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
-    "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": null
+    "max_premium_text": "Rs 2,18,500 a year",
+    "min_sum_assured_inr": 2500000,
+    "max_sum_assured_text": "Rs 50 lakh",
+    "notes": "Term 15-30 for 7/10-pay, 20-30 for 15-pay, 10-30 regular pay"
    },
    "benefits": {
-    "death": null,
-    "maturity": "100% of total premiums paid (excluding extra premium and taxes)",
+    "death": "Higher of basic sum assured, 11x annualised premium or 105% of premiums paid, as a lump sum.",
+    "maturity": "100% of total premiums paid returned at the end of the term.",
     "survival_income": null,
     "guaranteed": true,
     "return_of_premium": true,
@@ -1428,13 +1437,13 @@
    "description": null,
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/term-insurance/saral-swadhan-supreme",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_saral_swadhan_supreme_brochure_eng"
    },
    "sources": [
-    "https://www.jrgbank.bank.in/assets/imgs/SaralSwadhanSupreme.pdf"
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_saral_swadhan_supreme_brochure_eng"
    ],
-   "completeness": "partial",
-   "last_verified": "2026-11-09"
+   "completeness": "full",
+   "last_verified": "2026-12-28"
   },
   {
    "uin": "111N134V10",
@@ -2481,30 +2490,31 @@
    "withdrawn_date": null,
    "variants": [],
    "eligibility": {
-    "entry_age_min_years": null,
-    "entry_age_max_years": null,
-    "maturity_age_max_years": null,
+    "entry_age_min_years": 0.08,
+    "entry_age_max_years": 50,
+    "maturity_age_max_years": 65,
     "policy_term_min_years": 12,
-    "policy_term_max_years": 15,
+    "policy_term_max_years": 20,
     "whole_life": null,
     "ppt_options": [
      "Limited 6",
-     "Limited 7"
+     "Limited 7",
+     "Limited 10"
     ],
     "premium_modes": [
      "Annual",
      "Monthly"
     ],
-    "min_annual_premium_inr": null,
+    "min_annual_premium_inr": 12000,
     "min_single_premium_inr": null,
-    "max_premium_text": null,
+    "max_premium_text": "Rs 75,000 a year per life, subject to underwriting",
     "min_sum_assured_inr": null,
-    "max_sum_assured_text": null,
-    "notes": "Term 12 (6-pay) or 15 (7-pay) years"
+    "max_sum_assured_text": "Rs 25 lakh per life across policies",
+    "notes": "Term 12 (6-pay), 15 (7-pay) or 20 (10-pay) years"
    },
    "benefits": {
-    "death": null,
-    "maturity": "Guaranteed additions of 141%-181% of total annualised premiums, plus sum assured",
+    "death": "Higher of basic sum assured or 10x annualised premium (at least 105% of premiums paid), plus accrued guaranteed additions.",
+    "maturity": "Basic sum assured plus accrued guaranteed additions (about 144%-214% of premiums paid depending on term and premium).",
     "survival_income": null,
     "guaranteed": true,
     "return_of_premium": null,
@@ -2534,13 +2544,13 @@
    "description": null,
    "urls": {
     "product_page": "https://www.sbilife.co.in/en/savings-plan/new-smart-samriddhi",
-    "brochure": null
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-10"
    },
    "sources": [
-    "https://ippbonline.bank.in/web/ippb/sbi-life-endowment-insurance"
+    "https://www.sbilife.co.in/documents/d/sbil/product-brochure-prospectus-10"
    ],
-   "completeness": "partial",
-   "last_verified": "2026-11-09"
+   "completeness": "full",
+   "last_verified": "2026-12-28"
   },
   {
    "uin": "111N136V02",
@@ -4531,6 +4541,165 @@
    ],
    "completeness": "list-only",
    "last_verified": "2026-10-28"
+  },
+  {
+   "uin": "111N149V07",
+   "name": "SBI Life - Smart Annuity Income",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Immediate Annuity",
+   "sub_category": "Immediate annuity for NPS subscribers",
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": null,
+    "entry_age_max_years": null,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": "No limit",
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Only for NPS subscribers; minimum annuity INR 1,000 monthly / 12,000 yearly (lower allowed under PFRDA rules); joint life age gap up to 30 years"
+   },
+   "benefits": {
+    "death": "Depends on option: nothing for life-only annuities; purchase price returned to nominee under return-of-purchase-price and family income options.",
+    "maturity": null,
+    "survival_income": "Level annuity for life of annuitant (and secondary annuitant under joint life).",
+    "guaranteed": true,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": {
+     "immediate_or_deferred": "Immediate",
+     "joint_life": true,
+     "annuity_options_count": 5,
+     "return_of_purchase_price": true
+    },
+    "health": null
+   },
+   "key_features": [
+    "Annuity plan for NPS exit corpus",
+    "Single and joint life options",
+    "Monthly to yearly payouts"
+   ],
+   "riders_available": [],
+   "online_purchase": null,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Immediate annuity plan for NPS subscribers converting their corpus into lifelong income.",
+   "urls": {
+    "product_page": "https://www.sbilife.co.in/en/retirement-pension-plans/sbi-life-smart-annuity-income",
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_income_brochure_eng"
+   },
+   "sources": [
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_income_brochure_eng"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "uin": "111N134V11",
+   "name": "SBI Life - Smart Annuity Plus",
+   "segment": "Individual",
+   "category": "Pension & Annuity",
+   "plan_structure": "Immediate Annuity",
+   "sub_category": "Immediate and deferred annuity options incl. NPS annuity",
+   "linkage": "Non-Linked",
+   "participation": "Non-Par",
+   "need_tags": [
+    "Retirement"
+   ],
+   "standard_product": null,
+   "status": "Active",
+   "launch_date": null,
+   "withdrawn_date": null,
+   "variants": [],
+   "eligibility": {
+    "entry_age_min_years": 30,
+    "entry_age_max_years": 95,
+    "maturity_age_max_years": null,
+    "policy_term_min_years": null,
+    "policy_term_max_years": null,
+    "whole_life": null,
+    "ppt_options": [
+     "Single"
+    ],
+    "premium_modes": [
+     "Single"
+    ],
+    "min_annual_premium_inr": null,
+    "min_single_premium_inr": null,
+    "max_premium_text": "No limit",
+    "min_sum_assured_inr": null,
+    "max_sum_assured_text": null,
+    "notes": "Min entry 0 for conversions, 45 for deferred, 55 for QROPS; max entry 75 for deferred options; minimum annuity INR 1,000 monthly / 12,000 yearly"
+   },
+   "benefits": {
+    "death": null,
+    "maturity": null,
+    "survival_income": "Annuity paid for life (single or joint) monthly to yearly",
+    "guaranteed": true,
+    "return_of_premium": null,
+    "loan": null,
+    "partial_withdrawal": null,
+    "other": null
+   },
+   "category_details": {
+    "term": null,
+    "ulip": null,
+    "savings": null,
+    "annuity": {
+     "immediate_or_deferred": "Both",
+     "joint_life": true,
+     "max_deferment_years": 10
+    },
+    "health": null
+   },
+   "key_features": [
+    "Immediate and deferred annuity options (deferment 1-10 years)",
+    "Single and joint life options",
+    "No upper purchase price limit",
+    "Available to NPS subscribers"
+   ],
+   "riders_available": [],
+   "online_purchase": true,
+   "channels": [],
+   "tax_benefits": null,
+   "description": "Single-premium annuity plan giving guaranteed lifelong income, immediate or deferred.",
+   "urls": {
+    "product_page": "https://www.sbilife.co.in/en/retirement-pension-plans/smart-annuity-plus",
+    "brochure": "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_plus_brochure_eng"
+   },
+   "sources": [
+    "https://www.sbilife.co.in/documents/d/sbil/sbi_life_-_smart_annuity_plus_brochure_eng",
+    "https://www.sbilife.co.in/documents/d/sbil/smart-annuity-plus-product-brochure-prospectus"
+   ],
+   "completeness": "partial",
+   "last_verified": "2026-12-28"
   }
  ],
  "notes": "Inventory taken from sbilife.co.in listing pages (Oct 2026). /en/life-insurance-plans lists 26 individual + 9 group plans WITHOUT UINs; UINs appear on category pages /en/life-insurance-plans/term-insurance, /en/retirement-plans, /en/child-insurance-plan, /en/money-back-plan, /en/ulip-plans, /en/individual-life-insurance/savings-plans and /en/individual-life-insurance/online-plans. No withdrawn-products page found; IRDAI product list and the download centre are robots-blocked. Page vintages differ: Smart Platina Assure appears only on older pages (Smart Platina Advantage launched Jan 2026 appears only on newer) so Assure is marked Withdrawn (inferred, date unknown); Smart Invest Builder (111L153V01) appears only on /en/ulip-plans and the sitemap (looks newly launched). UIN conflict: Smart Platina Supreme listed as 111N171V03 but FY27 brochure prints 111N171V04 (V04 used). Health/CI plans (Poorna Suraksha, Sampoorn Cancer Suraksha) are absent from current listings and the site has no Health category: marked Withdrawn (inferred). online_purchase=true only for plans on the site's Online Plans list; unset means not on that list. channels only where a document names them. Group categories for Kalyan ULIP Plus, Swarna Jeevan Plus, CapAssure Gold, Group Pension Plus inferred from names; group UINs not shown on listing pages."
