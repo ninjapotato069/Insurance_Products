@@ -3,12 +3,12 @@
   "hdfc": {
    "symbol": "HDFCLIFE.NS",
    "currency": "INR",
-   "close": 588.0,
-   "as_of": "2026-12-28",
-   "chg_1d_pct": 0.83,
-   "ret_1m_pct": -1.93,
-   "ret_1y_pct": -21.23,
-   "ret_ytd_pct": -21.61,
+   "close": 582.85,
+   "as_of": "2026-12-29",
+   "chg_1d_pct": -0.05,
+   "ret_1m_pct": -2.79,
+   "ret_1y_pct": -21.92,
+   "ret_ytd_pct": -22.3,
    "high_52w": 777.85,
    "low_52w": 513.6,
    "weekly": [
@@ -249,8 +249,8 @@
      583.15
     ],
     [
-     "2026-12-28",
-     588.0
+     "2026-12-29",
+     582.85
     ]
    ],
    "entity": "HDFC Life Insurance Company Ltd",
@@ -260,7 +260,7 @@
    "symbol": "LICI.NS",
    "currency": "INR",
    "close": 400.65,
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "chg_1d_pct": -0.21,
    "ret_1m_pct": -2.28,
    "ret_1y_pct": -4.86,
@@ -505,7 +505,7 @@
      401.5
     ],
     [
-     "2026-12-28",
+     "2026-12-29",
      400.65
     ]
    ],
@@ -515,12 +515,12 @@
   "sbi": {
    "symbol": "SBILIFE.NS",
    "currency": "INR",
-   "close": 1728.6,
-   "as_of": "2026-12-28",
-   "chg_1d_pct": -0.63,
-   "ret_1m_pct": -8.39,
-   "ret_1y_pct": -13.99,
-   "ret_ytd_pct": -15.28,
+   "close": 1721.0,
+   "as_of": "2026-12-29",
+   "chg_1d_pct": -1.06,
+   "ret_1m_pct": -8.8,
+   "ret_1y_pct": -14.37,
+   "ret_ytd_pct": -15.65,
    "high_52w": 2109.6,
    "low_52w": 1633.0,
    "weekly": [
@@ -761,8 +761,8 @@
      1739.5
     ],
     [
-     "2026-12-28",
-     1728.6
+     "2026-12-29",
+     1721.0
     ]
    ],
    "entity": "SBI Life Insurance Company Ltd",
@@ -771,12 +771,12 @@
   "icici": {
    "symbol": "ICICILIFE.NS",
    "currency": "INR",
-   "close": 449.85,
-   "as_of": "2026-12-28",
-   "chg_1d_pct": 0.58,
-   "ret_1m_pct": -8.64,
-   "ret_1y_pct": -30.92,
-   "ret_ytd_pct": -33.29,
+   "close": 446.55,
+   "as_of": "2026-12-29",
+   "chg_1d_pct": -0.16,
+   "ret_1m_pct": -9.31,
+   "ret_1y_pct": -31.43,
+   "ret_ytd_pct": -33.78,
    "high_52w": 688.45,
    "low_52w": 407.0,
    "weekly": [
@@ -1017,8 +1017,8 @@
      447.25
     ],
     [
-     "2026-12-28",
-     449.85
+     "2026-12-29",
+     446.55
     ]
    ],
    "entity": "ICICI Life Insurance Ltd (formerly ICICI Prudential Life)",
@@ -1027,12 +1027,12 @@
   "canarahsbc": {
    "symbol": "CANHLIFE.NS",
    "currency": "INR",
-   "close": 122.49,
-   "as_of": "2026-12-28",
-   "chg_1d_pct": 1.75,
-   "ret_1m_pct": -8.02,
-   "ret_1y_pct": -18.41,
-   "ret_ytd_pct": -16.38,
+   "close": 120.04,
+   "as_of": "2026-12-29",
+   "chg_1d_pct": -0.56,
+   "ret_1m_pct": -9.86,
+   "ret_1y_pct": -20.04,
+   "ret_ytd_pct": -18.05,
    "high_52w": 157.23,
    "low_52w": 119.63,
    "weekly": [
@@ -1273,8 +1273,8 @@
      120.38
     ],
     [
-     "2026-12-28",
-     122.49
+     "2026-12-29",
+     120.04
     ]
    ],
    "entity": "Canara HSBC Life Insurance Company Ltd",
@@ -1283,12 +1283,12 @@
   "axismax": {
    "symbol": "MFSL.NS",
    "currency": "INR",
-   "close": 1403.5,
-   "as_of": "2026-12-28",
-   "chg_1d_pct": -1.16,
-   "ret_1m_pct": -1.8,
-   "ret_1y_pct": -14.95,
-   "ret_ytd_pct": -16.16,
+   "close": 1410.4,
+   "as_of": "2026-12-29",
+   "chg_1d_pct": 0.58,
+   "ret_1m_pct": -1.32,
+   "ret_1y_pct": -14.53,
+   "ret_ytd_pct": -15.75,
    "high_52w": 1870.0,
    "low_52w": 1176.7,
    "weekly": [
@@ -1529,14 +1529,14 @@
      1420.0
     ],
     [
-     "2026-12-28",
-     1403.5
+     "2026-12-29",
+     1410.4
     ]
    ],
    "entity": "Max Financial Services Ltd (holding company of Axis Max Life)",
    "pure_play": false
   }
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "Yahoo Finance chart API (NSE prices); share counts from data/benchmark/listed.json"
 }
