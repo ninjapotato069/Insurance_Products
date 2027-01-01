@@ -1,6 +1,6 @@
 // Service worker: network first for the app and its data (so every visit gets the latest daily build),
 // cached copy when offline; fonts cache first.
-const VERSION = "lib-62a6d28c83";
+const VERSION = "lib-a6fafb6400";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
