@@ -1284,5 +1284,14 @@
   "title": "Android app rating 4.35 → 4.49",
   "source": "https://play.google.com/store/apps/details?id=com.bajaj.life",
   "status": "done"
+ },
+ {
+  "id": "2027-01-02-ageasfederal-rating-ios",
+  "date": "2027-01-02",
+  "company_id": "ageasfederal",
+  "type": "rating_change",
+  "title": "iOS app rating 4 → 4.11",
+  "source": "https://apps.apple.com/in/app/ageas-federal-life-insurance/id6756178483?uo=4",
+  "status": "done"
  }
 ]
